@@ -1,0 +1,223 @@
+"""Build three independent holiday editions from the released standalone HTML files."""
+import base64
+import gzip
+import io
+import json
+import re
+from pathlib import Path
+from PIL import Image, ImageOps
+
+ART = Path(__file__).resolve().parent
+ROOT = ART.parent.parent
+SAMPLES = [
+    ("food-merge-demo", "christmas-treasure-merge", "Christmas Treasure Merge"),
+    ("beach-treasure", "christmas-beach-treasure", "Christmas Beach Treasure"),
+    ("coast-merge", "christmas-coast-merge", "Christmas Coast Merge"),
+]
+B85 = b"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%&()*+-;<=>?@^_\x60{|}~"
+PACKED = b"!#$%()*+,-./0123456789:;=?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz{|"
+
+
+def encoded(im, fmt="WEBP"):
+    buf = io.BytesIO()
+    im.save(buf, fmt, quality=91, method=5)
+    return base64.b64encode(buf.getvalue()).decode()
+
+
+def tint(im, dark, light):
+    return ImageOps.colorize(ImageOps.grayscale(im), dark, light).convert("RGBA")
+
+
+def trim(im):
+    # The illustrated striped valance and pine swags are continuous across the top.
+    room = Image.open(ART / "bakery.webp").convert("RGBA")
+    trim = room.crop((0, 0, room.width, round(room.height * .21)))
+    trim = trim.resize((im.width, round(im.width * .115)), Image.Resampling.LANCZOS)
+    mask = Image.new("L", (1, trim.height))
+    mask.putdata([round(255 * min(1, (trim.height-y) / (.34*trim.height))) for y in range(trim.height)])
+    im.paste(trim, (0,0), mask.resize(trim.size))
+    return im
+
+
+def winter_shore(im):
+    # Keep the original wave line, palms, horizon and water shading.
+    hsv = im.convert("HSV")
+    warm = hsv.getchannel("H").point(lambda h: 255 if 0 <= h < 39 else 0)
+    shore = tint(im, "#aa7190", "#fff7ec")
+    sea = tint(im, "#486c9a", "#f2fdff")
+    return trim(Image.composite(shore, sea, warm))
+
+
+def winter_grid(im):
+    blue = im.getchannel("B")
+    # The two interior colours in the original beach checker have B=192 and 215.
+    tones = ImageOps.colorize(blue, "#ab1a3a", "#fff9ee", blackpoint=119, whitepoint=215,
+                              mid="#f4c4cb", midpoint=192).convert("RGBA")
+    tones.putalpha(im.getchannel("A"))
+    return tones
+
+
+def all_frames(resources):
+    def walk(node):
+        if isinstance(node, dict):
+            if node.get("__type__") == "cc.SpriteFrame":
+                yield node["content"]
+            else:
+                for value in node.values():
+                    yield from walk(value)
+        elif isinstance(node, list):
+            for value in node:
+                yield from walk(value)
+    for key, value in resources.items():
+        if key.endswith(".json"):
+            yield from walk(json.loads(value))
+
+
+SEASONAL_PIECES = {"qizi_30":"cookie", "qizi_31":"cocoa", "qizi_32":"yule-log"}
+
+
+def coast_atlas(im, frames):
+    for frame in frames:
+        name = frame["name"]
+        x,y,w,h = frame["rect"]
+        if frame.get("rotated"):
+            w,h = h,w
+        region = (x,y,x+w,y+h)
+        sprite = im.crop(region)
+        if name in SEASONAL_PIECES:
+            treat = Image.open(ART/(SEASONAL_PIECES[name]+".webp")).convert("RGBA")
+            if frame.get("rotated"):
+                treat = treat.transpose(Image.Transpose.ROTATE_270)
+            treat.thumbnail((w-2,h-2), Image.Resampling.LANCZOS)
+            patch = Image.new("RGBA",(w,h))
+            patch.alpha_composite(treat,((w-treat.width)//2,(h-treat.height)//2))
+            im.paste(patch,region)
+            continue
+        if name == "qipan":
+            patch = tint(sprite, "#b86473", "#fff8ec")
+        elif name == "qipan_1":
+            patch = tint(sprite, "#aa344b", "#ffdbd9")
+        elif name == "bj":
+            patch = tint(sprite, "#831934", "#f9bec0")
+        elif name.startswith("button"):
+            patch = tint(sprite, "#811529", "#ffded1")
+        else:
+            continue
+        patch.putalpha(sprite.getchannel("A"))
+        im.paste(patch, region)
+    return im
+
+
+def engine_theme(child, coast):
+    start = child.index('{"res/import/')
+    resources, length = json.JSONDecoder().raw_decode(child[start:])
+    frames = list(all_frames(resources))
+    patches = 0
+    for key, value in list(resources.items()):
+        if not key.endswith((".png",".jpg")):
+            continue
+        frames_here = [f for f in frames if key.endswith("/"+f["texture"]+".png")]
+        board = not coast and "/086bfd53-" in key
+        atlas = any(f["name"] in ({"qipan","qipan_1","bj","button","button_0"} | SEASONAL_PIECES.keys()) for f in frames_here) if coast else False
+        if not (key.endswith(".jpg") or board or atlas):
+            continue
+        im = Image.open(io.BytesIO(base64.b64decode(value.split(",")[-1]))).convert("RGBA")
+        if key.endswith(".jpg"):
+            im = winter_shore(im)
+        elif board:
+            im = winter_grid(im)
+        else:
+            im = coast_atlas(im, frames_here)
+        # Beach's original JPG loader constructs its own MIME prefix.
+        fmt = "JPEG" if key.endswith(".jpg") else "WEBP"
+        data = encoded(im.convert("RGB") if fmt=="JPEG" else im,fmt)
+        resources[key] = ("data:image/"+fmt.lower()+";base64," if coast else "") + data
+        patches += 1
+    assert patches >= (3 if coast else 2), patches
+    return child[:start] + json.dumps(resources,ensure_ascii=False,separators=(",",":")).replace("</script","<\\/script") + child[start+length:]
+
+
+def engine(html, coast):
+    match = re.search(r'id="engine-data">([^<]+)</script>',html)
+    payload = match[1]
+    if coast:
+        size, data = payload.split(":",1)
+        raw = base64.b85decode(data.encode().translate(bytes.maketrans(PACKED,B85)))
+        child = gzip.decompress(raw[:int(size)]).decode()
+    else:
+        child = json.loads(payload)
+    child = engine_theme(child,coast)
+    if coast:
+        raw = gzip.compress(child.encode(),mtime=0)
+        payload = str(len(raw))+":"+base64.b85encode(raw,pad=True).translate(bytes.maketrans(B85,PACKED)).decode()
+    else:
+        payload = json.dumps(child,ensure_ascii=False).replace("<",r"\u003c")
+    html = html[:match.start(1)] + payload + html[match.end(1):]
+    if coast:
+        room = Image.open(ART/"bakery.webp").convert("RGB")
+        header = room.crop((0,0,room.width,round(room.height*.20))).resize((720,110))
+        css = """<style>body{background:#70233a}
+#app{position:relative;overflow:hidden;background:linear-gradient(90deg,#ae2039,#d93b4d 2%,#f1c16d 3%,#91233b 4%,#91233b 96%,#f1c16d 97%,#d93b4d 98%,#ae2039) center top/100% 98% no-repeat,repeating-linear-gradient(52deg,#be263d 0 10px,#fff2d7 11px 16px,#d64349 17px 20px,#fff2d7 21px 25px)}
+#app::before{content:"";position:absolute;inset:0 0 auto;height:5.8%;background:url(data:image/webp;base64,HEADER) center/100% 100%}
+#app #engine{position:absolute;left:3.6%;top:5.5%;width:92.8%!important;height:92.8%!important;border-radius:6px;box-shadow:0 0 0 2px #e8b65f}
+</style>""".replace("HEADER",encoded(header))
+        html=html.replace("</head>",css+"</head>",1)
+    return html
+
+
+def treasure(html):
+    html = re.sub(r'<audio\b[^>]*></audio>', '', html, count=1)
+    html = html.replace(",audio=document.querySelector('audio')","")
+    html = re.sub(r"audio.currentTime=Math.min\(clock/1000,audio.duration\|\|33\);if\(!hidden\)audio.play\(\).+?;auto.textContent", "auto.textContent",html)
+    html = html.replace("if(hidden)audio.pause();else if(playing)audio.play().catch(()=>{})","if(hidden)stopSfx();else if(playing)ensureSfx()")
+    for old,new in [("audio.pause();",""),("audio.currentTime=0;",""),("audio.play().catch(()=>{})",""),("audio.volume=.35;",""),("audioPaused:audio.paused","audioPaused:true"),("musicVolume:audio.volume","musicVolume:0")]:
+        html = html.replace(old,new)
+    assert "audio.play(" not in html
+    a = html.index("function leaf(")
+    leaf_end = html.index("\n", a)
+    bg_start = html.index("function drawBackground()", leaf_end)
+    retained = html[leaf_end:bg_start]
+    b = html.index("function drawBoard()",bg_start)
+    room = Image.open(ART/"bakery.webp").convert("RGB")
+    valance = room.crop((0,0,room.width,round(room.height*.26))).resize((720,147))
+    strip = "data:image/webp;base64,"+encoded(valance)
+    html = html[:a] + """const valance = new Image();
+valance.src='STRIP';
+function leaf(x,y,s=1){
+  c.save();c.translate(x,y);c.scale(s,s);c.strokeStyle='rgba(255,235,225,.55)';c.lineWidth=2.6;c.lineCap='round';
+  c.beginPath();
+  for(let arm=0;arm<6;arm++){
+    c.moveTo(0,0);c.lineTo(0,-16);c.moveTo(-4,-10);c.lineTo(0,-6);c.lineTo(4,-10);c.rotate(Math.PI/3);
+  }
+  c.stroke();c.restore()
+}
+function drawBackground(){
+  c.fillStyle='#97223b';c.fillRect(0,0,W,H);
+  if(valance.naturalWidth)c.drawImage(valance,0,0,720,147);
+  c.save();c.strokeStyle='#ffecc9';c.lineWidth=10;c.beginPath();
+  for(let x=-40;x<W;x+=52){c.moveTo(x,1241);c.lineTo(x+42,H)}
+  c.stroke();c.restore()
+}
+""".replace("STRIP",strip) + retained + html[b:]
+    for old,new in {"#194832":"#67192c","#215c42":"#99233c","#ffdc3d":"#eebc62","#b8820f":"#9b5c33","#398e37":"#ab2038","#b1cc91":"#fff8e9","#a1c180":"#f5e4de","#2c9639":"#bd2940","#389e3d":"#d83a49","rgba(10,38,21,":"rgba(58,13,30,"}.items():
+        html = html.replace(old,new)
+    poster = base64.b64encode((ART.parent/"hidden-controls/holiday.webp").read_bytes()).decode()
+    iris = (ART.parent/"hidden-controls/gold-iris.js").read_text("utf8")
+    html = html.replace("</head>","<script>"+iris+"</script><style>main{position:relative}#holiday{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}</style></head>",1)
+    html = html.replace("</main>",'<img hidden id="holiday" alt="Juicy Journey Christmas" src="data:image/webp;base64,'+poster+'"></main>',1)
+    html = html.replace("function reset(){clock", "function reset(){document.getElementById('holiday').hidden=true;clock")
+    html = html.replace("phase='ended';pause();", "phase='ended';pause();const poster=document.getElementById('holiday');poster.hidden=false;window.jjGoldIris(poster);")
+    return html
+
+
+if __name__ == "__main__":
+    for source, dest, title in SAMPLES:
+        html = (ROOT/source/"index.html").read_text("utf8")
+        html = treasure(html) if source=="food-merge-demo" else engine(html,source=="coast-merge")
+        html = re.sub(r"<title>[^<]*</title>","<title>"+title+" · Juicy Journey</title>",html,count=1)
+        folder = ROOT/dest
+        folder.mkdir(exist_ok=True)
+        data = html.encode()
+        assert len(data) < 5_000_000
+        (folder/"index.html").write_bytes(data)
+        print(dest,len(data))
