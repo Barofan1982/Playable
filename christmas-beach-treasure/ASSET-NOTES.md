@@ -6,4 +6,4 @@
 
 维护工具/christmas-merge/winter-coast.py 可从已发行原版和同目录素材重建 HTML。
 
-原创伴奏由 winter_music.py 生成，本版采用木笛、钢片琴和雪橇铃，循环约 28.24 秒。音频素材为维护工具/christmas-merge/music-workshop.mp3。
+器乐母带由 MiniMax Music 3 官方体验生成（种子 84723），名称为 Gingerbread at the Window。由 winter_music.py 对同一演奏截取乐句、调整响度并制作循环。本版实际循环约 14.72 秒。模型来源 https://huggingface.co/spaces/MiniMaxAI/MiniMax-Music3 。

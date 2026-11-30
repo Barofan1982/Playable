@@ -62,7 +62,7 @@ def child(text):
     a=text.index("e.prototype.InitStagePieces=function")
     b=text.index("e.prototype.CreatePiece=function",a)
     text=text[:a]+"""e.prototype.InitStagePieces=function(){
-      this.PieceInfoStack=[];this.bakingMerges=0;this.houseBuilt=false;
+      this.PieceInfoStack=[];this.bakingMerges=0;this.finishedHouse=null;this.presentingHouse=false;
       const center=this.GetCenterCoor();
       const pantry=[c.PieceType.toast,c.PieceType.croissant,c.PieceType.juice,c.PieceType.sundae,c.PieceType.coffee];
       for(let y=0;y<this.length_Y;y++){
@@ -91,14 +91,21 @@ def child(text):
         el.classList.toggle('done',i+1<active);
       });
     },"""+text[b:]
-    text=replace(text,"this.UpgradePiece(o),t.status","this.UpgradePiece(o),o.type===c.PieceType.bread&&(this.bakingMerges++,this.UpdateRecipe(),this.houseBuilt=o.typeRef===5),t.status")
+    text=replace(text,"this.UpgradePiece(o),t.status","this.UpgradePiece(o),o.type===c.PieceType.bread&&(this.bakingMerges++,this.UpdateRecipe(),o.typeRef===5&&(this.finishedHouse=o.script)),t.status")
     # The order focuses on the house. Ingredient upgrades do not spawn bonus coins into its working area.
     text=replace(text,"e.prototype.CreateBonusPiece=function(t,e){","e.prototype.CreateBonusPiece=function(t,e){if(this.PieceInfoStack[t.y]?.[t.x]?.type===c.PieceType.bread)return null;")
     # Let the native hint demonstrate the initial guaranteed pair once. Auto uses the real input path.
     a=text.index("e.prototype.update=function(t){if(this.mergeTimes>20")
     b=text.index("e.prototype.FindRandomPiece=function",a)
     text=text[:a]+"""e.prototype.update=function(){
-      if(this.houseBuilt&&!c.default.isGameOver)c.default.GameOver()
+      const house=this.finishedHouse;
+      if(!house||this.presentingHouse||!house.upgradeSettled||house.eff_merge.node.active)return;
+      this.presentingHouse=true;
+      const node=house.node,origin=cc.view.getVisibleOrigin(),size=cc.view.getVisibleSize();
+      const center=node.parent.convertToNodeSpaceAR(cc.v2(origin.x+size.width/2,origin.y+size.height/2));
+      node.zIndex=100;
+      cc.tween(node).to(.28,{x:center.x,y:center.y,scale:2.55},{easing:'quadOut'})
+        .delay(1).call(()=>{if(!c.default.isGameOver)c.default.GameOver()}).start();
     },e.prototype.StartShowingFinger=function(){
       if(this._isShowedFinger)return;
       this._isShowedFinger=true;
@@ -109,6 +116,18 @@ def child(text):
       },.8)
     },"""+text[b:]
     text=replace(text,"OnTouchStart=function(t){if(!this._isHiding){r.default.OnTouch()","OnTouchStart=function(t){if(!this._isHiding){r.default.rootGameStage._coastTouched=true;r.default.OnTouch()")
+    for event in ("OnTouchStart","OnTouchMove","OnTouchEnd"):
+        marker="prototype."+event+"=function(t){"
+        text=replace(text,marker,marker+"if(r.default.rootGameStage?.finishedHouse)return;")
+    text=replace(text,"function plan(){if(!J.ready", "function plan(){if(!J.ready||comps('GameStage')[0]?.finishedHouse")
+    start=text.index("e.prototype.Upgrade=function(){")
+    end=text.index("e.prototype.Shake=function()",start)
+    upgrade=text[start:end].replace("var t=this;","var t=this;this.upgradeSettled=false;")
+    upgrade=upgrade.replace('this.eff_merge.setAnimation','this.eff_merge.timeScale=1.3,this.eff_merge.setAnimation')
+    for duration in (".25",".15",".1"):
+        upgrade=upgrade.replace(".to("+duration+",",".to("+duration+"/1.3,")
+    upgrade=replace(upgrade,'.start(),this.SetIconSpriteFrameByType','.call(()=>{this.upgradeSettled=true}).start(),this.SetIconSpriteFrameByType')
+    text=text[:start]+upgrade+text[end:]
     text=replace(text,"cc.tween(this.fingerNode).stop(),this.fingerNode.active=!1","if(window.__JJ.dragHand)return;cc.Tween.stopAllByTarget(this.fingerNode);this.fingerNode.active=false")
     text=replace(text,".union().repeat(2).delay(.2).call(function(){i.fingerNode.active=!1}",".delay(.2).call(function(){i.fingerNode.active=!1}")
     text=replace(text,"J.auto=!!m.value;J.userEffects=true;","if(J.auto!==!!m.value)J.dismissGuide();J.auto=!!m.value;J.userEffects=true;if(J.auto)parent.winterFeedback.unlock();else parent.winterFeedback.pause();")
@@ -127,7 +146,7 @@ def child(text):
     marker="for(let i=0;i<qs.length;i++)"
     pos=text.index(marker,text.index("if(ID==='coast-merge'){"))
     text=text[:pos]+"const center=cc.v2(cc.winSize.width/2,cc.winSize.height/2);qs.sort((a,b)=>a.pieceInfo.typeRef-b.pieceInfo.typeRef||world(a.node).sub(center).magSqr()-world(b.node).sub(center).magSqr());"+text[pos:]
-    return replace(text,"step()}},850);","step()}},2100);")
+    return replace(text,"step()}},850);","step()}},2100/demoSpeed);")
 
 
 def parent(html, arrangement):
@@ -159,9 +178,14 @@ def treasure_sound(html):
 
 
 def beach(text):
-    start=text.index("BP.createDiamondNode=function(n)")
-    end=text.index("function finish()",start)
-    text=text[:start]+"BP.createDiamondNode=function(){LM.dispatch(EV.CHANGE_DIAMOND_VALUE,300);finish()};\n"+text[end:]
+    # The final diamond's arrival owns success. The generic game-over event can fire during opening.
+    text=replace(text,"if(type===EV.GAME_OVER){if(box?.displayIndex===4&&state.phase==='opening')finish();return;}","if(type===EV.GAME_OVER)return;")
+    # Wait for the displayed wallet amount as well as the last reward flight.
+    start=text.index("h.prototype.updateNumberAnim=function")
+    end=text.index('h.prototype,"moneyNumLabel"',start)
+    wallet=replace(text[start:end],"}}).start()", "}}).call(()=>{if(e===s.GameManager.diamondNum){c.getComponent(cc.Label).string=String(e);cc.systemEvent.emit('jj-workshop-wallet-settled')}}).start()")
+    text=text[:start]+wallet+text[end:]
+    text=replace(text,"if(++landed===10)this.scheduleOnce(finish,.5)","if(++landed===10)cc.systemEvent.once('jj-workshop-wallet-settled',()=>this.scheduleOnce(finish,.5),this)")
     text=replace(text,"this.moneyNum=0,this.diamondNum=0","this.moneyNum=120,this.diamondNum=0")
     text=replace(text,"autoStop(){state.auto=false;}","autoStop(){state.auto=false;parent.winterFeedback.pause();}")
     text=replace(text,"state.auto=true;hand?.hideHand();","state.auto=true;parent.winterFeedback.unlock();hand?.hideHand();")

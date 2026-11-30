@@ -13,7 +13,7 @@ const manifest=JSON.parse(fs.readFileSync(path.join(root,'samples.json'),'utf8')
 const files=new Set(['.gitignore','.gitattributes','index.html','samples.json','README.md','体积与音乐检查.md','七视频试玩对照.md','维护工具/build-catalog.cjs','维护工具/prepare-repository.cjs','corn/juicy-journey-logo.png']);
 for(const file of ['controls.js','gold-iris.js','migrate.py','legacy-images.json','holiday.webp']) files.add('维护工具/hidden-controls/'+file);
 for(const file of ['runtime.js','common.cjs','prepare.cjs']) files.add('维护工具/品牌落版20261013/'+file);
-for(const file of ['build.py','winter-coast.py','coast_polish.py','coast-pop.wav','winter_music.py','music-treasure.mp3','music-workshop.mp3','music-coast.mp3','coast-drag.js','coast-feedback.js','gift-workshop.jpg','holiday-cta.mp4','video-endcard.js','gingerbread-house.webp','gingerbread-panels.webp','dough.webp','folded-dough.webp','bakery.webp','canes.webp','cocoa.webp','cookie.webp','gift.webp','mint-cocoa.webp','yule-log.webp']) files.add('维护工具/christmas-merge/'+file);
+for(const file of ['build.py','winter-coast.py','coast_polish.py','coast-pop.wav','winter_music.py','minimax-holiday-theme.flac','music-treasure.mp3','music-workshop.mp3','music-coast.mp3','coast-drag.js','coast-feedback.js','gift-workshop.jpg','holiday-cta.mp4','video-endcard.js','gingerbread-house.webp','gingerbread-panels.webp','dough.webp','folded-dough.webp','bakery.webp','canes.webp','cocoa.webp','cookie.webp','gift.webp','mint-cocoa.webp','yule-log.webp']) files.add('维护工具/christmas-merge/'+file);
 for(const person of ['sera','kai','zoey','sophia','zuri','chloe','oli','seagull']) files.add('维护工具/christmas-merge/portraits/'+person+'.webp');
 files.add('washface.mp4');
 files.add('维护工具/gallery-template.html');

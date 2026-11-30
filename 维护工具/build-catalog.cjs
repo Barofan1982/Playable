@@ -28,7 +28,7 @@ fs.writeFileSync(path.join(root,'README.md'),`# Juicy Journey · 可玩广告合
 
 电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-${samples.filter(s=>s.brandEndcard?.transition==='gold-iris').length} 款使用圣诞静态海报和金色光圈。圣诞宝箱、礼物工坊和海岸合成在达成目标时直接播放内嵌的圣诞 CTA 视频。重建圣诞合成衍生版用 \`python 维护工具/christmas-merge/build.py\`，宝箱、沙滩和海岸三款衍生版用 \`python 维护工具/christmas-merge/winter-coast.py\`，其他样本重新构建后用 \`python 维护工具/hidden-controls/migrate.py 样本目录名\` 恢复当前操作，再刷新预览与归档。
+${samples.filter(s=>s.brandEndcard?.transition==='gold-iris').length} 款使用圣诞静态海报和金色光圈。圣诞宝箱、礼物工坊和海岸合成在各自的成品或奖励展示完成后播放内嵌的圣诞 CTA 视频。重建圣诞合成衍生版用 \`python 维护工具/christmas-merge/build.py\`，宝箱、沙滩和海岸三款衍生版用 \`python 维护工具/christmas-merge/winter-coast.py\`，其他样本重新构建后用 \`python 维护工具/hidden-controls/migrate.py 样本目录名\` 恢复当前操作，再刷新预览与归档。
 
 <!-- /jj-20261130 -->
 
@@ -64,7 +64,7 @@ GitHub 中保存首页、${samples.length} 个独立试玩、预览图、必要�
 
 ## 操作音效与体积
 
-标准试玩仅保留操作音效。food-merge-demo 使用该样本指定的音乐。圣诞宝箱合成、圣诞礼物工坊寻宝和圣诞海岸合成使用三种配器的原创圣诞循环曲，合成时伴奏暂时降低。用户操作后可以播放音效，后台隐藏或广告不可见时暂停声音。大图采用 WebP，列表按可见位置加载预览图。独立试玩中不设置返回列表按钮。
+标准试玩仅保留操作音效。food-merge-demo 使用该样本指定的音乐。圣诞宝箱合成、圣诞礼物工坊寻宝和圣诞海岸合成使用 MiniMax Music 3 生成的圣诞器乐主题，海岸版采用 1.3 倍节奏，合成时伴奏暂时降低。用户操作后可以播放音效，后台隐藏或广告不可见时暂停声音。大图采用 WebP，列表按可见位置加载预览图。独立试玩中不设置返回列表按钮。
 
 各 HTML 均低于 5,000,000 字节。[体积记录](体积与音乐检查.md)。
 

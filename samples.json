@@ -3724,26 +3724,29 @@
       "image": "preview.webp",
       "desc": "原来的绿地换成樱桃红雪花锁区。每次成功合成都揭开相邻的雪白底格，箱体随进度恢复颜色。",
       "operation": "拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "第 11 次合成开启宝箱并结算奖励，随即播放 4 秒圣诞视频。画面中的 Download Now 可打开应用商店，播完停在末帧。",
+      "ending": "第 11 次合成后，宝箱揭开，金币和钻石飞入钱包。100 份奖励全部到账并展示最终余额约 0.65 秒后播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。",
       "derivedFrom": "food-merge-demo",
       "entry": "christmas-treasure-merge/index.html",
       "zip": "下载包/christmas-treasure-merge.zip",
       "readme": "christmas-treasure-merge/README.md",
-      "htmlBytes": 1842993,
-      "htmlSha256": "3802674a7eddb77f64f568ab6c5e11e5843c9bf2ab5b5dd263017ba8a942288f",
-      "zipBytes": 1447149,
-      "zipSha256": "01784f3bec679c10fd2b7fe98cb60b2300c90f2425db0e19073112aae701558c",
+      "htmlBytes": 1807192,
+      "htmlSha256": "b0d6cb0940d6220b064ebcfefdaa6b942471447580dc9b8ff27489adae7a7d1c",
+      "zipBytes": 1421638,
+      "zipSha256": "0af62a9fdc9b68c2353ab052a55bbcfa8377ee9881eda16f42f81c521c654cce",
       "previewSha256": "fad7502e6de7dabbd7e430b96c7ea0d07f952d3b77fc2df52bffe5845eaaa24f",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
         "pauseWhenHidden": true,
         "arrangement": "treasure",
-        "loopSeconds": 29.09
+        "loopSeconds": 14.72,
+        "generator": "MiniMax-Music3",
+        "theme": "Gingerbread at the Window",
+        "tempoRatio": 1
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-11-30",
-      "revision": "christmas-3802674a7e",
+      "revision": "christmas-b0d6cb0940",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3764,7 +3767,9 @@
         "transitionMs": 0,
         "hold": true,
         "durationSeconds": 4,
-        "cta": "platform-store"
+        "cta": "platform-store",
+        "after": "all-100-reward-particles-landed",
+        "resultHoldMs": 650
       }
     },
     {
@@ -3777,26 +3782,29 @@
       "image": "preview.webp",
       "desc": "在挂满花环的圣诞礼物工坊里拼出宝箱。壁炉、圣诞树和包装好的礼物围住棋盘，棋格带有金线和雪花刺绣。开局钱包有 120 金币。",
       "operation": "拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "揭开第四块宝箱后立即发放 300 钻石，随即播放 4 秒圣诞视频。画面中的 Download Now 可打开应用商店，播完停在末帧。",
+      "ending": "第四块宝箱揭开后，展示半开和全开箱体。10 颗钻石逐颗飞入钱包，共计 300 钻石，到账后展示余额约 0.5 秒再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。",
       "derivedFrom": "beach-treasure",
       "entry": "christmas-beach-treasure/index.html",
       "zip": "下载包/christmas-beach-treasure.zip",
       "readme": "christmas-beach-treasure/README.md",
-      "htmlBytes": 4744671,
-      "htmlSha256": "385b8e1e5884d38f32386fb5ee8f8b077b9b8b9d5ca58cb3574a9fb941468501",
-      "zipBytes": 3752984,
-      "zipSha256": "03c69e37acde224f571e9319bc3fd531267d445eb45da37643682460d2b38b40",
+      "htmlBytes": 4793115,
+      "htmlSha256": "2afd167850ebd4b2b2b056b0eb193d4342a7f1c7064f53ebf7c329bddc8aad55",
+      "zipBytes": 3792041,
+      "zipSha256": "acda2358ea5ea5193d0b7c2aeb9474315cdfa940c760b001c16c9058fb011cd7",
       "previewSha256": "bd14dc8ea33eafe4482c3c534d197d120d5402ebbe66afb0cee0051265bb87f5",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
         "pauseWhenHidden": true,
         "arrangement": "workshop",
-        "loopSeconds": 28.24
+        "loopSeconds": 14.72,
+        "generator": "MiniMax-Music3",
+        "theme": "Gingerbread at the Window",
+        "tempoRatio": 1
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-11-30",
-      "revision": "christmas-385b8e1e58",
+      "revision": "christmas-2afd167850",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3817,7 +3825,9 @@
         "transitionMs": 0,
         "hold": true,
         "durationSeconds": 4,
-        "cta": "platform-store"
+        "cta": "platform-store",
+        "after": "all-10-diamonds-landed",
+        "resultHoldMs": 500
       }
     },
     {
@@ -3830,26 +3840,29 @@
       "image": "preview.webp",
       "desc": "开场摆好八份面团和四份折叠面团。顺着五个食谱图标，完成十一组合成，烤出一座红顶姜饼屋。",
       "operation": "将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "两组屋板合成红顶姜饼屋时完成订单，随即播放 4 秒圣诞视频。画面中的 Download Now 可打开应用商店，播完停在末帧。",
+      "ending": "最后两组屋板合成姜饼屋，待拼合特效与棋子回弹结束，成品居中放大并停留 1 秒，再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。",
       "derivedFrom": "coast-merge",
       "entry": "christmas-coast-merge/index.html",
       "zip": "下载包/christmas-coast-merge.zip",
       "readme": "christmas-coast-merge/README.md",
-      "htmlBytes": 3781787,
-      "htmlSha256": "ed4a656fb71f34c53d97dc6db9b76e1f8e7b69724712420bc9f926aea06733c0",
-      "zipBytes": 2976084,
-      "zipSha256": "7410569688bcbda6179b1bd1b3850cb45eb7634c7bdbec94cf7521aa667dcab3",
+      "htmlBytes": 3683679,
+      "htmlSha256": "1c2fc5b75976dd842c25c574301ce07b63b76a4ff5e42d052e7f53f56968c7fa",
+      "zipBytes": 2903684,
+      "zipSha256": "718c4b965b8b71529c74e7858aa941c5a87e5f6a5bb2e8b928b15b8262d9a16a",
       "previewSha256": "d6f89b7b5e75446b691f46934aaef26dd2d3ad09c8deac22535a3ecfdfae60a7",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
         "pauseWhenHidden": true,
         "arrangement": "coast",
-        "loopSeconds": 30
+        "loopSeconds": 11.32,
+        "generator": "MiniMax-Music3",
+        "theme": "Gingerbread at the Window",
+        "tempoRatio": 1.3
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-11-30",
-      "revision": "christmas-ed4a656fb7",
+      "revision": "christmas-1c2fc5b759",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3870,7 +3883,9 @@
         "transitionMs": 0,
         "hold": true,
         "durationSeconds": 4,
-        "cta": "platform-store"
+        "cta": "platform-store",
+        "after": "house-animation-complete-and-centered",
+        "resultHoldMs": 1000
       }
     }
   ],

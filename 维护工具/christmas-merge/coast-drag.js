@@ -1,3 +1,4 @@
+const demoSpeed=1.3;
 function halo(piece, result=false) {
   const ring = new cc.Node('move-highlight');
   piece.addChild(ring);
@@ -44,7 +45,7 @@ async function demoTap(node) {
   const version=gestureVersion;
   try {
     placeDemoHand(point(node));
-    await new Promise(resolve=>setTimeout(resolve,220));
+    await new Promise(resolve=>setTimeout(resolve,220/demoSpeed));
     return J.auto&&!J.hidden&&version===gestureVersion&&visible(node)&&tap(node);
   } finally {
     hideDemoHand();
@@ -59,7 +60,7 @@ async function drag(a,b) {
   const autoplay=J.auto, version=gestureVersion;
   const from=world(a), to=world(b);
   const first=halo(a), second=halo(b);
-  const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+  const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms/demoSpeed));
   const cancelled=()=>version!==gestureVersion || J.hidden || (autoplay&&!J.auto) || !cc.isValid(a) || !cc.isValid(b);
   let previous=from;
   try {

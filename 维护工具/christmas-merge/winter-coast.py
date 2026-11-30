@@ -271,13 +271,15 @@ function drawBackground(){
     for old,new in {"#194832":"#67192c","#215c42":"#99233c","#ffdc3d":"#eebc62","#b8820f":"#9b5c33","#398e37":"#ab2038","#b1cc91":"#fff8e9","#a1c180":"#f5e4de","#2c9639":"#bd2940","#389e3d":"#d83a49","rgba(10,38,21,":"rgba(58,13,30,"}.items():
         html = html.replace(old,new)
     html=coast_polish.replace(html,"function reset(){clock", "function reset(){window.__JJEndcard?.hide();clock")
-    html=coast_polish.replace(html,"hitChest();sound('merge',S.merges);return result","""hitChest();sound('merge',S.merges);
-    if(rewardStart!==null){
-      const total=rewardArrivals(20);coins=rewardBase.coins+total.coins;gems=rewardBase.gems+total.gems;
-      phase='ended';pause();window.__JJEndcard.show();auto.textContent='REPLAY'
-    }return result""")
-    html=coast_polish.replace(html,"function updateRewards(){if(rewardStart===null)return;","function updateRewards(){if(rewardStart===null||phase==='ended')return;")
-    html=coast_polish.replace(html,"if(clock>=33000){phase='ended';pause();auto.textContent='REPLAY'}","")
+    html=coast_polish.replace(html,"function resetChest(){","let rewardsLandedAt=null;function resetChest(){rewardsLandedAt=null;")
+    html=coast_polish.replace(html,"rewardStart=clock;rewardBase={coins,gems};","rewardStart=clock;playing=true;rewardBase={coins,gems};")
+    html=coast_polish.replace(html,"let coins=0,gems=0;if(age>=0)","let coins=0,gems=0,arrived=0;if(age>=0)")
+    html=coast_polish.replace(html,"if(p?.arrived){if(p.type","if(p?.arrived){arrived++;if(p.type")
+    html=coast_polish.replace(html,"else gems+=2}}return{coins,gems}","else gems+=2}}return{coins,gems,arrived}")
+    html=coast_polish.replace(html,"gems=rewardBase.gems+values.gems}","gems=rewardBase.gems+values.gems;if(values.arrived===100&&rewardsLandedAt===null)rewardsLandedAt=clock}")
+    html=coast_polish.replace(html,"clock=Math.min(33000,clock+dt);for(const a of timeline)","clock+=dt;if(rewardStart===null)for(const a of timeline)")
+    html=coast_polish.replace(html,"if(clock>=33000){phase='ended';pause();auto.textContent='REPLAY'}",
+        "if(rewardsLandedAt!==null&&clock-rewardsLandedAt>=650){phase='ended';pause();auto.textContent='REPLAY';window.__JJEndcard.show()}")
     return coast_polish.treasure_sound(html)
 
 
