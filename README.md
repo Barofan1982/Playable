@@ -92,7 +92,7 @@
 | [圣诞热可可摊](christmas-cocoa/index.html) | 合成 | 左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-cocoa/README.md) |
 | [圣诞宝箱合成](christmas-treasure-merge/index.html) | 合成 | 拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-treasure-merge/README.md) |
 | [圣诞礼物工坊寻宝](christmas-beach-treasure/index.html) | 合成 | 拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-beach-treasure/README.md) |
-| [圣诞海岸合成](christmas-coast-merge/index.html) | 合成 | 把四块星形姜饼两两拖到一起，再把两组屋板合成姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-coast-merge/README.md) |
+| [圣诞海岸合成](christmas-coast-merge/index.html) | 合成 | 将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-coast-merge/README.md) |
 
 ## 静态网站
 
@@ -652,8 +652,8 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 
 ### 圣诞海岸合成
 
-在圣诞海岸摊位烤出一座红顶姜饼屋。订单从第一帧展示四块星形姜饼、两组糖霜屋板和一座成品屋。
+开场摆好八份面团和四份折叠面团。顺着五个食谱图标，完成十一组合成，烤出一座红顶姜饼屋。
 
-- 操作：把四块星形姜饼两两拖到一起，再把两组屋板合成姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
+- 操作：将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
 - 结尾：两组屋板合成红顶姜饼屋时完成订单，随即播放 4 秒圣诞视频。画面中的 Download Now 可打开应用商店，播完停在末帧。
 - [详细说明](christmas-coast-merge/README.md)

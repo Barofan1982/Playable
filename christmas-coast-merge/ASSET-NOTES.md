@@ -9,3 +9,5 @@
 原创伴奏由 winter_music.py 生成，本版采用马林巴、拨弦和雪橇铃，循环约 30 秒。音频素材为维护工具/christmas-merge/music-coast.mp3。
 
 棋盘、订单和成品共用星形姜饼、糖霜屋板及红顶姜饼屋的图标。屋板和成品使用本次生成的透明素材 gingerbread-panels.webp 和 gingerbread-house.webp。
+
+面团、折叠面团取自游戏原有的棋子/面团/chess_41101.png 和 chess_41103.png。棋盘与顶部食谱使用同一套图标。

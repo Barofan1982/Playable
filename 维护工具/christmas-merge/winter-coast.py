@@ -91,7 +91,8 @@ def all_frames(resources):
 
 
 SEASONAL_PIECES = {"qizi_30":"mint-cocoa", "qizi_31":"cocoa", "qizi_32":"yule-log",
-                   "qizi_51":"cookie", "qizi_52":"gingerbread-panels", "qizi_53":"gingerbread-house"}
+                   "qizi_18":"dough", "qizi_19":"folded-dough", "qizi_22":"cookie",
+                   "qizi_23":"gingerbread-panels", "qizi_24":"gingerbread-house"}
 
 
 def coast_atlas(im, frames):
@@ -213,15 +214,16 @@ def engine(html, coast):
 #app::before{content:"";position:absolute;inset:0 0 auto;height:5.8%;background:url(data:image/webp;base64,HEADER) center/100% 100%}
 #app #engine{position:absolute;left:3.6%;top:5.5%;width:92.8%!important;height:92.8%!important;border-radius:6px;box-shadow:0 0 0 2px #e8b65f}
 </style>""".replace("HEADER",encoded(header))
-        icons=[base64.b64encode((ART/(name+".webp")).read_bytes()).decode() for name in ("cookie","gingerbread-panels","gingerbread-house")]
-        order='<aside id="bake-order"><div class="order-title">Bake a Gingerbread House <b id="house-count">0/1</b></div><div class="recipe">'
-        for idx,(amount,icon,label) in enumerate(zip((4,2,1),icons,("gingerbread cookies","iced wall sets","gingerbread house"))):
+        recipe=[("dough","Dough"),("folded-dough","Folded"),("cookie","Cookie"),("gingerbread-panels","Walls"),("gingerbread-house","House")]
+        order='<aside id="bake-order"><div class="order-title">Bake a Gingerbread House <b id="house-count" aria-label="Recipe progress">0/11</b></div><div class="recipe">'
+        for idx,(name,label) in enumerate(recipe):
+            icon=base64.b64encode((ART/(name+".webp")).read_bytes()).decode()
             if idx: order+='<span class="arrow">›</span>'
-            order+=f'<span class="ingredient"><strong>{amount}×</strong><img alt="{label}" src="data:image/webp;base64,{icon}"></span>'
+            order+=f'<span class="ingredient"><img alt="" src="data:image/webp;base64,{icon}"><strong>{label}</strong></span>'
         order+='</div></aside>'
         css+="""<style>#app {container-type:inline-size}
 #bake-order{position:absolute;left:3.6%;top:5.3%;width:92.8%;height:13.5%;background:linear-gradient(#fffaf0,#fff0d6);border:2px solid #e9b658;border-radius:10px;color:#75253a;text-align:center;display:flex;flex-direction:column;justify-content:space-evenly;font-family:Arial,sans-serif}
-.order-title{font-weight:800;font-size:min(4.6cqw,26px)}#house-count{font-size:.85em;background:#93233b;color:#fff;border-radius:12px;padding:.1em .55em;margin-left:.3em}.recipe{display:flex;align-items:center;justify-content:space-evenly;height:50%}.ingredient{height:100%;display:flex;align-items:center;gap:.2em;font-weight:bold;font-size:4cqw}.ingredient img{height:100%;width:10cqw;object-fit:contain}.arrow{color:#ab6a31;font-size:5cqw}#app #engine{top:19.3%;height:79%!important}</style>"""
+.order-title{font-weight:800;font-size:min(4.6cqw,26px)}#house-count{font-size:.85em;background:#93233b;color:#fff;border-radius:12px;padding:.1em .55em;margin-left:.3em}.recipe{display:flex;align-items:center;justify-content:space-evenly;height:64%}.ingredient{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;width:14.4%;border-radius:8px;font-weight:bold;font-size:clamp(9px,2.55cqw,16px)}.ingredient.active{background:#ffe4a5;box-shadow:inset 0 0 0 1px #bc7a31}.ingredient.done strong{color:#416832}.ingredient img{height:63%;width:100%;object-fit:contain}.arrow{color:#ab6a31;font-size:5cqw}#app #engine{top:19.3%;height:79%!important}</style>"""
         html=coast_polish.replace(html,'<main id="app">','<main id="app">'+order)
         html=html.replace("</head>",css+"</head>",1)
     else:

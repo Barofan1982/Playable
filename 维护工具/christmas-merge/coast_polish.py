@@ -62,25 +62,38 @@ def child(text):
     a=text.index("e.prototype.InitStagePieces=function")
     b=text.index("e.prototype.CreatePiece=function",a)
     text=text[:a]+"""e.prototype.InitStagePieces=function(){
-      this.PieceInfoStack=[];const center=this.GetCenterCoor();
-      const pantry=[c.PieceType.toast,c.PieceType.bread,c.PieceType.juice,c.PieceType.sundae,c.PieceType.coffee];
+      this.PieceInfoStack=[];this.bakingMerges=0;this.houseBuilt=false;
+      const center=this.GetCenterCoor();
+      const pantry=[c.PieceType.toast,c.PieceType.croissant,c.PieceType.juice,c.PieceType.sundae,c.PieceType.coffee];
       for(let y=0;y<this.length_Y;y++){
         this.PieceInfoStack[y]=[];
         for(let x=0;x<this.length_X;x++){
           const dx=x-center.x,dy=y-center.y,spot=cc.v2(x,y);
-          if((dx===-1||dx===1)&&(dy===-1||dy===1)){
-            const piece=this.CreatePiece(spot,c.PieceType.cookie,1);
-            if(dy===-1){if(dx===-1)this._guideStartPiece=piece;else this._guideEndPiece=piece}
+          if(dx>=-2&&dx<=1&&Math.abs(dy)<=1){
+            const folded=(dx===-2||dx===1)&&dy!==0;
+            const piece=this.CreatePiece(spot,c.PieceType.bread,folded?2:1);
+            if(dy===-1&&dx===-1)this._guideStartPiece=piece;
+            if(dy===-1&&dx===0)this._guideEndPiece=piece;
           }else if(Math.abs(dx)>2||Math.abs(dy)>2){
             const piece=this.CreatePiece(spot,pantry[(x+3*y)%pantry.length],1+(x+y)%2);
             piece.node.opacity=158;
           }
         }
       }
+      this.UpdateRecipe();
+    },e.prototype.UpdateRecipe=function(){
+      const pieces=this.PieceInfoStack.flat().filter(p=>p&&p.type===c.PieceType.bread);
+      const active=Math.min(...pieces.map(p=>p.typeRef));
+      const order=parent.document.getElementById('bake-order');
+      order.querySelector('#house-count').textContent=this.bakingMerges+'/11';
+      order.querySelectorAll('.ingredient').forEach((el,i)=>{
+        el.classList.toggle('active',i+1===active);
+        el.classList.toggle('done',i+1<active);
+      });
     },"""+text[b:]
-    text=replace(text,"this.UpgradePiece(o),t.status","this.UpgradePiece(o),o.type===c.PieceType.cookie&&o.typeRef===3&&(this.houseBuilt=true,parent.document.getElementById('house-count').textContent='1/1'),t.status")
+    text=replace(text,"this.UpgradePiece(o),t.status","this.UpgradePiece(o),o.type===c.PieceType.bread&&(this.bakingMerges++,this.UpdateRecipe(),this.houseBuilt=o.typeRef===5),t.status")
     # The order focuses on the house. Ingredient upgrades do not spawn bonus coins into its working area.
-    text=replace(text,"e.prototype.CreateBonusPiece=function(t,e){","e.prototype.CreateBonusPiece=function(t,e){if(this.PieceInfoStack[t.y]?.[t.x]?.type===c.PieceType.cookie)return null;")
+    text=replace(text,"e.prototype.CreateBonusPiece=function(t,e){","e.prototype.CreateBonusPiece=function(t,e){if(this.PieceInfoStack[t.y]?.[t.x]?.type===c.PieceType.bread)return null;")
     # Let the native hint demonstrate the initial guaranteed pair once. Auto uses the real input path.
     a=text.index("e.prototype.update=function(t){if(this.mergeTimes>20")
     b=text.index("e.prototype.FindRandomPiece=function",a)
@@ -110,10 +123,10 @@ def child(text):
 """
     text=text[:start]+(HERE/"coast-drag.js").read_text("utf8")+"\n"+result+text[end:]
     # Start in the middle of the visible board, away from the clipped outer rows and the logo.
-    text=replace(text,"comps('Piece').filter(c=>visible(c.node)&&c.pieceInfo&&!c._isHiding","comps('Piece').filter(c=>visible(c.node)&&c.pieceInfo?.type===11&&!c._isHiding")
+    text=replace(text,"comps('Piece').filter(c=>visible(c.node)&&c.pieceInfo&&!c._isHiding","comps('Piece').filter(c=>visible(c.node)&&c.pieceInfo?.type===6&&!c._isHiding")
     marker="for(let i=0;i<qs.length;i++)"
     pos=text.index(marker,text.index("if(ID==='coast-merge'){"))
-    text=text[:pos]+"const center=cc.v2(cc.winSize.width/2,cc.winSize.height/2);qs.sort((a,b)=>world(a.node).sub(center).magSqr()-world(b.node).sub(center).magSqr());"+text[pos:]
+    text=text[:pos]+"const center=cc.v2(cc.winSize.width/2,cc.winSize.height/2);qs.sort((a,b)=>a.pieceInfo.typeRef-b.pieceInfo.typeRef||world(a.node).sub(center).magSqr()-world(b.node).sub(center).magSqr());"+text[pos:]
     return replace(text,"step()}},850);","step()}},2100);")
 
 
