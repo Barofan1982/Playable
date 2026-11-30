@@ -6,7 +6,7 @@
 
 维护工具/christmas-merge/winter-coast.py 可从已发行原版和同目录素材重建 HTML。
 
-器乐母带由 MiniMax Music 3 官方体验生成（种子 84723），名称为 Gingerbread at the Window。由 winter_music.py 对同一演奏截取乐句、调整响度并制作循环。本版实际循环约 11.32 秒。模型来源 https://huggingface.co/spaces/MiniMaxAI/MiniMax-Music3 。
+《Jingle Bells》使用传统曲调，本次制作独立器乐编曲。前八小节呈现曲调，后四小节的回应由 Magenta MusicRNN 的 chord_pitches_improv 模型续写。FluidR3 GM 采样演奏器乐，串铃单独编排。海岸版保持音高加速。本版循环约 17.58 秒。制作记录在本地评审/圣诞合成衍生/圣诞颂歌配乐/制作记录；模型 https://magenta.github.io/magenta-js/music/ ，采样 https://github.com/gleitz/midi-js-soundfonts 。
 
 棋盘、订单和成品共用星形姜饼、糖霜屋板及红顶姜饼屋的图标。屋板和成品使用本次生成的透明素材 gingerbread-panels.webp 和 gingerbread-house.webp。
 
