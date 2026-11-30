@@ -50,6 +50,9 @@ def orders(html):
     html = replace_once(html, '"id": "order-merge", "hostSelector"', '"id": "christmas-cookie-orders", "hostSelector"')
     match = re.search(r"window.ORDER_ASSETS=(\{.*?\});</script>", html)
     assets = json.loads(match[1])
+    for person in ("sera", "kai", "zoey", "sophia"):
+        assets[person] = art("portraits/" + person)
+    html = replace_once(html, "portrait(o.person,x+2,99,134,229)", "portrait(o.person,x-2,80,147,247)")
     for element, new in {"candy":"canes", "pastry":"cookie", "gift":"gift",
                          "cake":"yule-log", "bakery":"bakery"}.items():
         assets[element] = art(new)
@@ -82,6 +85,8 @@ def supper(html):
     # Keep each finished meal's silhouette, add a star cookie on its serving plate.
     match = re.search(r"const EMBEDDED=(\{.*?\});", html)
     assets = json.loads(match[1])
+    for person in ("seagull", "zuri", "oli", "chloe", "sera"):
+        assets["portraits"][person] = art("portraits/" + person)
     cookie = Image.open(ART/"cookie.webp").convert("RGBA")
     cookie.thumbnail((55,55),Image.Resampling.LANCZOS)
     for index in range(8,12):

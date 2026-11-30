@@ -14,6 +14,7 @@ const files=new Set(['.gitignore','.gitattributes','index.html','samples.json','
 for(const file of ['controls.js','gold-iris.js','migrate.py','legacy-images.json','holiday.webp']) files.add('维护工具/hidden-controls/'+file);
 for(const file of ['runtime.js','common.cjs','prepare.cjs']) files.add('维护工具/品牌落版20261013/'+file);
 for(const file of ['build.py','bakery.webp','canes.webp','cocoa.webp','cookie.webp','gift.webp','mint-cocoa.webp','yule-log.webp']) files.add('维护工具/christmas-merge/'+file);
+for(const person of ['sera','kai','zoey','sophia','zuri','chloe','oli','seagull']) files.add('维护工具/christmas-merge/portraits/'+person+'.webp');
 files.add('washface.mp4');
 files.add('维护工具/gallery-template.html');
 files.add('维护工具/english-catalog.cjs');
