@@ -1,5 +1,12 @@
 # Asset notes
 
+<!-- jj-20261130 -->
+## 当前版本 · 2026-11-30
+
+本版采用用户提供的圣诞合影（原图 941 × 1672），内嵌 WebP。奖励结算后，从画面中心展开 0.75 秒金色光圈，显示完整圣诞静态海报并定格。
+
+<!-- /jj-20261130 -->
+
 Original Cocos engine and native scene assets are retained from supplied Playable.zip entry 13. The original logo pixels are cleared and replaced inside the original SpriteFrame rectangle with `corn/juicy-journey-logo.webp`. Household objects, rails, pins, lava, rocks and original skeleton animation preserve their physical and visual meaning.
 
 Local food / fruit / drink images originate from `D:/Test/Juicy Journey/棋子`. Additional missing assets were supplied under `维护工具/迁移包20261012/new-pieces/ingredients`. Aspect ratios are preserved. Exact source-to-frame mapping is in `source/asset-replacements.json` (5 frame replacements plus baked guide / order replacements).

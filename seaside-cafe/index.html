@@ -1,5 +1,110 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Juicy Journey · Seaside Juice Café</title><style>
+<html lang="en"><head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Juicy Journey · Seaside Juice Café</title><style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#173f3d;font-family:Arial,sans-serif;touch-action:none}button{font:inherit;cursor:pointer}#stage{position:absolute;width:100%;height:100%;max-width:1050px;left:50%;transform:translateX(-50%);overflow:hidden;background:#ead9b8;isolation:isolate}#game,#effects{position:absolute;inset:0;width:100%;height:100%}#effects{pointer-events:none}#hud{position:absolute;top:max(10px,env(safe-area-inset-top));left:12px;right:12px;z-index:3;pointer-events:none}.brand-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.logo{width:108px;height:59px;object-fit:contain;filter:drop-shadow(0 2px 2px #55442133)}.wallet{min-width:102px;color:#fff9d4;background:#386b48e8;border:3px solid #fff3ce;border-radius:26px;padding:6px 13px;box-shadow:0 3px 0 #31564144;display:flex;gap:9px;align-items:center;font-weight:900;font-size:23px}.wallet span:first-child{background:#84c84e;border-radius:8px;padding:1px 7px;font-size:21px}.mission{margin-top:5px;background:#fff9eaeF;border:2px solid #fffde6;border-radius:18px;padding:9px 12px;color:#675331;box-shadow:0 3px 0 #906b3520}.eyebrow{font-size:9px;letter-spacing:1.1px;font-weight:900;color:#97865f}.task-row{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:4px 0 6px;font-size:13px;font-weight:900}.task-row #task{min-width:0;line-height:1.25}.task-row #count{white-space:nowrap;font-size:12px;color:#999476}.track{height:6px;border-radius:8px;background:#dddbb9;overflow:hidden}.track i{display:block;height:100%;width:0;background:#85bf59;border-radius:8px;transition:width .15s}.metrics{display:flex;gap:5px;margin-top:6px}.metric{flex:1;text-align:center;background:#fff8e7ed;border-radius:12px;padding:6px 3px;color:#715a34;min-width:0}.metric small{display:block;font-size:8px;letter-spacing:.5px;font-weight:900;color:#aa936b}.metric b{display:block;font-size:14px;margin-top:2px;white-space:nowrap}#bottom{position:absolute;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:4}#inventory{display:table;margin:0 auto 6px;background:#3d877be8;border:2px solid #fff5d2;color:#fff9d4;padding:5px 11px;border-radius:20px;font-size:11px;font-weight:bold}#guide{background:#775b39c7;color:#fffbe7;text-align:center;font-size:11px;line-height:1.35;padding:6px 10px;border-radius:10px;margin-bottom:8px;min-height:27px}.controls{display:flex;gap:5px;align-items:stretch}.controls button{border:2px solid #fff8db;border-radius:13px;font-weight:900;font-size:11px;min-height:42px;box-shadow:0 3px 0 #76533240;color:#fffadd;background:#487f6e;padding:5px 8px}.controls #auto{flex:1.6;color:#685022;background:#ffd36b;font-size:13px}.controls #team{flex:1.15;background:#766d97}.controls #retry{flex:.9}.controls #sound{min-width:44px;font-size:19px}#teamPanel{position:absolute;z-index:8;inset:185px 18px 140px;max-width:460px;margin:auto;background:#fff9e9f7;border:3px solid #fffef0;border-radius:20px;box-shadow:0 10px 45px #37574566;color:#605036;display:flex;flex-direction:column}#teamPanel[hidden],#success[hidden],#fallback[hidden]{display:none}.panel-title{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;background:#d7e8c4;border-radius:16px 16px 0 0;font-size:15px;font-weight:900}.panel-title button{background:#fff8df;border:0;color:#786650;border-radius:50%;height:28px;width:28px;font-size:17px}#teamList{overflow:auto;overscroll-behavior:contain;padding:10px;touch-action:pan-y}.upgrade{width:100%;text-align:left;border:1px solid #d9d6ba;background:#fffcf2;border-radius:12px;padding:10px;margin-bottom:7px;display:flex;gap:10px;justify-content:space-between;align-items:center;color:#5c5038}.upgrade strong{font-size:12px;display:block}.upgrade small{font-size:10px;line-height:1.3;display:block;color:#938369;margin-top:4px}.upgrade b{font-size:14px;white-space:nowrap;color:#4d8c5e}.upgrade:disabled{cursor:default;background:#eeeadc;color:#a19680}.upgrade:disabled b{color:#a19680}.upgrade.done{background:#e2efd9}#success{position:absolute;z-index:5;top:40%;left:50%;transform:translate(-50%,-50%);background:#fff9e9ee;border:3px solid #fffdec;color:#548448;border-radius:24px;padding:22px;text-align:center;min-width:250px;box-shadow:0 6px 30px #36524233;pointer-events:none}#success strong{display:block;font-size:32px}#success span{display:block;color:#8a754e;font-size:12px;line-height:1.5;margin-top:8px}#fallback{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:30px;background:#fff5db;color:#6c6641}button:focus-visible{outline:3px solid #db6436;outline-offset:3px}
 @media(min-aspect-ratio:1/1){#stage{width:calc(100vh * 1.32);max-width:100vw}#hud{left:14px;right:14px;top:8px;max-width:520px;margin:auto}.logo{width:94px;height:47px}.wallet{font-size:20px;padding:4px 12px}.mission{padding:7px 12px;margin-top:2px}.metrics{margin-top:4px}.metric{padding:4px}.metric b{font-size:13px}.metric small{font-size:7px}#bottom{left:16%;right:16%;bottom:9px}#guide{font-size:10px;padding:4px;min-height:22px;margin-bottom:5px}#inventory{font-size:10px;padding:3px 9px;margin-bottom:3px}.controls button{min-height:35px;border-radius:10px;font-size:10px}.controls #auto{font-size:11px}.controls #sound{min-width:38px;font-size:17px}#teamPanel{inset:152px 12% 95px}}
 @media(max-height:440px){.logo{width:70px;height:33px}.wallet{font-size:16px;padding:3px 9px;min-width:80px}.wallet span:first-child{font-size:16px}.mission{padding:5px 9px;border-radius:12px}.eyebrow{font-size:7px}.task-row{font-size:10px;margin:2px 0 4px}.task-row #count{font-size:10px}.track{height:4px}.metrics{gap:4px}.metric{padding:3px}.metric b{font-size:10px}.metric small{font-size:6px}#hud{max-width:370px}#inventory{font-size:8px;padding:2px 6px}#bottom{left:13%;right:13%;bottom:5px}#guide{font-size:9px;min-height:18px;padding:3px}.controls button{min-height:29px;font-size:9px;padding:3px 5px}.controls #auto{font-size:10px}#teamPanel{inset:113px 12% 79px}.panel-title{padding:7px 12px;font-size:12px}}

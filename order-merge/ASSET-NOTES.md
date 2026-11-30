@@ -1,5 +1,12 @@
 # Order Merge asset notes
 
+<!-- jj-20261130 -->
+## 当前版本 · 2026-11-30
+
+本版采用用户提供的圣诞合影（原图 941 × 1672），内嵌 WebP。奖励结算后，从画面中心展开 0.75 秒金色光圈，显示完整圣诞静态海报并定格。
+
+<!-- /jj-20261130 -->
+
 The reference is the user-owned video `JJ-en-254-merge多订单提交-赵翰禹-S-v1-20260902.mp4`. Reference frames are retained locally for composition and timing inspection. The runtime implements interactive merging and order submission; it does not play reference footage as gameplay.
 
 Food, fruit, milk, popcorn, baking, salad, cake, energy, gem, gift and preparation-table images come from the user's local `Juicy Journey/棋子` collection. Half-body portraits use Sera, Kai, Zoey and Sophia from `Juicy Journey/人物立绘`. Source paths and crop bounds are recorded in the local `source/asset-manifest.json`. Crops preserve the alpha channel, image proportions and rendered lighting; only compressed WebP variants are embedded.

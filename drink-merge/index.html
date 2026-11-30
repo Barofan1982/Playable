@@ -1,5 +1,110 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><title>Juicy Journey · Beach Juice Merge</title>
+<html lang="en"><head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><title>Juicy Journey · Beach Juice Merge</title>
 <style>
 *{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{background:#123e42;color:#fff7de;font-family:Arial,Helvetica,sans-serif;overscroll-behavior:none}button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible,canvas:focus-visible{outline:3px solid #ffe5a6;outline-offset:3px}.layout{height:100dvh;width:100%;display:flex;align-items:center;justify-content:center;gap:56px;padding:12px}.stage{position:relative;flex:none;aspect-ratio:9/16;width:min(440px,calc((100dvh - 24px)*.5625),calc(100vw - 16px));border-radius:20px;overflow:hidden;container-type:inline-size;box-shadow:0 18px 80px #041e2580;background:#f2d994}canvas{width:100%;height:100%;display:block;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}canvas.aiming{cursor:grabbing}.coins{position:absolute;left:4.5%;top:2.2%;padding:1.1cqw 3.1cqw 1.1cqw 1.2cqw;display:flex;gap:1.5cqw;align-items:center;border:2px solid #528852;border-radius:3cqw;background:#fff6cd;box-shadow:0 3px 0 #75883c;color:#693f1c;font-size:5.5cqw;font-weight:900;pointer-events:none}.coins .coin{display:grid;place-items:center;width:7.2cqw;height:7.2cqw;border-radius:50%;border:2px solid #e2a433;background:linear-gradient(130deg,#fff599,#ffc733);box-shadow:inset 0 0 0 2px #ffed8a;color:#d39826;font-size:4cqw}.next{position:absolute;right:4.3%;top:2.2%;width:17.4%;height:11.6%;border:2px solid #6c9458;border-radius:3cqw;background:#fff9e6;color:#62482e;pointer-events:none}.next canvas{position:absolute;top:0;left:0;width:100%;height:78%;pointer-events:none;cursor:default}.next span{position:absolute;left:0;right:0;bottom:1.2cqw;text-align:center;font-size:3.3cqw;font-weight:900}.sound{position:absolute;top:2.8%;left:64%;width:8cqw;height:8cqw;border:1px solid #fff6c599;border-radius:50%;background:#426b497a;color:#fff7d9;font-size:3.5cqw;z-index:2}.order-progress{position:absolute;left:40%;top:27%;width:20%;height:.4%;border-radius:12px;overflow:hidden;background:#acaa8233;pointer-events:none}.order-progress span{display:block;height:100%;width:0;background:#edbe4e;transition:width .3s}.tools{position:absolute;left:4.8%;right:4.8%;bottom:2.9%;display:flex;gap:2cqw;height:7.7cqw}.tools button{height:100%;border:2px solid #fff1b8;border-radius:2.5cqw;background:linear-gradient(#ffedb1,#e3b455);color:#604529;font-size:2.6cqw;font-weight:900;flex:1;white-space:nowrap;box-shadow:0 3px 0 #a9783e}.tools .auto{flex:1.65;background:linear-gradient(#c3ee8a,#7ebf50);border-color:#e2ffc1;color:#284c2b}.tools .auto[aria-pressed=true]{background:linear-gradient(#fbc893,#f49964);color:#623c2d}.logo{position:absolute;top:3%;left:39%;width:19%;pointer-events:none;filter:drop-shadow(0 3px 2px #64431577)}.status{position:absolute;left:4.8%;right:4.8%;bottom:14%;text-align:center;font-size:2.5cqw;line-height:1.5;color:#61492d;text-shadow:0 1px #fff8d5;font-weight:800;pointer-events:none}.overlay{position:absolute;inset:0;z-index:5;background:#17372f88;display:flex;align-items:center;justify-content:center;padding:8cqw;backdrop-filter:blur(3px)}.overlay[hidden]{display:none}.card{text-align:center;border:3px solid #fff1bc;border-radius:5cqw;background:linear-gradient(#fff4d6,#f1d58b);box-shadow:0 12px 50px #0005;padding:8cqw 5cqw;color:#604426;width:100%}.card h1{font-size:8cqw;margin:0 0 3cqw}.card p{font-size:3.6cqw;line-height:1.7;margin:0 0 6cqw}.card button{padding:3.3cqw 8cqw;border:2px solid #e3ffc1;border-radius:3cqw;background:linear-gradient(#a7e568,#70b742);color:#244824;font-size:4.3cqw;font-weight:900;box-shadow:0 4px 0 #548331}.loading{position:absolute;inset:0;z-index:8;display:grid;place-items:center;background:#eed89f;color:#614529;font-size:4cqw}.loading[hidden]{display:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}aside{width:310px;display:none;flex:none}aside img{width:172px;margin-bottom:27px}aside .eyebrow{font-size:11px;letter-spacing:3px;color:#d6bf78;font-weight:bold}aside h2{font-size:40px;line-height:1.1;letter-spacing:-1px;margin:18px 0 22px}aside p{font-size:14px;line-height:1.9;color:#bcd4c6}aside .facts{display:flex;gap:12px;margin:25px 0}aside .facts span{border:1px solid #d5e1bc33;border-radius:12px;flex:1;padding:13px;font-size:11px;line-height:1.7;color:#e9d89e}aside .note{font-size:12px;color:#8db3a3}.back{display:inline-block;margin-top:22px;color:#d8d6a3;font-size:12px;text-decoration:none;border-bottom:1px solid #99b19a66;padding-bottom:4px}@media(max-height:520px){.layout{padding:6px}.stage{width:min(440px,calc((100dvh - 12px)*.5625),calc(100vw - 12px));border-radius:12px}}@media(prefers-reduced-motion:reduce){.order-progress span{transition:none}}
 </style><style id="jj-touch-20261010">

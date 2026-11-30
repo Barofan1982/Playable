@@ -392,3 +392,16 @@
 !/维护工具/english-ui.json
 !/维护工具/gallery-template.html
 !/维护工具/prepare-repository.cjs
+
+!/维护工具/hidden-controls/
+!/维护工具/品牌落版20261013/
+/维护工具/品牌落版20261013/*
+!/维护工具/品牌落版20261013/runtime.js
+!/维护工具/品牌落版20261013/common.cjs
+!/维护工具/品牌落版20261013/prepare.cjs
+/维护工具/hidden-controls/*
+!/维护工具/hidden-controls/controls.js
+!/维护工具/hidden-controls/gold-iris.js
+!/维护工具/hidden-controls/migrate.py
+!/维护工具/hidden-controls/legacy-images.json
+!/维护工具/hidden-controls/holiday.webp

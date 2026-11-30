@@ -1,5 +1,14 @@
 # Skillet Orders
 
+<!-- jj-20261130 -->
+## 当前版本 · 2026-11-30
+
+电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
+
+The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+
+<!-- /jj-20261130 -->
+
 按订单把原料加入煎锅，盖锅烹饪，再点锅出菜。保留原配方、食材检查、Spine动作与金币反馈。
 
 ## 操作

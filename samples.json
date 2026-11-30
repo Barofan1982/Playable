@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-11-12",
+  "updated": "2026-11-30",
   "samples": [
     {
       "id": "corn",
@@ -16,29 +16,41 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "左右拖动一个圆环；沿对齐的同色连线拖动；AUTO PLAY 自动演示，可暂停、继续或重试。",
+      "operation": "左右拖动一个圆环；沿对齐的同色连线拖动。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "Good Job!；可重玩或继续消除。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280",
       "entry": "corn/index.html",
       "zip": "下载包/corn.zip",
       "readme": "corn/README.md",
-      "htmlBytes": 119186,
-      "zipBytes": 70746,
+      "htmlBytes": 124104,
+      "zipBytes": 74418,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "81edf3aac4ae49ca48dd0702859d4d5c89c89a228424ef80e0af7782c2de6a10",
-      "zipSha256": "0ead535e2ebfe9ec45f0a95970e4142786af2060171c90b716489ddd33f553ec",
-      "updated": "2026-10-15",
-      "revision": "corn-centered-preview-20261015",
+      "htmlSha256": "dbe490c8616f422c02b9c49e19e37705feb5de612503b4d6d5bb29793fbb8bfc",
+      "zipSha256": "472c267bc04d15cbb7cba1651d073f1e3b18e4eddf8fd4648ad662351985a151",
+      "updated": "2026-11-30",
+      "revision": "controls-dbe490c861",
       "displayMode": "portrait-contained",
       "nameEn": "Corn Rings",
       "typeEn": "Match",
       "locale": "en",
-      "previewSha256": "652d85b8552afe51c0ebc4fba5d4d5bc88eab70ca8092187df29e4e38142caa3"
+      "previewSha256": "35279e3aacbd4efe0aca3af6d4501713cb3c282a701d0f0a5a359b8ff3aa8929",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "market",
@@ -57,28 +69,41 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "按住画面拖动控制移动；电脑也可用方向键或 WASD；AUTO PLAY 自动演示，可暂停、继续或重试。",
+      "operation": "按住画面拖动控制移动；电脑也可用方向键或 WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "达成目标后可继续经营或重新开始。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640",
       "entry": "market/index.html",
       "zip": "下载包/market.zip",
       "readme": "market/README.md",
-      "htmlBytes": 137253,
-      "zipBytes": 80699,
+      "htmlBytes": 142157,
+      "zipBytes": 84405,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "216be3fd22f520c811ec4ee9433c05cf1fb0f319e316b40ebee4a5036d6c7cb8",
-      "zipSha256": "d065907ee61088205d56d966f2691654db1197805c3515beb7ecd35c95ff499b",
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "htmlSha256": "9b62d137f7a2382035f478e02be31d01b631c2297117d8ef4deca449cfe32df2",
+      "zipSha256": "b552549b65f746e143e3d31ada3103f4b364e793c6f521828656ded3bd1900ec",
+      "updated": "2026-11-30",
+      "revision": "controls-9b62d137f7",
       "displayMode": "responsive-landscape",
       "nameEn": "Juice Bar Rush",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "9e3629da196ff06d87a84d45d756df3b6b8d53b450b7e9b78fbf0a81dc29011d",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "block",
@@ -94,28 +119,41 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "左右拖动选择落点，松手下落；ROTATE 旋转，DROP 落下；AUTO PLAY 自动演示，可暂停、继续或重试。",
+      "operation": "左右拖动选择落点，松手下落；ROTATE 旋转，DROP 落下。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "清空初始墙面后可进入下一面；堆到顶部会提示失败重试。",
       "reference": "甜甜-45920-俄罗斯方块-20250410.mp4",
       "entry": "block/index.html",
       "zip": "下载包/block.zip",
       "readme": "block/README.md",
-      "htmlBytes": 174974,
-      "zipBytes": 119215,
+      "htmlBytes": 179861,
+      "zipBytes": 123280,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "5f9031dc10cbd6f4d31614190e7c7c9bcf7123fac8ef90640891ac9d24794b6b",
-      "zipSha256": "f436d58ef5269d6d51d1184ae1edf92f5b9ee592c879e88edbd5c3359911243e",
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "htmlSha256": "bd277483affa66a9481256ce7d7790fcbb7bc3e6e5b898596e953c8c75a58baa",
+      "zipSha256": "2b1fb761fd50f4fbbc5d9ba70539a1ff79c6f78ec64bbbe124d8e4524c920af4",
+      "updated": "2026-11-30",
+      "revision": "controls-bd277483af",
       "displayMode": "portrait-contained",
       "nameEn": "Falling Blocks",
       "typeEn": "Blocks",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "2f4bb95c5717fc855963c1634decc7abc86a20c0d60d2fd52177e40d8f2acd06",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "jigsaw",
@@ -130,28 +168,41 @@
         "完成后定格",
         "操作音效"
       ],
-      "operation": "左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。",
+      "operation": "左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "蝴蝶动画播放完后保持最后一帧，手动 RETRY 才重开。",
       "reference": "Puzzle Games_ Jigsaw Puzzles · 720 × 1280",
       "entry": "jigsaw/index.html",
       "zip": "下载包/jigsaw.zip",
       "readme": "jigsaw/README.md",
-      "htmlBytes": 998466,
-      "zipBytes": 741287,
+      "htmlBytes": 1003332,
+      "zipBytes": 757667,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "9966460838b81c68aca0025f34f5162f628ce6d24b1087d6f1ab3e44aabb1028",
-      "zipSha256": "b351b485af6cfd5a1d30e1858f1262ee172efc8746bad2d62ddd8c6321557817",
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "htmlSha256": "b9dbc9efd46a843dfd0e8ccabf9b77879e55e31ceed8574715dd5d804047742f",
+      "zipSha256": "f31ec91d6ac79601c959a63dd3069c5e060d3f1718bb19612578424dded0c84b",
+      "updated": "2026-11-30",
+      "revision": "controls-b9dbc9efd4",
       "displayMode": "portrait-contained",
       "nameEn": "Butterfly Jigsaw",
       "typeEn": "Jigsaw",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "3075088f111c9908ee447677d8f79e3b3b2980d23b1e741852e0ff504285df77",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "rain-jigsaw",
@@ -166,28 +217,41 @@
         "雨景后定格",
         "操作音效"
       ],
-      "operation": "左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。",
+      "operation": "左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "约 6 秒雨景动画后定格，手动 RETRY 才重开。",
       "reference": "沿用拼图参考视频玩法；图片由用户提供",
       "entry": "rain-jigsaw/index.html",
       "zip": "下载包/rain-jigsaw.zip",
       "readme": "rain-jigsaw/README.md",
-      "htmlBytes": 723738,
-      "zipBytes": 537170,
+      "htmlBytes": 728604,
+      "zipBytes": 547893,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "082672d8074330f08749f2b1df7794255cddc292869baccfd493da03f2cab8b1",
-      "zipSha256": "939efdcddb0e541a5af8fdd4f0ad9fe3178377863ee8676f4e1d39856bd56860",
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "htmlSha256": "1d45fb4289ea1b99437d9b71ec538b3476e184493403e85d56d956506e700db5",
+      "zipSha256": "00212d37fbc0a32277d6e544e4df59c7211b19b4b8780498673745d82a1a1a52",
+      "updated": "2026-11-30",
+      "revision": "controls-1d45fb4289",
       "displayMode": "portrait-contained",
       "nameEn": "Rainy Jigsaw",
       "typeEn": "Jigsaw",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "f68e4b2c984c028ad3d2af2a7086b63e2c32f30fdbc0fd89294b1aa594a4ac18",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "merge-cook",
@@ -202,29 +266,47 @@
         "一键自动完成",
         "操作音效"
       ],
-      "operation": "把一个食材拖到另一个相同食材上；AUTO PLAY 自动完成整盘。",
-      "ending": "完成后保留新的海岛聚餐背景，手动 RETRY 才重开。",
+      "operation": "把一个食材拖到另一个相同食材上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
+      "ending": "随消除逐步露出圣诞合影，清盘后金色光圈展开至完整海报。",
       "reference": "Flambé®_ Merge and Cook · 360 × 640",
       "entry": "merge-cook/index.html",
       "zip": "下载包/merge-cook.zip",
       "readme": "merge-cook/README.md",
-      "htmlBytes": 1256312,
-      "zipBytes": 941242,
+      "htmlBytes": 987872,
+      "zipBytes": 751943,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "ef70ad7668ab1992dd967b356c724a0c787d2eb731f7ef57adaa6b57200dbdfc",
-      "zipSha256": "271f60b1161bfbd3f0890319839a3e830fa12c5cbbe090ef741678a56f504833",
-      "revision": "merge-cook-title-20261015",
-      "updated": "2026-10-15",
+      "htmlSha256": "637c77848288b71c2fe7cedb6df40669a3f31d0cf6264acd9723d7fc1671a2ac",
+      "zipSha256": "234d49c72a3b3073d8785738eef3686f90c52b60862f3a93e52f10e3fdc8d7d3",
+      "revision": "controls-637c778482",
+      "updated": "2026-11-30",
       "displayMode": "portrait-contained",
       "nameEn": "Merge & Cook",
       "typeEn": "Match",
       "locale": "en",
-      "previewSha256": "efc11c2f0e027770d1ec96d5afbb4cd847572b98966d8c42e348b6f22e5f6816"
+      "previewSha256": "4580a5742b2f7767e1385ff9270b96830919d25fc1009ff5313b23b2fa8f859d",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "brandEndcard": {
+        "type": "static-image",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      }
     },
     {
       "id": "drink-merge",
@@ -239,28 +321,41 @@
         "高级合成金币",
         "操作音效"
       ],
-      "operation": "左右拖动选择位置，松手发射；同级进入范围后磁吸合成并继续滑行，NEXT 预览下一杯。",
+      "operation": "左右拖动选择位置，松手发射；同级进入范围后磁吸合成并继续滑行，NEXT 预览下一杯。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成一个订单后保持 Good Job!；可继续合并或手动重试，越线有失败提示。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02",
       "entry": "drink-merge/index.html",
       "zip": "下载包/drink-merge.zip",
       "readme": "drink-merge/README.md",
-      "htmlBytes": 715793,
-      "zipBytes": 531983,
+      "htmlBytes": 720663,
+      "zipBytes": 544008,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "b7ec1b178b00562f0a26f3dfb3f76db917715b721f1e1ab256da6356204e1c99",
-      "zipSha256": "f1aa564595d1971907104e5173dcbb01b1527354db7de55864f27f899227358c",
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "htmlSha256": "e54a6c2dd7366aa52d984d630fb964704d328150fd2b53d0f4ad708c85dd70b6",
+      "zipSha256": "d9d5eeea4631e51d27c2751ef694bbed68daf24bb704d04d71f0a29f3ee52e44",
+      "updated": "2026-11-30",
+      "revision": "controls-e54a6c2dd7",
       "displayMode": "portrait-contained",
       "nameEn": "Drink Merge",
       "typeEn": "Merge",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "f1844c8c4b055489d1659bca2fd1fd9419b528374746c23eccba85f09bdad379",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "sushi-belt",
@@ -276,28 +371,41 @@
         "Sera 主角",
         "操作音效"
       ],
-      "operation": "点击一列前端连续同类食材；AUTO PLAY 自动经营，HINT 提示。",
+      "operation": "点击一列前端连续同类食材。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成 52 单后 Good Job! 定格，手动 RETRY 重开；50 格满且无法供餐有失败重试。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02 · e017dcd9",
       "entry": "sushi-belt/index.html",
       "zip": "下载包/sushi-belt.zip",
       "readme": "sushi-belt/README.md",
-      "htmlBytes": 2550678,
-      "zipBytes": 1925608,
+      "htmlBytes": 2555582,
+      "zipBytes": 1964824,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "b3ef692170af79153ecb4da6dba1e9f11f44e4f5bce45f92c9f4bfab317d742a",
-      "zipSha256": "f89870c6d4abfcf0cfa31949be21c45de520e9f53bcb8df5d770e94f4b0a999b",
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "htmlSha256": "0fd5781aa16bf0bb9cf402298617bd642b3dd0cc62d469fad3fb417637792030",
+      "zipSha256": "f34b9186f8cb6a6677d737faa4c5e62e297fb971bab6b9463f69f979fcd28ec7",
+      "updated": "2026-11-30",
+      "revision": "controls-0fd5781aa1",
       "displayMode": "responsive-landscape",
       "nameEn": "Sushi Belt",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "b68e6fbd13ad43d145dcf226f0386312fc40a1a64b368d8711817d2946f64f79",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "hidden-laundry",
@@ -312,28 +420,41 @@
         "一键自动寻找",
         "操作音效"
       ],
-      "operation": "点击找齐五类各两件；HINT 提示位置，AUTO PLAY 每秒收集一件。",
+      "operation": "点击找齐五类各两件；HINT 提示位置，AUTO PLAY 每秒收集一件。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "找齐 10 件后 Good Job! 定格；只有手动点击 RETRY 才重新开始。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640 · 2026-10-02 · 00d726c5",
       "entry": "hidden-laundry/index.html",
       "zip": "下载包/hidden-laundry.zip",
       "readme": "hidden-laundry/README.md",
-      "htmlBytes": 2025742,
-      "zipBytes": 1533847,
+      "htmlBytes": 2030608,
+      "zipBytes": 1564387,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "fbcdfb17938dfee2e7ec6faf57d13dbc55be7a722f459e08996be0bd268d7102",
-      "zipSha256": "c8eb62c8fed480a86dd14394a6f0811a45c3e4704072e56e2af8a931396d84b4",
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "htmlSha256": "f2c30684ffd763b1c4f760c7b0a6fbf5698a819ca024449287ef7141c8b4676e",
+      "zipSha256": "f3e34207a447999cf7ff0d1ae249ccbdb4c1e9b1dc2ead0cae5de91a36800158",
+      "updated": "2026-11-30",
+      "revision": "controls-f2c30684ff",
       "displayMode": "portrait-contained",
       "nameEn": "Hidden Laundry",
       "typeEn": "Hidden Objects",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "cf9c7b998e183bbe9f46027c99fe6fbde4151d64324a784d6166841aa946a770",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "cup-shooter",
@@ -349,7 +470,7 @@
         "完整盘面",
         "操作音效"
       ],
-      "operation": "按住拖动瞄准，松开发射；点击发射圈或 SWAP 切换杯子。 已消失颜色自动舍弃并补杯。 自动演示遇到遮挡会继续落杯，不因缺少同色落点停止。",
+      "operation": "按住拖动瞄准，松开发射；点击发射圈或 SWAP 切换杯子。 已消失颜色自动舍弃并补杯。 自动演示遇到遮挡会继续落杯，不因缺少同色落点停止。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "全部清空后 Good Job! 保持最后画面；手动 RETRY 重开，满桥提示失败。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02 · 2f12e840",
       "entry": "cup-shooter/index.html",
@@ -361,16 +482,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlBytes": 96744,
-      "zipBytes": 67601,
-      "htmlSha256": "17fe87558baa45fac65dcfeb762bf216e254de234ed190292e2d689b756fb64c",
-      "updated": "2026-10-12",
-      "zipSha256": "f6b4149608282d4d77c049afd01d137c7653b42d169102ca3736db5a33338d6c",
-      "revision": "english-ui-20261012",
+      "htmlBytes": 101722,
+      "zipBytes": 71045,
+      "htmlSha256": "8cda4df340977649a30541e59edeb4469128f4d77817672651f5e44752459985",
+      "updated": "2026-11-30",
+      "zipSha256": "f06a88916f0f834297b7aed127817f2fa990f4ff422103a70b713501edca82b7",
+      "revision": "controls-8cda4df340",
       "displayMode": "portrait-contained",
       "nameEn": "Cup Shooter",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "5a597524f803e035b348671fe6cb9e5827bb19abd07fac587d9d032384114116",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "hotel-tycoon",
@@ -391,7 +525,7 @@
         "步行动作",
         "操作音效"
       ],
-      "operation": "拖动、点地或 WASD 移动建设与补货；STAFF 付费雇佣收款员和清洁员。AUTO 完整经营，满足开张条件后可点 OPEN HOTEL。",
+      "operation": "拖动、点地或 WASD 移动建设与补货；STAFF 付费雇佣收款员和清洁员。AUTO 完整经营，满足开张条件后可点 OPEN HOTEL。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成前九项建设，筹足 3000、满意人数 110、服务人数 110、住宿 5 次后开张；顶部显示进度，可点 OPEN HOTEL。Good Job! 显示实际满意人数，酒店全景定格，手动 RETRY 重开。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640 · 2026-10-02 · b2bc1719",
       "entry": "hotel-tycoon/index.html",
@@ -403,16 +537,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "htmlBytes": 173900,
-      "zipBytes": 96920,
-      "htmlSha256": "254ddd8472ec82659d97ec80a2b311f0d48618b9d8e56e70da0c99bc469ddd46",
-      "zipSha256": "2b475355adf478817717369789c00d6254678f2caa71f0fbf4a91723f1d6ee6d",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "htmlBytes": 178770,
+      "zipBytes": 100652,
+      "htmlSha256": "124f0df8878d4d86afa18b9a4ad10613cc5494352fc0f7ffe2b0fa425ef30346",
+      "zipSha256": "dcbc6d13bc292a8fe93dcbdcf8f2290163df05046a9391e59493dd93e071e1a5",
+      "revision": "controls-124f0df887",
       "displayMode": "responsive-landscape",
       "nameEn": "Hotel Tycoon",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "a41bdcc52b04e455ed4864bc7c26ec2a3072630d7a0e70de0368ba0bbb9ed96d",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "flower-shop",
@@ -434,7 +581,7 @@
         "步行动作",
         "操作音效"
       ],
-      "operation": "拖动、点地或 WASD 移动，收割并搬花束出售。TEAM 菜单雇工、扩容至六路并行售卖；AUTO 完整经营。",
+      "operation": "拖动、点地或 WASD 移动，收割并搬花束出售。TEAM 菜单雇工、扩容至六路并行售卖；AUTO 完整经营。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成 17 项建设，满意顾客达到 300 人、金色和蓝色花束各售出 100 束，支付 5,000 现金开张花卉节；Good Job! 最后一帧保持到手动 RETRY。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02 · be63587c",
       "entry": "flower-shop/index.html",
@@ -446,16 +593,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "htmlBytes": 156530,
-      "zipBytes": 108047,
-      "htmlSha256": "f76794a6e370f6249109cdb91bbe135b386786edc4587575db2c58aae123ce61",
-      "zipSha256": "35adc7d9244e7eb368f96150ddb891c7ada9cea484ba366e9ce99610d8388b6f",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "htmlBytes": 161398,
+      "zipBytes": 111925,
+      "htmlSha256": "49aec7f22c304c5d7e9b025e698cb40120907ce1f44fa899925f3c8c48492b2e",
+      "zipSha256": "40ff56e146fcc739e2f76b75a692e98e9d46e3b7bf57e9a1ed15a8e363782f88",
+      "revision": "controls-49aec7f22c",
       "displayMode": "responsive-landscape",
       "nameEn": "Flower Shop",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "5d2763b88ea65b03ba3903b2d067909f763e4fa7a87f9bba10d3842c7e7e9924",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "seaside-cafe",
@@ -471,7 +631,7 @@
         "完整流程自动试玩",
         "操作音效"
       ],
-      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。",
+      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-72c41c615a2c397d94f66396531cd853.mp4",
       "entry": "seaside-cafe/index.html",
@@ -483,16 +643,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "htmlBytes": 168680,
-      "zipBytes": 90774,
-      "htmlSha256": "2439cbfc32be58e03fe309379ee681beba7c930fb287ca3a406265c6def474b3",
-      "zipSha256": "480d6a47801d29bd30a0b09ebc5317ca3ffc4c310e158f208c7adefd48957222",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "htmlBytes": 173550,
+      "zipBytes": 94490,
+      "htmlSha256": "0393ceba95542620b700904e44dd560bb27b6d9d19e64c12612bcd125fb6e963",
+      "zipSha256": "36bd19ab5de91309b9a19638ab822c89e76b7f75af0fc38b70a247f6e1d4746c",
+      "revision": "controls-0393ceba95",
       "displayMode": "responsive-landscape",
       "nameEn": "Seaside Cafe",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "61fb7b9d8c34f5258b0c82ed7c70d5a855eb142ac976052822260325fd3f32b8",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "juice-factory",
@@ -508,7 +681,7 @@
         "完整流程自动试玩",
         "操作音效"
       ],
-      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。",
+      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-9d352880fbb2ec3ae97f246e914abe5c.mp4",
       "entry": "juice-factory/index.html",
@@ -520,16 +693,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "htmlBytes": 168634,
-      "zipBytes": 91523,
-      "htmlSha256": "d33217ff8254cae956bb14f5755c9289d60e4c5a23f522b8bd3406e491eede0c",
-      "zipSha256": "0fa81d11261d401b1dc90e29b330cf2266f5e49a9ba28d264d72a99e0ec84279",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "htmlBytes": 173504,
+      "zipBytes": 95259,
+      "htmlSha256": "b9800da4aa3321f0a1fef978e034039ee9e99ca094f685775c6ea1f6ef2569e6",
+      "zipSha256": "46c68f6d1809cf5646e3b68d3fc3161e29c57ea8752d360f59c4b89f7f887302",
+      "revision": "controls-b9800da4aa",
       "displayMode": "responsive-landscape",
       "nameEn": "Orange Rush",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "aa81ce795c632478aae77082bdca3c5940f83156f1eafde1848cd5eda07a2ca9",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "burger-diner",
@@ -545,7 +731,7 @@
         "完整流程自动试玩",
         "操作音效"
       ],
-      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。",
+      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-27f97051ee29cce90d867893db931dd6.mp4",
       "entry": "burger-diner/index.html",
@@ -557,16 +743,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "htmlBytes": 169032,
-      "zipBytes": 91329,
-      "htmlSha256": "7822d74a603513b58c0f31b2ad5e6eb087938bd91597760d9f7b02f498afb690",
-      "zipSha256": "0533a83cd53dad169b2f8e66cb24acc5e6f865b729cad2faed315ddf15bfe411",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "htmlBytes": 173902,
+      "zipBytes": 95056,
+      "htmlSha256": "37b46947c0107b94e9d0180f63ca72b73a16ca291e80dae2f631d855e96b7539",
+      "zipSha256": "7b82b264b06a792e72e7e78c6c27cf5151a74e75833c1c33d7caa8227d131b33",
+      "revision": "controls-37b46947c0",
       "displayMode": "responsive-landscape",
       "nameEn": "Burger Diner",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "1438c8b433c699d334d460027bb325bb93f05ce7bed7c6dc980df808d23b4a48",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "greenhouse-florist",
@@ -582,7 +781,7 @@
         "持续经营与员工协作",
         "操作音效"
       ],
-      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。",
+      "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-75bf545d30197228eb9345886aac8f5e.mp4",
       "entry": "greenhouse-florist/index.html",
@@ -594,16 +793,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "htmlBytes": 169642,
-      "zipBytes": 92224,
-      "htmlSha256": "b49f1abf916b8f8b00d3cb73aef90fd358424a75114b8046fd9c3416f827496a",
-      "zipSha256": "b7474787e836960711d54f02f49cf1eaead504b8595c31d6555558fbc55754f0",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "htmlBytes": 174512,
+      "zipBytes": 95960,
+      "htmlSha256": "0ec0ebcdb80d29a58ff3aebccb278b4643140ce26264342ed82ad31903511584",
+      "zipSha256": "25c737a292f389dbde6712fdf04bc5af206a555cdf97fd8142496662239a9b9c",
+      "revision": "controls-0ec0ebcdb8",
       "displayMode": "responsive-landscape",
       "nameEn": "Greenhouse Florist",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "bb51164afe998d8b7f792d5b27410dc8ec21be5374cf505418b47cb240d2b98b",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "goods-sort",
@@ -619,7 +831,7 @@
         "自动 PLAY",
         "操作音效"
       ],
-      "operation": "拖动商品到货架，三个相同商品清空一格。",
+      "operation": "拖动商品到货架，三个相同商品清空一格。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
       "success": "16 组商品全部整理完成",
       "failure": "时间或移动步数耗尽",
@@ -633,16 +845,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 133984,
-      "zipBytes": 78991,
-      "htmlSha256": "b174a63a5e34f437e1ee2e2f9aa5442dba2ffc01901b86480e0170d865871051",
-      "zipSha256": "4eb77cb2e811b51777527d89e1122e9ebf7be949dae032bd8a4cadb6e340ec10",
+      "updated": "2026-11-30",
+      "revision": "controls-c4ae667448",
+      "htmlBytes": 138854,
+      "zipBytes": 82622,
+      "htmlSha256": "c4ae6674484ae5e6425bcb75eaf26a97e4e0e0f0cfa74606513082cde7d90fa4",
+      "zipSha256": "089d56202f1cb05e89d239905bb4975005fe8f4e73bf2c5804649b7b120869dc",
       "displayMode": "responsive-landscape",
       "nameEn": "Goods Sort",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "b56ca85b2bf84b9f8b8366175d78ac3a4c25e4ba9f41cd636e749ace7750738f",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "avalanche-rescue",
@@ -658,7 +883,7 @@
         "自动 PLAY",
         "操作音效"
       ],
-      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。",
+      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
       "success": "70 块出口障碍清空，Sera 逃离落石区域",
       "failure": "落石接触人物、时间或移动步数耗尽",
@@ -672,16 +897,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 135641,
-      "zipBytes": 80169,
-      "htmlSha256": "92cf8974fc146511a1b6a34a6281c06250282cdc7fa86c414d1d76fd587c8e42",
-      "zipSha256": "6c96677d5a74480ac08c6bde71b7433bbb698a00980588e25552c9d79eef23a6",
+      "updated": "2026-11-30",
+      "revision": "controls-f47b19646e",
+      "htmlBytes": 140511,
+      "zipBytes": 83767,
+      "htmlSha256": "f47b19646e4b0d2e2181ebc4eafc0bf1ab678b7769d1df67cba4795c2330b2e0",
+      "zipSha256": "d816dae673981517baadd1cfdaed29a0dbde79f7e267e20762b261d32c1713fd",
       "displayMode": "portrait-contained",
       "nameEn": "Avalanche Rescue",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "4947e7e95677cee032638d18cde5fd1a2506e9671d69c1b9f15f12a98e475d41",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "water-tower",
@@ -697,7 +935,7 @@
         "自动 PLAY",
         "操作音效"
       ],
-      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。",
+      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
       "success": "八块石板击碎且水塔排空，Sera 脱困",
       "failure": "水位达到危险线、时间或步数耗尽",
@@ -711,16 +949,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 130321,
-      "zipBytes": 78140,
-      "htmlSha256": "ba86df8bb80e0f9c93c5a93e5c7bfb1fec95d1d08a1b2fe54e84f9013a928547",
-      "zipSha256": "80b279b73865caa651fd2e036e1c99be251e32546451e0da7931a7e75b7ccf47",
+      "updated": "2026-11-30",
+      "revision": "controls-37348609a0",
+      "htmlBytes": 135191,
+      "zipBytes": 81751,
+      "htmlSha256": "37348609a0cbda902de5d979307a3ce16499ed2bcba210b9451d52930be08802",
+      "zipSha256": "20af7e488d7e2c1fb2d6429ab073ad8fd5e95c5df8e2f7b2668a75643fd9768f",
       "displayMode": "portrait-contained",
       "nameEn": "Water Tower",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "4b00e598fb214d384e8192871e0af820919e10f11b273c67b4861feefad290f0",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "ball-fire-rescue",
@@ -736,7 +987,7 @@
         "自动 PLAY",
         "操作音效"
       ],
-      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。",
+      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
       "success": "释放三批水球并熄灭火焰",
       "failure": "火势达到危险线、时间或步数耗尽",
@@ -750,16 +1001,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 130319,
-      "zipBytes": 78120,
-      "htmlSha256": "9c9d918d5f61d3f689f3797b6be9f3228f31e865bc7ba43d8cc680315e6b46b4",
-      "zipSha256": "01eace326def9119bd4a733f7c96b5cfbb5f6bc3edbf6dc5c0297c33318c1cfd",
+      "updated": "2026-11-30",
+      "revision": "controls-f625d8a18b",
+      "htmlBytes": 135189,
+      "zipBytes": 81741,
+      "htmlSha256": "f625d8a18b1f220ced26c00a39f4147d4e72a1e5812f7c2d31536653feb2daab",
+      "zipSha256": "8e704ce3676cc631bf21f4659a817ec59c64b9779348c4a24346c61a2c0e4041",
       "displayMode": "portrait-contained",
       "nameEn": "Fire Rescue",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "9ecb5380c3ef8f23a8a35b297789d2d61f253fa36fe03cb9f422a1407e001ab9",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "water-valve-rescue",
@@ -775,7 +1039,7 @@
         "自动 PLAY",
         "操作音效"
       ],
-      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。",
+      "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
       "success": "两间机关房完成，Sera 沿冷却的出路离开",
       "failure": "打开危险闸、时间或步数耗尽",
@@ -789,16 +1053,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 135665,
-      "zipBytes": 80094,
-      "htmlSha256": "8c0e434d6f823a4f92218818f06e6819526e58c388828c24383e5c61b6ca2e96",
-      "zipSha256": "bfd027cbd8a2430a67c443c5e9637daf33a64f79866fd1c3a95eb9ec90a468a1",
+      "updated": "2026-11-30",
+      "revision": "controls-66d8117aa8",
+      "htmlBytes": 140535,
+      "zipBytes": 83699,
+      "htmlSha256": "66d8117aa8e47aff03d7b4f6e73250e13e35140a3243b227ea28311408eda127",
+      "zipSha256": "57c60c39ca08f15171b8da3c5a7ec5795e06d887704d79134fd4d956d2335d46",
       "displayMode": "portrait-contained",
       "nameEn": "Water Valve Rescue",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "4161709f7467f161d6b61f7737c09bc145fe0b225ac83d213518d848c82e914b",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "mahjong-pairs",
@@ -814,7 +1091,7 @@
         "自动 PLAY",
         "操作音效"
       ],
-      "operation": "点击两张相同自由牌；上方无遮挡、至少一侧开放。",
+      "operation": "点击两张相同自由牌；上方无遮挡、至少一侧开放。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
       "success": "68 张麻将牌全部配对清空",
       "failure": "五次错配、无可用配对且洗牌耗尽，或超时",
@@ -828,16 +1105,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 134025,
-      "zipBytes": 79010,
-      "htmlSha256": "468ab7b35eff963d84ad931f09cd8c6ee2534eb116912f91847b115ec51ffd0d",
-      "zipSha256": "92653d0d898bbe93e81c92c87f424e4603cc0a47d74631a21c3c7f1d8e5e4dd2",
+      "updated": "2026-11-30",
+      "revision": "controls-c323298523",
+      "htmlBytes": 138895,
+      "zipBytes": 82642,
+      "htmlSha256": "c323298523176e8310ba0cdd0c575ecd29f4664274f1794adcd287ab14a711d0",
+      "zipSha256": "a729a0529ecea03ecca7f229422fa11bc357e869a48e8512a39c776734e650fb",
       "displayMode": "responsive-landscape",
       "nameEn": "Mahjong Pairs",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "9518680c10c65a80966745e4eb45047f55ac94a4be9ec9bfc5f4d8745ec11d33",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "arrow-escape",
@@ -853,7 +1143,7 @@
         "自动 PLAY",
         "操作音效"
       ],
-      "operation": "先解开 28 箭头，再挑战 200 箭头；放大、拖动、双指缩放查看路径，三次碰撞失败。",
+      "operation": "先解开 28 箭头，再挑战 200 箭头；放大、拖动、双指缩放查看路径，三次碰撞失败。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "第一关完成后点击 HELL MODE 进入 200 箭头第二关；最终胜负保留到手动重试当前关，结尾动画 0.7 秒。",
       "success": "先完成 28 箭头第一关，再解开 200 箭头地狱关",
       "failure": "三次碰撞或时间耗尽",
@@ -867,12 +1157,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 360224,
-      "zipBytes": 145171,
-      "htmlSha256": "10054c0dc879618f8a17f72be33c33649520f4016fdd738878b67da96a5b4c3b",
-      "zipSha256": "f10044763d05c44a1981dc60aa87913f50b3f6f943187e338a1b47183c86ce34",
+      "updated": "2026-11-30",
+      "revision": "controls-8bcd5b8ba2",
+      "htmlBytes": 365094,
+      "zipBytes": 149910,
+      "htmlSha256": "8bcd5b8ba2393e0fa37d401456526146242833d2dc9b38fe5517495cd1d538b1",
+      "zipSha256": "2ef95285ef16026d241799146cc4ea09166992bac0796eb6482cfa6e61ee001b",
       "hellPreview": "arrow-escape/preview-hell.png",
       "levels": [
         {
@@ -892,7 +1182,20 @@
       "displayMode": "responsive-landscape",
       "nameEn": "Arrow Escape",
       "typeEn": "Puzzle",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "931c5d86c1010c8ee8a1919686daa56f1d2e753715d1e421a845c324be742a34",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "sticker-shop",
@@ -910,7 +1213,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "左右滑动选贴纸，用弯头镊子从下方拖进对应位置；先放货架再摆商品。音乐按钮只控制配乐，操作音效默认有效。",
+      "operation": "左右滑动选贴纸，用弯头镊子从下方拖进对应位置；先放货架再摆商品。音乐按钮只控制配乐，操作音效默认有效。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "36 张全部到位后显示 Good Job!，保留完整商店，手动 RETRY 才重开。",
       "reference": "My Sticker Room - Decor Game · 720 × 1280",
       "entry": "sticker-shop/index.html",
@@ -922,16 +1225,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 802534,
-      "zipBytes": 588367,
-      "htmlSha256": "aab6ba2d056b19170b5c7e8486eeab4a62a60449b52362868a32e23a5ae700a0",
-      "zipSha256": "69d14a3c447de0f5eb10ada25b7b8ade4c4b6d622e6f9c5232ab3900b9535103",
+      "updated": "2026-11-30",
+      "revision": "controls-8f5a063c4d",
+      "htmlBytes": 807400,
+      "zipBytes": 602011,
+      "htmlSha256": "8f5a063c4dbe6cdc96ead4103e25eacb57eb5d910c5a9b6e001a53d47341a1dd",
+      "zipSha256": "04f418fc5fc49ad9c7658a5e5de49b67a492cf45e1178ca815df68b896100a37",
       "displayMode": "responsive-landscape",
       "nameEn": "Sticker Shop",
       "typeEn": "Decor",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "8b8d6ca8b0a63eb9355cf09dd2d35ec218caeb1967d59d5bb8062931ecd78ab7",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "dot-link",
@@ -950,7 +1266,7 @@
         "独立操作音效",
         "操作音效"
       ],
-      "operation": "按住一个点自由画线到同色点；不能碰到不同颜色的点或交叉已有连线。",
+      "operation": "按住一个点自由画线到同色点；不能碰到不同颜色的点或交叉已有连线。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "全部点对连好即成功；三次碰撞后失败。手动切下一关，最后一关保留画面；自动试玩可连续完成六关。",
       "reference": "Collect Em All! Clear the Dots · 720 × 1280",
       "entry": "dot-link/index.html",
@@ -962,16 +1278,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 282635,
-      "zipBytes": 96114,
-      "htmlSha256": "4a55421b52f2215a16bd9f37d0bc2fc66cd4376fab7699f99d1ede716b2949af",
-      "zipSha256": "c78483a88e2afb4b5b47b984686f08776ec53385bd0c883a904132df12b60fc6",
+      "updated": "2026-11-30",
+      "revision": "controls-2abac86432",
+      "htmlBytes": 287505,
+      "zipBytes": 101196,
+      "htmlSha256": "2abac86432ccb366bb7c90961d4c0611c47806a730663999b859a4f4d8a77107",
+      "zipSha256": "9258e89ac3e063d93bf5c3b14588217d4efbd11e93e88730e5dd9bc2f6a184b4",
       "displayMode": "portrait-contained",
       "nameEn": "Dot Link",
       "typeEn": "Connect",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "d4769908b900dc6b81bd253d74f72f571275d72745fa87558e6e45ece6459647",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "snake-puzzle",
@@ -993,7 +1322,7 @@
         "独立操作音效",
         "操作音效"
       ],
-      "operation": "滑动、方向按钮或方向键移动；吃完所有苹果进入旋涡，利用身体留在平台上方保持支撑。第八关手机默认放大，MAP 查看全景、PLAY 返回；拖动小地图查看远处。",
+      "operation": "滑动、方向按钮或方向键移动；吃完所有苹果进入旋涡，利用身体留在平台上方保持支撑。第八关手机默认放大，MAP 查看全景、PLAY 返回；拖动小地图查看远处。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "吃完苹果进入出口成功；坠落出界或触碰尖刺失败。支持撤销重试；自动试玩连续完成八关，最后画面保持。",
       "reference": "Snake Puzzle_ Slither to Eat · 360 × 640 与 480 × 360",
       "entry": "snake-puzzle/index.html",
@@ -1005,16 +1334,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 118918,
-      "htmlSha256": "d3543c956db58bc632541d1fcfb23bd79c90255e379bf8c577c8b1194f084c57",
-      "zipBytes": 79778,
-      "zipSha256": "408e1f78ea95da523de3d82d647f6367242428e278cf21c7bcbef3aef76e267f",
+      "updated": "2026-11-30",
+      "revision": "controls-c557ef1bd0",
+      "htmlBytes": 123788,
+      "htmlSha256": "c557ef1bd022e2e66414b000a49561679c3f23fdb3da61567e5a590b90432f47",
+      "zipBytes": 83638,
+      "zipSha256": "fcd333f575d88a6634db6924d56b21740d1d1ac96d1e651cb27160f14080c052",
       "displayMode": "responsive-landscape",
       "nameEn": "Snake Puzzle",
       "typeEn": "Puzzle",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "dbc44ac2500a232e2da94086fbc533e99986b9eae4e75e0c0a59bb0475bf579c",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "stack-merge",
@@ -1037,8 +1379,8 @@
         "独立操作音效",
         "操作音效"
       ],
-      "operation": "拖动同类原料合并为备料，集齐两种备料后烹饪并提交四份订单；AUTO PLAY 可暂停继续。",
-      "ending": "完成四单进入 Juicy Journey PLAY NOW 落版并保持；时间或步数用尽失败，可手动重试。",
+      "operation": "拖动同类原料合并为备料，集齐两种备料后烹饪并提交四份订单。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
+      "ending": "完成四单后金色光圈展开，圣诞海报定格。",
       "reference": "Yumtopia · Merge & Cook · 360 × 640",
       "entry": "stack-merge/index.html",
       "zip": "下载包/stack-merge.zip",
@@ -1049,16 +1391,35 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
-      "htmlBytes": 867904,
-      "htmlSha256": "5ed8abbaa50300a7a86b680f8978cfcccfad4b1b18873f68ef7a085eb84cbfd5",
-      "zipBytes": 645562,
-      "zipSha256": "8c6abf08af002a5797c689a6589267f709de40594d18092409d885e891cc9084",
+      "updated": "2026-11-30",
+      "revision": "controls-b3d7baf50d",
+      "htmlBytes": 938687,
+      "htmlSha256": "b3d7baf50dfb98c4c83611e78d378924fd1e1fa466d4de3cdde10755fb2cd2ad",
+      "zipBytes": 711597,
+      "zipSha256": "62b944510613131966bc117800c1887c2e386a8f7f07b4b6230846b21ebdd720",
       "displayMode": "responsive-landscape",
       "nameEn": "Stack Merge",
       "typeEn": "Merge",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "66b9e97001d4ca9b064c6730768e3a2d1850a447ee11975eefdad143c68a0617",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "brandEndcard": {
+        "type": "static-image",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      }
     },
     {
       "id": "bridge-race",
@@ -1078,28 +1439,41 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "按住画面拖动控制 Sera，电脑也可用方向键/WASD；底部 AUTO PLAY 自动收集搭桥，可暂停和继续，RETRY 手动重试。",
+      "operation": "按住画面拖动控制 Sera，电脑也可用方向键/WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "先到终点成功；对手先到或失足失败。无倒计时。结果保持，手动重试。",
       "reference": "Bridge Race · 360 × 640 · 2026-10-08",
       "entry": "bridge-race/index.html",
       "zip": "下载包/bridge-race.zip",
       "readme": "bridge-race/README.md",
-      "htmlBytes": 46413,
+      "htmlBytes": 51300,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-03cdd2720f",
       "displayMode": "portrait-fullscreen",
-      "zipBytes": 19930,
-      "htmlSha256": "c09f6da384a7136dc1b0b860570cc6e2dab7b2cf29e9f32acbd501007a3be691",
-      "zipSha256": "d11546de04884b9a8cf227abe978baf301dda123ea3de90ce69c757820e038b1",
+      "zipBytes": 21633,
+      "htmlSha256": "03cdd2720f3f124f65fcea741e27a41d4e565181d60d3c36547a1a3c3e0d7aa3",
+      "zipSha256": "d164e7fdbdb44fd3dad5e6708b7bd30dc346511b62415ef913345810c702c096",
       "nameEn": "Snow Bridge Race",
       "typeEn": "Race",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "5c8a7515376336dede1908d9893a22fb1cada1495284bef2fe3415a73b20788a",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "worker-rush",
@@ -1118,28 +1492,41 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "点击餐厅开始；点击柜台优先处理队列。底部 WORKER / SPEED 购买升级；AUTO PLAY 可暂停和继续，RETRY 手动重试。",
+      "operation": "点击餐厅开始；点击柜台优先处理队列。底部 WORKER / SPEED 购买升级。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "服务48位客人成功；6位离开失败。结果停留直到手动RETRY。",
       "reference": "柜台员工升级餐厅 · b4065ecfbbfbb8d70e078b6706d82725 · 360 × 640",
       "entry": "worker-rush/index.html",
       "zip": "下载包/worker-rush.zip",
       "readme": "worker-rush/README.md",
-      "htmlBytes": 53810,
+      "htmlBytes": 58697,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-798e3426d6",
       "displayMode": "portrait-contained",
-      "zipBytes": 22290,
-      "htmlSha256": "1c70a222e37ad6063f16610291874d68dcfddfa01cf1fff5605afbcd6c4e7823",
-      "zipSha256": "8d2dc3a702363bd7f0035f44b1a4eba14a7a83a04a250f7f21e8d90f6aa96287",
+      "zipBytes": 24043,
+      "htmlSha256": "798e3426d6f7bf77b76ec30aceeb25ef6170fd0ae4ccad935896e79932072454",
+      "zipSha256": "cc05198b0f833d12fd248f67312776388ddb8e5f2b5a885082f3b635837e0742",
       "nameEn": "Worker Rush",
       "typeEn": "Tycoon",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "fc86949a76ddeb93d69fe27fe13b9b19d56b57a7605b70de4634797c5a52b8e1",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "steak-grill",
@@ -1151,8 +1538,8 @@
       "image": "preview.webp",
       "zip": "下载包/steak-grill.zip",
       "readme": "steak-grill/README.md",
-      "revision": "english-ui-20261012",
-      "operation": "点击生肉入烤位，熟透夹到盘子，按订单加酱并出餐。",
+      "revision": "controls-e0c0611884",
+      "operation": "点击生肉入烤位，熟透夹到盘子，按订单加酱并出餐。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "features": [
         "三位烧烤",
         "熟度与焦糊",
@@ -1166,20 +1553,33 @@
       "displayMode": "portrait-contained",
       "ending": "满足五单成功；数量、熟度或配料错误累计三次失败。结果保持，手动重试。",
       "reference": "用户视频 d1269005e5d997a4f708ad426f87afa4.mp4 · 三烤位海边牛排",
-      "updated": "2026-10-12",
+      "updated": "2026-11-30",
       "sizeLimitBytes": 5000000,
-      "htmlBytes": 262771,
+      "htmlBytes": 267658,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
-      "zipBytes": 192636,
-      "htmlSha256": "627a3090aae8f988e199f6a6a21830e83d60f38a536bedc75f2b18bb3ff1f8e0",
-      "zipSha256": "0f42ed8cc90482a72452a91a09028e7b5c530d385d09f319acf4ed3a994fca60",
+      "zipBytes": 198453,
+      "htmlSha256": "e0c061188418e2fd1ba2ab782dbeb270c338b0a8a1e60cfdb17822f62ef7000d",
+      "zipSha256": "8b7a8cb1290c4ddfdc758ddf1023f74eb81db5ab2b9fb3a5a0da93ad36afe399",
       "nameEn": "Steak Grill",
       "typeEn": "Cooking",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "81d67f41738bac26dca338831ad4c2fbe8ea1ab1c4655eddbae2352db9bf2d3d",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "hot-pot",
@@ -1197,7 +1597,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "点击食材加入网篮；点击锅开始煮，绿圈熟透后点提篮；选黄酱或红酱，点击订单提交。底部 AUTO PLAY 可暂停继续，RETRY 重玩。",
+      "operation": "点击食材加入网篮；点击锅开始煮，绿圈熟透后点提篮；选黄酱或红酱，点击订单提交。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成五单成功，三次错误失败；保持最终场景，手动重试。",
       "reference": "Foodstars · 用户参考 2a2fa5a13d92179b54ea760e4685d5c7.mp4",
       "entry": "hot-pot/index.html",
@@ -1209,16 +1609,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-04bd6ffd7a",
       "displayMode": "portrait-contained",
-      "htmlBytes": 381326,
-      "zipBytes": 284029,
-      "htmlSha256": "97374b19670ca8335f9fc740817806cc53964eb385221b434355966048968c83",
-      "zipSha256": "2c45112abb9b40f879caafe223865cdd2372556b4775ae7bd9bb96ba304b69fa",
+      "htmlBytes": 386213,
+      "zipBytes": 291291,
+      "htmlSha256": "04bd6ffd7a0031e6d29c5a4c007244ea432689bba53754fa7cca2f616ff5dade",
+      "zipSha256": "d2f9eb81a66d8892c71b70263ad32c019fc73067c625cad9d05152827fbf94f0",
       "nameEn": "Hot Pot",
       "typeEn": "Cooking",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "d433a4607b196baf3fc6305dfb1ada13e45767af69ac8863b34636ce4317da66",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "food-sort",
@@ -1236,7 +1649,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "点击餐盘的顶层物料，配齐当前双物料订单。AUTO PLAY 可暂停继续，RETRY 手动重试。",
+      "operation": "点击餐盘的顶层物料，配齐当前双物料订单。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "完成三关成功；备餐区四格满且不能交单失败。结果保留，手动重试。",
       "reference": "50ffad6d0b6f81b8e9ed5f4c46e3155d.mp4 · Food Sort",
       "entry": "food-sort/index.html",
@@ -1248,16 +1661,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-bdce7c525e",
       "displayMode": "portrait-contained",
-      "htmlBytes": 351088,
-      "zipBytes": 262065,
-      "htmlSha256": "707044447394e1236816b0b4169159a39f51b9b4e3dcac5280677caba51a51ca",
-      "zipSha256": "8e07e24715c333d0a615f794c34e6825aebebfeab1b3b03b5a2d41953b7e96f9",
+      "htmlBytes": 355975,
+      "zipBytes": 269269,
+      "htmlSha256": "bdce7c525e1700259edfd11d20c779b79885b8d686e5c5a70dad33e1f542fda7",
+      "zipSha256": "e88532552d12c884883afc0117f9c58a1165353f913a7dc979f9d626a5ad32f5",
       "nameEn": "Food Sort",
       "typeEn": "Puzzle",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "d6144a4c604d0a06da43bf3b9dcdce02bd4cd0657615ac865b4a055a6df1c982",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "block-builder",
@@ -1274,7 +1700,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "点击半透明色块释放；拖动可调整水平落点。第二关待释放砖块连续跟随慢速斜带凹口，可直接点击，落稳后再释放下一块。对照顶部目标完成机关。底部 AUTO PLAY 示范，可 PAUSE / CONTINUE，RETRY 重玩。",
+      "operation": "点击半透明色块释放；拖动可调整水平落点。第二关待释放砖块连续跟随慢速斜带凹口，可直接点击，落稳后再释放下一块。对照顶部目标完成机关。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "每关成功短暂显示绿勾进入下一关；第五关完成后保持场景。错误显示大红叉，点击 RETRY 重玩。",
       "reference": "Color Block Builder · 用户参考 14caeb623a1322565137d9bdc2256b2d.mp4",
       "entry": "block-builder/index.html",
@@ -1286,16 +1712,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-bfc9b27d8f",
       "displayMode": "portrait-contained",
-      "htmlBytes": 113116,
-      "zipBytes": 40392,
-      "htmlSha256": "869c1712091beb4c2ce20bf377d31b28e3328a3e4b6fda6026cd061023ff8dc0",
-      "zipSha256": "efef7d3a0ccf30b76944b87ab176bae8ba1999e80a5bac0e88097245dfbbf963",
+      "htmlBytes": 118003,
+      "zipBytes": 42270,
+      "htmlSha256": "bfc9b27d8f592590db248bb697c29e83b71b91fb3f45070bd2f05a114ec58750",
+      "zipSha256": "9dbf441ee01a6ec087fbd38fcda6636ddec8e840fba4b6b3a5d3ed5c596b01a2",
       "nameEn": "Color Block Builder",
       "typeEn": "Physics",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "0f7bee48832e24f7b96272445056fdd30ea72f174363fc88db3bd4967814bfca",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "shape-drop",
@@ -1314,7 +1753,7 @@
         "操作音效",
         "结构容错判定"
       ],
-      "operation": "点击悬空积木释放；按支撑关系搭出目标。底部 AUTO PLAY 自动逐件示范正确释放，可 PAUSE / CONTINUE；RETRY 重玩。",
+      "operation": "点击悬空积木释放；按支撑关系搭出目标。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "十个积木全部接触、持续落稳且整体颜色结构一致成功。细小碰撞间隙不判失败，真正错误仍打叉，结果保持直到手动重试。",
       "reference": "Color Block Builder · 用户参考 66358dcf4e39bca21a237eb8b1919f3e.mp4",
       "entry": "shape-drop/index.html",
@@ -1326,16 +1765,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-671ab5455b",
       "displayMode": "portrait-contained",
-      "htmlBytes": 110577,
-      "zipBytes": 40223,
-      "htmlSha256": "dc8547f823d46b05bb08ff5f8f06f3cd49541d4d9bfab39eedd2c0fd942c19d1",
-      "zipSha256": "7b12c789b1b25e2f41c0d50ee6d823306f2c84fca3c1a7d2c95964ac0b06bc6a",
+      "htmlBytes": 115500,
+      "zipBytes": 42083,
+      "htmlSha256": "671ab5455bf6c82b0733f182afaeb826ce2606fc594b839eb84d523ecc37a0b3",
+      "zipSha256": "80626313d2c06f588ccfb880b5b5c903da3fbf52ddf59adc202b18abeade647c",
       "nameEn": "Shape Drop",
       "typeEn": "Physics",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "348e708d2e8d8134d0ea0e68f40ff00e54380d21a879cbeee19cedd34d8eed38",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "stone-tiles",
@@ -1353,7 +1805,7 @@
         "AUTO PLAY",
         "碎石音效"
       ],
-      "operation": "点击一列投下顶部石牌；落牌与同图案相连时粉碎。底部 AUTO PLAY 示范合法投放，可 PAUSE / CONTINUE；RETRY 重玩。",
+      "operation": "点击一列投下顶部石牌；落牌与同图案相连时粉碎。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "累计清除 42 块石牌成功；某列堆到石槽顶沿失败，反馈保持直到重试。",
       "reference": "Tile Explorer · 第1条视频 7a25f55c2e63d796a377e61ccfced6d9.mp4",
       "entry": "stone-tiles/index.html",
@@ -1365,16 +1817,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-f07189d40e",
       "displayMode": "portrait-contained",
-      "htmlBytes": 94898,
-      "zipBytes": 64658,
-      "htmlSha256": "2ca4e9d6a90218182d5557f3a53417c31aba20b1569c3106604fd1122a955dce",
-      "zipSha256": "5bce902e70cba7113d3c96d5c6da08db89ae2d6b6e721f667685e8b82b3f96af",
+      "htmlBytes": 99915,
+      "zipBytes": 68407,
+      "htmlSha256": "f07189d40e5ce50c4c25afe8b34b2e33b08d55c39d2f0358dce9ffdd201c8732",
+      "zipSha256": "7e974af57a84aa774dae99435cd24bac369f9c34d75f879f08800ae86ec288e2",
       "nameEn": "Stone Tiles",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "7743af30c3de694089282b78ee7331f6e6c425aa750a99d892bb3a713fff3bac",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "tile-pyramid",
@@ -1393,7 +1858,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "点击未被盖住的水果牌。AUTO PLAY开始演示，可PAUSE暂停、CONTINUE继续，RETRY重试。",
+      "operation": "点击未被盖住的水果牌。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "全部384张牌消除成功；七格填满且无法三同消除失败。",
       "reference": "bfbeb3d1d7b6af8ea3c76ac3dd66b7c9.mp4 · 视频2 · 26.11秒",
       "entry": "tile-pyramid/index.html",
@@ -1405,16 +1870,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-f6194ecf6c",
       "displayMode": "portrait-contained",
-      "htmlBytes": 451353,
-      "zipBytes": 335446,
-      "htmlSha256": "52d24be95be1b4ad1d32127fd09a32bbfda470e9abc02919b03bb2d6c8008359",
-      "zipSha256": "dab249f4301f7f0e4f6585d6dd24b770edb5ce89facbdcc5de0ecf764b1d1121",
+      "htmlBytes": 456387,
+      "zipBytes": 343906,
+      "htmlSha256": "f6194ecf6c704ef125c6782434d0cfd76aed6a4ebcaf304596abaa29c4c99c70",
+      "zipSha256": "5980c4f9104c9570cc4db730649980d2a916f348e09a734cee0074b97fa848f7",
       "nameEn": "Fruit Pyramid",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "15196dc8f8b2a472075e2750aa64e8c6550e70b59f790f5537d97be3ae109fbe",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "tile-fruit",
@@ -1431,7 +1909,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "点击上方当前目标对应的水果，每种收集3张；AUTO PLAY自动收集，可Pause/Continue，Retry重试。",
+      "operation": "点击上方当前目标对应的水果，每种收集3张。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "六种水果全部填满成功；选错3次失败。结果保留，手动重试。",
       "reference": "Tile Explorer_ Tiles Clear!-720 X 1280-2026-10-12-8db55b8706a359a128cbc5a1384ad46e.mp4",
       "entry": "tile-fruit/index.html",
@@ -1443,16 +1921,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-b79ccbac38",
       "displayMode": "portrait-contained",
-      "htmlBytes": 699820,
-      "zipBytes": 527941,
-      "htmlSha256": "69a3764b84781715cf51b489767e12cac293f0d9c5de63863956d50ea32146bd",
-      "zipSha256": "c58f544a8783773191a5ff1b2699c6c97b396d8592ca51f41b681f16a5f15f9e",
+      "htmlBytes": 704855,
+      "zipBytes": 540554,
+      "htmlSha256": "b79ccbac380c62ae7d72ffb2c8fed0b5f3e3beda3fd746317ea0e7b8a494f4e5",
+      "zipSha256": "255b6828fdd69c811ae731ff2e0455d09d30e9cdab38056ca745184568bbaea9",
       "nameEn": "Fruit Fill",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "89b88c4cef0f225661012f4e50555baa25dad996576ece6f429a4216ebbbbd39",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "tile-garden",
@@ -1471,7 +1962,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "按住一张花牌，拖过水平、竖直或斜向相邻的同花，至少3张后松手。AUTO PLAY逐格连线，可Pause/Continue，Retry重试。",
+      "operation": "按住一张花牌，拖过水平、竖直或斜向相邻的同花，至少3张后松手。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "22步内清完六个目标成功；步数用完或无合法连线失败。结果保留，手动重试。",
       "reference": "Tile Explorer_ Tiles Clear!-720 X 1280-2026-10-12-f69db982ae23614e82d2727e67a9e4c5.mp4",
       "entry": "tile-garden/index.html",
@@ -1483,16 +1974,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-d486630940",
       "displayMode": "portrait-contained",
-      "htmlBytes": 201617,
-      "zipBytes": 148712,
-      "htmlSha256": "94bf788e5b9c5f7b74e1f05cdd9a172808fad189f463aeff65bd76ce04e89a24",
-      "zipSha256": "fd699368315fa5a86e144a889e875196e64ba7223118f71859407480f8d9a7e6",
+      "htmlBytes": 206652,
+      "zipBytes": 153241,
+      "htmlSha256": "d4866309409866ca3e6869dcaf70b1146e92bd8dd195c66c7489c705073c1147",
+      "zipSha256": "ec2062cf9b0bfac6d3887f7bfc77250575bdbbdba809dc4fae9f7c27c5fc7de9",
       "nameEn": "Flower Chain",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "032a9f18a6ce31e2c9965e5558c978b53ff3dc744295bbcc4d0256686902afb8",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "tile-valley",
@@ -1511,7 +2015,7 @@
         "AUTO PLAY",
         "操作音效"
       ],
-      "operation": "点击金框牌区的一列，当前水果落在该列最高牌上方。AUTO PLAY开始演示，可PAUSE暂停、CONTINUE继续，RETRY重试。",
+      "operation": "点击金框牌区的一列，当前水果落在该列最高牌上方。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "清空全部水果牌成功；落牌令一列到顶失败。",
       "reference": "b50e289eeaa09beed1097652e364bf7b.mp4 · 视频5 · 30.12秒",
       "entry": "tile-valley/index.html",
@@ -1523,16 +2027,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-12",
-      "revision": "english-ui-20261012",
+      "updated": "2026-11-30",
+      "revision": "controls-a86d20d1cf",
       "displayMode": "portrait-contained",
-      "htmlBytes": 349201,
-      "zipBytes": 258732,
-      "htmlSha256": "ac1af653b712cf45870a8694f9b301e29319b98d74bd1668f37f8d4f42f13690",
-      "zipSha256": "9a99cb27eeb165dd21d089e5d41f27f27988c15b790df679434e223ab483003d",
+      "htmlBytes": 354235,
+      "zipBytes": 266072,
+      "htmlSha256": "a86d20d1cf56af1fe40df813c8501f405d6bfc5450cc212b01cb6dfbde3c871a",
+      "zipSha256": "954b66731512a79cf0e384235b298d9b8fe4cab7b46fa81bd19b538a5b7bc082",
       "nameEn": "Fruit Valley",
       "typeEn": "Match",
-      "locale": "en"
+      "locale": "en",
+      "previewSha256": "7844ba4d67b5a2fe3a4db877fdacec5c56db0ad219efbe64a5717087277b0f47",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "chef-merge",
@@ -1548,13 +2065,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 4826422,
+      "htmlBytes": 4780645,
       "descriptionEn": "Drag matching cooking items to merge and fill the original orders.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
-      "operation": "Drag matching pieces together or tap the highlighted original controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -1565,24 +2082,36 @@
       "zip": "下载包/chef-merge.zip",
       "readme": "chef-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
+      "updated": "2026-11-30",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 1,
-      "htmlSha256": "9882a77feb4ba3e19de4c27b3cf3dbfdcaa57fef2f183a05eed6f07ba0e9dc24",
+      "htmlSha256": "024d657da01b9895bfb1c6ca6842d273cd3102b4142eae18015ffeb0cf4b1ca9",
       "typeEn": "Merge",
-      "zipBytes": 3918085,
-      "zipSha256": "2ad3fb49a1a0364a60042e746efcc439c8a31b02fa51b71602ca910e68793498",
-      "previewSha256": "9c27b372a540a5b7473c12f2cb70343625c675ee39a5c0164c50990655e1a2b0",
-      "revision": "cooking-settlement-fix-20261013",
+      "zipBytes": 3945494,
+      "zipSha256": "df11bf83ed1558af5b1db205dfd7f833db5ee0de6d3fb9093b17831567a59836",
+      "previewSha256": "f924052da31b1bee20eed3357bcbc5576c987f97a4a86551486ec796fb4d0437",
+      "revision": "controls-024d657da0",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1599,13 +2128,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 2886602,
+      "htmlBytes": 2840825,
       "descriptionEn": "Merge matching sushi, then tap completed dishes to clear them.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
-      "operation": "Drag matching pieces together or tap the highlighted original controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -1616,24 +2145,36 @@
       "zip": "下载包/sushi-clear.zip",
       "readme": "sushi-clear/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
+      "updated": "2026-11-30",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 2,
-      "htmlSha256": "0c39c65836cbbc8cfc83c5d221f1d4a2bf4a44ed499c2d3aa2621422f34e1be7",
+      "htmlSha256": "fd13fe379ba8225ee82237f46dc2a1308f021623d86bbacf03647d023f42be9b",
       "typeEn": "Merge",
-      "zipBytes": 2376946,
-      "zipSha256": "b421f497dcdc566b86ff0416b483350844aefecdf5a5b5b6ef8ba4a61b4e2e96",
-      "previewSha256": "2d38b81fa8daec9304387577f141c32c1a39d9527254938cdfef946caf92b72e",
-      "revision": "cooking-settlement-fix-20261013",
+      "zipBytes": 2374352,
+      "zipSha256": "34bbb408fd28d073df9200dc2234cd0ad555113797647cf8d7773a9d91948de3",
+      "previewSha256": "83524c562c334733175b099b02f11937114bc37820676698333119391973866a",
+      "revision": "controls-fd13fe379b",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1650,13 +2191,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 4977601,
+      "htmlBytes": 4931824,
       "descriptionEn": "Merge repair tools and follow the original cleanup targets.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
-      "operation": "Drag matching pieces together or tap the highlighted original controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -1667,24 +2208,36 @@
       "zip": "下载包/harbor-merge.zip",
       "readme": "harbor-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
+      "updated": "2026-11-30",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 3,
-      "htmlSha256": "f43a684277893cf59a70a51cd5754f523353a3cd39ac3dd42022b7b321e2af63",
+      "htmlSha256": "f32236e0c0e7b0895e6d3343f5ac452ab78f90a66a8b888a861e914a445cca20",
       "typeEn": "Merge",
-      "zipBytes": 4069381,
-      "zipSha256": "4bcbb6dedefbc671fc7e24950aa0219de9ea81fb245d091617128745601c98f8",
-      "previewSha256": "a77ea7b9b3911dfae1370303ade1a02ce73aadb424943d6b61a11f2ccdb1f831",
-      "revision": "cooking-settlement-fix-20261013",
+      "zipBytes": 4084131,
+      "zipSha256": "c92dfc19ca4f5a5314d30a6deb491425b92d3988c21fd6accc6e75bc6e45b2c1",
+      "previewSha256": "7548ccba6bc7787f4fa22ef077846b74622e23d74bbf47d6cd3d7bd4462411ab",
+      "revision": "controls-f32236e0c0",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1702,13 +2255,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3923029,
+      "htmlBytes": 3877252,
       "descriptionEn": "Choose a repair and merge tools to complete the original rescue round.",
       "verified": true,
       "type": "解谜",
       "desc": "Original gameplay with Juicy Journey artwork.",
-      "operation": "Drag matching pieces together or tap the highlighted original controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -1719,24 +2272,36 @@
       "zip": "下载包/harbor-rescue.zip",
       "readme": "harbor-rescue/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
+      "updated": "2026-11-30",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 4,
-      "htmlSha256": "c054e802f40b9adc066c2260ce7a2af0fb23d799d86a9b96767ee93ea8ddd1df",
+      "htmlSha256": "d67daef8d944d1cac6d0f891b191b8defab8cc8a1839559f614f65746ce0c34e",
       "typeEn": "Puzzle",
-      "zipBytes": 3206929,
-      "zipSha256": "8a707c4465cbd66e81d518eb2a007e03871ddc1bc114ffb856c294df108020b7",
-      "previewSha256": "659f01bec06bf2aa2098d80c94a8fab8b40fde77eda0f36256644a5d0630d3b6",
-      "revision": "cooking-settlement-fix-20261013",
+      "zipBytes": 3212500,
+      "zipSha256": "53966253396cc5cac4664b2948d4e7407eda805535f1c61081c4a90f17ab5512",
+      "previewSha256": "b5c20fa968a3a4ae771dec2ee857c100f35450480efc6ad75ef50c0bc2451560",
+      "revision": "controls-d67daef8d9",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1756,8 +2321,8 @@
         "RETRY",
         "短玩法音效"
       ],
-      "operation": "Tap each ingredient shown on the ticket, then the top bread. Merge matching pieces in the onion mini-game. AUTO PLAY follows the original recipe and legal merge hints.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Tap each ingredient shown on the ticket, then the top bread. Merge matching pieces in the onion mini-game. AUTO PLAY follows the original recipe and legal merge hints. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip · Merge Cooking · inspection #5",
       "entry": "recipe-merge/index.html",
       "zip": "下载包/recipe-merge.zip",
@@ -1768,27 +2333,39 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-52a5fe029b",
       "displayMode": "portrait-contained",
-      "htmlBytes": 4825744,
+      "htmlBytes": 4780009,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 5,
-      "htmlSha256": "f80149acc5e3f1eee17a77b02d05c29147ca8f447cb7b642378d8cd8925869ac",
+      "htmlSha256": "52a5fe029b04e52b3abcff94bc87addf8ad85298fb7c63fd42e81b9f3998349b",
       "typeEn": "Cooking",
-      "zipBytes": 3670873,
-      "zipSha256": "1a6ccbafa6b673a50762fe3585080086c2cb82b6f89921ca24518486c9685c3b",
-      "previewSha256": "a53cc05333b2b2a3aa51107583a5ff3e6f6b8359ddd58c3fc684bd7f05b911ba",
+      "zipBytes": 3719153,
+      "zipSha256": "73949f3f570b4af45a2044f725935d00082bc18fa6a61a24dcc43e97153d7f76",
+      "previewSha256": "f8f91a0573293d613410a123279eb53f6ceff37a36b1ea0038d4f20d6e284849",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1808,8 +2385,8 @@
         "RETRY",
         "短玩法音效"
       ],
-      "operation": "Tap exposed ingredients shown on the ticket. Collect three of each, tap the cooked dish, then collect the payment. AUTO PLAY follows the original guide targets and visible pixels.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Tap exposed ingredients shown on the ticket. Collect three of each, tap the cooked dish, then collect the payment. AUTO PLAY follows the original guide targets and visible pixels. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip · Merge Cooking · inspection #6",
       "entry": "recipe-match/index.html",
       "zip": "下载包/recipe-match.zip",
@@ -1820,27 +2397,39 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-36017d3b68",
       "displayMode": "portrait-contained",
-      "htmlBytes": 4151252,
+      "htmlBytes": 4105517,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 6,
-      "htmlSha256": "4a54e0705cc95f8bfe9a271857f1d08a70e07f450adc6a4de0e05724a43f82ea",
+      "htmlSha256": "36017d3b68fb67e85e4c7039d43a5abfde0b006d04d6d12babc30ec6ea95f8d1",
       "typeEn": "Cooking",
-      "zipBytes": 3153157,
-      "zipSha256": "af7d00acd1d45f50612db6abe24b66591243ed908b1c88cb52a50cdd4e46a558",
-      "previewSha256": "9308a131dc72c29482f2c5ac343486e0a8d090a5dfd935e8a74bb0e7611d47c2",
+      "zipBytes": 3187908,
+      "zipSha256": "a7b71d50d0fcee6bbc7845b706ab31b5604883859c3e61dc6d4ae2933086415d",
+      "previewSha256": "03b925fcb2872d12b335fabc214c4e83d8369a86ac80d848919f2f5102a63aee",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1860,8 +2449,8 @@
         "RETRY",
         "短玩法音效"
       ],
-      "operation": "Place the tortilla first. Add the ingredients shown on the ticket, then fold and serve. AUTO PLAY uses the same ingredient controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Place the tortilla first. Add the ingredients shown on the ticket, then fold and serve. AUTO PLAY uses the same ingredient controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip · Merge Cooking · inspection #7",
       "entry": "recipe-stack/index.html",
       "zip": "下载包/recipe-stack.zip",
@@ -1872,27 +2461,39 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-9f75fdadce",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3758938,
+      "htmlBytes": 3713203,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 7,
-      "htmlSha256": "2b46876928a56ceae7f8e0583bc6ffec7105182fb776640425be3cac7af8bcb5",
+      "htmlSha256": "9f75fdadce5388cecb26df5ec58deb5664f687185aeb9bfc8e09f7d27aa96549",
       "typeEn": "Cooking",
-      "zipBytes": 2857449,
-      "zipSha256": "ebcf830c90c51c6b3ca306e1036f1953479002227bd174ddb3e167c5f43274b1",
-      "previewSha256": "70dea544188c4ea03f82c633e3e84f2d8326bcca20cae556f4d84ff1aaf5d2d6",
+      "zipBytes": 2885384,
+      "zipSha256": "8f16be4120394192232e4034a9cc50ab757f15b4a35e075082678515ad8c06e6",
+      "previewSha256": "2119d2b1cfd9b6a9dfece10065051a4eeb676c003a08b28b3b698030b4571fe7",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1912,8 +2513,8 @@
         "RETRY",
         "短玩法音效"
       ],
-      "operation": "Drag a matching piece onto another to merge. Tap a completed target to collect it. AUTO PLAY follows the original legal merge and collection hints.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag a matching piece onto another to merge. Tap a completed target to collect it. AUTO PLAY follows the original legal merge and collection hints. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip · Merge Cooking · inspection #8",
       "entry": "recipe-kitchen/index.html",
       "zip": "下载包/recipe-kitchen.zip",
@@ -1924,27 +2525,39 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-7e6716e029",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3002334,
+      "htmlBytes": 2956599,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 8,
-      "htmlSha256": "6093dc5311665482d56be390d03dfc1f329d96f94d89dfa6ae8ad66fb43771b0",
+      "htmlSha256": "7e6716e0292161844f5219a761caa2cbf70c1cf7243fecd6e428d7cd4c078660",
       "typeEn": "Merge",
-      "zipBytes": 2286710,
-      "zipSha256": "75e302e3bb3c6b82bd80b2a4eb5f82bad43ff36053390ddb717de21a52da33ed",
-      "previewSha256": "cfe9f4772951ddbed7b2e18e6f142730a810657f15a8b7b489ae42ae7bdb5bd1",
+      "zipBytes": 2303206,
+      "zipSha256": "e17c43158270c252ba4113c333019cb417605ec5e69ba581455c0f9556fe2283",
+      "previewSha256": "6cefb0bb2a4554bfbc0570785941e87430df6a6c6d4a12a35d51f010000d98fc",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -1964,8 +2577,8 @@
         "RETRY",
         "短玩法音效"
       ],
-      "operation": "Add the ingredients shown on the ticket. Tap the lid to cook, then tap the pan to serve. AUTO PLAY waits for the original cooking and serving callbacks.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Add the ingredients shown on the ticket. Tap the lid to cook, then tap the pan to serve. AUTO PLAY waits for the original cooking and serving callbacks. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip · Merge Cooking · inspection #9",
       "entry": "recipe-tiles/index.html",
       "zip": "下载包/recipe-tiles.zip",
@@ -1976,27 +2589,39 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-c4ca322891",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3648748,
+      "htmlBytes": 3603013,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 9,
-      "htmlSha256": "4713e68421192cdee74a1cb1888cf09fb6ff5a0f8310e503b11a360c2262e8e6",
+      "htmlSha256": "c4ca3228911ae13378c16584f02d328e0693482282d88630dda85cb40ad20836",
       "typeEn": "Cooking",
-      "zipBytes": 2776117,
-      "zipSha256": "643b2770a241c9d121e8e637c46f3814655fed7733cb154df20abceebb97b73d",
-      "previewSha256": "7f41677b377bdbfd6b811dd7c22f0f8b0463e05f92981fe09523ddde4bb9183c",
+      "zipBytes": 2804137,
+      "zipSha256": "1cc34309c5e48cf66d855a1800ad0981150232007cf641d8d4cd7a321d598c07",
+      "previewSha256": "fc53ada85212d2e966274b32c119028534c07be09b204798fe4c64301598555c",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2013,13 +2638,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3623238,
+      "htmlBytes": 3577461,
       "descriptionEn": "Spin the bottle, turn cards, and match the original pairs.",
       "verified": true,
       "type": "解谜",
       "desc": "Original gameplay with Juicy Journey artwork.",
-      "operation": "Drag matching pieces together or tap the highlighted original controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2030,24 +2655,36 @@
       "zip": "下载包/coast-memory.zip",
       "readme": "coast-memory/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
+      "updated": "2026-11-30",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 10,
-      "htmlSha256": "af38bce2fe1f3342e2e1c7bb529bd05f60c2a299a7906468d8a1d59f6294be52",
+      "htmlSha256": "535d8884a83aa2f15e7e23b77f8eba7727d83b51ba798fd3c4d3cb8c99ee2807",
       "typeEn": "Puzzle",
-      "zipBytes": 2951239,
-      "zipSha256": "42d2f5ee33103a71f4220fceee2511f3b5edb3707569d2b51e88ba69ade5f575",
-      "previewSha256": "ec7a084b79482ce03d2a595fd052d8855a5b4b63777f5ccae609233e2e93aded",
-      "revision": "cooking-settlement-fix-20261013",
+      "zipBytes": 2946896,
+      "zipSha256": "f8f9b3c56db8a487c7dbcce11c46037fc4d6a6e3ed21d2a480ac6a5e8f50e27b",
+      "previewSha256": "33e4486a4264d6ef2ce6b7c6940a4f03eb78217800e4ea8b937a814aae1b0e68",
+      "revision": "controls-535d8884a8",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2064,13 +2701,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 2471856,
+      "htmlBytes": 2426079,
       "descriptionEn": "Merge matching sea life and shells in the original board.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
-      "operation": "Drag matching pieces together or tap the highlighted original controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2081,24 +2718,36 @@
       "zip": "下载包/shell-merge.zip",
       "readme": "shell-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
+      "updated": "2026-11-30",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 11,
-      "htmlSha256": "710a2d2984840f4cde39d2a43e51c7446fa581b1d8cf91128617a34147958bd5",
+      "htmlSha256": "86f0573472a7c6801345f917c574c294defe101f5728e4f909e44b8084340b1e",
       "typeEn": "Merge",
-      "zipBytes": 2020645,
-      "zipSha256": "d8d47e99aef9f66345b52c4efbeb650413dcaebf2fd0b7d7bd9f0ac6e9766efb",
-      "previewSha256": "67df65dea342ac3bf365085198f86b0990f3bd4c2065eee2bfda217faffe570a",
-      "revision": "cooking-settlement-fix-20261013",
+      "zipBytes": 2010892,
+      "zipSha256": "6f7409fd14be51b3ec3dfe4b4146a696c4aabbec19cd309c98fab17e2e0c5b55",
+      "previewSha256": "1ffbe3c805c07ba4395cf18a800152d0308404dd0fabd6e6a6eaaf3fb9945305",
+      "revision": "controls-86f0573472",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2115,13 +2764,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3120211,
+      "htmlBytes": 3074434,
       "descriptionEn": "Drag matching cooking pieces to advance the full original merge board.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
-      "operation": "Drag matching pieces together or tap the highlighted original controls.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2132,24 +2781,36 @@
       "zip": "下载包/coast-merge.zip",
       "readme": "coast-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
+      "updated": "2026-11-30",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 12,
-      "htmlSha256": "d3414731100e0a227741ae7eb6d53f2b8e685322742fc3fa7352cdc894b6fb12",
+      "htmlSha256": "d907e5a9dc1cd9b2a0ac3c2035b734987d250447d90b27b7dd73867aab20ad99",
       "typeEn": "Merge",
-      "zipBytes": 2543076,
-      "zipSha256": "33d72ddcd68ef005f80c6844a33232fe781635ad28ba29ab18378de0e497cc8e",
-      "previewSha256": "5e74b9384e84d1f779919724ff161adb6730b7e842bbc1dee0f29d32ffd3cc8f",
-      "revision": "cooking-settlement-fix-20261013",
+      "zipBytes": 2535059,
+      "zipSha256": "0ba54d2df8995ed0c3cce7268481d5f2c360f79faff4552331517480734c225c",
+      "previewSha256": "bf90ff57fcebb24c7158ffb3133983344ccdf203527c7c1e5c839af271e5ebb5",
+      "revision": "controls-d907e5a9dc",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2158,7 +2819,7 @@
       "nameEn": "Lava Pins",
       "type": "解谜",
       "desc": "Pull the pins, launch the rescue, then swap drinks to clear the stones.",
-      "operation": "Pull the lower pins first, then swap adjacent drinks to clear the stones and rescue the girl.",
+      "operation": "Pull the lower pins first, then swap adjacent drinks to clear the stones and rescue the girl. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "subtitle": "Lava Pins",
       "image": "preview.webp",
       "features": [
@@ -2169,7 +2830,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip / Tasty Travels / entry 13",
       "entry": "lava-pins/index.html",
       "zip": "下载包/lava-pins.zip",
@@ -2180,10 +2841,10 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-edb4ad6b84",
       "displayMode": "portrait-contained",
-      "htmlBytes": 4219895,
+      "htmlBytes": 4174304,
       "descEn": "Pull the pins, launch the rescue, then swap drinks to clear the stones.",
       "qa": {
         "nativeAutoStatus": "passed",
@@ -2198,20 +2859,32 @@
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 13,
-      "htmlSha256": "2b08c0dbc7aac24ef0a0885534738537e4e3546db1426c15e8bbe6519dc18efb",
+      "htmlSha256": "edb4ad6b849c30fcec45f5f796744d05e1dcaad518bbbbd964881ca1a2d17eb4",
       "typeEn": "Puzzle",
-      "zipBytes": 3178834,
-      "zipSha256": "6f14e6941ba4540b68a036f401bdbe09106b46eb9b762707bc9459a0ce91f3be",
-      "previewSha256": "beb1c5c79d94434127f5812ee5edd221b71610b162a8a32ce1477ea7a65811e9",
+      "zipBytes": 3216536,
+      "zipSha256": "9549125164d0f0c17fba174da39e576e698d05f125cbfeddfb1b11cfb739935a",
+      "previewSha256": "bf6844d65bf05a0125e6afccad39882cb86cf41fd3011436b4edd2d50fedac9f",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2220,7 +2893,7 @@
       "nameEn": "Juice Drop",
       "type": "合成",
       "desc": "Drop and merge Juicy Journey drinks with the original tabletop physics and order rewards.",
-      "operation": "Drag a drink to aim, then release it. Matching drinks merge into the next level.",
+      "operation": "Drag a drink to aim, then release it. Matching drinks merge into the next level. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "subtitle": "Juice Drop",
       "image": "preview.webp",
       "features": [
@@ -2231,7 +2904,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip / Tasty Travels / entry 14",
       "entry": "juice-drop/index.html",
       "zip": "下载包/juice-drop.zip",
@@ -2242,29 +2915,41 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-af317505e9",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3646579,
+      "htmlBytes": 3600988,
       "descEn": "Drop and merge Juicy Journey drinks with the original tabletop physics and order rewards.",
       "controlHeight": 48,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 14,
-      "htmlSha256": "9f6a808bc0e405574048f890d0efb05ba8c1c0e5274140c9f7cd497041e65c31",
+      "htmlSha256": "af317505e92d9a35326d613a6274f4d4e514615ce847bc614e0756426fc58fe8",
       "typeEn": "Merge",
-      "zipBytes": 2742648,
-      "zipSha256": "9dd114fbaedbec07e541b6ec5881ffad1d0eba45da42d9833ffaef0a3c294990",
-      "previewSha256": "390c02ad62a9a1edc6c72693898f89ca937e49a42be747b2975886436891c398",
+      "zipBytes": 2768142,
+      "zipSha256": "cd4099f200d3585345fa3a3ea8dac85dfc193e8c6310ca4bcf712ec32a115bd6",
+      "previewSha256": "c23e41aa8c9fb114742e652c34bc209412eec08e68f1223c14ebacaefcfc8e27",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2273,7 +2958,7 @@
       "nameEn": "Hidden Room",
       "type": "寻物",
       "desc": "Find 10 objects in the illustrated room. Match the items shown at the top.",
-      "operation": "Find and tap the objects shown in the top row.",
+      "operation": "Find and tap the objects shown in the top row. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "subtitle": "Hidden Room",
       "image": "preview.webp",
       "features": [
@@ -2284,7 +2969,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip / Tasty Travels / entry 15",
       "entry": "hidden-room/index.html",
       "zip": "下载包/hidden-room.zip",
@@ -2295,29 +2980,29 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "hidden-sera-bottle-floor-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-36747ecb1a",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3270710,
+      "htmlBytes": 3225119,
       "descEn": "Find 10 objects in the illustrated room. Match the items shown at the top.",
       "controlHeight": 48,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 15,
-      "htmlSha256": "cc6c29ce5f3e3387ecde26e385cf5229a5e22a1d03fd1f6d3298b6b19063fd9a",
+      "htmlSha256": "36747ecb1aa70427f0a0c6549de7c982381fc9305be664c95dad4a47ee42e577",
       "typeEn": "Hidden Objects",
-      "zipBytes": 2457204,
-      "zipSha256": "1780b91b33a68adf548136476a210bbd03f0b24cbcabb64bfaf8a840833aa233",
-      "previewSha256": "f8b9be0ee1b7990734d7ec1a64295f1b24c3152ff85f5e57f149beb5da0f6197",
+      "zipBytes": 2482122,
+      "zipSha256": "bc766207d6b380473835268606f4b274d739db31dd63d8549292459d93561ccc",
+      "previewSha256": "e5ea50de1877d1ec9cbf883bfca0b87650d9e08a807940917b1f1adfc9364604",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
       },
       "character": {
         "name": "Sera",
@@ -2328,6 +3013,18 @@
           "sad"
         ],
         "originalCharacterRemoved": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2336,7 +3033,7 @@
       "nameEn": "Fruit Well",
       "type": "合成",
       "desc": "Drop fruit into the stone-filled well, merge matching fruit and open the next chamber.",
-      "operation": "Drag to aim and release fruit into the well. Matching fruit merges and breaks the stones.",
+      "operation": "Drag to aim and release fruit into the well. Matching fruit merges and breaks the stones. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "subtitle": "Fruit Well",
       "image": "preview.webp",
       "features": [
@@ -2347,7 +3044,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. Success plays the Juicy Journey video once and holds its final frame. Retry starts a fresh round.",
+      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Playable.zip / Tasty Travels / entry 16",
       "entry": "fruit-well/index.html",
       "zip": "下载包/fruit-well.zip",
@@ -2358,10 +3055,10 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-13",
-      "revision": "cooking-settlement-fix-20261013",
+      "updated": "2026-11-30",
+      "revision": "controls-3eef2054e6",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3959647,
+      "htmlBytes": 3914056,
       "descEn": "Drop fruit into the stone-filled well, merge matching fruit and open the next chamber.",
       "qa": {
         "nativeAutoStatus": "passed",
@@ -2376,20 +3073,32 @@
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 16,
-      "htmlSha256": "319a0e94fe52f5dc6dc56dc43abd689e864a995ad500221d88002b9ac91b9282",
+      "htmlSha256": "3eef2054e6321dc6f38aa0d51c46db76aa7e3497df30cb1b0f899b7a3cebb0a4",
       "typeEn": "Merge",
-      "zipBytes": 2944051,
-      "zipSha256": "fd63c905f3710cb559c155f67feb76077ad4b824127d92e164de46289df6438a",
-      "previewSha256": "e3b3eaee5235417328d891a5636242cd6535237743847bb9c6d95c145af7dc55",
+      "zipBytes": 2980651,
+      "zipSha256": "6017558e44f7fbe58f961269d76dfda44758685a555cbfbec7192502a0e103ea",
+      "previewSha256": "9c397f7a66208d3782eb5a2393113627d8206a4106442580b5dcc2bd9f5e73d5",
       "brandEndcard": {
-        "type": "embedded-muted-video",
+        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "videoBytes": 197490,
         "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey"
+        "gameplayLogo": "high-resolution Juicy Journey",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2401,7 +3110,7 @@
       "subtitle": "Sparkling Juice",
       "desc": "将彩色分层果汁倒入同色瓶子，收集草莓汁与柠檬汁，带上浮气泡和原生玻璃倒瓶动画。",
       "descEn": "Sort sparkling juices into matching bottles and fill the strawberry and lemon collectors.",
-      "operation": "Tap a bottle, then an empty or matching top color. Fill both collectors.",
+      "operation": "Tap a bottle, then an empty or matching top color. Fill both collectors. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "image": "preview.webp",
       "features": [
         "Glass bottle pouring",
@@ -2411,7 +3120,7 @@
         "English UI",
         "Independent sound effects"
       ],
-      "ending": "Fill both collectors to 22/22; show the result, play the muted Juicy Journey end-card once and hold its final frame. Retry restarts manually.",
+      "ending": "Fill both collectors to 22/22; show the result. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "Magic Sort!-2026-10-14-9276eb35c61fab81bb83ee45cfe7e810.html.html",
       "entry": "juice-sort/index.html",
       "zip": "下载包/juice-sort.zip",
@@ -2422,15 +3131,15 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-14",
-      "revision": "juice-sort-bubbles-20261014",
+      "updated": "2026-11-30",
+      "revision": "controls-a994f8b779",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 2790605,
-      "htmlSha256": "6c5dda580770c1de4ded76eac7437634d51fb0d23b1f7275f645bc42dd0d0bc5",
-      "zipBytes": 1989030,
-      "zipSha256": "a7364c87600aaf9e541ee2d832b007f64690ff0c85a3f2d8039478a906518fbc",
-      "previewSha256": "639559b6fb5f1074e01a95f10d99c21da98a08a0fd6625ebc55bf916272dba59",
+      "htmlBytes": 2744871,
+      "htmlSha256": "a994f8b7792c030666db3cd8a71f5178b59b70fef86693a827624be5296bfc39",
+      "zipBytes": 1992790,
+      "zipSha256": "a81302f64735dd078c072ae7a0ade340ab62140cdd9288e4a02de484a8ee7843",
+      "previewSha256": "f01fc533d08f8db4e6627d0dcf72b1212f39b44f8159d85f11296a4e16760674",
       "qa": {
         "naturalAutoStatus": "passed",
         "naturalAutoPours": 70,
@@ -2446,10 +3155,23 @@
         "resultRetry": true
       },
       "brandEndcard": {
-        "type": "embedded-muted-video",
-        "durationSeconds": 5,
-        "holdLastFrame": true,
-        "settlementMinMs": 2600
+        "type": "static-image",
+        "settlementMinMs": 2600,
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2458,7 +3180,7 @@
       "subtitle": "Merge & Reveal",
       "desc": "在沙滩盘面合并同级道具，解开周边遮挡，完成大宝箱的四个揭露区域。",
       "descEn": "Merge matching items, uncover the beach and reveal all four sections of the treasure chest.",
-      "operation": "Drag matching items together. Reveal all four chest sections.",
+      "operation": "Drag matching items together. Reveal all four chest sections. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "reference": "Tasty Travels_ Merge Game-2026-09-09-b97f6d1bdafc68d23c57b98d29f9a482.html.html",
       "objective": "Reveal all four sections of the central chest.",
       "nameEn": "Beach Treasure",
@@ -2473,7 +3195,7 @@
         "English UI",
         "Independent sound effects"
       ],
-      "ending": "Reveal all four chest sections and finish the diamond reward flight, show settlement for at least 2.6 seconds, then play the muted Juicy Journey video once and hold the final frame. Retry restarts manually.",
+      "ending": "Reveal all four chest sections and finish the diamond reward flight, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "entry": "beach-treasure/index.html",
       "zip": "下载包/beach-treasure.zip",
       "readme": "beach-treasure/README.md",
@@ -2483,15 +3205,15 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-15",
-      "revision": "beach-no-top-logo-20261015",
+      "updated": "2026-11-30",
+      "revision": "controls-0b936dbb85",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 4648139,
-      "htmlSha256": "feea5bbefab3e8ca2ca8fe06c7e4f7e4d8c7a5a059032ae12ee1bae4c8d551b9",
-      "zipBytes": 2655008,
-      "zipSha256": "b6a52e42c0f0b4e25f1ef9780296a72251021dab0427ff70360aea19149c2b0b",
-      "previewSha256": "a6276451f0da33b022e3872318bef1e73f32d7bd9480b7a28d7d39c96ddcc1ec",
+      "htmlBytes": 4602362,
+      "htmlSha256": "0b936dbb8588dc91146bf391cb67adeeff93e5314f2fa51a3422e6201b597f47",
+      "zipBytes": 2668538,
+      "zipSha256": "1bcb12ef7e76deb28c0de97444d8e3fe0591e7470ad8504a7c39638d925f5fc4",
+      "previewSha256": "5b00768bbf63cb685f804c6dc4647183ad11c0b2ebc2a150fc6cecf4cf050979",
       "qa": {
         "passed": true,
         "summary": "验证：初始68件道具；实际触摸拖拽、Auto中人工接管、隐藏暂停、11次合法合并揭露4区、300钻石到账、完整落版及Retry恢复均通过。320×568与844×390真实触摸输入无溢出、按钮44px、零页面错误或外网请求。",
@@ -2512,10 +3234,23 @@
         }
       },
       "brandEndcard": {
-        "type": "embedded-muted-video",
-        "durationSeconds": 5,
+        "type": "static-image",
         "settlementMinMs": 2600,
-        "holdLastFrame": true
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2524,7 +3259,7 @@
       "subtitle": "Merge & Discover",
       "desc": "合并道具逐格揭开藏宝图，发现三处宝箱，并收取金币与钻石。",
       "descEn": "Merge matching items to uncover the map, discover three treasures and collect their rewards.",
-      "operation": "Drag matching items together. Discover all three treasures.",
+      "operation": "Drag matching items together. Discover all three treasures. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "reference": "Tasty Travels_ Merge Game-2026-09-09-02f50bd6042eae9c7d74e4c6c2e49243.html.html",
       "objective": "Discover all three treasure chests.",
       "nameEn": "Treasure Map",
@@ -2539,7 +3274,7 @@
         "English UI",
         "Independent sound effects"
       ],
-      "ending": "Open all three treasures and finish their reward feedback, show settlement for at least 2.6 seconds, then play the muted Juicy Journey video once and hold the final frame. Retry restarts manually.",
+      "ending": "Open all three treasures and finish their reward feedback, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
       "entry": "treasure-map/index.html",
       "zip": "下载包/treasure-map.zip",
       "readme": "treasure-map/README.md",
@@ -2549,15 +3284,15 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-15",
-      "revision": "jj-treasure-20261015",
+      "updated": "2026-11-30",
+      "revision": "controls-7b21be9274",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 4543926,
-      "htmlSha256": "74cf6d63550d23604c1d93a123884b39a5080152a8cee68dcc69fa70d406b110",
-      "zipBytes": 3428608,
-      "zipSha256": "5a39bc051da348a74eb3b87f3a0a7ef0ef65b7598c81de03a6ff2b894494ca7d",
-      "previewSha256": "2e60cb7a6bf984dcdc4df25cf304d326bbb37b44e5be3453874c307b14082ada",
+      "htmlBytes": 4498178,
+      "htmlSha256": "7b21be92746ee7b699fbee8db76415ca01c433d81fba41aa8292b6d844afd65f",
+      "zipBytes": 3466633,
+      "zipSha256": "71ce5edd4a858cf86558ede88dc597a29463ba8feec87f6847f016294b069d2c",
+      "previewSha256": "f01725e1c56f662b80d99dae375b323c40f8c9fe83b01ec21dd9f794f8c42b0d",
       "qa": {
         "passed": true,
         "summary": "验证：12次原生合法合并加3次真实开箱通关；人工接管、隐藏暂停、奖励结束后结算、完整落版及Retry通过。320×568与844×390真实触摸输入、无原生解压API时的内嵌fallback启动和重试均通过；零页面错误或外网请求。",
@@ -2578,10 +3313,23 @@
         }
       },
       "brandEndcard": {
-        "type": "embedded-muted-video",
-        "durationSeconds": 5,
+        "type": "static-image",
         "settlementMinMs": 2600,
-        "holdLastFrame": true
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      },
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
       }
     },
     {
@@ -2601,27 +3349,39 @@
         "Retry",
         "English UI"
       ],
-      "operation": "Drag goods into empty spots. Three identical items in one compartment are packed.",
+      "operation": "Drag goods into empty spots. Three identical items in one compartment are packed. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "ending": "Complete all three shelves for Good Job. Running out of moves shows Try Again. Results stay until manual input.",
       "reference": "Flower Sort · same-type sorting reference; original implementation and level layouts.",
       "entry": "shelf-sort/index.html",
       "zip": "下载包/shelf-sort.zip",
       "readme": "shelf-sort/README.md",
-      "htmlBytes": 118267,
-      "htmlSha256": "eed14483a3ac03bf2670a1e2d0933d6b493bfda1ef328cb7cb987b3062283994",
-      "zipBytes": 80989,
-      "zipSha256": "174e601b1a3aa7d354f90d7c517b0f5cfc47cfed602cdca7ed6d951662830143",
-      "previewSha256": "f7fadec383a8352a8528841b6090ec2bd32da70b3080020f7a8ea4744032c87e",
+      "htmlBytes": 123154,
+      "htmlSha256": "fe35cc79baf4beafa0c95002380964760c2d6f581a762acbb741af6c31661b56",
+      "zipBytes": 84666,
+      "zipSha256": "f6fe7900f73de7adccd92322a1b27a79e9c734f7a6fef85ed9300f0b5ee5e746",
+      "previewSha256": "e527ce59b71e01de5330c100c225c44fa641d4d4b806398341e6a1e2bef0c89d",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-15",
-      "revision": "shelf-sort-20261015",
+      "updated": "2026-11-30",
+      "revision": "controls-fe35cc79ba",
       "displayMode": "portrait-contained",
-      "locale": "en"
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "order-merge",
@@ -2644,27 +3404,45 @@
         "Auto Play",
         "Retry"
       ],
-      "operation": "Drag identical items to upgrade. Double-tap a requested finished item, or tap a green order, to serve both items. Merge energy and gems; double-tap to claim 15 or 30.",
-      "ending": "Complete four orders for 560 coins. All rewards settle before the full muted JJ end-card plays and holds its final frame.",
+      "operation": "Drag identical items to upgrade. Double-tap a requested finished item, or tap a green order, to serve both items. Merge energy and gems; double-tap to claim 15 or 30. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "Complete four orders for 560 coins. A 750 ms golden iris reveals the static holiday poster and holds.",
       "reference": "JJ-en-254-merge多订单提交-赵翰禹-S-v1-20260902.mp4",
       "entry": "order-merge/index.html",
       "zip": "下载包/order-merge.zip",
       "readme": "order-merge/README.md",
-      "htmlBytes": 770418,
-      "htmlSha256": "a0549623a8a9543b4c302b2ce191b90f09e3246834edac0e2537568751d7b80c",
-      "zipBytes": 570127,
-      "zipSha256": "15e06114b3d15cf85b4b692a9c61ddc13159db2d43e24edd55f6ecbdeb3de7d8",
-      "previewSha256": "e1f42c9ab27d803bb09b5ac4e4bbbd5b932544777a1b23631500844df67b51b1",
+      "htmlBytes": 724643,
+      "htmlSha256": "4aa3e1a392da476a0bb6eda827b42148883aa881502e989809ceae731b142826",
+      "zipBytes": 546256,
+      "zipSha256": "3a7ec5bdc5fcddeafb66f3222629610ff003ff670f181a4d7b26c52119b3d7f0",
+      "previewSha256": "1ab874af2834e87f280615e2ba6caf68c32cea6f2865fd98a73347169fe81171",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-10-16",
-      "revision": "order-three-step-guide-20261016",
+      "updated": "2026-11-30",
+      "revision": "controls-4aa3e1a392",
       "displayMode": "portrait-contained",
-      "locale": "en"
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "brandEndcard": {
+        "type": "static-image",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      }
     },
     {
       "id": "food-merge-demo",
@@ -2691,17 +3469,17 @@
         "User-supplied music",
         "Retry"
       ],
-      "operation": "Starts paused. Space or tap plays/pauses; Backspace or a long press resets to the first frame.",
-      "ending": "The final merge unlocks the chest. It opens and bursts 100 rewards into the wallets; the open-chest scene holds without a CTA. Space or tap replays; Backspace or a long press resets.",
+      "operation": "Starts paused. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "The final merge unlocks the chest. It opens and bursts 100 rewards into the wallets; the open-chest scene holds without a CTA. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "reference": "Foodstars_原片_003_fc7421e7.mp4",
       "entry": "food-merge-demo/index.html",
       "zip": "下载包/food-merge-demo.zip",
       "readme": "food-merge-demo/README.md",
-      "htmlBytes": 1128879,
-      "htmlSha256": "8a19a9dc6661557c83fce8937afa6d15729b0bf28b45c768b6e21af27f4d7c7a",
-      "zipBytes": 845039,
-      "zipSha256": "c80308df0d3b1e9b9ab6a2d35cf0f989685f05760a5b457fb95535a83a5dced9",
-      "previewSha256": "95fb0bf6b6718bda6e5b29351d48c361f9f9dbdc3c390d33cbf1868c319852e9",
+      "htmlBytes": 1132946,
+      "htmlSha256": "c655092954c5780a93e6e0e6be23d2f3a43bd8a2f87a0db727702e44b4018868",
+      "zipBytes": 863938,
+      "zipSha256": "677ff06374e4ed8a8b08a575251cb113d9e89182f1a27db541790c395b0de7ed",
+      "previewSha256": "74fab3e616702dba3dcbe364510a793fe4055cfa5cb1439db82c59ee86ea9f67",
       "audio": {
         "backgroundMusic": true,
         "explicitUserException": true,
@@ -2715,10 +3493,22 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-11",
-      "revision": "treasure-hidden-keyboard-touch-20261111",
+      "updated": "2026-11-30",
+      "revision": "controls-c655092954",
       "displayMode": "portrait-contained",
-      "locale": "en"
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     },
     {
       "id": "town-clear",
@@ -2743,27 +3533,39 @@
         "Retry",
         "Empty-town ending"
       ],
-      "operation": "Tap visible objects by category. Current orders accept matching objects; others use seven storage slots. Auto Play demonstrates the full cleanup.",
+      "operation": "Tap visible objects by category. Current orders accept matching objects; others use seven storage slots. Auto Play demonstrates the full cleanup. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
       "ending": "Archive all 99 objects and empty the storage tray. The town stays empty with only streets and foundations. Seven stored objects are allowed. Trying to collect an eighth off-order object triggers Retry; current orders remain available with full storage.",
       "reference": "User-provided town sorting concept and office-clutter screenshot",
       "entry": "town-clear/index.html",
       "zip": "下载包/town-clear.zip",
       "readme": "town-clear/README.md",
-      "htmlBytes": 1209114,
-      "htmlSha256": "c4e7376f5a1eb8c720cb1e8c301c8d26d4cae878582c1270a51c10f3fe8cf348",
-      "zipBytes": 757368,
-      "zipSha256": "7acd1eec75321095728d76efe04bd2cf26ebb1daff9cb8850b8451181a9117b1",
-      "previewSha256": "bfc46bbf75a83653750e1b7d9982f92d7400a1de90aaaf8b71d1459473cb76f8",
+      "htmlBytes": 1214078,
+      "htmlSha256": "1462844ee8803076431426d1e711503676865473b4600cc7fafb1ddf6f21b400",
+      "zipBytes": 774577,
+      "zipSha256": "d55de00037d080021986fee0484ebb540912582a1a89a473077b715a3120deb5",
+      "previewSha256": "daf4d9d39e167e0d312dd036d47d345ae3cbb410e5b8ca0a1af02d5702d73a46",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-12",
-      "revision": "town-clear-depth-foundations-20261112",
+      "updated": "2026-11-30",
+      "revision": "controls-1462844ee8",
       "displayMode": "portrait-contained",
-      "locale": "en"
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      }
     }
   ],
   "archive": {

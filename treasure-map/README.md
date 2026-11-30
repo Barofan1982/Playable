@@ -1,5 +1,14 @@
 # Treasure Map
 
+<!-- jj-20261130 -->
+## 当前版本 · 2026-11-30
+
+电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
+
+Open all three treasures and finish their reward feedback, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+
+<!-- /jj-20261130 -->
+
 独立试玩入口：[index.html](index.html)。
 
 合并道具逐格揭开藏宝图，发现三处宝箱，并收取金币与钻石。

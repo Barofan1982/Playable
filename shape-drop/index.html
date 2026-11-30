@@ -1,6 +1,111 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls -->
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light"><title>Shape Drop</title>
 <style>
@@ -33,7 +138,7 @@ THE SOFTWARE.
 <body>
 <main class="game" aria-label="Tap the floating blocks in the right order to build the target shape.">
 <canvas id="game" width="720" height="1280" aria-label="Floating colored blocks and the target cross"></canvas>
-<nav class="controls" aria-label="Game controls"><button id="auto">▶ AUTO PLAY</button><button id="retry">↻ RETRY</button></nav>
+<nav class="controls" aria-label="Game controls" data-jj-demo-row><button id="auto">▶ AUTO PLAY</button><button id="retry">↻ RETRY</button></nav>
 <p id="live" class="sr-only" aria-live="polite">Tap blocks to build the target shape.</p>
 </main>
 <script id="juicy-journey-audio">(() => {
@@ -274,7 +379,7 @@ THE SOFTWARE.
   function startAuto(){if(!auto){if(G.state().released.length)reset();auto=true;paused=false;autoIndex=0;autoClock=0;}else paused=false;updateControls();return G.state();}
   function release(id){const p=G.pieces.get(id)||[...G.pieces.values()].find(p=>p.body.id===Number(id));if(!p)return false;const ok=G.release(p.data.id);if(ok){sound('release');live.textContent=`Released ${p.data.name}`;}return ok;}
   function solver(){const s=G.state();return {order:R.order.slice(),next:R.order.find(id=>!s.released.includes(id))||null,matched:s.matched,complete:s.status==='won'};}
-  function tick(ms){if(paused||document.hidden)return G.state();G.step(ms);phase+=ms;const s=G.state();if(auto&&s.status!=='won'&&s.status!=='failed'){autoClock+=ms;const previous=autoIndex?G.pieces.get(R.order[autoIndex-1]):null;if(autoIndex<R.order.length&&autoClock>500&&(!previous||(previous.settled&&G.matches(previous)))){release(R.order[autoIndex++]);autoClock=0;}}if(s.status!==lastStatus){if(s.status==='failed'){sound('fail');live.textContent='Try again: '+s.reason+'. Tap Retry.';}if(s.status==='won'){sound('win');live.textContent='Success! The blocks match the target.';}lastStatus=s.status;updateControls();}return G.state();}
+  function tick(ms){if(paused||document.hidden)return G.state();G.step(ms);phase+=ms;const s=G.state();if(auto&&s.status!=='won'&&s.status!=='failed'){autoClock+=ms;const previous=autoIndex?G.pieces.get(R.order[autoIndex-1]):null;if(autoIndex<R.order.length&&autoClock>500&&(!previous||(previous.settled&&G.matches(previous)))){release(R.order[autoIndex++]);autoClock=0;}}if(s.status!==lastStatus){if(s.status==='failed'){sound('fail');live.textContent='Try again: '+s.reason+'. Use Backspace or a two-finger hold to restart.';}if(s.status==='won'){sound('win');live.textContent='Success! The blocks match the target.';}lastStatus=s.status;updateControls();}return G.state();}
   function frame(t){if(!lastTime)lastTime=t;const elapsed=Math.min(80,t-lastTime);lastTime=t;if(!document.hidden&&!paused){accum+=elapsed;while(accum>=1000/60){tick(1000/60);accum-=1000/60;}}draw();requestAnimationFrame(frame);}
   function hit(e){const b=canvas.getBoundingClientRect(),x=(e.clientX-b.left)*720/b.width,y=(e.clientY-b.top)*1280/b.height;const list=[...G.pieces.values()].reverse();return list.find(p=>!p.released&&p.data.cells.some(([cx,cy])=>x>=p.data.spawn[0]+cx*R.UNIT&&x<=p.data.spawn[0]+(cx+1)*R.UNIT&&y>=p.data.spawn[1]+cy*R.UNIT&&y<=p.data.spawn[1]+(cy+1)*R.UNIT));}
   canvas.addEventListener('pointerdown',e=>{e.preventDefault();if(paused||G.state().status==='failed'||G.state().status==='won')return;const p=hit(e);if(p){auto=false;release(p.data.id);updateControls();}});

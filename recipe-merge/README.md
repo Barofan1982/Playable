@@ -1,5 +1,14 @@
 # Sandwich Orders
 
+<!-- jj-20261130 -->
+## 当前版本 · 2026-11-30
+
+电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
+
+The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+
+<!-- /jj-20261130 -->
+
 按小票选择火腿、酸黄瓜、番茄、洋葱、生菜与酱料，用上层面包封口。首单之后进入原4×4洋葱合成小游戏，再完成第二张订单。
 
 ## 操作

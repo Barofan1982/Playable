@@ -1,4 +1,109 @@
-<!doctype html><html lang="en"><head><!--
+<!doctype html><html lang="en"><head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls --><!--
 The MIT License (MIT)
 
 Copyright (c) Liam Brummitt and contributors.
@@ -22,7 +127,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 --><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Color Block Builder · Five Puzzles</title><style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#e5e8e5;font-family:'Trebuchet MS','Microsoft YaHei',sans-serif;touch-action:none}#shell{height:100%;height:100dvh;width:100%;display:grid;place-items:center}#stage{position:relative;width:min(100vw,56.25vh);width:min(100vw,56.25dvh);aspect-ratio:9/16;overflow:hidden;background:#f6f8f5;box-shadow:0 0 45px #b7beb33a}canvas{display:block;width:100%;height:100%;touch-action:none}#controls{position:absolute;left:4.4%;right:4.4%;bottom:1.7%;display:flex;gap:10px}button{height:48px;min-width:48px;border:0;border-radius:12px;font-size:14px;font-weight:900;cursor:pointer;letter-spacing:.6px;box-shadow:0 3px 0 #3026574a;touch-action:manipulation}#auto{flex:1;color:white;background:#292065}#retry{width:90px;background:white;color:#3b3451}button:active{transform:translateY(2px);box-shadow:0 1px 0 #3026574a}button:focus-visible{outline:3px solid #fb8d24;outline-offset:3px}@media(max-height:500px){button{height:48px;font-size:11px;border-radius:8px}#controls{gap:6px}#retry{width:64px}}
-</style></head><body><main id="shell"><section id="stage" aria-label="Color Block Builder physics puzzle"><canvas id="game" width="720" height="1280" aria-label="Tap a translucent block to release it. Drag to adjust its landing position."></canvas><div id="controls"><button id="auto">AUTO PLAY</button><button id="retry">RETRY</button></div></section></main><script>/*!
+</style></head><body><main id="shell"><section id="stage" aria-label="Color Block Builder physics puzzle"><canvas id="game" width="720" height="1280" aria-label="Tap a translucent block to release it. Drag to adjust its landing position."></canvas><div id="controls" data-jj-demo-row><button id="auto">AUTO PLAY</button><button id="retry">RETRY</button></div></section></main><script>/*!
  * matter-js 0.20.0 by @liabru
  * http://brm.io/matter-js/
  * License MIT

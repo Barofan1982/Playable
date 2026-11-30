@@ -1,6 +1,111 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
   <meta name="theme-color" content="#eeb550">
@@ -89,10 +194,10 @@ button[hidden]{display:none!important}.tools,.controls{gap:8px!important}.tools 
       <div class="stats"><span>DRINKS <b id="load">0 / 30</b></span><span>SERVED <b id="served">0</b></span></div>
       <div class="hint" id="hint">PICK UP A TOWER OF DRINKS</div>
       <div class="controls">DRAG TO MOVE · STAND NEARBY TO COLLECT &amp; SERVE</div>
-      <nav class="auto-tools" aria-label="Automatic play and retry"><button class="auto" id="auto" type="button" aria-pressed="false">▶ AUTO PLAY</button><button id="retry" type="button">↻ RETRY</button></nav>
+      <nav class="auto-tools" aria-label="Automatic play and retry" data-jj-demo-row><button class="auto" id="auto" type="button" aria-pressed="false">▶ AUTO PLAY</button><button id="retry" type="button">↻ RETRY</button></nav>
       <section class="end" id="end" role="dialog" aria-label="Goal complete" aria-hidden="true"><div class="card"><div class="icon">🍋</div><h1>Good Job!</h1><p>Your second counter is open!</p><button class="cta" id="replay" type="button">PLAY AGAIN</button><button class="continue" id="continue" type="button">KEEP SERVING</button><small>Juicy Journey</small></div></section>
     </main>
-    <aside class="panel" aria-label="Game instructions"><div class="kicker">JUICY JOURNEY</div><h1 id="wideTitle">BUILD YOUR<br>JUICE BAR</h1><div class="wide-wallet"><span class="banknote">$</span><span id="wideCash">0</span></div><div class="wide-meter"><div id="wideFill"></div></div><div class="wide-label">UPGRADE JUICER → OPEN COUNTER 2</div><div class="wide-hint" id="wideHint">PICK UP A TOWER OF DRINKS</div><div class="steps"><div>Drag to move<br>Arrow keys / WASD also work</div><div>Pick up drinks → Serve customers</div><div>Collect cash → Build &amp; upgrade</div></div><nav class="wide-auto-tools" aria-label="Automatic play and retry"><button class="auto" id="wideAuto" type="button" aria-pressed="false">▶ AUTO PLAY</button><button id="wideRetry" type="button">↻ RETRY</button></nav></aside>
+    <aside class="panel" aria-label="Game instructions"><div class="kicker">JUICY JOURNEY</div><h1 id="wideTitle">BUILD YOUR<br>JUICE BAR</h1><div class="wide-wallet"><span class="banknote">$</span><span id="wideCash">0</span></div><div class="wide-meter"><div id="wideFill"></div></div><div class="wide-label">UPGRADE JUICER → OPEN COUNTER 2</div><div class="wide-hint" id="wideHint">PICK UP A TOWER OF DRINKS</div><div class="steps"><div>Drag to move<br>Arrow keys / WASD also work</div><div>Pick up drinks → Serve customers</div><div>Collect cash → Build &amp; upgrade</div></div><nav class="wide-auto-tools" aria-label="Automatic play and retry" data-jj-demo-row><button class="auto" id="wideAuto" type="button" aria-pressed="false">▶ AUTO PLAY</button><button id="wideRetry" type="button">↻ RETRY</button></nav></aside>
   </div>
   <script id="juicy-journey-audio">(() => {
  'use strict';

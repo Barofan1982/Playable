@@ -1,7 +1,112 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Juicy Journey · Worker Rush</title><style>
+<!doctype html><html lang="en"><head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Juicy Journey · Worker Rush</title><style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;height:100dvh;overflow:hidden}body{background:#174749;display:grid;place-items:center;font-family:Arial,Helvetica,sans-serif;color:#294549}button{font:inherit;touch-action:manipulation;cursor:pointer}[hidden]{display:none!important}#stage{--dock:max(8px,env(safe-area-inset-bottom));position:relative;width:100vw;max-width:600px;height:100dvh;overflow:hidden;background:#dff1de}#game,#fx{position:absolute;inset:0 0 calc(152px + var(--dock));width:100%;height:calc(100% - 152px - var(--dock));touch-action:none}#fx{pointer-events:none}#hud{position:absolute;left:12px;right:12px;top:max(12px,env(safe-area-inset-top));display:flex;justify-content:space-between;gap:8px;pointer-events:none}.pill{height:43px;border:2px solid #fff8e0;border-radius:18px;background:#fffaf0ee;padding:8px 12px;box-shadow:0 3px 6px #23443d18;display:flex;align-items:center;gap:7px;font-size:19px;font-weight:bold}.coin{width:23px;height:23px;background:#ffd355;border:3px solid #e7ad30;box-shadow:inset 0 0 0 2px #ffe69b;border-radius:50%;display:inline-block}.served{color:#2b7868}.hearts{display:flex;gap:3px;color:#e57176;font-size:15px}#upgrades{position:absolute;bottom:calc(64px + var(--dock));left:0;right:0;display:flex;justify-content:center;gap:14px;padding:0 16px}#upgrades button{position:relative;width:43%;height:78px;border-radius:19px;border:3px solid #f8fff9;box-shadow:0 4px 0 #194c4e,0 6px 12px #214c4e25;background:#259d99;color:white;display:grid;grid-template-columns:1fr;grid-template-rows:1fr 1fr;align-items:center;column-gap:9px;padding:8px 12px;text-align:left;font-weight:bold}#upgrades svg{grid-row:1/3;width:44px;height:48px;filter:drop-shadow(0 2px 0 #005b663a)}.upgrade-title{font-size:16px}.cost{display:flex;align-items:center;gap:6px;font-size:19px}.cost .coin{width:18px;height:18px;border-width:2px}#upgrades button:disabled{background:#91b6af;box-shadow:0 4px 0 #58837b;cursor:default}#upgrades button.available{animation:pulse 1.5s ease-in-out infinite}#upgrades .levels{position:absolute;top:-5px;right:9px;font-size:14px;background:#fff3ad;color:#866327;padding:3px 6px;border-radius:8px}#controls{position:absolute;bottom:var(--dock);left:0;right:0;display:flex;justify-content:center;gap:12px}#controls button{height:48px;min-height:48px;min-width:102px;border:1px solid #ffffffab;border-radius:13px;padding:0 13px;background:#fffaf0dd;color:#215558;font-size:12px;font-weight:bold;letter-spacing:.6px}button:focus-visible{outline:3px solid #ffbf53;outline-offset:3px}#result{position:absolute;inset:0;background:#123d463d;display:grid;place-items:center;z-index:5;backdrop-filter:blur(3px)}.card{width:min(275px,80%);border:3px solid white;border-radius:28px;background:#fffaf0;box-shadow:0 12px 35px #173d453c;text-align:center;padding:23px}.card .badge{font-size:49px;color:#efb537}.card h1{font-size:27px;line-height:1.15;color:#28695f;margin:10px 0 14px}.card p{margin:0 0 17px;color:#7c7b69;font-size:16px}.card button{border:0;border-radius:15px;background:#ffc856;color:#674520;font-size:16px;font-weight:bold;height:48px;padding:0 25px}#fallback{position:absolute;inset:0;background:#fff8e7;padding:35px;display:grid;place-items:center;font-size:18px;z-index:9}@keyframes pulse{50%{transform:translateY(-3px);box-shadow:0 7px 0 #194c4e,0 9px 18px #ffd76a4d}}@media(orientation:landscape){#stage{width:56.25dvh}}@media(max-height:600px){#stage{--dock:max(5px,env(safe-area-inset-bottom))}#game,#fx{bottom:calc(139px + var(--dock));height:calc(100% - 139px - var(--dock))}#upgrades{bottom:calc(58px + var(--dock));gap:10px}#upgrades button{height:68px;padding:6px 9px;column-gap:6px;grid-template-columns:36px 1fr}#upgrades svg{width:36px;height:41px}#controls button{height:48px}.upgrade-title{font-size:14px}.cost{font-size:17px}.pill{height:36px;font-size:16px;padding:6px 9px}.coin{width:20px;height:20px}.hearts{font-size:12px}}
 #upgrades svg{grid-column:1;grid-row:1/3}#upgrades .upgrade-title{grid-column:2;grid-row:1}#upgrades .cost{grid-column:2;grid-row:2}
-@media(orientation:landscape) and (max-height:520px){#hud{left:8px;right:8px;gap:5px}.pill{font-size:13px;height:30px;padding:5px 7px;gap:4px}.coin{width:16px;height:16px;border-width:2px}.hearts{position:absolute;right:6px;top:35px;font-size:11px}#upgrades{padding:0 8px;gap:8px}#upgrades button{width:47%;grid-template-columns:22px 1fr;column-gap:4px;padding:6px}#upgrades svg{width:22px;height:30px}#upgrades .upgrade-title{font-size:10.5px}#upgrades .cost{font-size:14px;gap:3px}#upgrades .levels{font-size:10px;padding:2px 4px}#controls{gap:8px}#controls button{min-width:80px;font-size:10px;padding:0 7px}} </style></head><body><main id="stage"><canvas id="game" aria-label="Serve waiting guests. Tap a counter to prioritize it, and upgrade the team below."></canvas><canvas id="fx" aria-hidden="true"></canvas><header id="hud"><div class="pill"><i class="coin" aria-hidden="true"></i><span id="money">10</span></div><div class="pill served"><span aria-hidden="true">✓</span><span id="goal">0 / 48</span><span id="hearts" class="hearts" aria-label="Remaining patience"></span></div></header><nav id="upgrades" aria-label="Restaurant upgrades"><button id="worker"><svg viewBox="0 0 60 65" aria-hidden="true"><path d="M12 60V42Q12 31 30 31Q48 31 48 42V60Z" fill="#ffcd67"/><circle cx="30" cy="25" r="14" fill="#f7c4a0"/><path d="M14 15Q5 7 15 3Q22-5 30 3Q42-5 47 5Q57 13 46 17L44 23H16Z" fill="#fffaf0"/><path d="M16 45H44V60H16Z" fill="#fff5df"/></svg><span class="upgrade-title">WORKER</span><span class="cost"><i class="coin"></i><span id="workerCost">10</span></span><span id="workerLevel" class="levels">1</span></button><button id="speed"><svg viewBox="0 0 60 65" aria-hidden="true"><path d="M16 7L35 13L29 34Q33 45 51 46L55 59H7L7 39Z" fill="#ff7385"/><path d="M7 59H55M24 24L37 28M21 32L33 36" stroke="#fffaf0" stroke-width="6" stroke-linecap="round"/></svg><span class="upgrade-title">SPEED</span><span class="cost"><i class="coin"></i><span id="speedCost">14</span></span><span id="speedLevel" class="levels">1×</span></button></nav><nav id="controls" aria-label="Game controls"><button id="auto" aria-pressed="false">▶ AUTO PLAY</button><button id="retry">↻ RETRY</button></nav><section id="result" hidden role="dialog" aria-labelledby="resultTitle"><div class="card"><div id="badge" class="badge">★</div><h1 id="resultTitle">Good Job!</h1><p id="resultStat">48 happy guests</p><button id="resultRetry">↻ RETRY</button></div></section><div id="fallback" hidden>Please open this playable in a browser with WebGL.</div></main><script>(() => {
+@media(orientation:landscape) and (max-height:520px){#hud{left:8px;right:8px;gap:5px}.pill{font-size:13px;height:30px;padding:5px 7px;gap:4px}.coin{width:16px;height:16px;border-width:2px}.hearts{position:absolute;right:6px;top:35px;font-size:11px}#upgrades{padding:0 8px;gap:8px}#upgrades button{width:47%;grid-template-columns:22px 1fr;column-gap:4px;padding:6px}#upgrades svg{width:22px;height:30px}#upgrades .upgrade-title{font-size:10.5px}#upgrades .cost{font-size:14px;gap:3px}#upgrades .levels{font-size:10px;padding:2px 4px}#controls{gap:8px}#controls button{min-width:80px;font-size:10px;padding:0 7px}} </style></head><body><main id="stage"><canvas id="game" aria-label="Serve waiting guests. Tap a counter to prioritize it, and upgrade the team below."></canvas><canvas id="fx" aria-hidden="true"></canvas><header id="hud"><div class="pill"><i class="coin" aria-hidden="true"></i><span id="money">10</span></div><div class="pill served"><span aria-hidden="true">✓</span><span id="goal">0 / 48</span><span id="hearts" class="hearts" aria-label="Remaining patience"></span></div></header><nav id="upgrades" aria-label="Restaurant upgrades"><button id="worker"><svg viewBox="0 0 60 65" aria-hidden="true"><path d="M12 60V42Q12 31 30 31Q48 31 48 42V60Z" fill="#ffcd67"/><circle cx="30" cy="25" r="14" fill="#f7c4a0"/><path d="M14 15Q5 7 15 3Q22-5 30 3Q42-5 47 5Q57 13 46 17L44 23H16Z" fill="#fffaf0"/><path d="M16 45H44V60H16Z" fill="#fff5df"/></svg><span class="upgrade-title">WORKER</span><span class="cost"><i class="coin"></i><span id="workerCost">10</span></span><span id="workerLevel" class="levels">1</span></button><button id="speed"><svg viewBox="0 0 60 65" aria-hidden="true"><path d="M16 7L35 13L29 34Q33 45 51 46L55 59H7L7 39Z" fill="#ff7385"/><path d="M7 59H55M24 24L37 28M21 32L33 36" stroke="#fffaf0" stroke-width="6" stroke-linecap="round"/></svg><span class="upgrade-title">SPEED</span><span class="cost"><i class="coin"></i><span id="speedCost">14</span></span><span id="speedLevel" class="levels">1×</span></button></nav><nav id="controls" aria-label="Game controls" data-jj-demo-row><button id="auto" aria-pressed="false">▶ AUTO PLAY</button><button id="retry">↻ RETRY</button></nav><section id="result" hidden role="dialog" aria-labelledby="resultTitle"><div class="card"><div id="badge" class="badge">★</div><h1 id="resultTitle">Good Job!</h1><p id="resultStat">48 happy guests</p><button id="resultRetry">↻ RETRY</button></div></section><div id="fallback" hidden>Please open this playable in a browser with WebGL.</div></main><script>(() => {
  'use strict';
  if(window.__journeyAudio)return;
  const effects=new Set();let pageHidden=false,adHidden=false;

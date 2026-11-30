@@ -1,7 +1,112 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Juicy Journey · Snow Bridge Race</title><style>
+<!doctype html><html lang="en"><head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Juicy Journey · Snow Bridge Race</title><style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;height:100dvh;overflow:hidden}body{background:#6bbdeb;display:grid;place-items:center;font-family:Arial,Helvetica,sans-serif;color:#214b60}button{font:inherit;border:0;cursor:pointer;touch-action:manipulation}[hidden]{display:none!important}#stage{position:relative;width:100vw;height:100dvh;overflow:hidden;background:#6bbdeb}#game,#fx{position:absolute;inset:0;width:100%;height:100%;touch-action:none}#fx{pointer-events:none}#controls{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));left:16px;right:16px;display:flex;gap:10px;z-index:2}#controls button,.card button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffffb3;background:#ffffffad;color:#26596c;font-size:22px;display:grid;place-items:center;box-shadow:0 2px 8px #183c5514;padding:0}#controls button{width:auto;flex:1;border-radius:14px;font-size:13px;font-weight:800;height:48px}button:focus-visible{outline:3px solid #ffc844;outline-offset:3px}#result{position:absolute;top:14%;left:50%;transform:translateX(-50%);z-index:4;width:min(220px,80%);pointer-events:none}.card{text-align:center;background:#fffaf1e8;padding:14px 18px;border:2px solid #ffffffbd;border-radius:22px;box-shadow:0 6px 24px #19354d24;pointer-events:auto}.medal{font-size:32px;color:#e0a93a;line-height:1}.card h1{font-size:22px;line-height:1.2;margin:8px 0 12px;color:#205e6a}.card button{margin:auto;background:#ffce65;color:#6c512b}.won .medal{color:#f0b733}#fallback{position:absolute;inset:0;background:#fff8e7;padding:35px;display:grid;place-items:center;font-size:18px;z-index:9}
 @media(orientation:landscape){#stage{width:56.25dvh}}
-</style></head><body><main id="stage"><canvas id="game" aria-label="Drag to steer Sera, collect snow and build stairs."></canvas><canvas id="fx" aria-hidden="true"></canvas><nav id="controls" aria-label="Game controls"><button id="auto" aria-label="Automatic play" aria-pressed="false">▶ AUTO PLAY</button><button id="retry" aria-label="Retry">↻ RETRY</button></nav><section id="result" hidden role="dialog" aria-modal="false" aria-labelledby="resultTitle"><div class="card"><div class="medal" aria-hidden="true">★</div><h1 id="resultTitle">Good Job!</h1></div></section><div id="fallback" hidden>WebGL is required. Please open this playable in a current browser.</div></main><script id="juicy-journey-audio">(() => {
+</style></head><body><main id="stage"><canvas id="game" aria-label="Drag to steer Sera, collect snow and build stairs."></canvas><canvas id="fx" aria-hidden="true"></canvas><nav id="controls" aria-label="Game controls" data-jj-demo-row><button id="auto" aria-label="Automatic play" aria-pressed="false">▶ AUTO PLAY</button><button id="retry" aria-label="Retry">↻ RETRY</button></nav><section id="result" hidden role="dialog" aria-modal="false" aria-labelledby="resultTitle"><div class="card"><div class="medal" aria-hidden="true">★</div><h1 id="resultTitle">Good Job!</h1></div></section><div id="fallback" hidden>WebGL is required. Please open this playable in a current browser.</div></main><script id="juicy-journey-audio">(() => {
  'use strict';
  if(window.__journeyAudio)return;
  const effects=new Set();let pageHidden=false,adHidden=false;

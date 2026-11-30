@@ -1,6 +1,111 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#65bef8"><title>Snake Puzzle · Juicy Journey</title>
+<head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#65bef8"><title>Snake Puzzle · Juicy Journey</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#7dccff;font-family:Nunito,"Trebuchet MS",Arial,sans-serif;color:#18456a;touch-action:none;user-select:none}button,a{font:inherit;touch-action:manipulation}button{border:0;cursor:pointer;font-weight:900;color:#214762;background:#fffaf0;border-radius:16px;box-shadow:0 4px 0 #d3bfa5,0 7px 12px #29454f15;min-height:44px;transition:transform .12s,background .15s}button:active{transform:translateY(3px);box-shadow:0 1px 0 #d3bfa5}button:disabled{opacity:.42;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}#app{position:relative;max-width:600px;height:100dvh;max-height:1100px;margin:auto;overflow:hidden}#game{display:block;width:100%;height:100%;touch-action:none}header{position:absolute;top:max(12px,env(safe-area-inset-top));left:16px;right:16px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}.brand{width:137px;height:72px;object-fit:contain;filter:drop-shadow(0 3px 0 #3183b230)}.top-tools{display:flex;gap:9px;pointer-events:auto}.icon{width:44px;height:44px;display:grid;place-items:center;font-size:24px;line-height:1;text-decoration:none;border-radius:14px;background:#ffffffde;color:#235475;box-shadow:0 3px 0 #74b2d3}.icon svg{width:22px;height:22px;pointer-events:none}#sound[aria-pressed=true]{background:#fff1a3}#hud{position:absolute;left:18px;right:18px;top:93px;display:flex;align-items:center;justify-content:space-between;gap:8px;pointer-events:none}.title{font-size:23px;line-height:1;font-weight:900;color:#fff;text-shadow:0 2px 0 #338db9}.title small{display:block;margin-top:8px;font-size:11px;letter-spacing:1.3px;opacity:.92}.fruit-meter{min-width:83px;background:#ffffffdf;border-radius:30px;padding:9px 14px;font-size:18px;font-weight:900;box-shadow:0 3px 0 #579ab430;display:flex;align-items:center;gap:6px}.fruit-icon{font-size:22px}.bottom{position:absolute;left:14px;right:14px;bottom:max(14px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px}#hint{height:20px;text-align:center;font-size:13px;font-weight:900;color:#285b72;text-shadow:0 1px #ffffff80;pointer-events:none}#levels{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}#levels button{min-height:34px;border-radius:11px;font-size:13px;box-shadow:0 3px 0 #78a9ad;background:#ffffffb8}#levels button.selected{color:#fff;background:#528737;box-shadow:0 3px 0 #31571f}#levels button.done{background:#dcf8c0;color:#397b1b}#levels button.selected.done{background:#528737;color:white}.control-row{display:flex;align-items:center;justify-content:center;gap:14px}.dpad{width:151px;display:grid;grid-template-columns:repeat(3,47px);grid-template-rows:44px 44px;gap:5px}.dpad button{font-size:24px;border-radius:13px;line-height:1}.dpad button[data-dir=up]{grid-column:2}.dpad button[data-dir=left]{grid-column:1;grid-row:2}.dpad button[data-dir=down]{grid-column:2;grid-row:2}.dpad button[data-dir=right]{grid-column:3;grid-row:2}.actions{width:157px;display:grid;grid-template-columns:1fr 1fr;gap:8px}#auto{grid-column:1/-1;background:#ffdf66;color:#73501a;box-shadow:0 4px 0 #d3a946;font-size:13px;letter-spacing:.4px;min-height:43px}#auto.running{background:#ffd594}.actions button:not(#auto){font-size:11px;min-height:39px}.result{position:absolute;top:calc(50% - 66px);left:50%;transform:translateX(-50%) scale(.9);background:#fffbee;border:3px solid #fff;border-radius:24px;padding:22px 22px 20px;width:min(310px,85%);box-shadow:0 8px 0 #669e7240,0 20px 50px #18456a30;text-align:center;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s;z-index:5}.result.show{opacity:1;visibility:visible;transform:translateX(-50%) scale(1)}.result h2{margin:2px 0 8px;color:#4e8f31;font-size:29px;letter-spacing:-.5px}.result p{margin:0 0 17px;font-size:13px;line-height:1.45;font-weight:700}.result .result-actions{display:flex;justify-content:center;gap:10px}.result button{padding:0 20px;min-height:44px;font-size:12px}#next{background:#ffdf66}#resultUndo{background:#e6f9d7}.result.lost h2{color:#d46257}#toast{position:absolute;top:154px;left:50%;transform:translateX(-50%);padding:8px 14px;background:#ffffffd9;border-radius:12px;font-size:12px;font-weight:900;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s}#toast.show{opacity:1}#status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-height:640px) and (orientation:portrait){header{top:8px}.brand{width:110px;height:55px}#hud{top:71px}.title{font-size:20px}.title small{margin-top:5px;font-size:10px}.fruit-meter{font-size:16px;padding:7px 12px}.bottom{gap:8px;bottom:max(10px,env(safe-area-inset-bottom))}#levels{gap:4px}#hint{font-size:12px;height:17px}.control-row{gap:10px}#toast{top:122px}}

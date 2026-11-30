@@ -1,5 +1,110 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Juicy Journey · Cup Pop Bridge</title>
+<html lang="en"><head><!-- jj-hidden-controls --><style>#auto,#autoBtn,#autoButton,#wideAuto,#retry,#wideRetry,#retryBtn,#retryButton,#resultRetry,#endRetry,#tryAgain,#replay,#reset,#pause{display:none!important}.wide-auto-tools{display:none!important}[data-jj-demo-row]{display:none!important}</style><script>(() => {
+  'use strict';
+  const owner = window;
+  const installed = new WeakSet();
+  const autoButton = () => document.querySelector('#auto,#autoBtn,#autoButton');
+  const retryButton = () => document.querySelector('#retry,#retryBtn,#retryButton');
+  function command(reset) {
+    const pause = document.getElementById('pause');
+    const button = reset ? retryButton() : (pause && !pause.hidden ? pause : autoButton());
+    if (button && !button.disabled) button.click();
+  }
+  function attach(win) {
+    let doc;
+    try { doc = win.document; } catch { return; }
+    if (installed.has(doc)) return;
+    installed.add(doc);
+    const touches = new Map();
+    let timer, consumed = false, moving = false, pending = [], replaying = false, suppressUntil = 0;
+    const stop = e => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
+    const end = () => { clearTimeout(timer); touches.clear(); pending = []; moving = consumed = false; };
+    function flush() {
+      const events = pending.splice(0);
+      replaying = true;
+      try {
+        for (const [target, event] of events) if (target.isConnected) target.dispatchEvent(event);
+      } finally { replaying = false; }
+    }
+    function defer(e) {
+      // Leave default touch processing enabled so short taps keep their native click.
+      const event = new e.constructor(e.type, e);
+      pending.push([e.target, event]);
+      e.stopImmediatePropagation();
+    }
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (moving || consumed || !touches.size || touches.size > 2 || doc.hidden) return;
+        consumed = true;
+        pending = [];
+        command(touches.size === 2);
+      }, 650);
+    }
+    function key(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.target?.isContentEditable ||
+          /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName)) return;
+      if (e.code !== 'Space' && e.key !== ' ' && e.key !== 'Backspace') return;
+      stop(e);
+      if (!e.repeat) command(e.key === 'Backspace');
+    }
+    win.addEventListener('keydown', key, true);
+    const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
+    listen('pointerdown', e => {
+      if (replaying || e.pointerType !== 'touch') return;
+      if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
+      // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
+      if (moving) return;
+      touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+      if (consumed) { stop(e); return; }
+      defer(e);
+      schedule();
+    });
+    listen('touchstart', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else defer(e);
+      }
+    });
+    listen('pointermove', e => {
+      if (replaying || !touches.has(e.pointerId) || moving) return;
+      if (consumed) { stop(e); return; }
+      const p = touches.get(e.pointerId);
+      if (Math.hypot(e.clientX-p.x,e.clientY-p.y) < 8) { e.stopImmediatePropagation(); return; }
+      clearTimeout(timer); moving = true; flush();
+    });
+    listen('touchmove', e => {
+      if (!replaying && touches.size && !moving) {
+        if (consumed) stop(e); else e.stopImmediatePropagation();
+      }
+    });
+    function release(e) {
+      if (replaying || !touches.has(e.pointerId)) return;
+      clearTimeout(timer);
+      if (consumed) { stop(e); suppressUntil = performance.now()+450; }
+      else { flush(); moving = true; }
+      touches.delete(e.pointerId);
+      if (!touches.size) end();
+    }
+    listen('pointerup', release);
+    listen('pointercancel', e => {
+      if (!touches.has(e.pointerId)) return;
+      if (!moving) { stop(e); suppressUntil = performance.now()+450; }
+      end();
+    });
+    listen('touchend', e => { if (consumed || performance.now()<suppressUntil) stop(e); });
+    listen('click', e => { if (e.isTrusted && performance.now()<suppressUntil) stop(e); });
+    listen('contextmenu', e => { if (touches.size || performance.now()<suppressUntil) stop(e); });
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) end(); });
+    win.addEventListener('pagehide', end);
+  }
+  attach(owner);
+  function installFrames() {
+    for (const frame of document.querySelectorAll('iframe')) attach(frame.contentWindow);
+  }
+  document.addEventListener('load', e => { if (e.target.tagName === 'IFRAME') installFrames(); }, true);
+  document.addEventListener('DOMContentLoaded', installFrames);
+})();
+</script><!-- /jj-hidden-controls --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Juicy Journey · Cup Pop Bridge</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{background:#164e53;font-family:Arial,sans-serif;display:grid;place-items:center;overscroll-behavior:none}.stage{position:relative;width:min(100vw,calc(100dvh * .5625));height:min(100dvh,calc(100vw / .5625));overflow:hidden;border-radius:18px;box-shadow:0 18px 80px #00232955;container-type:inline-size}canvas{width:100%;height:100%;display:block;touch-action:none}.logo{position:absolute;width:20%;height:auto;left:3.5%;bottom:9%;pointer-events:none;filter:drop-shadow(0 2px 2px #67490050)}button{font:700 clamp(7px,2.5cqw,14px) Arial,sans-serif;cursor:pointer;touch-action:manipulation;color:#785521;border:1px solid #fff9cd;background:linear-gradient(#fffbdc,#eec565);box-shadow:0 3px 0 #ab773f;border-radius:9px;padding:0;min-width:0}button:focus-visible{outline:3px solid #fff;outline-offset:3px}button:disabled{opacity:.5;cursor:default}button[aria-pressed=true]{background:linear-gradient(#d6f491,#7fc544);color:#315028}.controls{position:absolute;bottom:2%;left:4%;right:4%;height:5.4%;display:grid;grid-template-columns:1fr 1.36fr 1fr 1fr;gap:2.2%}.sound{position:absolute;right:3.5%;top:2%;width:8%;height:4.5%;background:#ffffffa8;border:2px solid #fff;box-shadow:none;border-radius:50%;font-size:clamp(10px,4cqw,23px);color:#6a5a34}.sound[aria-pressed=false]{opacity:.65}.status{position:absolute;left:50%;top:2%;transform:translateX(-50%);background:#644823cc;color:#fff5cd;padding:1.3% 4%;border:1px solid #f9d779;border-radius:20px;text-align:center;font-size:clamp(8px,2.8cqw,15px);font-weight:800;white-space:nowrap;pointer-events:none}.status small{font-size:.7em;letter-spacing:1px;display:block;margin-bottom:2px;color:#e9ca80}.end{position:absolute;inset:31% 8% auto;padding:6% 4%;text-align:center;border:3px solid #fff6bb;border-radius:22px;background:linear-gradient(#fffadd,#f2d787);color:#6b4522;box-shadow:0 12px 60px #72481733;pointer-events:none}.end[hidden]{display:none}.end strong{font-size:clamp(18px,7cqw,44px);display:block}.end p{font-size:clamp(9px,3cqw,17px);line-height:1.7;margin:5% 0 0}@media(max-height:500px){.stage{border-radius:9px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style><style id="jj-touch-20261010">
@@ -111,7 +216,7 @@ function resolve(cell){
  cacheDirty=true;hint=null;cooldown=.38;
  if(!board.size){phase='celebrate';celebrateUntil=time+3.2;auto=false;note('GOOD JOB!',4);}
  else{const near=Math.min(...[...board.values()].map(c=>point(c.t,c.c).z));if(near>17)targetOffset+=near-14;
- if(near<2.6){phase='failure';auto=false;document.getElementById('endTitle').textContent='Bridge Full!';document.getElementById('endText').textContent='The cups reached the launcher. Tap RETRY to try again.';document.getElementById('ending').hidden=false;}}
+ if(near<2.6){phase='failure';auto=false;document.getElementById('endTitle').textContent='Bridge Full!';document.getElementById('endText').textContent='The cups reached the launcher. Use Backspace or a two-finger hold to restart to try again.';document.getElementById('ending').hidden=false;}}
  updateUI();
 }
 function nearHit(x,z){const raw=(z+offset-FRONT)/STEP,r=Math.round(raw);let hit=null,dist=.91;
@@ -137,7 +242,7 @@ function bestShot(available=[current,...next]){let best=null,fallback=null;const
 function useNext(){current=next.shift();next.push(randomColor());syncAmmo();}
 function swap(){if(phase!=='play'||shot)return;syncAmmo();if(current===null)return;auto=false;const old=current;current=next.shift();next.push(old);tone();note('CUP SWAPPED',.8);updateUI();}
 function shoot(angle=aim){if(phase!=='play'||shot||cooldown>0||Math.abs(targetOffset-offset)>.05)return false;syncAmmo();if(current===null)return false;angle=clamp(angle,-1.12,1.12);shot={x:0,z:0,vx:Math.sin(angle)*SPEED,vz:Math.cos(angle)*SPEED,color:current,bounces:0};shots++;events.push({kind:'shot',time,color:current,angle,automatic:auto});useNext();hint=guide=null;tone();return true;}
-function placeShot(hit,ceiling=false){const slot=ceiling?ceilingSlot(shot.x,shot.z):slotFor(hit,shot.x,shot.z);if(!slot){phase='failure';auto=false;shot=null;document.getElementById('endTitle').textContent='Bridge Full!';document.getElementById('endText').textContent='No room for this cup. Tap RETRY.';document.getElementById('ending').hidden=false;updateUI();return;}
+function placeShot(hit,ceiling=false){const slot=ceiling?ceilingSlot(shot.x,shot.z):slotFor(hit,shot.x,shot.z);if(!slot){phase='failure';auto=false;shot=null;document.getElementById('endTitle').textContent='Bridge Full!';document.getElementById('endText').textContent='No room for this cup. Use Backspace or a two-finger hold to restart.';document.getElementById('ending').hidden=false;updateUI();return;}
  const cell={t:slot[0],c:slot[1],color:shot.color};board.set(key(...slot),cell);attached++;shot=null;resolve(cell);
 }
 function update(dt){
@@ -147,7 +252,7 @@ function update(dt){
  for(let i=particles.length-1;i>=0;i--){const p=particles[i];p.age+=dt;p.x+=p.vx*dt;p.z+=p.vz*dt;p.h+=p.vh*dt;p.vh-=34*dt;p.angle+=p.spin*dt;
  if(p.h<0){p.h=0;if(p.bounces<2){p.vh=-p.vh*.32;p.bounces++;p.vx*=.75;}else{p.vh=0;p.vx*=Math.pow(.18,dt);}}if(Math.abs(p.x)>14.5){p.vx*=-.45;p.x=clamp(p.x,-14.5,14.5);}if(p.age>4.3||p.z<-13)particles.splice(i,1);}
  for(let i=sparkles.length-1;i>=0;i--){const p=sparkles[i];p.age+=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=100*dt;if(p.age>1.3)sparkles.splice(i,1);}
- if(phase==='play'&&auto&&!shot&&cooldown===0&&Math.abs(targetOffset-offset)<.05&&time>autoAt){syncAmmo();const suggestion=bestShot();if(suggestion){if(current!==suggestion.color){const index=next.indexOf(suggestion.color);if(index>=0)[current,next[index]]=[next[index],current];}aim=suggestion.angle;shoot(aim);autoAt=time+1;}else{phase='failure';auto=false;document.getElementById('endTitle').textContent='Bridge Full!';document.getElementById('endText').textContent='No room for another cup. Tap RETRY.';document.getElementById('ending').hidden=false;updateUI();}}
+ if(phase==='play'&&auto&&!shot&&cooldown===0&&Math.abs(targetOffset-offset)<.05&&time>autoAt){syncAmmo();const suggestion=bestShot();if(suggestion){if(current!==suggestion.color){const index=next.indexOf(suggestion.color);if(index>=0)[current,next[index]]=[next[index],current];}aim=suggestion.angle;shoot(aim);autoAt=time+1;}else{phase='failure';auto=false;document.getElementById('endTitle').textContent='Bridge Full!';document.getElementById('endText').textContent='No room for another cup. Use Backspace or a two-finger hold to restart.';document.getElementById('ending').hidden=false;updateUI();}}
  if(phase==='celebrate'&&time>=celebrateUntil&&particles.length===0){phase='complete';document.getElementById('endTitle').textContent='Good Job!';document.getElementById('endText').textContent='All cups cleared · '+shots+' shot'+(shots===1?'':'s')+'\nThe bridge is clear. RETRY when you are ready.';document.getElementById('ending').hidden=false;updateUI();}
 }
 function renderBoard(){if(!cacheDirty&&cacheOffset===offset)return;bc.clearRect(0,0,W,H);const cells=[...board.values()].sort((a,b)=>b.t-a.t);for(const cell of cells){const p=point(cell.t,cell.c),screen=project(p.x,p.z);if(screen.y<-20||screen.y>H+40)continue;cup(bc,cell.color,p.x,p.z);}cacheDirty=false;cacheOffset=offset;}

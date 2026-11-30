@@ -11,6 +11,8 @@ if(fs.existsSync(comparisonPath)){
 }
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'samples.json'),'utf8'));
 const files=new Set(['.gitignore','.gitattributes','index.html','samples.json','README.md','体积与音乐检查.md','七视频试玩对照.md','维护工具/build-catalog.cjs','维护工具/prepare-repository.cjs','corn/juicy-journey-logo.png']);
+for(const file of ['controls.js','gold-iris.js','migrate.py','legacy-images.json','holiday.webp']) files.add('维护工具/hidden-controls/'+file);
+for(const file of ['runtime.js','common.cjs','prepare.cjs']) files.add('维护工具/品牌落版20261013/'+file);
 files.add('washface.mp4');
 files.add('维护工具/gallery-template.html');
 files.add('维护工具/english-catalog.cjs');
