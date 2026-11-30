@@ -1,5 +1,7 @@
-# 圣诞沙滩寻宝 · 美术来源
+# 圣诞礼物工坊寻宝 · 素材来源
 
-原版 beach-treasure 提供棋盘规则、食材、音效和交互。圣诞版复用合集内的烘焙橱窗及用户提供的圣诞落版。雪白海滩搭配红边棋盘，保留礁石、沙堆、食材和宝箱的四块揭露区域。
+独立背景由内置 ImageGen 为本版生成。背景文件为维护工具/christmas-merge/gift-workshop.jpg。引擎使用原有食材、宝箱四块和手势碰撞逻辑。 基础玩法来自 beach-treasure；落版使用用户的圣诞合影。
 
-维护工具/christmas-merge/winter-coast.py 可从已发行原版重建 HTML。
+音效取自用户提供的 2026-11-23 recording freesound-org (1).mp3，截取约 1.121–1.436 秒，整理为 24 kHz 单声道并对尾音淡出。
+
+维护工具/christmas-merge/winter-coast.py 可从已发行原版和同目录素材重建 HTML。

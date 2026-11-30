@@ -2,16 +2,18 @@
 import base64
 import gzip
 import io
+import coast_polish
 import json
+import math
 import re
 from pathlib import Path
-from PIL import Image, ImageOps
+from PIL import Image, ImageOps, ImageDraw
 
 ART = Path(__file__).resolve().parent
 ROOT = ART.parent.parent
 SAMPLES = [
     ("food-merge-demo", "christmas-treasure-merge", "Christmas Treasure Merge"),
-    ("beach-treasure", "christmas-beach-treasure", "Christmas Beach Treasure"),
+    ("beach-treasure", "christmas-beach-treasure", "Christmas Gift Workshop"),
     ("coast-merge", "christmas-coast-merge", "Christmas Coast Merge"),
 ]
 B85 = b"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%&()*+-;<=>?@^_\x60{|}~"
@@ -53,6 +55,21 @@ def winter_grid(im):
     # The two interior colours in the original beach checker have B=192 and 215.
     tones = ImageOps.colorize(blue, "#ab1a3a", "#fff9ee", blackpoint=119, whitepoint=215,
                               mid="#f4c4cb", midpoint=192).convert("RGBA")
+    ink = ImageDraw.Draw(tones)
+    # Stitched edging stays outside all seven columns and eleven hit areas.
+    for inset,color in [(5,"#85152f"),(8,"#f7cf76"),(12,"#a71b38")]:
+        ink.rounded_rectangle((inset,inset,im.width-inset-1,im.height-inset-1),radius=29-inset,outline=color,width=3)
+    # Subtle embroidery at tile corners remains visible around the obstacles.
+    for row in range(11):
+        for col in range(7):
+            x=26+col*(im.width-24)/7
+            y=29+row*(im.height-24)/11
+            for spoke in range(6):
+                angle=spoke*math.pi/3
+                ink.line((x,y,x+8*math.cos(angle),y+8*math.sin(angle)), fill="#eab7b4",width=2)
+    for y in (15,im.height-15):
+        for x in range(37,im.width-31,36):
+            ink.ellipse((x-2,y-2,x+2,y+2),fill="#fff1c0")
     tones.putalpha(im.getchannel("A"))
     return tones
 
@@ -91,7 +108,10 @@ def coast_atlas(im, frames):
             treat.thumbnail((w-2,h-2), Image.Resampling.LANCZOS)
             patch = Image.new("RGBA",(w,h))
             patch.alpha_composite(treat,((w-treat.width)//2,(h-treat.height)//2))
-            im.paste(patch,region)
+            im.paste(coast_polish.centered(patch),region)
+            continue
+        if name.startswith("qizi_"):
+            im.paste(coast_polish.centered(sprite),region)
             continue
         if name == "qipan":
             patch = tint(sprite, "#b86473", "#fff8ec")
@@ -111,6 +131,8 @@ def coast_atlas(im, frames):
 def engine_theme(child, coast):
     start = child.index('{"res/import/')
     resources, length = json.JSONDecoder().raw_decode(child[start:])
+    if coast:
+        coast_polish.assets(resources)
     frames = list(all_frames(resources))
     patches = 0
     for key, value in list(resources.items()):
@@ -119,18 +141,31 @@ def engine_theme(child, coast):
         frames_here = [f for f in frames if key.endswith("/"+f["texture"]+".png")]
         board = not coast and "/086bfd53-" in key
         atlas = any(f["name"] in ({"qipan","qipan_1","bj","button","button_0"} | SEASONAL_PIECES.keys()) for f in frames_here) if coast else False
-        if not (key.endswith(".jpg") or board or atlas):
+        snow = next((f for f in frames_here if f["name"]=="shazi"),None) if not coast else None
+        if not (key.endswith(".jpg") or board or atlas or snow):
             continue
         im = Image.open(io.BytesIO(base64.b64decode(value.split(",")[-1]))).convert("RGBA")
         if key.endswith(".jpg"):
-            im = winter_shore(im)
+            if coast:
+                im = winter_shore(im)
+            else:
+                im = Image.open(ART/"gift-workshop.jpg").convert("RGB")
+        elif snow:
+            x,y,w,h=snow["rect"]
+            tile=im.crop((x,y,x+w,y+h))
+            frosted=tint(tile,"#bc999c","#fff9eb")
+            frosted.putalpha(tile.getchannel("A"))
+            im.paste(frosted,(x,y))
         elif board:
             im = winter_grid(im)
         else:
             im = coast_atlas(im, frames_here)
         # Beach's original JPG loader constructs its own MIME prefix.
         fmt = "JPEG" if key.endswith(".jpg") else "WEBP"
-        data = encoded(im.convert("RGB") if fmt=="JPEG" else im,fmt)
+        if not coast and key.endswith(".jpg"):
+            data=base64.b64encode((ART/"gift-workshop.jpg").read_bytes()).decode()
+        else:
+            data=encoded(im.convert("RGB") if fmt=="JPEG" else im,fmt)
         resources[key] = ("data:image/"+fmt.lower()+";base64," if coast else "") + data
         patches += 1
     assert patches >= (3 if coast else 2), patches
@@ -147,13 +182,18 @@ def engine(html, coast):
     else:
         child = json.loads(payload)
     child = engine_theme(child,coast)
+    child = coast_polish.child(child) if coast else coast_polish.beach(child)
     if coast:
         raw = gzip.compress(child.encode(),mtime=0)
-        payload = str(len(raw))+":"+base64.b85encode(raw,pad=True).translate(bytes.maketrans(B85,PACKED)).decode()
+        payload = base64.b64encode(raw).decode("ascii")
     else:
         payload = json.dumps(child,ensure_ascii=False).replace("<",r"\u003c")
     html = html[:match.start(1)] + payload + html[match.end(1):]
     if coast:
+        # Decode natively rather than walking five characters for every four bytes on the main thread.
+        a = html.index("const bytes=(()=>{const s=document.getElementById('engine-data')")
+        b = html.index("new Response(new Blob([bytes])",a)
+        html = html[:a]+"const binary=atob(document.getElementById('engine-data').textContent), bytes=new Uint8Array(binary.length);for(let i=0;i<bytes.length;i++)bytes[i]=binary.charCodeAt(i);"+html[b:]
         room = Image.open(ART/"bakery.webp").convert("RGB")
         header = room.crop((0,0,room.width,round(room.height*.20))).resize((720,110))
         css = """<style>body{background:#70233a}
@@ -162,7 +202,7 @@ def engine(html, coast):
 #app #engine{position:absolute;left:3.6%;top:5.5%;width:92.8%!important;height:92.8%!important;border-radius:6px;box-shadow:0 0 0 2px #e8b65f}
 </style>""".replace("HEADER",encoded(header))
         html=html.replace("</head>",css+"</head>",1)
-    return html
+    return coast_polish.parent(html)
 
 
 def treasure(html):
@@ -207,7 +247,7 @@ function drawBackground(){
     html = html.replace("</main>",'<img hidden id="holiday" alt="Juicy Journey Christmas" src="data:image/webp;base64,'+poster+'"></main>',1)
     html = html.replace("function reset(){clock", "function reset(){document.getElementById('holiday').hidden=true;clock")
     html = html.replace("phase='ended';pause();", "phase='ended';pause();const poster=document.getElementById('holiday');poster.hidden=false;window.jjGoldIris(poster);")
-    return html
+    return coast_polish.treasure_sound(html)
 
 
 if __name__ == "__main__":

@@ -91,7 +91,7 @@
 | [圣诞晚宴厨房](christmas-supper/index.html) | 合成 | 拖动相同的顶层食材合成备料，集齐食谱中的两项后烹饪并上菜。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-supper/README.md) |
 | [圣诞热可可摊](christmas-cocoa/index.html) | 合成 | 左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-cocoa/README.md) |
 | [圣诞宝箱合成](christmas-treasure-merge/index.html) | 合成 | 拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-treasure-merge/README.md) |
-| [圣诞沙滩寻宝](christmas-beach-treasure/index.html) | 合成 | 拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-beach-treasure/README.md) |
+| [圣诞礼物工坊寻宝](christmas-beach-treasure/index.html) | 合成 | 拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-beach-treasure/README.md) |
 | [圣诞海岸合成](christmas-coast-merge/index.html) | 合成 | 按引导拖动同类食物合成，点击高亮目标推进交付。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-coast-merge/README.md) |
 
 ## 静态网站
@@ -642,9 +642,9 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 - 结尾：第十一组合成开启宝箱，金币和钻石到账后，以金色光圈转入静态圣诞合影。
 - [详细说明](christmas-treasure-merge/README.md)
 
-### 圣诞沙滩寻宝
+### 圣诞礼物工坊寻宝
 
-雪白海滩搭配红边棋盘，保留礁石、沙堆、食材和宝箱的四块揭露区域。
+在挂满花环的圣诞礼物工坊里拼出宝箱。壁炉、圣诞树和包装好的礼物围住棋盘，棋格带有金线和雪花刺绣。
 
 - 操作：拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
 - 结尾：四块宝箱全部揭开后，钻石飞入钱包，结算后以金色光圈转入静态圣诞合影。
