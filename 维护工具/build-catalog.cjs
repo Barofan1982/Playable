@@ -28,7 +28,7 @@ fs.writeFileSync(path.join(root,'README.md'),`# Juicy Journey · 可玩广告合
 
 电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-${samples.filter(s=>s.brandEndcard?.transition==='gold-iris').length} 款使用圣诞静态海报和金色光圈。重建圣诞合成衍生版用 \`python 维护工具/christmas-merge/build.py\`，宝箱、沙滩和海岸三款衍生版用 \`python 维护工具/christmas-merge/winter-coast.py\`，其他样本重新构建后用 \`python 维护工具/hidden-controls/migrate.py 样本目录名\` 恢复当前操作，再刷新预览与归档。
+${samples.filter(s=>s.brandEndcard?.transition==='gold-iris').length} 款使用圣诞静态海报和金色光圈。圣诞宝箱、礼物工坊和海岸合成在达成目标时直接播放内嵌的圣诞 CTA 视频。重建圣诞合成衍生版用 \`python 维护工具/christmas-merge/build.py\`，宝箱、沙滩和海岸三款衍生版用 \`python 维护工具/christmas-merge/winter-coast.py\`，其他样本重新构建后用 \`python 维护工具/hidden-controls/migrate.py 样本目录名\` 恢复当前操作，再刷新预览与归档。
 
 <!-- /jj-20261130 -->
 

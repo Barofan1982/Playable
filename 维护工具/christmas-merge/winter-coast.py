@@ -90,7 +90,8 @@ def all_frames(resources):
             yield from walk(json.loads(value))
 
 
-SEASONAL_PIECES = {"qizi_30":"cookie", "qizi_31":"cocoa", "qizi_32":"yule-log"}
+SEASONAL_PIECES = {"qizi_30":"mint-cocoa", "qizi_31":"cocoa", "qizi_32":"yule-log",
+                   "qizi_51":"cookie", "qizi_52":"gingerbread-panels", "qizi_53":"gingerbread-house"}
 
 
 def coast_atlas(im, frames):
@@ -195,11 +196,8 @@ def engine(html, coast):
         child = json.loads(payload)
     child = engine_theme(child,coast)
     child = coast_polish.child(child) if coast else coast_polish.beach(child)
-    if coast:
-        raw = gzip.compress(child.encode(),mtime=0)
-        payload = base64.b64encode(raw).decode("ascii")
-    else:
-        payload = json.dumps(child,ensure_ascii=False).replace("<",r"\u003c")
+    raw=gzip.compress(child.encode(),mtime=0)
+    payload=base64.b64encode(raw).decode("ascii")
     html = html[:match.start(1)] + payload + html[match.end(1):]
     if coast:
         # Decode natively rather than walking five characters for every four bytes on the main thread.
@@ -215,9 +213,22 @@ def engine(html, coast):
 #app::before{content:"";position:absolute;inset:0 0 auto;height:5.8%;background:url(data:image/webp;base64,HEADER) center/100% 100%}
 #app #engine{position:absolute;left:3.6%;top:5.5%;width:92.8%!important;height:92.8%!important;border-radius:6px;box-shadow:0 0 0 2px #e8b65f}
 </style>""".replace("HEADER",encoded(header))
+        icons=[base64.b64encode((ART/(name+".webp")).read_bytes()).decode() for name in ("cookie","gingerbread-panels","gingerbread-house")]
+        order='<aside id="bake-order"><div class="order-title">Bake a Gingerbread House <b id="house-count">0/1</b></div><div class="recipe">'
+        for idx,(amount,icon,label) in enumerate(zip((4,2,1),icons,("gingerbread cookies","iced wall sets","gingerbread house"))):
+            if idx: order+='<span class="arrow">›</span>'
+            order+=f'<span class="ingredient"><strong>{amount}×</strong><img alt="{label}" src="data:image/webp;base64,{icon}"></span>'
+        order+='</div></aside>'
+        css+="""<style>#app {container-type:inline-size}
+#bake-order{position:absolute;left:3.6%;top:5.3%;width:92.8%;height:13.5%;background:linear-gradient(#fffaf0,#fff0d6);border:2px solid #e9b658;border-radius:10px;color:#75253a;text-align:center;display:flex;flex-direction:column;justify-content:space-evenly;font-family:Arial,sans-serif}
+.order-title{font-weight:800;font-size:min(4.6cqw,26px)}#house-count{font-size:.85em;background:#93233b;color:#fff;border-radius:12px;padding:.1em .55em;margin-left:.3em}.recipe{display:flex;align-items:center;justify-content:space-evenly;height:50%}.ingredient{height:100%;display:flex;align-items:center;gap:.2em;font-weight:bold;font-size:4cqw}.ingredient img{height:100%;width:10cqw;object-fit:contain}.arrow{color:#ab6a31;font-size:5cqw}#app #engine{top:19.3%;height:79%!important}</style>"""
+        html=coast_polish.replace(html,'<main id="app">','<main id="app">'+order)
         html=html.replace("</head>",css+"</head>",1)
     else:
         html=coast_polish.beach_controls(html)
+        html=coast_polish.replace(html,"payload=JSON.parse(document.getElementById('engine-data').textContent)","payload=new Response(new Blob([Uint8Array.from(atob(document.getElementById('engine-data').textContent),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))).text()")
+        assert html.count("frame.srcdoc=payload;")==2
+        html=html.replace("frame.srcdoc=payload;","payload.then(doc=>{frame.srcdoc=doc});")
     return coast_polish.parent(html,"coast" if coast else "workshop")
 
 
@@ -257,12 +268,14 @@ function drawBackground(){
 """.replace("STRIP",strip) + retained + html[b:]
     for old,new in {"#194832":"#67192c","#215c42":"#99233c","#ffdc3d":"#eebc62","#b8820f":"#9b5c33","#398e37":"#ab2038","#b1cc91":"#fff8e9","#a1c180":"#f5e4de","#2c9639":"#bd2940","#389e3d":"#d83a49","rgba(10,38,21,":"rgba(58,13,30,"}.items():
         html = html.replace(old,new)
-    poster = base64.b64encode((ART.parent/"hidden-controls/holiday.webp").read_bytes()).decode()
-    iris = (ART.parent/"hidden-controls/gold-iris.js").read_text("utf8")
-    html = html.replace("</head>","<script>"+iris+"</script><style>main{position:relative}#holiday{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}</style></head>",1)
-    html = html.replace("</main>",'<img hidden id="holiday" alt="Juicy Journey Christmas" src="data:image/webp;base64,'+poster+'"></main>',1)
-    html = html.replace("function reset(){clock", "function reset(){document.getElementById('holiday').hidden=true;clock")
-    html = html.replace("phase='ended';pause();", "phase='ended';pause();const poster=document.getElementById('holiday');poster.hidden=false;window.jjGoldIris(poster);")
+    html=coast_polish.replace(html,"function reset(){clock", "function reset(){window.__JJEndcard?.hide();clock")
+    html=coast_polish.replace(html,"hitChest();sound('merge',S.merges);return result","""hitChest();sound('merge',S.merges);
+    if(rewardStart!==null){
+      const total=rewardArrivals(20);coins=rewardBase.coins+total.coins;gems=rewardBase.gems+total.gems;
+      phase='ended';pause();window.__JJEndcard.show();auto.textContent='REPLAY'
+    }return result""")
+    html=coast_polish.replace(html,"function updateRewards(){if(rewardStart===null)return;","function updateRewards(){if(rewardStart===null||phase==='ended')return;")
+    html=coast_polish.replace(html,"if(clock>=33000){phase='ended';pause();auto.textContent='REPLAY'}","")
     return coast_polish.treasure_sound(html)
 
 
@@ -270,6 +283,15 @@ if __name__ == "__main__":
     for source, dest, title in SAMPLES:
         html = (ROOT/source/"index.html").read_text("utf8")
         html = treasure(html) if source=="food-merge-demo" else engine(html,source=="coast-merge")
+        runtime=(ART/"video-endcard.js").read_text("utf8").replace("HOST_SELECTOR",{"food-merge-demo":"main","coast-merge":"#app","beach-treasure":"#game"}[source])
+        runtime=runtime.replace("VIDEO_DATA",base64.b64encode((ART/"holiday-cta.mp4").read_bytes()).decode())
+        script='<script id="jj-endcard-runtime">'+runtime+'</script>'
+        if source=="food-merge-demo":
+            html=coast_polish.replace(html,"</body>",script+"</body>")
+        else:
+            start=html.index('<script id="jj-endcard-runtime">')
+            end=html.index("</script>",start)+len("</script>")
+            html=html[:start]+script+html[end:]
         html = re.sub(r"<title>[^<]*</title>","<title>"+title+" · Juicy Journey</title>",html,count=1)
         folder = ROOT/dest
         folder.mkdir(exist_ok=True)

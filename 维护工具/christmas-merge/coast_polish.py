@@ -50,6 +50,7 @@ def centered(sprite):
 
 
 def child(text):
+    text=replace(text,'this.rootLayer_1.scheduleOnce(function(){i.default.PlaySound("end"),t.rootLayer_1.ShowEndView()},.5)','this.rootLayer_1.ShowEndView()')
     start = text.index("e.prototype.PlayStartPage=function")
     end = text.index("e.prototype.ShowEndView=",start)
     text = text[:start]+"e.prototype.PlayStartPage=function(){this.StartPage.active=false;this.scheduleOnce(()=>a.default.StartShowingFinger(),0)},"+text[end:]
@@ -58,11 +59,33 @@ def child(text):
     text=replace(text,"if(J.hidden)stopEffects();","if(J.hidden){stopEffects();parent.winterFeedback.stop()}")
     text=replace(text,"this.mergeTimes+=1,this.RemovePieceInfo(t.coor)","this.mergeTimes+=1,window.__JJ.showUpgrade(o.node),parent.winterFeedback.play('merge'),this.RemovePieceInfo(t.coor)")
     text=replace(text,"Clearup=function(t){this.RemovePieceInfo(t.coor,!0)","Clearup=function(t){parent.winterFeedback.play('collect');this.RemovePieceInfo(t.coor,!0)")
+    a=text.index("e.prototype.InitStagePieces=function")
+    b=text.index("e.prototype.CreatePiece=function",a)
+    text=text[:a]+"""e.prototype.InitStagePieces=function(){
+      this.PieceInfoStack=[];const center=this.GetCenterCoor();
+      const pantry=[c.PieceType.toast,c.PieceType.bread,c.PieceType.juice,c.PieceType.sundae,c.PieceType.coffee];
+      for(let y=0;y<this.length_Y;y++){
+        this.PieceInfoStack[y]=[];
+        for(let x=0;x<this.length_X;x++){
+          const dx=x-center.x,dy=y-center.y,spot=cc.v2(x,y);
+          if((dx===-1||dx===1)&&(dy===-1||dy===1)){
+            const piece=this.CreatePiece(spot,c.PieceType.cookie,1);
+            if(dy===-1){if(dx===-1)this._guideStartPiece=piece;else this._guideEndPiece=piece}
+          }else if(Math.abs(dx)>2||Math.abs(dy)>2){
+            const piece=this.CreatePiece(spot,pantry[(x+3*y)%pantry.length],1+(x+y)%2);
+            piece.node.opacity=158;
+          }
+        }
+      }
+    },"""+text[b:]
+    text=replace(text,"this.UpgradePiece(o),t.status","this.UpgradePiece(o),o.type===c.PieceType.cookie&&o.typeRef===3&&(this.houseBuilt=true,parent.document.getElementById('house-count').textContent='1/1'),t.status")
+    # The order focuses on the house. Ingredient upgrades do not spawn bonus coins into its working area.
+    text=replace(text,"e.prototype.CreateBonusPiece=function(t,e){","e.prototype.CreateBonusPiece=function(t,e){if(this.PieceInfoStack[t.y]?.[t.x]?.type===c.PieceType.cookie)return null;")
     # Let the native hint demonstrate the initial guaranteed pair once. Auto uses the real input path.
     a=text.index("e.prototype.update=function(t){if(this.mergeTimes>20")
     b=text.index("e.prototype.FindRandomPiece=function",a)
     text=text[:a]+"""e.prototype.update=function(){
-      if(this.mergeTimes>20&&!c.default.isGameOver)c.default.GameOver()
+      if(this.houseBuilt&&!c.default.isGameOver)c.default.GameOver()
     },e.prototype.StartShowingFinger=function(){
       if(this._isShowedFinger)return;
       this._isShowedFinger=true;
@@ -87,6 +110,7 @@ def child(text):
 """
     text=text[:start]+(HERE/"coast-drag.js").read_text("utf8")+"\n"+result+text[end:]
     # Start in the middle of the visible board, away from the clipped outer rows and the logo.
+    text=replace(text,"comps('Piece').filter(c=>visible(c.node)&&c.pieceInfo&&!c._isHiding","comps('Piece').filter(c=>visible(c.node)&&c.pieceInfo?.type===11&&!c._isHiding")
     marker="for(let i=0;i<qs.length;i++)"
     pos=text.index(marker,text.index("if(ID==='coast-merge'){"))
     text=text[:pos]+"const center=cc.v2(cc.winSize.width/2,cc.winSize.height/2);qs.sort((a,b)=>world(a.node).sub(center).magSqr()-world(b.node).sub(center).magSqr());"+text[pos:]
@@ -115,13 +139,16 @@ def treasure_sound(html):
     html=replace(html,"function reset(){","function reset(){window.winterFeedback.reset();")
     html=replace(html,"if(phase==='ended')reset();ensureSfx();","if(phase==='ended')reset();window.winterFeedback.unlock();ensureSfx();")
     html=replace(html,"function pause(){playing=false;","function pause(){window.winterFeedback.pause();playing=false;")
-    html=replace(html,"phase='ended';pause();","phase='ended';pause();window.winterFeedback.end();")
+
     html=replace(html,"hidden=!v||document.hidden;","hidden=!v||document.hidden;window.winterFeedback.setHidden(hidden);")
     html=replace(html,"setHidden:v=>{hidden=v;","setHidden:v=>{hidden=v;window.winterFeedback.setHidden(v);")
     return replace(html,"function stopSfx(){","function stopSfx(){window.winterFeedback.stop();")
 
 
 def beach(text):
+    start=text.index("BP.createDiamondNode=function(n)")
+    end=text.index("function finish()",start)
+    text=text[:start]+"BP.createDiamondNode=function(){LM.dispatch(EV.CHANGE_DIAMOND_VALUE,300);finish()};\n"+text[end:]
     text=replace(text,"this.moneyNum=0,this.diamondNum=0","this.moneyNum=120,this.diamondNum=0")
     text=replace(text,"autoStop(){state.auto=false;}","autoStop(){state.auto=false;parent.winterFeedback.pause();}")
     text=replace(text,"state.auto=true;hand?.hideHand();","state.auto=true;parent.winterFeedback.unlock();hand?.hideHand();")

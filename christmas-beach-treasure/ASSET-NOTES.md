@@ -1,6 +1,6 @@
 # 圣诞礼物工坊寻宝 · 素材来源
 
-独立背景由内置 ImageGen 为本版生成。背景文件为维护工具/christmas-merge/gift-workshop.jpg。引擎使用原有食材、宝箱四块和手势碰撞逻辑。 基础玩法来自 beach-treasure；落版使用用户的圣诞合影。
+独立背景由内置 ImageGen 为本版生成。背景文件为维护工具/christmas-merge/gift-workshop.jpg。引擎使用原有食材、宝箱四块和手势碰撞逻辑。 基础玩法来自 beach-treasure；落版内嵌由用户提供的《圣诞CTA.mp4》转码的 540×960 视频。播放器和下载热区由 video-endcard.js 提供。
 
 音效取自用户提供的 2026-11-23 recording freesound-org (1).mp3，截取约 1.121–1.436 秒，整理为 24 kHz 单声道并对尾音淡出。
 

@@ -5,7 +5,7 @@
 
 电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-28 款使用圣诞静态海报和金色光圈。重建圣诞合成衍生版用 `python 维护工具/christmas-merge/build.py`，宝箱、沙滩和海岸三款衍生版用 `python 维护工具/christmas-merge/winter-coast.py`，其他样本重新构建后用 `python 维护工具/hidden-controls/migrate.py 样本目录名` 恢复当前操作，再刷新预览与归档。
+25 款使用圣诞静态海报和金色光圈。圣诞宝箱、礼物工坊和海岸合成在达成目标时直接播放内嵌的圣诞 CTA 视频。重建圣诞合成衍生版用 `python 维护工具/christmas-merge/build.py`，宝箱、沙滩和海岸三款衍生版用 `python 维护工具/christmas-merge/winter-coast.py`，其他样本重新构建后用 `python 维护工具/hidden-controls/migrate.py 样本目录名` 恢复当前操作，再刷新预览与归档。
 
 <!-- /jj-20261130 -->
 
@@ -92,7 +92,7 @@
 | [圣诞热可可摊](christmas-cocoa/index.html) | 合成 | 左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-cocoa/README.md) |
 | [圣诞宝箱合成](christmas-treasure-merge/index.html) | 合成 | 拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-treasure-merge/README.md) |
 | [圣诞礼物工坊寻宝](christmas-beach-treasure/index.html) | 合成 | 拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-beach-treasure/README.md) |
-| [圣诞海岸合成](christmas-coast-merge/index.html) | 合成 | 按引导拖动同类食物合成，点击高亮目标推进交付。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-coast-merge/README.md) |
+| [圣诞海岸合成](christmas-coast-merge/index.html) | 合成 | 把四块星形姜饼两两拖到一起，再把两组屋板合成姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-coast-merge/README.md) |
 
 ## 静态网站
 
@@ -639,7 +639,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 原来的绿地换成樱桃红雪花锁区。每次成功合成都揭开相邻的雪白底格，箱体随进度恢复颜色。
 
 - 操作：拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：第十一组合成开启宝箱，金币和钻石到账后，以金色光圈转入静态圣诞合影。
+- 结尾：第 11 次合成开启宝箱并结算奖励，随即播放 4 秒圣诞视频。画面中的 Download Now 可打开应用商店，播完停在末帧。
 - [详细说明](christmas-treasure-merge/README.md)
 
 ### 圣诞礼物工坊寻宝
@@ -647,13 +647,13 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 在挂满花环的圣诞礼物工坊里拼出宝箱。壁炉、圣诞树和包装好的礼物围住棋盘，棋格带有金线和雪花刺绣。开局钱包有 120 金币。
 
 - 操作：拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：四块宝箱全部揭开后，钻石飞入钱包，结算后以金色光圈转入静态圣诞合影。
+- 结尾：揭开第四块宝箱后立即发放 300 钻石，随即播放 4 秒圣诞视频。画面中的 Download Now 可打开应用商店，播完停在末帧。
 - [详细说明](christmas-beach-treasure/README.md)
 
 ### 圣诞海岸合成
 
-红白条纹篷、松枝和彩灯装饰海岸摊位，奶白和莓红棋格间加入星形饼干、热可可和树桩蛋糕。
+在圣诞海岸摊位烤出一座红顶姜饼屋。订单从第一帧展示四块星形姜饼、两组糖霜屋板和一座成品屋。
 
-- 操作：按引导拖动同类食物合成，点击高亮目标推进交付。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：沿用原版交付和结算动画，随后以金色光圈转入静态圣诞合影。
+- 操作：把四块星形姜饼两两拖到一起，再把两组屋板合成姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
+- 结尾：两组屋板合成红顶姜饼屋时完成订单，随即播放 4 秒圣诞视频。画面中的 Download Now 可打开应用商店，播完停在末帧。
 - [详细说明](christmas-coast-merge/README.md)
