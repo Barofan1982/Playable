@@ -58,6 +58,26 @@ def child(text):
     text=replace(text,"if(J.hidden)stopEffects();","if(J.hidden){stopEffects();parent.winterFeedback.stop()}")
     text=replace(text,"this.mergeTimes+=1,this.RemovePieceInfo(t.coor)","this.mergeTimes+=1,window.__JJ.showUpgrade(o.node),parent.winterFeedback.play('merge'),this.RemovePieceInfo(t.coor)")
     text=replace(text,"Clearup=function(t){this.RemovePieceInfo(t.coor,!0)","Clearup=function(t){parent.winterFeedback.play('collect');this.RemovePieceInfo(t.coor,!0)")
+    # Let the native hint demonstrate the initial guaranteed pair once. Auto uses the real input path.
+    a=text.index("e.prototype.update=function(t){if(this.mergeTimes>20")
+    b=text.index("e.prototype.FindRandomPiece=function",a)
+    text=text[:a]+"""e.prototype.update=function(){
+      if(this.mergeTimes>20&&!c.default.isGameOver)c.default.GameOver()
+    },e.prototype.StartShowingFinger=function(){
+      if(this._isShowedFinger)return;
+      this._isShowedFinger=true;
+      const graphic=this.fingerNode.children[0];
+      graphic.setAnchorPoint(18/135,1-9/177);graphic.setPosition(0,0);
+      this.scheduleOnce(()=>{
+        if(!this._coastTouched&&!window.__JJ.auto&&!window.__JJ.hidden&&!c.default.isGameOver)this.RunGuide(false,true)
+      },.8)
+    },"""+text[b:]
+    text=replace(text,"OnTouchStart=function(t){if(!this._isHiding){r.default.OnTouch()","OnTouchStart=function(t){if(!this._isHiding){r.default.rootGameStage._coastTouched=true;r.default.OnTouch()")
+    text=replace(text,"cc.tween(this.fingerNode).stop(),this.fingerNode.active=!1","if(window.__JJ.dragHand)return;cc.Tween.stopAllByTarget(this.fingerNode);this.fingerNode.active=false")
+    text=replace(text,".union().repeat(2).delay(.2).call(function(){i.fingerNode.active=!1}",".delay(.2).call(function(){i.fingerNode.active=!1}")
+    text=replace(text,"J.auto=!!m.value;J.userEffects=true;","if(J.auto!==!!m.value)J.dismissGuide();J.auto=!!m.value;J.userEffects=true;")
+    text=replace(text,"J.hidden=!!value;","J.hidden=!!value;if(J.hidden)J.dismissGuide?.();")
+    text=replace(text,"await drag(p.a,p.b):tap(p.n)","await drag(p.a,p.b):(J.auto?await demoTap(p.n):tap(p.n))")
     start=text.index("async function drag(a,b)")
     end=text.index("function buttonPlan()",start)
     result="""J.showUpgrade = piece => {
