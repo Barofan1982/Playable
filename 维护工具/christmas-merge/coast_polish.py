@@ -154,8 +154,9 @@ def parent(html, arrangement):
         assert (audio.getframerate(),audio.getnchannels(),audio.getsampwidth())==(24000,1,2)
         pcm=base64.b64encode(audio.readframes(audio.getnframes())).decode()
     script=(HERE/"coast-feedback.js").read_text("utf8").replace("COAST_POP_PCM",pcm)
-    mp3=(HERE/("music-"+arrangement+".mp3")).read_bytes()
-    script=replace(script,"HOLIDAY_MUSIC_MP3",base64.b64encode(mp3).decode())
+    track=(HERE.parent.parent/"media/cozy-christmas-swing.m4a").read_bytes()
+    script=replace(script,"HOLIDAY_MUSIC_AAC",base64.b64encode(track).decode())
+    script=replace(script,"HOLIDAY_MUSIC_RATE","1.3" if arrangement=="coast" else "1")
     script=replace(script,"HOLIDAY_MIX_GAIN",".22" if arrangement=="workshop" else ".33")
     html=replace(html,"<head>","<head><script>"+script+"</script>")
     return replace(html,"installed.add(doc);","""installed.add(doc);

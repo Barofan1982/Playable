@@ -15,6 +15,8 @@ for(const file of ['controls.js','gold-iris.js','migrate.py','legacy-images.json
 for(const file of ['runtime.js','common.cjs','prepare.cjs']) files.add('维护工具/品牌落版20261013/'+file);
 for(const file of ['build.py','winter-coast.py','coast_polish.py','coast-pop.wav','winter_music.py','minimax-holiday-theme.flac','carol-jingle.flac','carol-deck.flac','music-treasure.mp3','music-workshop.mp3','music-coast.mp3','coast-drag.js','coast-feedback.js','gift-workshop.jpg','holiday-cta.mp4','video-endcard.js','gingerbread-house.webp','gingerbread-panels.webp','dough.webp','folded-dough.webp','bakery.webp','canes.webp','cocoa.webp','cookie.webp','gift.webp','mint-cocoa.webp','yule-log.webp']) files.add('维护工具/christmas-merge/'+file);
 for(const person of ['sera','kai','zoey','sophia','zuri','chloe','oli','seagull']) files.add('维护工具/christmas-merge/portraits/'+person+'.webp');
+for(const file of ['build.py','kitchen_art.py','winter_art.py','pine-bow.webp','verify.py','package.py']) files.add('维护工具/holiday-puzzles/'+file);
+files.add('media/cozy-christmas-swing.m4a');
 files.add('washface.mp4');
 files.add('维护工具/gallery-template.html');
 files.add('维护工具/english-catalog.cjs');

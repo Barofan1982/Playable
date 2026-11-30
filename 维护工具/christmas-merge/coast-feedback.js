@@ -1,33 +1,37 @@
 (() => {
   const raw = atob('COAST_POP_PCM');
-  const musicData = 'HOLIDAY_MUSIC_MP3';
+  const sharedTrack = '../media/cozy-christmas-swing.m4a';
+  const offlineTrack = 'data:audio/mp4;base64,HOLIDAY_MUSIC_AAC';
   const backingLevel = HOLIDAY_MIX_GAIN;
-  let ctx, buffer, current;
-  let backing, musicGain, musicVoice, loading;
-  let offset=0, startedAt=0, wantsMusic=false, adHidden=false, ended=false;
+  const tempo = HOLIDAY_MUSIC_RATE;
+  let ctx, buffer, current, backing, musicGain;
+  let wantsMusic=false, adHidden=false, ended=false, away=false;
 
-  function quiet() { return document.hidden || adHidden || ended; }
+  function quiet() { return document.hidden || adHidden || ended || away; }
 
   function startMusic() {
-    if (!wantsMusic || quiet() || !backing || !ctx || ctx.state!=='running' || musicVoice) return;
-    const source=ctx.createBufferSource();
-    source.buffer=backing;
-    source.loop=true;
-    source.connect(musicGain);
-    musicGain.gain.cancelScheduledValues(ctx.currentTime);
-    musicGain.gain.setValueAtTime(0,ctx.currentTime);
-    musicGain.gain.linearRampToValueAtTime(backingLevel,ctx.currentTime+.16);
-    musicVoice=source;
-    startedAt=ctx.currentTime;
-    source.start(0,offset);
+    if (!wantsMusic || quiet() || !backing || ctx?.state!=='running' || !backing.paused) return;
+    backing.play().catch(()=>{});
   }
 
-  function pauseLoop() {
-    if (!musicVoice) return;
-    offset=(offset+ctx.currentTime-startedAt)%backing.duration;
-    musicVoice.stop();
-    musicVoice.disconnect();
-    musicVoice=null;
+  function pauseLoop() { backing?.pause(); }
+
+  function initBacking() {
+    backing = new window.Audio();
+    backing.loop = true;
+    backing.preload = 'auto';
+    backing.preservesPitch = true;
+    backing.defaultPlaybackRate = backing.playbackRate = tempo;
+    musicGain.gain.value = backingLevel;
+    ctx.createMediaElementSource(backing).connect(musicGain);
+    backing.addEventListener('error', () => {
+      if (backing.getAttribute('src') === offlineTrack) return;
+      backing.src = offlineTrack;
+      backing.playbackRate = tempo;
+      startMusic();
+    });
+    backing.src = location.protocol === 'file:' ? offlineTrack : sharedTrack;
+    backing.addEventListener('canplay', startMusic);
   }
 
   function unlock() {
@@ -45,17 +49,11 @@
       }
       musicGain=ctx.createGain();
       musicGain.connect(ctx.destination);
+      initBacking();
       ctx.addEventListener('statechange',startMusic);
     }
     if (ctx.state==='suspended') ctx.resume().then(startMusic).catch(()=>{});
-    if (!backing && !loading) {
-      const mp3=atob(musicData), bytes=new Uint8Array(mp3.length);
-      for(let i=0;i<bytes.length;i++) bytes[i]=mp3.charCodeAt(i);
-      loading=ctx.decodeAudioData(bytes.buffer).then(decoded=>{
-        backing=decoded;
-        startMusic();
-      }).catch(()=>{loading=null});
-    } else startMusic();
+    startMusic();
   }
 
   function stop() {
@@ -65,7 +63,7 @@
   function play(kind) {
     if (quiet() || !ctx || ctx.state!=='running') return;
     stop();
-    if (musicVoice) {
+    if (backing && !backing.paused) {
       const t=ctx.currentTime;
       musicGain.gain.cancelScheduledValues(t);
       musicGain.gain.setValueAtTime(musicGain.gain.value,t);
@@ -87,13 +85,13 @@
   }
 
   function pause() { wantsMusic=false;pauseLoop();stop(); }
-  function reset() { pause();offset=0;ended=false;adHidden=false; }
+  function reset() { pause();if(backing)backing.currentTime=0;ended=false; }
   function end() { pause();ended=true; }
   function visibility() { if(quiet()){pauseLoop();stop()} else startMusic(); }
   function setHidden(value) { adHidden=!!value;visibility(); }
 
   window.winterFeedback={unlock,play,stop,pause,reset,end,setHidden};
   document.addEventListener('visibilitychange',visibility);
-  addEventListener('pagehide',()=>{pauseLoop();stop()});
-  addEventListener('pageshow',visibility);
+  addEventListener('pagehide',()=>{away=true;visibility()});
+  addEventListener('pageshow',()=>{away=false;visibility()});
 })();

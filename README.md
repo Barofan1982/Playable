@@ -5,7 +5,7 @@
 
 电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-25 款使用圣诞静态海报和金色光圈。圣诞宝箱、礼物工坊和海岸合成在各自的成品或奖励展示完成后播放内嵌的圣诞 CTA 视频。重建圣诞合成衍生版用 `python 维护工具/christmas-merge/build.py`，宝箱、沙滩和海岸三款衍生版用 `python 维护工具/christmas-merge/winter-coast.py`，其他样本重新构建后用 `python 维护工具/hidden-controls/migrate.py 样本目录名` 恢复当前操作，再刷新预览与归档。
+25 款使用圣诞静态海报和金色光圈。圣诞宝箱、礼物工坊和海岸合成在各自的成品或奖励展示完成后播放内嵌的圣诞 CTA 视频。三款在线共用 Suno《Cozy Christmas Swing》的 AAC 配乐。圣诞配对烹饪、石牌连锁、水果山谷和寿司消除沿用原关卡，换用圣诞美术和视频落版，游戏无配乐。重建圣诞合成衍生版用 `python 维护工具/christmas-merge/build.py`，宝箱、沙滩和海岸三款衍生版用 `python 维护工具/christmas-merge/winter-coast.py`，其他样本重新构建后用 `python 维护工具/hidden-controls/migrate.py 样本目录名` 恢复当前操作，再刷新预览与归档。
 
 <!-- /jj-20261130 -->
 
@@ -21,7 +21,7 @@
 - 消除：匹配后道具从盘面消失，包括三消和配对消除；不生成升级道具。
 - 解谜：解开线路、脱困或寻找重力路线。箭头脱困归入此类。
 
-## 68 个试玩
+## 72 个试玩
 
 | 样本 | 类型 | 主要操作 | 说明 |
 | --- | --- | --- | --- |
@@ -93,6 +93,10 @@
 | [圣诞宝箱合成](christmas-treasure-merge/index.html) | 合成 | 拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-treasure-merge/README.md) |
 | [圣诞礼物工坊寻宝](christmas-beach-treasure/index.html) | 合成 | 拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-beach-treasure/README.md) |
 | [圣诞海岸合成](christmas-coast-merge/index.html) | 合成 | 将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-coast-merge/README.md) |
+| [圣诞配对烹饪](christmas-dinner-match/index.html) | 消除 | 沿用 91 格配对烹饪、道具连消和最后食材收尾。 | [说明](christmas-dinner-match/README.md) |
+| [圣诞石牌连锁](christmas-tree-tiles/index.html) | 消除 | 沿用原石槽、同图案粉碎、重力连锁和 42 块目标。 | [说明](christmas-tree-tiles/README.md) |
+| [圣诞水果山谷](christmas-orchard/index.html) | 消除 | 沿用 51 张水果牌、两岸阶梯、选列落牌和横竖三连。 | [说明](christmas-orchard/README.md) |
+| [圣诞寿司消除](christmas-sushi-wreath/index.html) | 合成 | 沿用原 Cocos 棋盘、寿司升级、点击出餐与结算动画。 | [说明](christmas-sushi-wreath/README.md) |
 
 ## 静态网站
 
@@ -100,7 +104,7 @@
 
 各样本的 index.html 内嵌运行所需的图片、操作音效和代码，单文件离线可玩；合集首页的预览图和商标是额外的网站展示文件，需要与首页一起托管。
 
-GitHub 中保存首页、68 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
+GitHub 中保存首页、72 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
 
 ## 附加视频
 
@@ -657,3 +661,35 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 - 操作：将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
 - 结尾：最后两组屋板合成姜饼屋，待拼合特效与棋子回弹结束，成品居中放大并停留 1 秒，再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。
 - [详细说明](christmas-coast-merge/README.md)
+
+### 圣诞配对烹饪
+
+沿用 91 格配对烹饪、道具连消和最后食材收尾。
+
+- 操作：沿用 91 格配对烹饪、道具连消和最后食材收尾。
+- 结尾：成品展示与最后动作结束后，金色调圆形转场接四秒圣诞视频 CTA。
+- [详细说明](christmas-dinner-match/README.md)
+
+### 圣诞石牌连锁
+
+沿用原石槽、同图案粉碎、重力连锁和 42 块目标。
+
+- 操作：沿用原石槽、同图案粉碎、重力连锁和 42 块目标。
+- 结尾：成品展示与最后动作结束后，金色调圆形转场接四秒圣诞视频 CTA。
+- [详细说明](christmas-tree-tiles/README.md)
+
+### 圣诞水果山谷
+
+沿用 51 张水果牌、两岸阶梯、选列落牌和横竖三连。
+
+- 操作：沿用 51 张水果牌、两岸阶梯、选列落牌和横竖三连。
+- 结尾：成品展示与最后动作结束后，金色调圆形转场接四秒圣诞视频 CTA。
+- [详细说明](christmas-orchard/README.md)
+
+### 圣诞寿司消除
+
+沿用原 Cocos 棋盘、寿司升级、点击出餐与结算动画。
+
+- 操作：沿用原 Cocos 棋盘、寿司升级、点击出餐与结算动画。
+- 结尾：成品展示与最后动作结束后，金色调圆形转场接四秒圣诞视频 CTA。
+- [详细说明](christmas-sushi-wreath/README.md)
