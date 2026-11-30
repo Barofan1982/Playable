@@ -1,3 +1,4 @@
 # Christmas Stone Tiles
 
-沿用 stone-tiles 的完整原引擎、棋盘位置和交互。原图集、场景或材质作节日换色；松枝与蝴蝶结取自用户圣诞参考图。原音效与圣诞视频落版内嵌。无需联网读取媒体。
+录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。
+素材与构建脚本保存在 维护工具/christmas-recording。先运行 holiday-puzzles/build.py，再运行 christmas-recording/build.py。每个输出独立。
