@@ -194,6 +194,7 @@ def engine(html, coast):
         a = html.index("const bytes=(()=>{const s=document.getElementById('engine-data')")
         b = html.index("new Response(new Blob([bytes])",a)
         html = html[:a]+"const binary=atob(document.getElementById('engine-data').textContent), bytes=new Uint8Array(binary.length);for(let i=0;i<bytes.length;i++)bytes[i]=binary.charCodeAt(i);"+html[b:]
+        html=coast_polish.replace(html,"if(m.kind==='ready')visibility();","if(m.kind==='ready'){visibility();if(autoOn)command('auto',true)}")
         room = Image.open(ART/"bakery.webp").convert("RGB")
         header = room.crop((0,0,room.width,round(room.height*.20))).resize((720,110))
         css = """<style>body{background:#70233a}
@@ -202,6 +203,8 @@ def engine(html, coast):
 #app #engine{position:absolute;left:3.6%;top:5.5%;width:92.8%!important;height:92.8%!important;border-radius:6px;box-shadow:0 0 0 2px #e8b65f}
 </style>""".replace("HEADER",encoded(header))
         html=html.replace("</head>",css+"</head>",1)
+    else:
+        html=coast_polish.beach_controls(html)
     return coast_polish.parent(html)
 
 

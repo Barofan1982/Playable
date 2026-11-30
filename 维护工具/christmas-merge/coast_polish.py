@@ -98,3 +98,11 @@ def beach(text):
     text=replace(text,"if(h){cc.audioEngine.stopAll();","if(h){parent.winterFeedback.stop();cc.audioEngine.stopAll();")
     marker="state.phase='playing';state.ready=true;"
     return replace(text,marker,"const stage=cc.find('Canvas/game');stage.scale=.90;stage.y=-67;"+marker)
+
+
+def beach_controls(html):
+    html=replace(html,"const inner=()=>frame.contentWindow?.__JJ;","let pendingAuto=false;const inner=()=>frame.contentWindow?.__JJ;")
+    html=replace(html,"function retry(){window.__JJEndcard","function retry(){pendingAuto=false;window.winterFeedback.stop();window.__JJEndcard")
+    html=replace(html,"getState:()=>inner()?.getState()||{phase:'loading'}","getState:()=>load.hidden&&inner()?.getState()||{phase:'loading'}")
+    html=replace(html,"const a=inner();if(!a)return;","const a=inner();if(!load.hidden||!a){pendingAuto=!pendingAuto;return}")
+    return replace(html,"load.hidden=true;visibility()","load.hidden=true;visibility();if(pendingAuto){pendingAuto=false;inner()?.autoStart()}")
