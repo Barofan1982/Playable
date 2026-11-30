@@ -3566,6 +3566,153 @@
           "twoFingers": "retry"
         }
       }
+    },
+    {
+      "id": "christmas-cookie-orders",
+      "name": "圣诞饼干工坊",
+      "nameEn": "Christmas Cookie Orders",
+      "type": "合成",
+      "typeEn": "Merge",
+      "subtitle": "Christmas Cookie Orders",
+      "image": "preview.webp",
+      "desc": "樱桃红雪花棋盘配双订单。保留桃子、牛奶、角色与资源，用拐杖糖、星形饼干、树桩蛋糕和红色礼盒装点订单及棋面。",
+      "operation": "拖动相同食材升级。集齐两件成品，双击所需成品或点击绿色订单交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
+      "ending": "完成四单、560 金币到账后，金色光圈展开至圣诞海报。",
+      "derivedFrom": "order-merge",
+      "entry": "christmas-cookie-orders/index.html",
+      "zip": "下载包/christmas-cookie-orders.zip",
+      "readme": "christmas-cookie-orders/README.md",
+      "htmlBytes": 966680,
+      "htmlSha256": "8313b83a0901fa50f1cc9bd76591364c76e737d2789c9212660d77e53778573c",
+      "zipBytes": 804040,
+      "zipSha256": "aca1cb2bcb11268508d76c071a72651dd6b1c0c8ac96d80fc524e95252d34c31",
+      "previewSha256": "1bf768e746d4975880fca3c2866dae4f99f0d697d9d8bf63e37d5eba68357407",
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true
+      },
+      "sizeLimitBytes": 5000000,
+      "updated": "2026-11-30",
+      "revision": "christmas-8313b83a09",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "brandEndcard": {
+        "type": "static-image",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      }
+    },
+    {
+      "id": "christmas-supper",
+      "name": "圣诞晚宴厨房",
+      "nameEn": "Christmas Supper Stack",
+      "type": "合成",
+      "typeEn": "Merge",
+      "subtitle": "Christmas Supper Stack",
+      "image": "preview.webp",
+      "desc": "在松针绿桌布和红边叠盘上备餐。保留原来的牛肉、面粉、土豆、番茄及顾客，四份成菜配星形节日饼干。",
+      "operation": "拖动相同的顶层食材合成备料，集齐食谱中的两项后烹饪并上菜。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
+      "ending": "完成四份晚宴订单后，金色光圈展开至圣诞海报。",
+      "derivedFrom": "stack-merge",
+      "entry": "christmas-supper/index.html",
+      "zip": "下载包/christmas-supper.zip",
+      "readme": "christmas-supper/README.md",
+      "htmlBytes": 1136449,
+      "htmlSha256": "5256433a5f07f26948c33e11c04c28b1ac84b1115e972e274de639766d9addb8",
+      "zipBytes": 921125,
+      "zipSha256": "fa685323802323fd31d7647923c9df028ff741523cf9dd146f602872fc09dc9d",
+      "previewSha256": "dc3268761c110b6d0ca823789c4d7aaf4dfaf0f8b389cb7fe0f6df401fe14498",
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true
+      },
+      "sizeLimitBytes": 5000000,
+      "updated": "2026-11-30",
+      "revision": "christmas-5256433a5f",
+      "displayMode": "responsive-landscape",
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "brandEndcard": {
+        "type": "static-image",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      }
+    },
+    {
+      "id": "christmas-cocoa",
+      "name": "圣诞热可可摊",
+      "nameEn": "Christmas Cocoa Bar",
+      "type": "合成",
+      "typeEn": "Merge",
+      "subtitle": "Christmas Cocoa Bar",
+      "image": "preview.webp",
+      "desc": "在圣诞橱窗前瞄准发射，共有十级饮品。沿用原版杯子和磁吸物理，加入薄荷姜饼杯与红色拐杖糖热可可目标杯。",
+      "operation": "左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
+      "ending": "目标杯送达并完成收款反馈后，金色光圈展开至圣诞海报。",
+      "derivedFrom": "drink-merge",
+      "entry": "christmas-cocoa/index.html",
+      "zip": "下载包/christmas-cocoa.zip",
+      "readme": "christmas-cocoa/README.md",
+      "htmlBytes": 827497,
+      "htmlSha256": "3fba8844b401416f6666e4f366825e84ff9ea8d6bcb8560d80a2c861815339d5",
+      "zipBytes": 688087,
+      "zipSha256": "ce2e64ff46e8f7d528ebc11052744de723d9c48f17fb926c7c1131b45432eb8b",
+      "previewSha256": "a0a413ef1fd5ee21d68b7895d31a299a5b06dfe7a6d74ea04d41259d417cb16e",
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true
+      },
+      "sizeLimitBytes": 5000000,
+      "updated": "2026-11-30",
+      "revision": "christmas-3fba8844b4",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "brandEndcard": {
+        "type": "static-image",
+        "transition": "gold-iris",
+        "transitionMs": 750,
+        "hold": true
+      }
     }
   ],
   "archive": {

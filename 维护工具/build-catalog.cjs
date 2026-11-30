@@ -23,6 +23,15 @@ fs.writeFileSync(path.join(root,'index.html'),template.replaceAll('__COUNT__',St
 const table=samples.map(s=>`| [${s.name}](${s.entry}) | ${s.type} | ${s.operation} | [说明](${s.readme}) |`).join('\n');
 fs.writeFileSync(path.join(root,'README.md'),`# Juicy Journey · 可玩广告合集
 
+<!-- jj-20261130 -->
+## 当前操作
+
+电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
+
+${samples.filter(s=>s.brandEndcard?.transition==='gold-iris').length} 款使用圣诞静态海报和金色光圈。重建圣诞合成衍生版用 \`python 维护工具/christmas-merge/build.py\`，其他样本重新构建后用 \`python 维护工具/hidden-controls/migrate.py 样本目录名\` 恢复当前操作，再刷新预览与归档。
+
+<!-- /jj-20261130 -->
+
 更新：${displayDate}。
 
 仓库：[Barofan1982/Playable](https://github.com/Barofan1982/Playable)。
@@ -55,7 +64,7 @@ GitHub 中保存首页、${samples.length} 个独立试玩、预览图、必要�
 
 ## 操作音效与体积
 
-全部 ${samples.length} 个试玩已移除背景音乐数据、播放器和音乐开关，仅保留操作音效；用户操作后可以播放音效，后台隐藏或广告不可见时暂停声音。大图采用 WebP，列表按可见位置加载预览图。独立试玩中不设置返回列表按钮。
+标准试玩仅保留操作音效。food-merge-demo 使用该样本指定的音乐。用户操作后可以播放音效，后台隐藏或广告不可见时暂停声音。大图采用 WebP，列表按可见位置加载预览图。独立试玩中不设置返回列表按钮。
 
 各 HTML 均低于 5,000,000 字节。[体积记录](体积与音乐检查.md)。
 

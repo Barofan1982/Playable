@@ -101,7 +101,7 @@ def migrate(folder):
 function reset(){document.getElementById('holiday-result')?.remove();""",1)
     html = re.sub(r'(?i)\b(?:please )?(?:tap|click|press) (?:the )?retry(?: button)?\b', 'Use Backspace or a two-finger hold to restart',html)
     scripts = (HERE/'controls.js').read_text('utf8')
-    if sample in {'merge-cook','stack-merge'} or 'id="jj-endcard-runtime"' in html:
+    if sample in {'merge-cook','stack-merge','christmas-supper'} or 'id="jj-endcard-runtime"' in html:
         scripts += (HERE/'gold-iris.js').read_text('utf8')
     payload = START+'<style>'+style+'</style><script>'+scripts+'</script>'+END
     html = re.sub(r'(<head\b[^>]*>)',lambda m:m[1]+payload,html,count=1,flags=re.I)

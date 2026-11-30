@@ -1,11 +1,11 @@
 # Juicy Journey · 可玩广告合集
 
 <!-- jj-20261130 -->
-## 当前版本 · 2026-11-30
+## 当前操作
 
-电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
+电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-22 款采用圣诞图片和金色光圈。其余样本沿用各自的玩法结尾。单款源码重新构建后，运行 `python 维护工具/hidden-controls/migrate.py 样本目录名` 再生成首帧和离线包。
+25 款使用圣诞静态海报和金色光圈。重建圣诞合成衍生版用 `python 维护工具/christmas-merge/build.py`，其他样本重新构建后用 `python 维护工具/hidden-controls/migrate.py 样本目录名` 恢复当前操作，再刷新预览与归档。
 
 <!-- /jj-20261130 -->
 
@@ -21,7 +21,7 @@
 - 消除：匹配后道具从盘面消失，包括三消和配对消除；不生成升级道具。
 - 解谜：解开线路、脱困或寻找重力路线。箭头脱困归入此类。
 
-## 62 个试玩
+## 65 个试玩
 
 | 样本 | 类型 | 主要操作 | 说明 |
 | --- | --- | --- | --- |
@@ -87,6 +87,9 @@
 | [双订单合成](order-merge/index.html) | 合成 | Drag identical items to upgrade. Double-tap a requested finished item, or tap a green order, to serve both items. Merge energy and gems; double-tap to claim 15 or 30. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game. | [说明](order-merge/README.md) |
 | [宝箱合成演绎](food-merge-demo/index.html) | 合成 | Starts paused. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game. | [说明](food-merge-demo/README.md) |
 | [整理小镇](town-clear/index.html) | 整理 | Tap visible objects by category. Current orders accept matching objects; others use seven storage slots. Auto Play demonstrates the full cleanup. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game. | [说明](town-clear/README.md) |
+| [圣诞饼干工坊](christmas-cookie-orders/index.html) | 合成 | 拖动相同食材升级。集齐两件成品，双击所需成品或点击绿色订单交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-cookie-orders/README.md) |
+| [圣诞晚宴厨房](christmas-supper/index.html) | 合成 | 拖动相同的顶层食材合成备料，集齐食谱中的两项后烹饪并上菜。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-supper/README.md) |
+| [圣诞热可可摊](christmas-cocoa/index.html) | 合成 | 左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-cocoa/README.md) |
 
 ## 静态网站
 
@@ -94,7 +97,7 @@
 
 各样本的 index.html 内嵌运行所需的图片、操作音效和代码，单文件离线可玩；合集首页的预览图和商标是额外的网站展示文件，需要与首页一起托管。
 
-GitHub 中保存首页、62 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
+GitHub 中保存首页、65 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
 
 ## 附加视频
 
@@ -102,7 +105,7 @@ GitHub 中保存首页、62 个独立试玩、预览图、必要商标及说明�
 
 ## 操作音效与体积
 
-全部 62 个试玩已移除背景音乐数据、播放器和音乐开关，仅保留操作音效；用户操作后可以播放音效，后台隐藏或广告不可见时暂停声音。大图采用 WebP，列表按可见位置加载预览图。独立试玩中不设置返回列表按钮。
+标准试玩仅保留操作音效。food-merge-demo 使用该样本指定的音乐。用户操作后可以播放音效，后台隐藏或广告不可见时暂停声音。大图采用 WebP，列表按可见位置加载预览图。独立试玩中不设置返回列表按钮。
 
 各 HTML 均低于 5,000,000 字节。[体积记录](体积与音乐检查.md)。
 
@@ -603,3 +606,27 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 - 操作：Tap visible objects by category. Current orders accept matching objects; others use seven storage slots. Auto Play demonstrates the full cleanup. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
 - 结尾：Archive all 99 objects and empty the storage tray. The town stays empty with only streets and foundations. Seven stored objects are allowed. Trying to collect an eighth off-order object triggers Retry; current orders remain available with full storage.
 - [详细说明](town-clear/README.md)
+
+### 圣诞饼干工坊
+
+樱桃红雪花棋盘配双订单。保留桃子、牛奶、角色与资源，用拐杖糖、星形饼干、树桩蛋糕和红色礼盒装点订单及棋面。
+
+- 操作：拖动相同食材升级。集齐两件成品，双击所需成品或点击绿色订单交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
+- 结尾：完成四单、560 金币到账后，金色光圈展开至圣诞海报。
+- [详细说明](christmas-cookie-orders/README.md)
+
+### 圣诞晚宴厨房
+
+在松针绿桌布和红边叠盘上备餐。保留原来的牛肉、面粉、土豆、番茄及顾客，四份成菜配星形节日饼干。
+
+- 操作：拖动相同的顶层食材合成备料，集齐食谱中的两项后烹饪并上菜。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
+- 结尾：完成四份晚宴订单后，金色光圈展开至圣诞海报。
+- [详细说明](christmas-supper/README.md)
+
+### 圣诞热可可摊
+
+在圣诞橱窗前瞄准发射，共有十级饮品。沿用原版杯子和磁吸物理，加入薄荷姜饼杯与红色拐杖糖热可可目标杯。
+
+- 操作：左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
+- 结尾：目标杯送达并完成收款反馈后，金色光圈展开至圣诞海报。
+- [详细说明](christmas-cocoa/README.md)
