@@ -75,8 +75,8 @@ def child(text):
     text=replace(text,"OnTouchStart=function(t){if(!this._isHiding){r.default.OnTouch()","OnTouchStart=function(t){if(!this._isHiding){r.default.rootGameStage._coastTouched=true;r.default.OnTouch()")
     text=replace(text,"cc.tween(this.fingerNode).stop(),this.fingerNode.active=!1","if(window.__JJ.dragHand)return;cc.Tween.stopAllByTarget(this.fingerNode);this.fingerNode.active=false")
     text=replace(text,".union().repeat(2).delay(.2).call(function(){i.fingerNode.active=!1}",".delay(.2).call(function(){i.fingerNode.active=!1}")
-    text=replace(text,"J.auto=!!m.value;J.userEffects=true;","if(J.auto!==!!m.value)J.dismissGuide();J.auto=!!m.value;J.userEffects=true;")
-    text=replace(text,"J.hidden=!!value;","J.hidden=!!value;if(J.hidden)J.dismissGuide?.();")
+    text=replace(text,"J.auto=!!m.value;J.userEffects=true;","if(J.auto!==!!m.value)J.dismissGuide();J.auto=!!m.value;J.userEffects=true;if(J.auto)parent.winterFeedback.unlock();else parent.winterFeedback.pause();")
+    text=replace(text,"J.hidden=!!value;","J.hidden=!!value;parent.winterFeedback.setHidden(J.hidden);if(J.hidden)J.dismissGuide?.();")
     text=replace(text,"await drag(p.a,p.b):tap(p.n)","await drag(p.a,p.b):(J.auto?await demoTap(p.n):tap(p.n))")
     start=text.index("async function drag(a,b)")
     end=text.index("function buttonPlan()",start)
@@ -93,11 +93,14 @@ def child(text):
     return replace(text,"step()}},850);","step()}},2100);")
 
 
-def parent(html):
+def parent(html, arrangement):
     with wave.open(str(HERE/"coast-pop.wav"),"rb") as audio:
         assert (audio.getframerate(),audio.getnchannels(),audio.getsampwidth())==(24000,1,2)
         pcm=base64.b64encode(audio.readframes(audio.getnframes())).decode()
     script=(HERE/"coast-feedback.js").read_text("utf8").replace("COAST_POP_PCM",pcm)
+    mp3=(HERE/("music-"+arrangement+".mp3")).read_bytes()
+    script=replace(script,"HOLIDAY_MUSIC_MP3",base64.b64encode(mp3).decode())
+    script=replace(script,"HOLIDAY_MIX_GAIN",".22" if arrangement=="workshop" else ".33")
     html=replace(html,"<head>","<head><script>"+script+"</script>")
     return replace(html,"installed.add(doc);","""installed.add(doc);
     const unlockSound = e => { if(e.isTrusted && (e.type !== 'keydown' || e.code === 'Space')) owner.winterFeedback.unlock() };
@@ -105,14 +108,24 @@ def parent(html):
 
 
 def treasure_sound(html):
-    html=parent(html)
+    html=parent(html,"treasure")
     a=html.index("if(kind==='merge'){const pitch=")
     b=html.index("else if(kind==='coin')",a)
     html=html[:a]+"if(kind==='merge'){window.winterFeedback.play('merge')} "+html[b:]
+    html=replace(html,"function reset(){","function reset(){window.winterFeedback.reset();")
+    html=replace(html,"if(phase==='ended')reset();ensureSfx();","if(phase==='ended')reset();window.winterFeedback.unlock();ensureSfx();")
+    html=replace(html,"function pause(){playing=false;","function pause(){window.winterFeedback.pause();playing=false;")
+    html=replace(html,"phase='ended';pause();","phase='ended';pause();window.winterFeedback.end();")
+    html=replace(html,"hidden=!v||document.hidden;","hidden=!v||document.hidden;window.winterFeedback.setHidden(hidden);")
+    html=replace(html,"setHidden:v=>{hidden=v;","setHidden:v=>{hidden=v;window.winterFeedback.setHidden(v);")
     return replace(html,"function stopSfx(){","function stopSfx(){window.winterFeedback.stop();")
 
 
 def beach(text):
+    text=replace(text,"this.moneyNum=0,this.diamondNum=0","this.moneyNum=120,this.diamondNum=0")
+    text=replace(text,"autoStop(){state.auto=false;}","autoStop(){state.auto=false;parent.winterFeedback.pause();}")
+    text=replace(text,"state.auto=true;hand?.hideHand();","state.auto=true;parent.winterFeedback.unlock();hand?.hideHand();")
+    text=replace(text,"setHidden(h){state.hidden=!!h;","setHidden(h){state.hidden=!!h;parent.winterFeedback.setHidden(h);")
     marker="return playEffect(name,false,...args)"
     text=replace(text,marker,"if(name==='click1'){parent.winterFeedback.play('merge');return}"+marker)
     text=replace(text,"if(h){cc.audioEngine.stopAll();","if(h){parent.winterFeedback.stop();cc.audioEngine.stopAll();")
@@ -122,7 +135,8 @@ def beach(text):
 
 def beach_controls(html):
     html=replace(html,"const inner=()=>frame.contentWindow?.__JJ;","let pendingAuto=false;const inner=()=>frame.contentWindow?.__JJ;")
-    html=replace(html,"function retry(){window.__JJEndcard","function retry(){pendingAuto=false;window.winterFeedback.stop();window.__JJEndcard")
+    html=replace(html,"function retry(){window.__JJEndcard","function retry(){pendingAuto=false;window.winterFeedback.reset();window.__JJEndcard")
     html=replace(html,"getState:()=>inner()?.getState()||{phase:'loading'}","getState:()=>load.hidden&&inner()?.getState()||{phase:'loading'}")
     html=replace(html,"const a=inner();if(!a)return;","const a=inner();if(!load.hidden||!a){pendingAuto=!pendingAuto;return}")
+    html=replace(html,"result.textContent=type==='success'?", "window.winterFeedback.end();result.textContent=type==='success'?")
     return replace(html,"load.hidden=true;visibility()","load.hidden=true;visibility();if(pendingAuto){pendingAuto=false;inner()?.autoStart()}")

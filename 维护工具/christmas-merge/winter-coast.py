@@ -133,6 +133,18 @@ def engine_theme(child, coast):
     resources, length = json.JSONDecoder().raw_decode(child[start:])
     if coast:
         coast_polish.assets(resources)
+    else:
+        # Transcode the large indexed effect textures losslessly to leave space for the score.
+        for key,value in list(resources.items()):
+            if key.endswith(".png") and value.startswith("iVBOR") and len(value)>45000:
+                src=Image.open(io.BytesIO(base64.b64decode(value))).convert("RGBA")
+                buf=io.BytesIO()
+                src.save(buf,"WEBP",lossless=True,method=5)
+                data=base64.b64encode(buf.getvalue()).decode()
+                if len(data)<len(value):
+                    resources[key]=data
+            if key.endswith("/ab4b3439-0975-469d-8dd3-4f65bbec7d33.mp3"):
+                resources[key]=coast_polish.SILENT_MP3
     frames = list(all_frames(resources))
     patches = 0
     for key, value in list(resources.items()):
@@ -195,6 +207,7 @@ def engine(html, coast):
         b = html.index("new Response(new Blob([bytes])",a)
         html = html[:a]+"const binary=atob(document.getElementById('engine-data').textContent), bytes=new Uint8Array(binary.length);for(let i=0;i<bytes.length;i++)bytes[i]=binary.charCodeAt(i);"+html[b:]
         html=coast_polish.replace(html,"if(m.kind==='ready')visibility();","if(m.kind==='ready'){visibility();if(autoOn)command('auto',true)}")
+        html=coast_polish.replace(html,"if(m.kind==='ending'){autoOn=false;","if(m.kind==='ending'){window.winterFeedback.end();autoOn=false;")
         room = Image.open(ART/"bakery.webp").convert("RGB")
         header = room.crop((0,0,room.width,round(room.height*.20))).resize((720,110))
         css = """<style>body{background:#70233a}
@@ -205,7 +218,7 @@ def engine(html, coast):
         html=html.replace("</head>",css+"</head>",1)
     else:
         html=coast_polish.beach_controls(html)
-    return coast_polish.parent(html)
+    return coast_polish.parent(html,"coast" if coast else "workshop")
 
 
 def treasure(html):
