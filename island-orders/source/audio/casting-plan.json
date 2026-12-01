@@ -2,6 +2,7 @@
   "status": "proposed-not-generated-or-approved",
   "previousIssue": "The generic OpenAI shimmer voice was assigned to Chloe without establishing or validating a character-specific voice.",
   "preferredRouteWithoutReferenceAudio": {
+    "roles": ["zuri", "kai"],
     "provider": "ElevenLabs",
     "designModel": "eleven_ttv_v3",
     "speechModel": "eleven_v3",
@@ -16,6 +17,7 @@
     "documentation": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
   },
   "localAlternative": {
+    "priorityRole": "chloe",
     "designModel": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
     "speechModel": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
     "workflow": "Design a suitable reference clip, then reuse its voice_clone_prompt with the Base model.",
@@ -24,6 +26,8 @@
   },
   "roles": {
     "chloe": {
+      "preferredRoute": "Qwen3-TTS VoiceDesign then Base; an authorized actor's character performance can instead supply the reference voice.",
+      "providerSelectionNote": "ElevenLabs explicitly excludes child-like voices from its public Voice Library. This is a library restriction, not evidence that all private synthesis is prohibited; do not assume that an off-the-shelf young female library voice fits Chloe.",
       "direction": "A natural youthful girl character: light, clear, curious and warm. Short conversational phrases and spontaneous gratitude. Avoid breathy adult delivery, pinched squeaking and exaggerated baby talk.",
       "auditionLines": ["Could I have these, please?", "Yay! Thank you!", "Oh, that looks delicious!"],
       "selectedVoiceId": null,
