@@ -9,7 +9,7 @@
 
 <!-- /jj-20261130 -->
 
-更新：2026 年 11 月 30 日。
+更新：2026 年 12 月 1 日。
 
 仓库：[Barofan1982/Playable](https://github.com/Barofan1982/Playable)。
 
@@ -21,7 +21,7 @@
 - 消除：匹配后道具从盘面消失，包括三消和配对消除；不生成升级道具。
 - 解谜：解开线路、脱困或寻找重力路线。箭头脱困归入此类。
 
-## 76 个试玩
+## 79 个试玩
 
 | 样本 | 类型 | 主要操作 | 说明 |
 | --- | --- | --- | --- |
@@ -101,6 +101,9 @@
 | [圣诞工坊加速版](christmas-workshop-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-workshop-fast/README.md) |
 | [圣诞海岸混音版](christmas-coast-mix/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-coast-mix/README.md) |
 | [圣诞饼干工坊 v4](christmas-cookie-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-cookie-fast/README.md) |
+| [动态订单合成样板](merge-orders-live/index.html) | 合成 | Drag identical items to merge. Double-tap a completed requested item to submit both order items. | [说明](merge-orders-live/README.md) |
+| [Sera门店经营样板](sera-market/index.html) | 经营 | Tap the floor or drag to move. Pick up supplies, deliver stock, carry cash to upgrade pads. | [说明](sera-market/README.md) |
+| [果汁产线经营样板](juice-line/index.html) | 经营 | Supply fruit, collect bottled juice, deliver to the counter, carry cash to upgrades. | [说明](juice-line/README.md) |
 
 ## 静态网站
 
@@ -108,7 +111,7 @@
 
 各样本的 index.html 内嵌运行所需的图片、操作音效和代码，单文件离线可玩；合集首页的预览图和商标是额外的网站展示文件，需要与首页一起托管。
 
-GitHub 中保存首页、76 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
+GitHub 中保存首页、79 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
 
 ## 附加视频
 
@@ -729,3 +732,27 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 - 操作：Space 自动演示，Backspace 重试。
 - 结尾：四单完成、560 金币到账后进入视频 CTA，配乐连续混音并淡出。
 - [详细说明](christmas-cookie-fast/README.md)
+
+### 动态订单合成样板
+
+Drag identical items to merge. Double-tap a completed requested item to submit both order items.
+
+- 操作：Drag identical items to merge. Double-tap a completed requested item to submit both order items.
+- 结尾：Two customers; four valid merges; 260 coins. The final board holds until Retry.
+- [详细说明](merge-orders-live/README.md)
+
+### Sera门店经营样板
+
+Tap the floor or drag to move. Pick up supplies, deliver stock, carry cash to upgrade pads.
+
+- 操作：Tap the floor or drag to move. Pick up supplies, deliver stock, carry cash to upgrade pads.
+- 结尾：Serve 16 customers and purchase all three upgrades. No extra opening step.
+- [详细说明](sera-market/README.md)
+
+### 果汁产线经营样板
+
+Supply fruit, collect bottled juice, deliver to the counter, carry cash to upgrades.
+
+- 操作：Supply fruit, collect bottled juice, deliver to the counter, carry cash to upgrades.
+- 结尾：Serve 18 customers and purchase all three upgrades. A full unattended belt jams and fails.
+- [详细说明](juice-line/README.md)

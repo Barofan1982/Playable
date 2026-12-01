@@ -1,0 +1,75 @@
+[
+  {
+    "id": "merge-orders-live",
+    "errors": [],
+    "completed": [
+      0,
+      1
+    ],
+    "coins": 260,
+    "manualDoubleTap": true,
+    "failure": true,
+    "pausedSpeech": true,
+    "mouthFrames": [
+      6,
+      5,
+      7,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "sera-market",
+    "errors": [],
+    "served": 16,
+    "upgrades": [
+      {
+        "id": "counter",
+        "left": 0,
+        "done": true
+      },
+      {
+        "id": "porter",
+        "left": 0,
+        "done": true
+      },
+      {
+        "id": "cashier",
+        "left": 0,
+        "done": true
+      }
+    ],
+    "success": true,
+    "retry": true,
+    "phone": true,
+    "hiddenPause": true,
+    "failTest": false
+  },
+  {
+    "id": "juice-line",
+    "errors": [],
+    "served": 18,
+    "upgrades": [
+      {
+        "id": "speed",
+        "left": 0,
+        "done": true
+      },
+      {
+        "id": "porter",
+        "left": 0,
+        "done": true
+      },
+      {
+        "id": "courier",
+        "left": 0,
+        "done": true
+      }
+    ],
+    "success": true,
+    "retry": true,
+    "phone": true,
+    "hiddenPause": true,
+    "failTest": true
+  }
+]

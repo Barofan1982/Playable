@@ -1,0 +1,304 @@
+{
+  "created": "2026-10-15",
+  "items": {
+    "strawberry": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果棋子\\chess_10101.png",
+      "bounds": {
+        "left": 1,
+        "top": 0,
+        "width": 121,
+        "height": 120
+      }
+    },
+    "apple": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果棋子\\chess_10103.png",
+      "bounds": {
+        "left": 2,
+        "top": 4,
+        "width": 118,
+        "height": 119
+      }
+    },
+    "grapes": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果棋子\\chess_10108.png",
+      "bounds": {
+        "left": 4,
+        "top": 4,
+        "width": 115,
+        "height": 117
+      }
+    },
+    "peach": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果棋子\\chess_10110.png",
+      "bounds": {
+        "left": 3,
+        "top": 0,
+        "width": 115,
+        "height": 127
+      }
+    },
+    "candy": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果棋子\\chess_10206.png",
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "width": 124,
+        "height": 114
+      }
+    },
+    "milk": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\乳制品\\chess_10502.png",
+      "bounds": {
+        "left": 12,
+        "top": 0,
+        "width": 82,
+        "height": 137
+      }
+    },
+    "cream": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\乳制品\\chess_10505.png",
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "width": 125,
+        "height": 110
+      }
+    },
+    "dough": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\面团\\chess_41101.png",
+      "bounds": {
+        "left": 4,
+        "top": 4,
+        "width": 131,
+        "height": 109
+      }
+    },
+    "bun": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41201.png",
+      "bounds": {
+        "left": 10,
+        "top": 5,
+        "width": 135,
+        "height": 107
+      }
+    },
+    "bagel": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41203.png",
+      "bounds": {
+        "left": 11,
+        "top": 5,
+        "width": 144,
+        "height": 118
+      }
+    },
+    "burger": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41205.png",
+      "bounds": {
+        "left": 5,
+        "top": 0,
+        "width": 131,
+        "height": 126
+      }
+    },
+    "kernels": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\爆米花棋子\\chess_10901.png",
+      "bounds": {
+        "left": 6,
+        "top": 5,
+        "width": 133,
+        "height": 96
+      }
+    },
+    "popcorn": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\爆米花棋子\\chess_10903.png",
+      "bounds": {
+        "left": 6,
+        "top": 0,
+        "width": 134,
+        "height": 114
+      }
+    },
+    "bucket": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\爆米花棋子\\chess_10905.png",
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "width": 110,
+        "height": 130
+      }
+    },
+    "popcake": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41214.png",
+      "bounds": {
+        "left": 13,
+        "top": 0,
+        "width": 132,
+        "height": 127
+      }
+    },
+    "pastry": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\面团\\chess_41103.png",
+      "bounds": {
+        "left": 3,
+        "top": 0,
+        "width": 138,
+        "height": 112
+      }
+    },
+    "croissant": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41211.png",
+      "bounds": {
+        "left": 6,
+        "top": 0,
+        "width": 132,
+        "height": 121
+      }
+    },
+    "juice": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\果汁\\chess_40401.png",
+      "bounds": {
+        "left": 6,
+        "top": 0,
+        "width": 140,
+        "height": 138
+      }
+    },
+    "lemonade": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\果汁\\chess_40410.png",
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "width": 109,
+        "height": 144
+      }
+    },
+    "lettuce": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\料理棋子\\01.png",
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "width": 127,
+        "height": 127
+      }
+    },
+    "salad": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\沙拉\\chess_41401.png",
+      "bounds": {
+        "left": 6,
+        "top": 5,
+        "width": 133,
+        "height": 125
+      }
+    },
+    "cakebit": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\美味甜品\\chess_40602.png",
+      "bounds": {
+        "left": 12,
+        "top": 5,
+        "width": 144,
+        "height": 125
+      }
+    },
+    "cake": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\美味甜品\\chess_40604.png",
+      "bounds": {
+        "left": 9,
+        "top": 0,
+        "width": 141,
+        "height": 135
+      }
+    },
+    "energy": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\能量棋子切图(描边 光影调整)\\chess_50104.png",
+      "bounds": {
+        "left": 3,
+        "top": 18,
+        "width": 131,
+        "height": 100
+      }
+    },
+    "energy30": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\能量棋子切图(描边 光影调整)\\chess_50105.png",
+      "bounds": {
+        "left": 6,
+        "top": 13,
+        "width": 134,
+        "height": 116
+      }
+    },
+    "gem": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\资源棋子\\钻石\\chess_50203.png",
+      "bounds": {
+        "left": 5,
+        "top": 14,
+        "width": 123,
+        "height": 102
+      }
+    },
+    "gem30": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\资源棋子\\钻石\\chess_50204.png",
+      "bounds": {
+        "left": 4,
+        "top": 11,
+        "width": 131,
+        "height": 114
+      }
+    },
+    "generator": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\炊具_备菜台\\chess_30107.png",
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "width": 128,
+        "height": 137
+      }
+    },
+    "gift": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\宝箱棋子切图\\能量宝箱3.png",
+      "bounds": {
+        "left": 11,
+        "top": 6,
+        "width": 140,
+        "height": 128
+      }
+    }
+  },
+  "portraits": {
+    "sera": {
+      "source": "D:\\Test\\Juicy Journey\\人物立绘\\Sera女主.png",
+      "bounds": {
+        "left": 763,
+        "top": 0,
+        "width": 608,
+        "height": 1046
+      }
+    },
+    "kai": {
+      "source": "D:\\Test\\Juicy Journey\\人物立绘\\Kai.png",
+      "bounds": {
+        "left": 770,
+        "top": 0,
+        "width": 612,
+        "height": 1055
+      }
+    },
+    "zoey": {
+      "source": "D:\\Test\\Juicy Journey\\人物立绘\\zoey.png",
+      "bounds": {
+        "left": 705,
+        "top": 0,
+        "width": 651,
+        "height": 1010
+      }
+    },
+    "sophia": {
+      "source": "D:\\Test\\Juicy Journey\\人物立绘\\Sophia.png",
+      "bounds": {
+        "left": 668,
+        "top": 0,
+        "width": 622,
+        "height": 1117
+      }
+    }
+  }
+}

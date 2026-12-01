@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "samples": [
     {
       "id": "corn",
@@ -4295,6 +4295,144 @@
       },
       "recordingSeconds": 20.16,
       "recordingCover": "christmas-cookie-fast/cover.jpg"
+    },
+    {
+      "id": "merge-orders-live",
+      "name": "动态订单合成样板",
+      "nameEn": "Live Orders",
+      "type": "合成",
+      "typeEn": "Merge",
+      "subtitle": "Live Orders",
+      "image": "preview.webp",
+      "desc": "Drag identical items to merge. Double-tap a completed requested item to submit both order items.",
+      "features": [
+        "Auto Play",
+        "Retry",
+        "No BGM",
+        "Replaceable character and effects adapters"
+      ],
+      "operation": "Drag identical items to merge. Double-tap a completed requested item to submit both order items.",
+      "ending": "Two customers; four valid merges; 260 coins. The final board holds until Retry.",
+      "reference": "Foodstars M02",
+      "entry": "merge-orders-live/index.html",
+      "zip": "下载包/merge-orders-live.zip",
+      "readme": "merge-orders-live/README.md",
+      "htmlBytes": 1307202,
+      "zipBytes": 1034457,
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "characterSpeech": true
+      },
+      "sizeLimitBytes": 5000000,
+      "htmlSha256": "9e5ba6c5ca81f522455809c77463549db024768526347450a9a45e551fbb2c63",
+      "zipSha256": "285697e78ed89abb116cfe569937d5dc29d08b705cead0d3a7f5047a109c45d1",
+      "previewSha256": "7d4ff80f3c90d325b2ff27120b5cacefe027f39408984f253a66e4c12da9df69",
+      "updated": "2026-12-01",
+      "revision": "quality-pilots-20261201",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": true,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        }
+      },
+      "qualityPilot": true
+    },
+    {
+      "id": "sera-market",
+      "name": "Sera门店经营样板",
+      "nameEn": "Sera Market",
+      "type": "经营",
+      "typeEn": "Tycoon",
+      "subtitle": "Sera Market",
+      "image": "preview.webp",
+      "desc": "Tap the floor or drag to move. Pick up supplies, deliver stock, carry cash to upgrade pads.",
+      "features": [
+        "Auto Play",
+        "Retry",
+        "No BGM",
+        "Replaceable character and effects adapters"
+      ],
+      "operation": "Tap the floor or drag to move. Pick up supplies, deliver stock, carry cash to upgrade pads.",
+      "ending": "Serve 16 customers and purchase all three upgrades. No extra opening step.",
+      "reference": "Foodstars B01",
+      "entry": "sera-market/index.html",
+      "zip": "下载包/sera-market.zip",
+      "readme": "sera-market/README.md",
+      "htmlBytes": 2194330,
+      "zipBytes": 728273,
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "characterSpeech": false
+      },
+      "sizeLimitBytes": 5000000,
+      "htmlSha256": "5d2aff539fc4987f514032041976234a828e47f6804ed9902f2d75f691b39555",
+      "zipSha256": "72b7a60a2c5ef3d99101371a09a535e5bf0ac55b772b95fd275db1e7d1facbaa",
+      "previewSha256": "e53b59b9c26b32f5800a2db7618fe414d15cb57fb668d7560d7cef436871d4ca",
+      "updated": "2026-12-01",
+      "revision": "quality-pilots-20261201",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": true,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        }
+      },
+      "qualityPilot": true
+    },
+    {
+      "id": "juice-line",
+      "name": "果汁产线经营样板",
+      "nameEn": "Juice Line",
+      "type": "经营",
+      "typeEn": "Tycoon",
+      "subtitle": "Juice Line",
+      "image": "preview.webp",
+      "desc": "Supply fruit, collect bottled juice, deliver to the counter, carry cash to upgrades.",
+      "features": [
+        "Auto Play",
+        "Retry",
+        "No BGM",
+        "Replaceable character and effects adapters"
+      ],
+      "operation": "Supply fruit, collect bottled juice, deliver to the counter, carry cash to upgrades.",
+      "ending": "Serve 18 customers and purchase all three upgrades. A full unattended belt jams and fails.",
+      "reference": "Foodstars B03",
+      "entry": "juice-line/index.html",
+      "zip": "下载包/juice-line.zip",
+      "readme": "juice-line/README.md",
+      "htmlBytes": 2194327,
+      "zipBytes": 730942,
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "characterSpeech": false
+      },
+      "sizeLimitBytes": 5000000,
+      "htmlSha256": "3c734d9d9f7289aa4b89b32937836a5eae9086812703975f5d38072c0955c294",
+      "zipSha256": "87891e84c3dfbfb02e30a63a77aeb6732cb7548a2c62b06058279b753c5ee91b",
+      "previewSha256": "c02504d8c40fda639bdb189d4e6c7f445e58354eafa2ffdf65bce1620f877e60",
+      "updated": "2026-12-01",
+      "revision": "quality-pilots-20261201",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": true,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        }
+      },
+      "qualityPilot": true
     }
   ],
   "archive": {

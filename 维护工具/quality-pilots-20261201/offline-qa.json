@@ -1,0 +1,20 @@
+[
+  {
+    "id": "merge-orders-live",
+    "errors": [],
+    "remote": [],
+    "auto": true
+  },
+  {
+    "id": "sera-market",
+    "errors": [],
+    "remote": [],
+    "auto": true
+  },
+  {
+    "id": "juice-line",
+    "errors": [],
+    "remote": [],
+    "auto": true
+  }
+]

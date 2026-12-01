@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "corePortraits": {
+    "tool": "Built-in imagegen",
+    "references": [
+      "D:/Test/Juicy Journey/3d人设/Zuri-3d.png",
+      "D:/Test/Juicy Journey/3d人设/Chloe-3d.png"
+    ],
+    "prompt": "4 by 3 transparent aligned head and upper-chest portrait expression atlas. Same official identity and rendered mobile-game style. Row 1 neutral, half blink, closed blink, half blink. Row 2 E, O, A, M speaking mouths. Row 3 delighted, delighted eyes closed, mild disappointment, relaxed smile. Fixed camera, shoulders and framing. No text, grid or backdrop.",
+    "preparation": "Generated alpha haze cleanup and 1152x864 WebP compression; source PNGs retained locally."
+  },
+  "baseModel": {
+    "author": "Quaternius",
+    "url": "https://quaternius.com/packs/universalbasecharacters.html",
+    "pack": "Universal Base Characters Standard",
+    "license": "CC0 1.0 Universal",
+    "archiveSha256": "fdbf1804c90dfc1ea03e992bff7da2dfd1a79318e13270a660180f9308455f40",
+    "mesh": "Superhero_Female_FullBody.gltf",
+    "modelStatus": "Sera art prototype; not an official JJ mesh"
+  },
+  "voices": {
+    "provider": "OpenAI",
+    "model": "gpt-4o-mini-tts",
+    "status": "AI-generated fictional customer voices",
+    "encoding": "mono MP3, 24kHz, 64kbps"
+  },
+  "effects": "WebAudio synthesis; no BGM",
+  "runtime": "All resources embedded in each standalone HTML; no online API calls"
+}
