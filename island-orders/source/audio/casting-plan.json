@@ -1,5 +1,5 @@
 {
-  "status": "proposed-not-generated-or-approved",
+  "status": "local-runtime-deployed-role-voices-pending",
   "previousIssue": "The generic OpenAI shimmer voice was assigned to Chloe without establishing or validating a character-specific voice.",
   "preferredRouteWithoutReferenceAudio": {
     "roles": ["zuri", "kai"],
@@ -21,7 +21,10 @@
     "designModel": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
     "speechModel": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
     "workflow": "Design a suitable reference clip, then reuse its voice_clone_prompt with the Base model.",
-    "installedOrBenchmarkedHere": false,
+    "installedOrBenchmarkedHere": true,
+    "deploymentRoot": "D:/Test/qwen-tts",
+    "modelRoot": "D:/Test/models/qwen3-tts",
+    "deploymentVerified": "2026-12-01: VoiceDesign, Base, offline generation, MP3 export and saved-reference workflow passed. Peak allocated tensor VRAM 4.455GB. Technical adult samples are not role-approved voices.",
     "documentation": "https://github.com/QwenLM/Qwen3-TTS#voice-design-then-clone"
   },
   "roles": {
