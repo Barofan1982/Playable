@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "decision": "reject",
+  "samples": ["merge-orders-live", "sera-market", "juice-line"],
+  "reason": "Visual quality, reference fidelity and manual interaction have not passed review. Runtime smoke tests were incorrectly used as delivery acceptance.",
+  "releasePolicy": "Keep direct samples for comparison; exclude them from the production catalog until a new evidence-based design and interaction review passes.",
+  "blockingFindings": [
+    "Sera identity and rendered style mismatch; clothing intersects the base mesh.",
+    "Generic counter blockout and empty floor do not reproduce the reference shop and production scenes.",
+    "Horizontal manual drag produces unintended depth movement due to a camera/input mapping mismatch.",
+    "Stock refresh creates new geometries without disposing replaced resources.",
+    "Core merge reused old rules without a reference action-by-action correspondence and convincing customer acting."
+  ]
+}

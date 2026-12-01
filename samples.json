@@ -4295,7 +4295,31 @@
       },
       "recordingSeconds": 20.16,
       "recordingCover": "christmas-cookie-fast/cover.jpg"
-    },
+    }
+  ],
+  "archive": {
+    "earlyZip": "历史版本/旧下载包/corn-早期包.zip"
+  },
+  "audioRelease": {
+    "date": "2026-10-11",
+    "backgroundMusic": false,
+    "independentEffects": true,
+    "limitBytes": 5000000,
+    "report": "体积与音乐检查.md",
+    "allHtmlBelowLimit": true,
+    "allZipBelowLimit": true
+  },
+  "naming": {
+    "format": "short-lowercase-hyphenated",
+    "examples": [
+      "corn",
+      "sticker-shop",
+      "merge-cook"
+    ],
+    "updated": "2026-10-08"
+  },
+  "locale": "en",
+  "reviewRejected": [
     {
       "id": "merge-orders-live",
       "name": "动态订单合成样板",
@@ -4340,7 +4364,10 @@
           "Backspace": "retry"
         }
       },
-      "qualityPilot": true
+      "qualityPilot": true,
+      "qualityStatus": "rejected",
+      "reviewDate": "2026-12-01",
+      "reviewReason": "Reference fidelity, character art and manual interaction did not pass review. Retained for comparison only."
     },
     {
       "id": "sera-market",
@@ -4386,7 +4413,10 @@
           "Backspace": "retry"
         }
       },
-      "qualityPilot": true
+      "qualityPilot": true,
+      "qualityStatus": "rejected",
+      "reviewDate": "2026-12-01",
+      "reviewReason": "Reference fidelity, character art and manual interaction did not pass review. Retained for comparison only."
     },
     {
       "id": "juice-line",
@@ -4432,29 +4462,10 @@
           "Backspace": "retry"
         }
       },
-      "qualityPilot": true
+      "qualityPilot": true,
+      "qualityStatus": "rejected",
+      "reviewDate": "2026-12-01",
+      "reviewReason": "Reference fidelity, character art and manual interaction did not pass review. Retained for comparison only."
     }
-  ],
-  "archive": {
-    "earlyZip": "历史版本/旧下载包/corn-早期包.zip"
-  },
-  "audioRelease": {
-    "date": "2026-10-11",
-    "backgroundMusic": false,
-    "independentEffects": true,
-    "limitBytes": 5000000,
-    "report": "体积与音乐检查.md",
-    "allHtmlBelowLimit": true,
-    "allZipBelowLimit": true
-  },
-  "naming": {
-    "format": "short-lowercase-hyphenated",
-    "examples": [
-      "corn",
-      "sticker-shop",
-      "merge-cook"
-    ],
-    "updated": "2026-10-08"
-  },
-  "locale": "en"
+  ]
 }

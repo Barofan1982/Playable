@@ -2,6 +2,9 @@ from pathlib import Path
 import json,hashlib,zipfile,subprocess,shutil
 from PIL import Image
 C=Path(__file__).parent;root=C.parents[1]
+review=C/'quality-review.json'
+if not review.exists() or json.loads(review.read_text(encoding='utf-8')).get('decision')!='pass':
+ raise SystemExit('Quality review has not passed. Keep the rejected pilots out of the production catalog.')
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 specs=[
  ('merge-orders-live','动态订单合成样板','Live Orders','合成','Merge','M02','Drag identical items to merge. Double-tap a completed requested item to submit both order items.', 'Two customers; four valid merges; 260 coins. The final board holds until Retry.'),
