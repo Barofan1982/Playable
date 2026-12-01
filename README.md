@@ -21,7 +21,7 @@
 - 消除：匹配后道具从盘面消失，包括三消和配对消除；不生成升级道具。
 - 解谜：解开线路、脱困或寻找重力路线。箭头脱困归入此类。
 
-## 76 个试玩
+## 77 个试玩
 
 | 样本 | 类型 | 主要操作 | 说明 |
 | --- | --- | --- | --- |
@@ -101,6 +101,7 @@
 | [圣诞工坊加速版](christmas-workshop-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-workshop-fast/README.md) |
 | [圣诞海岸混音版](christmas-coast-mix/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-coast-mix/README.md) |
 | [圣诞饼干工坊 v4](christmas-cookie-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-cookie-fast/README.md) |
+| [海岛双品订单合成](island-orders/index.html) | 合成 | Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries. | [说明](island-orders/README.md) |
 
 ## 静态网站
 
@@ -108,7 +109,7 @@
 
 各样本的 index.html 内嵌运行所需的图片、操作音效和代码，单文件离线可玩；合集首页的预览图和商标是额外的网站展示文件，需要与首页一起托管。
 
-GitHub 中保存首页、76 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
+GitHub 中保存首页、77 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
 
 ## 附加视频
 
@@ -729,3 +730,11 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 - 操作：Space 自动演示，Backspace 重试。
 - 结尾：四单完成、560 金币到账后进入视频 CTA，配乐连续混音并淡出。
 - [详细说明](christmas-cookie-fast/README.md)
+
+### 海岛双品订单合成
+
+Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and short character speech.
+
+- 操作：Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.
+- 结尾：Three completed orders and 480 coins; the final board holds. AUTO REPLAY restarts the automatic demo; RETRY resets without starting.
+- [详细说明](island-orders/README.md)

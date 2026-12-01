@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-01",
+  "sample": "island-orders",
+  "status": "rebuilt-core-sample",
+  "htmlSha256": "39c0f715059dc5b528fc83188fe25372f3f64fce41ed797d0cd986d13a111643",
+  "htmlBytes": 2137251,
+  "verified": {
+    "pass": true,
+    "errors": [],
+    "touch": "Reverse merge, relocated product, double-tap submission, resources 15/30; actual CDP touch inputs",
+    "lifecycle": "Auto pause/resume, hidden freeze, manual interruption and completion",
+    "layouts": [
+      {
+        "width": 320,
+        "height": 568,
+        "app": {
+          "x": 0.25,
+          "y": 0,
+          "width": 319.5,
+          "height": 568
+        },
+        "footer": {
+          "y": 518,
+          "height": 44
+        },
+        "scrollWidth": 320,
+        "innerWidth": 320,
+        "scrollHeight": 568,
+        "innerHeight": 568
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "app": {
+          "x": 0,
+          "y": 75.328125,
+          "width": 390,
+          "height": 693.328125
+        },
+        "footer": {
+          "y": 716.65625,
+          "height": 44
+        },
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 844,
+        "innerHeight": 844
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "app": {
+          "x": 312.3125,
+          "y": 0,
+          "width": 219.375,
+          "height": 390
+        },
+        "footer": {
+          "y": 356,
+          "height": 29
+        },
+        "scrollWidth": 844,
+        "innerWidth": 844,
+        "scrollHeight": 390,
+        "innerHeight": 390
+      }
+    ],
+    "offline": {
+      "success": true,
+      "networkRequests": 0,
+      "bytes": 2137251
+    },
+    "ending": {
+      "coins": 480,
+      "merges": 9
+    }
+  },
+  "additionalDragQa": {
+    "pass": true,
+    "wrongProductRejected": true,
+    "requestedProductAccepted": true
+  },
+  "manual": {
+    "actions": [
+      {
+        "kind": "merge",
+        "from": 30,
+        "to": 31
+      },
+      {
+        "kind": "merge",
+        "from": 32,
+        "to": 24
+      },
+      {
+        "kind": "serve",
+        "orderId": 0
+      },
+      {
+        "kind": "merge",
+        "from": 10,
+        "to": 37
+      },
+      {
+        "kind": "merge",
+        "from": 11,
+        "to": 37
+      },
+      {
+        "kind": "merge",
+        "from": 22,
+        "to": 45
+      },
+      {
+        "kind": "serve",
+        "orderId": 1
+      },
+      {
+        "kind": "merge",
+        "from": 16,
+        "to": 38
+      },
+      {
+        "kind": "merge",
+        "from": 17,
+        "to": 38
+      },
+      {
+        "kind": "merge",
+        "from": 44,
+        "to": 39
+      },
+      {
+        "kind": "merge",
+        "from": 40,
+        "to": 39
+      },
+      {
+        "kind": "serve",
+        "orderId": 2
+      }
+    ],
+    "coins": 480,
+    "merges": 9,
+    "errors": []
+  },
+  "visualReview": {
+    "verdict": "以短篇可玩广告原型评审：首步能找到，交单状态能读懂，但中盘缺少接力引导，终局也没有把480金币做成视觉高潮。未见可由静帧确认的P0/P1阻断。",
+    "blocking": [],
+    "scores": [
+      {
+        "dimension": "理念一致性",
+        "score": 7,
+        "evidence": "沿用参考的上方顾客、下方棋盘，并以官方JJ角色与食物重做为三张双品订单。六件目标开局不在盘上是设计要求，不扣分；问题是首屏没把同级二合一与交单目标连起来。"
+      },
+      {
+        "dimension": "视觉层级",
+        "score": 6,
+        "evidence": "双格描边能定位首对橙饮，但手势遮住左杯主体，MERGE压到上一行；亮蓝闪电、粉钻和醒目的AUTO PLAY同时抢注意力。终局GOOD JOB!不如顶部顾客区醒目。"
+      },
+      {
+        "dimension": "细节",
+        "score": 7,
+        "evidence": "果片、杯柄和托碟能帮助辨认道具，但无柄咖啡与带柄咖啡主要靠局部轮廓区分，缩小后容易扫成同一种。角色联系表里嘴型有区别，多格的眼眉、头姿和肩线近似。"
+      },
+      {
+        "dimension": "功能性（仅静帧可评）",
+        "score": 6,
+        "evidence": "中盘两单以绿底、SERV​ED和逐件勾选标出，280与120＋160一致；第三单虽是唯一未绿的卡片，却没有对应的棋盘提示。终局三单全勾、金币480可见，但PLAY AGAIN与RETRY看不出区别。"
+      },
+      {
+        "dimension": "创新",
+        "score": 5,
+        "evidence": "相较参考，一客双品和明确的已交付状态改变了订单呈现；顾客栏、资源栏与满格棋盘仍是熟悉的合成广告结构。角色表情差分可见，但不足以证明新的交互表现。"
+      }
+    ],
+    "polish": [
+      "把手势移到高亮格边缘，留全两杯轮廓；首步加一行“两个同级→一个升级品”的图示。",
+      "中盘突出唯一未完成的右侧订单，并用同色细框提示当前可合的一对前置食物，不把目标成品提前摆上盘。",
+      "降低盘内闪电和粉钻的饱和度，并拉开相邻咖啡等级的杯口或托碟轮廓，小屏不只靠杯柄辨认。",
+      "终局把“三单完成／+480”集中成一个结算焦点；若两个底部按钮都重开，只留一个，若行为不同则改成能区分结果的文案。"
+    ],
+    "limits": [
+      "角色采用自定义2D网格、已注册表情和音素提示，不是Live2D或3D。十帧联系表只能看造型差分，不能判断动作连贯性、口型同步或音效。",
+      "拖拽／双击、9次合成、总计480金币及离线包2.14MB是源码与测试所证，不作为视觉评分依据。终局截图比例不同，单张不足以判定深绿留边是适配故障。"
+    ]
+  },
+  "polishAppliedAfterStaticReview": [
+    "Active pending order receives a gold outline.",
+    "AUTO REPLAY explicitly starts a new automatic run; RETRY remains manual reset.",
+    "Completion message appears inside an empty bottom board row and never obscures a customer or the fixed mobile controls."
+  ],
+  "limitations": [
+    "Custom 2D mesh and expression animation, not native Live2D or 3D.",
+    "Static reviewer scores cannot measure actual audio or continuous motion.",
+    "Earlier business pilots remain rejected and unlisted."
+  ]
+}

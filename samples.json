@@ -4295,6 +4295,54 @@
       },
       "recordingSeconds": 20.16,
       "recordingCover": "christmas-cookie-fast/cover.jpg"
+    },
+    {
+      "id": "island-orders",
+      "name": "海岛双品订单合成",
+      "nameEn": "Island Orders",
+      "type": "合成",
+      "typeEn": "Merge",
+      "subtitle": "Island Orders",
+      "image": "preview.webp",
+      "desc": "Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and short character speech.",
+      "features": [
+        "Two-product orders",
+        "Real 2-to-1 upgrades",
+        "Animated customers",
+        "Auto Play",
+        "No BGM"
+      ],
+      "operation": "Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.",
+      "ending": "Three completed orders and 480 coins; the final board holds. AUTO REPLAY restarts the automatic demo; RETRY resets without starting.",
+      "reference": "Foodstars M02 board-order gameplay; adapted JJ artwork and two-product orders",
+      "entry": "island-orders/index.html",
+      "zip": "下载包/island-orders.zip",
+      "readme": "island-orders/README.md",
+      "htmlBytes": 2137251,
+      "zipBytes": 1765067,
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "characterSpeech": true
+      },
+      "sizeLimitBytes": 5000000,
+      "htmlSha256": "39c0f715059dc5b528fc83188fe25372f3f64fce41ed797d0cd986d13a111643",
+      "zipSha256": "739559b8cf60d16e5fae0a66da2678b61a294191588b7c78ff4f01c045bfd083",
+      "previewSha256": "544c99420bda51db630d9b7c0d08b62bbc3b44c4a68d570b695a96cbcad95e04",
+      "updated": "2026-12-01",
+      "revision": "island-orders-rebuilt-20261201",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": true,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        }
+      },
+      "qualityStatus": "rebuilt-core-sample",
+      "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf"
     }
   ],
   "archive": {

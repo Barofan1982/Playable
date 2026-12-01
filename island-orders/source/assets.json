@@ -1,0 +1,588 @@
+{
+  "items": {
+    "juice1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\果汁\\chess_40414.png",
+      "bounds": [
+        0,
+        0,
+        116,
+        142
+      ]
+    },
+    "juice2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\果汁\\chess_40407.png",
+      "bounds": [
+        0,
+        0,
+        131,
+        143
+      ]
+    },
+    "juice3": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\果汁\\chess_40402.png",
+      "bounds": [
+        0,
+        0,
+        110,
+        143
+      ]
+    },
+    "bread1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41201.png",
+      "bounds": [
+        7,
+        5,
+        148,
+        115
+      ]
+    },
+    "bread2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41203.png",
+      "bounds": [
+        8,
+        5,
+        158,
+        126
+      ]
+    },
+    "bread3": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\烘焙美食\\chess_41216.png",
+      "bounds": [
+        9,
+        0,
+        146,
+        113
+      ]
+    },
+    "coffee1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_10302.png",
+      "bounds": [
+        3,
+        4,
+        116,
+        132
+      ]
+    },
+    "coffee2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_10305.png",
+      "bounds": [
+        9,
+        8,
+        134,
+        138
+      ]
+    },
+    "coffee3": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_10307.png",
+      "bounds": [
+        5,
+        3,
+        148,
+        134
+      ]
+    },
+    "dessert1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\美味甜品\\chess_40602.png",
+      "bounds": [
+        12,
+        5,
+        160,
+        132
+      ]
+    },
+    "dessert2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\美味甜品\\chess_40603.png",
+      "bounds": [
+        11,
+        0,
+        156,
+        133
+      ]
+    },
+    "dessert3": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\美味甜品\\chess_40606.png",
+      "bounds": [
+        10,
+        0,
+        154,
+        129
+      ]
+    },
+    "tea1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_10406.png",
+      "bounds": [
+        0,
+        0,
+        116,
+        129
+      ]
+    },
+    "tea2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_10407.png",
+      "bounds": [
+        8,
+        4,
+        146,
+        142
+      ]
+    },
+    "tea3": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_10408.png",
+      "bounds": [
+        6,
+        3,
+        126,
+        138
+      ]
+    },
+    "fruit1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果蔬菜小食\\chess_40108.png",
+      "bounds": [
+        0,
+        0,
+        130,
+        130
+      ]
+    },
+    "fruit2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果蔬菜小食\\chess_40113.png",
+      "bounds": [
+        0,
+        0,
+        122,
+        131
+      ]
+    },
+    "fruit3": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\水果蔬菜小食\\chess_40114.png",
+      "bounds": [
+        0,
+        0,
+        124,
+        139
+      ]
+    },
+    "gen-cold0": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_20202.png",
+      "bounds": [
+        9,
+        4,
+        146,
+        116
+      ]
+    },
+    "gen-bake0": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\炊具_备菜台\\chess_30107.png",
+      "bounds": [
+        0,
+        0,
+        130,
+        139
+      ]
+    },
+    "gen-brew0": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\咖啡、茶棋子\\chess_10309.png",
+      "bounds": [
+        13,
+        4,
+        132,
+        140
+      ]
+    },
+    "energy1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\能量棋子切图(描边 光影调整)\\chess_50104.png",
+      "bounds": [
+        3,
+        18,
+        134,
+        120
+      ]
+    },
+    "energy2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\能量棋子切图(描边 光影调整)\\chess_50105.png",
+      "bounds": [
+        6,
+        13,
+        140,
+        132
+      ]
+    },
+    "gem1": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\资源棋子\\钻石\\chess_50203.png",
+      "bounds": [
+        5,
+        14,
+        131,
+        118
+      ]
+    },
+    "gem2": {
+      "source": "D:\\Test\\Juicy Journey\\棋子\\资源棋子\\钻石\\chess_50204.png",
+      "bounds": [
+        3,
+        11,
+        136,
+        128
+      ]
+    },
+    "coin": {
+      "source": "D:\\Test\\Juicy Journey\\可玩广告\\coast-merge\\source\\assets-jj\\gold-coin.png",
+      "bounds": [
+        0,
+        0,
+        169,
+        192
+      ]
+    },
+    "logo": {
+      "source": "D:\\Test\\Juicy Journey\\可玩广告\\corn\\juicy-journey-logo.webp",
+      "bounds": [
+        0,
+        0,
+        200,
+        106
+      ]
+    }
+  },
+  "portraits": {
+    "zuri": {
+      "source": "C:\\Users\\barof\\.codex\\generated_images\\01a0f0d3-992c-7580-89c0-f627726f7a55\\exec-2a2f794b-c5e2-47a8-83c6-f3aaa8c009ec.png",
+      "grid": [
+        4,
+        3
+      ],
+      "tile": [
+        360,
+        360
+      ],
+      "registration": [
+        {
+          "frame": 0,
+          "correlation": 1.0,
+          "translation": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "frame": 1,
+          "correlation": 0.988,
+          "translation": [
+            -1.68,
+            1.08
+          ]
+        },
+        {
+          "frame": 2,
+          "correlation": 0.9779,
+          "translation": [
+            -2.09,
+            1.67
+          ]
+        },
+        {
+          "frame": 3,
+          "correlation": 0.9838,
+          "translation": [
+            -1.87,
+            1.33
+          ]
+        },
+        {
+          "frame": 4,
+          "correlation": 0.9874,
+          "translation": [
+            -0.79,
+            0.79
+          ]
+        },
+        {
+          "frame": 5,
+          "correlation": 0.9834,
+          "translation": [
+            -1.01,
+            0.85
+          ]
+        },
+        {
+          "frame": 6,
+          "correlation": 0.9876,
+          "translation": [
+            -1.08,
+            0.87
+          ]
+        },
+        {
+          "frame": 7,
+          "correlation": 0.9875,
+          "translation": [
+            -1.11,
+            1.02
+          ]
+        },
+        {
+          "frame": 8,
+          "correlation": 0.9681,
+          "translation": [
+            -0.79,
+            1.09
+          ]
+        },
+        {
+          "frame": 9,
+          "correlation": 0.9755,
+          "translation": [
+            -1.07,
+            1.16
+          ]
+        },
+        {
+          "frame": 10,
+          "correlation": 0.9752,
+          "translation": [
+            -1.18,
+            1.32
+          ]
+        },
+        {
+          "frame": 11,
+          "correlation": 0.9749,
+          "translation": [
+            -1.01,
+            1.27
+          ]
+        }
+      ],
+      "type": "2D mesh rig with registered expression textures; not Live2D/Spine"
+    },
+    "chloe": {
+      "source": "C:\\Users\\barof\\.codex\\generated_images\\01a0f0d3-992c-7580-89c0-f627726f7a55\\exec-1172ecce-ffa8-4eb3-8751-6b597debe5f2.png",
+      "grid": [
+        4,
+        3
+      ],
+      "tile": [
+        360,
+        360
+      ],
+      "registration": [
+        {
+          "frame": 0,
+          "correlation": 1.0,
+          "translation": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "frame": 1,
+          "correlation": 0.9917,
+          "translation": [
+            0.22,
+            -0.14
+          ]
+        },
+        {
+          "frame": 2,
+          "correlation": 0.9939,
+          "translation": [
+            0.38,
+            -0.11
+          ]
+        },
+        {
+          "frame": 3,
+          "correlation": 0.9918,
+          "translation": [
+            0.27,
+            -0.19
+          ]
+        },
+        {
+          "frame": 4,
+          "correlation": 0.9721,
+          "translation": [
+            0.28,
+            -0.82
+          ]
+        },
+        {
+          "frame": 5,
+          "correlation": 0.971,
+          "translation": [
+            0.23,
+            -0.7
+          ]
+        },
+        {
+          "frame": 6,
+          "correlation": 0.9406,
+          "translation": [
+            0.16,
+            -0.51
+          ]
+        },
+        {
+          "frame": 7,
+          "correlation": 0.9836,
+          "translation": [
+            0.49,
+            -0.69
+          ]
+        },
+        {
+          "frame": 8,
+          "correlation": 0.9365,
+          "translation": [
+            -0.07,
+            -0.01
+          ]
+        },
+        {
+          "frame": 9,
+          "correlation": 0.8985,
+          "translation": [
+            0.24,
+            0.09
+          ]
+        },
+        {
+          "frame": 10,
+          "correlation": 0.9236,
+          "translation": [
+            0.53,
+            0.01
+          ]
+        },
+        {
+          "frame": 11,
+          "correlation": 0.9744,
+          "translation": [
+            0.69,
+            -0.26
+          ]
+        }
+      ],
+      "type": "2D mesh rig with registered expression textures; not Live2D/Spine"
+    },
+    "kai": {
+      "source": "C:\\Users\\barof\\.codex\\generated_images\\01a0f0d3-992c-7580-89c0-f627726f7a55\\exec-7c7f5893-d9ff-492e-b3dc-5edd4bbb1c08.png",
+      "grid": [
+        4,
+        3
+      ],
+      "tile": [
+        360,
+        360
+      ],
+      "registration": [
+        {
+          "frame": 0,
+          "correlation": 1.0,
+          "translation": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "frame": 1,
+          "correlation": 0.9616,
+          "translation": [
+            0.24,
+            0.05
+          ]
+        },
+        {
+          "frame": 2,
+          "correlation": 0.961,
+          "translation": [
+            0.62,
+            0.21
+          ]
+        },
+        {
+          "frame": 3,
+          "correlation": 0.9646,
+          "translation": [
+            0.27,
+            0.11
+          ]
+        },
+        {
+          "frame": 4,
+          "correlation": 0.9789,
+          "translation": [
+            0.22,
+            -0.5
+          ]
+        },
+        {
+          "frame": 5,
+          "correlation": 0.9746,
+          "translation": [
+            0.16,
+            -0.48
+          ]
+        },
+        {
+          "frame": 6,
+          "correlation": 0.9778,
+          "translation": [
+            0.61,
+            -0.62
+          ]
+        },
+        {
+          "frame": 7,
+          "correlation": 0.9784,
+          "translation": [
+            0.31,
+            -0.49
+          ]
+        },
+        {
+          "frame": 8,
+          "correlation": 0.9854,
+          "translation": [
+            0.45,
+            0.19
+          ]
+        },
+        {
+          "frame": 9,
+          "correlation": 0.9615,
+          "translation": [
+            0.86,
+            0.56
+          ]
+        },
+        {
+          "frame": 10,
+          "correlation": 0.9772,
+          "translation": [
+            1.05,
+            0.46
+          ]
+        },
+        {
+          "frame": 11,
+          "correlation": 0.9906,
+          "translation": [
+            0.59,
+            0.51
+          ]
+        }
+      ],
+      "type": "2D mesh rig with registered expression textures; not Live2D/Spine"
+    }
+  },
+  "generated": {
+    "cafe": {
+      "tool": "Built-in imagegen",
+      "source": "C:\\Users\\barof\\.codex\\generated_images\\01a0f0d3-992c-7580-89c0-f627726f7a55\\exec-4e6f15a1-4910-4dbb-868d-889cea6ce8cb.png",
+      "purpose": "Original JJ-style tropical cafe background; no competitor art"
+    }
+  },
+  "sourceReference": "M02-FSJJ007-gameplay.mp4 (9.5–30.0s of source)",
+  "composition": "7x9 board; 3 simultaneous two-product orders; categorized items; explicit delivery and currency arrival."
+}

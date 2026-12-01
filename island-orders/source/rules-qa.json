@@ -1,0 +1,132 @@
+{
+  "initialOrdersAbsent": true,
+  "freeMerges": true,
+  "normalMerges": 9,
+  "coins": 480,
+  "stationarySuppliers": true,
+  "energy15And30": true,
+  "rewardLedger": true,
+  "perturbations": [
+    {
+      "seed": 1,
+      "actions": 12
+    },
+    {
+      "seed": 2,
+      "actions": 9
+    },
+    {
+      "seed": 3,
+      "actions": 10
+    },
+    {
+      "seed": 4,
+      "actions": 10
+    },
+    {
+      "seed": 5,
+      "actions": 9
+    },
+    {
+      "seed": 6,
+      "actions": 10
+    },
+    {
+      "seed": 7,
+      "actions": 10
+    },
+    {
+      "seed": 8,
+      "actions": 11
+    },
+    {
+      "seed": 9,
+      "actions": 12
+    },
+    {
+      "seed": 10,
+      "actions": 12
+    },
+    {
+      "seed": 11,
+      "actions": 12
+    },
+    {
+      "seed": 12,
+      "actions": 10
+    },
+    {
+      "seed": 13,
+      "actions": 9
+    },
+    {
+      "seed": 14,
+      "actions": 11
+    },
+    {
+      "seed": 15,
+      "actions": 10
+    },
+    {
+      "seed": 16,
+      "actions": 10
+    },
+    {
+      "seed": 17,
+      "actions": 10
+    },
+    {
+      "seed": 18,
+      "actions": 11
+    },
+    {
+      "seed": 19,
+      "actions": 10
+    },
+    {
+      "seed": 20,
+      "actions": 11
+    },
+    {
+      "seed": 21,
+      "actions": 10
+    },
+    {
+      "seed": 22,
+      "actions": 11
+    },
+    {
+      "seed": 23,
+      "actions": 12
+    },
+    {
+      "seed": 24,
+      "actions": 11
+    },
+    {
+      "seed": 25,
+      "actions": 11
+    },
+    {
+      "seed": 26,
+      "actions": 11
+    },
+    {
+      "seed": 27,
+      "actions": 10
+    },
+    {
+      "seed": 28,
+      "actions": 11
+    },
+    {
+      "seed": 29,
+      "actions": 9
+    },
+    {
+      "seed": 30,
+      "actions": 10
+    }
+  ],
+  "failure": true
+}
