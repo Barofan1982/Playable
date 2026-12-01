@@ -4318,8 +4318,8 @@
       "entry": "island-orders/index.html",
       "zip": "下载包/island-orders.zip",
       "readme": "island-orders/README.md",
-      "htmlBytes": 1976694,
-      "zipBytes": 1650030,
+      "htmlBytes": 1976807,
+      "zipBytes": 1649470,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -4327,11 +4327,11 @@
         "characterSpeech": false
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "abd6031e9531e5ebb530e3c4a5180b3028ec4b6db9bb6ad4c5b3b6cde5548677",
-      "zipSha256": "802eb9274a61ffb563ed2171c0dc002878580dcad08717ff419bb3168cb469ff",
-      "previewSha256": "544c99420bda51db630d9b7c0d08b62bbc3b44c4a68d570b695a96cbcad95e04",
+      "htmlSha256": "70f6d19739d223be4df1cb2b8cd7e02f722125375f09102fa1d98295e1e05d5d",
+      "zipSha256": "f41c3a04f25bdd6a30acf7af1ac2f6315436fb2518982daeb891eb7adc6e71d6",
+      "previewSha256": "999cef39b8930ae28444d8d37bc149451559f669e288d0356837365ff3ebb3de",
       "updated": "2026-12-01",
-      "revision": "island-orders-no-voices-20261201",
+      "revision": "island-orders-chloe-scale-20261201",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {

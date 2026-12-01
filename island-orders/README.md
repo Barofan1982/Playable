@@ -14,7 +14,7 @@ No background music or music switch. User-triggered gameplay effects pause when 
 
 ## Character presentation
 
-Zuri, Kai and Chloe use half-body artwork based on official local JJ references, registered expression atlases, a constrained neck/head mesh, blinking, gaze/attention movement and a short completion nod. Speech-driven mouth changes remain inactive while character speech is disabled. This is custom Canvas 2D character animation, not native Live2D, Spine, or a 3D skeletal model.
+Zuri, Kai and Chloe use half-body artwork based on official local JJ references, registered expression atlases, a constrained neck/head mesh, blinking, gaze/attention movement and a short completion nod. Chloe uses a separate 154×154 portrait box instead of the adult 188×188 box (18% smaller), with a lower top position and her face above the order card. Her source artwork retains its aspect ratio. Speech-driven mouth changes remain inactive while character speech is disabled. This is custom Canvas 2D character animation, not native Live2D, Spine, or a 3D skeletal model.
 
 ## Build and replacement interfaces
 

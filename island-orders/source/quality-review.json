@@ -2,8 +2,8 @@
   "date": "2026-12-01",
   "sample": "island-orders",
   "status": "rebuilt-core-sample",
-  "htmlSha256": "abd6031e9531e5ebb530e3c4a5180b3028ec4b6db9bb6ad4c5b3b6cde5548677",
-  "htmlBytes": 1976694,
+  "htmlSha256": "70f6d19739d223be4df1cb2b8cd7e02f722125375f09102fa1d98295e1e05d5d",
+  "htmlBytes": 1976807,
   "verified": {
     "pass": true,
     "errors": [],
@@ -214,7 +214,23 @@
       "coins": 480,
       "merges": 9,
       "errors": [],
-      "htmlBytes": 1976694
+      "htmlBytes": 1976807
     }
+  },
+  "portraitCorrection": {
+    "person": "chloe",
+    "beforeBox": {
+      "width": 188,
+      "height": 188,
+      "y": 56
+    },
+    "afterBox": {
+      "width": 154,
+      "height": 154,
+      "y": 74
+    },
+    "scaleChangePercent": -18.09,
+    "sourceArtUnchanged": true,
+    "visualReview": "First-frame and mobile portrait composition inspected; expressions remain active."
   }
 }

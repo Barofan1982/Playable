@@ -366,6 +366,7 @@ function shadow(x,y,r=29){oval(x,y,r,5,'#2b5a5219')}
 function orderState(id){return S.orders[id]}
 function status(id){return orderState(id)?.status||'open'}
 function orderX(id){return 10+236*id}
+function customerBox(o){const w=o.person==='chloe'?154:188;return{x:orderX(o.id)+114-w/2,y:o.person==='chloe'?74:56,w,h:w}}
 function orderPoint(id){return{x:orderX(id)+114,y:240}}
 function setAnnouncement(t){document.querySelector('#announce').textContent=t}
 function controls(){autoButton.disabled=!ready;autoButton.textContent=finishedAt!=null?'AUTO REPLAY':auto?(paused?'RESUME':'PAUSE'):'AUTO PLAY'}
@@ -408,7 +409,7 @@ function drawBackground(){c.drawImage(images.cafe,0,0,W,H);c.fillStyle=gradient(
 function wallet(x,w,id,value){c.save();c.shadowColor='#28575025';c.shadowBlur=6;c.shadowOffsetY=3;box(x,13,w,39,20,gradient(0,13,0,39,'#fffdf0','#f8e7c6'),'#ffffffb0');c.restore();art(id,x+17,31,49,49);text(String(value),x+w*.59,33,27,'#426b62',900)}
 function drawHUD(){art('logo',85,31,148,64);wallet(176,151,'energy1',S.energy);wallet(349,162,'coin',S.coins);wallet(533,162,'gem1',S.gems)}
 function drawOrders(dt){const attention=pointer?.dragged?pointer.p:(autoPose()||(guide&&!auto?P(guide.from??guide.index):null));
- for(const o of orders){const x=orderX(o.id),st=status(o.id),all=st!=='open'||R.ready(S,o.id),isConcern=concerns[o.id]!=null&&clock-concerns[o.id]<1000;let mood=st==='complete'||st==='serving'&&serving&&clock-serving.start>370?'happy':isConcern?'concern':'idle';const active=o.id===focused;const speech=audio.speech(o.person);c.save();c.globalAlpha=st==='complete'?.94:1;shadow(x+114,229,61);rigs[o.person].draw(c,{x:x+20,y:56,w:188,h:188},clock,{mood,attention:active?attention:null,speech,dt});c.restore();
+ for(const o of orders){const x=orderX(o.id),st=status(o.id),all=st!=='open'||R.ready(S,o.id),isConcern=concerns[o.id]!=null&&clock-concerns[o.id]<1000;let mood=st==='complete'||st==='serving'&&serving&&clock-serving.start>370?'happy':isConcern?'concern':'idle';const active=o.id===focused;const speech=audio.speech(o.person);c.save();c.globalAlpha=st==='complete'?.94:1;shadow(x+114,229,61);rigs[o.person].draw(c,customerBox(o),clock,{mood,attention:active?attention:null,speech,dt});c.restore();
   c.save();c.shadowColor='#245a5430';c.shadowBlur=8;c.shadowOffsetY=4;c.lineWidth=active&&!all?3:2;box(x,208,228,76,18,all?gradient(0,208,0,284,'#d9f5bb','#a5d486'):gradient(0,208,0,284,'#fffcf1','#f0ead7'),all?'#f5ffde':active?'#dfb868':'#fffdf0');c.restore();
   for(let j=0;j<2;j++){const need=o.needs[j],has=st!=='open'||findNeed(need.kind,need.level)>=0,px=x+61+j*102;oval(px,250,34,5,'#506c6017');if(has){c.save();c.globalAlpha=.55+.08*Math.sin(clock/330);box(px-38,211,76,50,12,'#95c9695c');c.restore()}art(need.kind+need.level,px,235,69,58);if(has){oval(px+31,248,10,10,'#faffed');text('✓',px+31,249,15,'#4c8955')}}
   art('coin',x+93,272,21,21);text('+'+o.reward,x+130,272,20,'#80683c',900);if(all){box(x+75,188,78,27,12,st==='complete'?'#4b9a7d':'#63a64e','#f5ffde');text(st==='complete'?'SERVED':'SERVE',x+114,202,16,'#fffef0')}

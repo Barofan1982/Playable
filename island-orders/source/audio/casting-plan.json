@@ -1,0 +1,53 @@
+{
+  "status": "proposed-not-generated-or-approved",
+  "previousIssue": "The generic OpenAI shimmer voice was assigned to Chloe without establishing or validating a character-specific voice.",
+  "preferredRouteWithoutReferenceAudio": {
+    "provider": "ElevenLabs",
+    "designModel": "eleven_ttv_v3",
+    "speechModel": "eleven_v3",
+    "workflow": "Generate three candidate voices per role, evaluate three contrasting lines per candidate against the character artwork, then save one voice_id for consistent dialogue generation.",
+    "documentation": "https://elevenlabs.io/docs/eleven-creative/voices/voice-design"
+  },
+  "routeWithExistingCharacterAudio": {
+    "provider": "Fish Audio",
+    "model": "s2.1-pro",
+    "identity": "reference_id or reference audio",
+    "workflow": "Create a reusable reference voice from authorized character audio, then generate new lines using that same identity.",
+    "documentation": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+  },
+  "localAlternative": {
+    "designModel": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "speechModel": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "workflow": "Design a suitable reference clip, then reuse its voice_clone_prompt with the Base model.",
+    "installedOrBenchmarkedHere": false,
+    "documentation": "https://github.com/QwenLM/Qwen3-TTS#voice-design-then-clone"
+  },
+  "roles": {
+    "chloe": {
+      "direction": "A natural youthful girl character: light, clear, curious and warm. Short conversational phrases and spontaneous gratitude. Avoid breathy adult delivery, pinched squeaking and exaggerated baby talk.",
+      "auditionLines": ["Could I have these, please?", "Yay! Thank you!", "Oh, that looks delicious!"],
+      "selectedVoiceId": null,
+      "approved": false
+    },
+    "zuri": {
+      "direction": "An adult woman with a warm, confident, outgoing character voice. Clear relaxed diction, lively but controlled expression and natural American English. Do not infer an accent from appearance.",
+      "auditionLines": ["Juice and a bagel, please.", "Perfect! Thank you.", "Oh, that looks delicious!"],
+      "selectedVoiceId": null,
+      "approved": false
+    },
+    "kai": {
+      "direction": "A youthful adult man with a friendly, easygoing and natural conversational voice. Comfortable mid-low resonance, no announcer delivery and no exaggerated swagger.",
+      "auditionLines": ["Coffee and dessert, please.", "Exactly what I wanted!", "Oh, that looks delicious!"],
+      "selectedVoiceId": null,
+      "approved": false
+    }
+  },
+  "acceptance": [
+    "Character age impression and personality fit in the actual scene.",
+    "Consistent voice identity across requests, thanks and surprise.",
+    "Natural English diction, breathing and phrase stress.",
+    "No obvious artifacts or unnatural pinched delivery.",
+    "Generate and align mouth cues only after selecting the final audio.",
+    "The playable embeds pre-generated audio and performs no runtime TTS requests."
+  ]
+}
