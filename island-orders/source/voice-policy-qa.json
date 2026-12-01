@@ -1,0 +1,17 @@
+{
+  "pass": true,
+  "characterSpeechEmbedded": false,
+  "speechDrivenMouthMovement": false,
+  "expressionsRetained": true,
+  "gameplayEffects": [
+    "merge",
+    "tap",
+    "serve",
+    "coin",
+    "win"
+  ],
+  "coins": 480,
+  "merges": 9,
+  "errors": [],
+  "htmlBytes": 1976694
+}

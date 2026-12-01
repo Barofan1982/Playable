@@ -10,15 +10,15 @@ Auto Play uses legal actions on the current board. Pause and resume using the sa
 
 Supply makers cost one energy per ingredient and supply unmet product families. Food merges cost no energy. Same-level energy and gems merge two into one; double-tap to claim 15 before merging or 30 after merging. A single tap never claims a resource. A genuinely unrecoverable board displays failure and can be retried.
 
-No background music or music switch. User-triggered effects and short AI-generated customer voices pause when the page is hidden. All assets and audio are embedded; index.html works offline and is below 5,000,000 bytes.
+No background music or music switch. User-triggered gameplay effects pause when the page is hidden. Character speech is disabled and its audio is excluded from release HTML after the generic voice casting was rejected. All runtime assets are embedded; index.html works offline and is below 5,000,000 bytes.
 
 ## Character presentation
 
-Zuri, Kai and Chloe use half-body artwork based on official local JJ references, registered expression atlases, a constrained neck/head mesh, blinking, gaze/attention movement, a short completion nod and phoneme-timed mouth changes. This is custom Canvas 2D character animation, not native Live2D, Spine, or a 3D skeletal model. Customer voices are AI-generated.
+Zuri, Kai and Chloe use half-body artwork based on official local JJ references, registered expression atlases, a constrained neck/head mesh, blinking, gaze/attention movement and a short completion nod. Speech-driven mouth changes remain inactive while character speech is disabled. This is custom Canvas 2D character animation, not native Live2D, Spine, or a 3D skeletal model.
 
 ## Build and replacement interfaces
 
-Run `node source/build.cjs` to rebuild the standalone HTML. Run `node source/rules-qa.cjs` to check the game rules. Source asset provenance is in source/assets.json and [ASSET-NOTES.md](ASSET-NOTES.md).
+Run `node source/build.cjs` to rebuild the standalone HTML. Run `node source/rules-qa.cjs` to check the game rules. Source asset provenance is in source/assets.json and [ASSET-NOTES.md](ASSET-NOTES.md). source/audio/policy.json disables character speech and requires an explicitly approved list of voice keys before any speech can be embedded. Restoring the rejected files alone cannot re-enable them.
 
 - `window.__JJ.replacePortrait(person, image)`: replace a 4×3 registered expression atlas; update the eye/mouth/neck coordinates in source/portraits.js when its geometry changes.
 - `window.__JJ.replaceVoice(key, {src, text, duration, mouthCues})`: replace a customer clip and its `{start,end,value}` phoneme cues. Keys: zuri.request/thanks, kai.request/thanks, chloe.request/thanks.

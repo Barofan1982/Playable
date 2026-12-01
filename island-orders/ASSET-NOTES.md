@@ -4,7 +4,7 @@ Logo, coin, item and resource sprites come from the local Juicy Journey asset li
 
 Half-body expression atlases were generated using the local official Zuri-3d.png, Kai-3d.png and Chloe-3d.png references under Juicy Journey/3d人设. A newly generated tropical cafe scene forms the background. The atlases are technically registered before use; they are not original-game animation rigs. Twelve expressions are arranged in four columns and three rows.
 
-Six brief English character clips are AI-generated with OpenAI gpt-4o-mini-tts. Source text, duration and mouth cues are stored in source/audio/manifest.json. Voice assets use embedded mono MP3. Runtime requires no API key or network. Mouth timing was extracted using [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync); the browser uses the resulting JSON and does not load Rhubarb.
+Six brief English character clips were AI-generated with OpenAI gpt-4o-mini-tts. The user rejected this voice casting, particularly the child's voice, because it did not fit the characters. These clips are retained as rejected source history and are excluded from release HTML by source/audio/policy.json. Source text, duration and mouth cues remain in source/audio/manifest.json; this does not constitute voice approval. Mouth timing was extracted using [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync). Voice and lip-sync interfaces remain available for future approved assets; the current release has no character speech or speech-driven mouth animation.
 
 Gameplay effects are authored with Web Audio oscillators and short filtered noise. No BGM is included.
 

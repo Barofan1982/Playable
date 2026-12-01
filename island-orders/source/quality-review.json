@@ -2,8 +2,8 @@
   "date": "2026-12-01",
   "sample": "island-orders",
   "status": "rebuilt-core-sample",
-  "htmlSha256": "39c0f715059dc5b528fc83188fe25372f3f64fce41ed797d0cd986d13a111643",
-  "htmlBytes": 2137251,
+  "htmlSha256": "abd6031e9531e5ebb530e3c4a5180b3028ec4b6db9bb6ad4c5b3b6cde5548677",
+  "htmlBytes": 1976694,
   "verified": {
     "pass": true,
     "errors": [],
@@ -194,5 +194,27 @@
     "Custom 2D mesh and expression animation, not native Live2D or 3D.",
     "Static reviewer scores cannot measure actual audio or continuous motion.",
     "Earlier business pilots remain rejected and unlisted."
-  ]
+  ],
+  "audioReview": {
+    "decision": "rejected-voice-casting",
+    "reason": "Generic voices did not fit character age and identity; child voice was specifically rejected. Playback and lip sync checks were insufficient for voice approval.",
+    "releaseAction": "All six speech clips excluded from release HTML; speech-driven mouth animation inactive; gameplay effects retained.",
+    "qa": {
+      "pass": true,
+      "characterSpeechEmbedded": false,
+      "speechDrivenMouthMovement": false,
+      "expressionsRetained": true,
+      "gameplayEffects": [
+        "merge",
+        "tap",
+        "serve",
+        "coin",
+        "win"
+      ],
+      "coins": 480,
+      "merges": 9,
+      "errors": [],
+      "htmlBytes": 1976694
+    }
+  }
 }

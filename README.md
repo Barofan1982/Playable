@@ -733,7 +733,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 
 ### 海岛双品订单合成
 
-Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and short character speech.
+Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and independent gameplay effects.
 
 - 操作：Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.
 - 结尾：Three completed orders and 480 coins; the final board holds. AUTO REPLAY restarts the automatic demo; RETRY resets without starting.

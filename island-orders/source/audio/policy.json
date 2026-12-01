@@ -1,0 +1,7 @@
+{
+  "characterSpeechEnabled": false,
+  "approvedVoiceKeys": [],
+  "reviewStatus": "rejected-voice-casting",
+  "reason": "The generic synthesized voices were not validated against character age, identity or personality. The user rejected them, especially Chloe. Keep them out of release HTML until role-matched listening review is complete.",
+  "gameplayEffectsEnabled": true
+}

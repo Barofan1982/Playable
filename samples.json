@@ -4304,7 +4304,7 @@
       "typeEn": "Merge",
       "subtitle": "Island Orders",
       "image": "preview.webp",
-      "desc": "Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and short character speech.",
+      "desc": "Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and independent gameplay effects.",
       "features": [
         "Two-product orders",
         "Real 2-to-1 upgrades",
@@ -4318,20 +4318,20 @@
       "entry": "island-orders/index.html",
       "zip": "下载包/island-orders.zip",
       "readme": "island-orders/README.md",
-      "htmlBytes": 2137251,
-      "zipBytes": 1765067,
+      "htmlBytes": 1976694,
+      "zipBytes": 1650030,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true,
-        "characterSpeech": true
+        "characterSpeech": false
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "39c0f715059dc5b528fc83188fe25372f3f64fce41ed797d0cd986d13a111643",
-      "zipSha256": "739559b8cf60d16e5fae0a66da2678b61a294191588b7c78ff4f01c045bfd083",
+      "htmlSha256": "abd6031e9531e5ebb530e3c4a5180b3028ec4b6db9bb6ad4c5b3b6cde5548677",
+      "zipSha256": "802eb9274a61ffb563ed2171c0dc002878580dcad08717ff419bb3168cb469ff",
       "previewSha256": "544c99420bda51db630d9b7c0d08b62bbc3b44c4a68d570b695a96cbcad95e04",
       "updated": "2026-12-01",
-      "revision": "island-orders-rebuilt-20261201",
+      "revision": "island-orders-no-voices-20261201",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
