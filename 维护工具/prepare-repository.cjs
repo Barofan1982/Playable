@@ -19,7 +19,7 @@ for(const file of ['build.py','kitchen_art.py','winter_art.py','pine-bow.webp','
 files.add('media/cozy-christmas-swing.m4a');
 for(const name of ['christmas-treasure-fast','christmas-workshop-fast','christmas-coast-mix','christmas-dinner-match','christmas-tree-tiles','christmas-orchard','christmas-sushi-wreath'])files.add('media/recordings/'+name+'.mp4');
 for(const file of fs.readdirSync(path.join(root,'维护工具/christmas-recording'))){
- if(/\.(py|js|webp|png)$/.test(file))files.add('维护工具/christmas-recording/'+file);
+ if(/\.(py|js|webp|png|html)$/.test(file))files.add('维护工具/christmas-recording/'+file);
 }
 
 files.add('washface.mp4');

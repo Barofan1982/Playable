@@ -22,6 +22,7 @@ async def check(pw,row):
  const a=document.querySelector('#auto');return a&&!a.disabled;
 }""",timeout=35000)
  await p.wait_for_timeout(2500 if 'sushi' in slug else 500)
+ await p.evaluate("document.addEventListener('jj:result',()=>{window.__recordedSettlement=window.__JJ?.getState?.()})")
  preview=await p.screenshot()
  Image.open(io.BytesIO(preview)).convert('RGB').save(ROOT/slug/'preview.webp',quality=90)
  await p.evaluate("""()=>{const m=document.createElement('div');m.id='record-calibration';m.style.cssText='position:fixed;inset:0;background:rgb(0,255,128);z-index:2147483647';document.body.append(m)}""")
@@ -37,6 +38,9 @@ async def check(pw,row):
   await p.screenshot(path=str(OUT/(slug+'-failed.png')))
   await b.close();return
  state=await p.evaluate('recordAudio.state()')
+ state['settlement']=await p.evaluate('window.__recordedSettlement||null')
+ if slug=='christmas-cookie-fast':
+  final=state['settlement'];assert final['completed']==[0,1,2,3] and final['coins']==560 and final['displayCoins']==560 and not final['motion'] and not final['serving'],final
  await p.screenshot(path=str(OUT/(slug+'-end.png')))
  state['errors']=errors;state['slug']=slug
  print(slug,{k:v for k,v in state.items() if k!='hits'},'sfx',len(state['hits']),flush=True)

@@ -4236,6 +4236,65 @@
         "musicMix": true
       },
       "recordingSeconds": 22.97
+    },
+    {
+      "id": "christmas-cookie-fast",
+      "name": "圣诞饼干工坊 v4",
+      "nameEn": "Christmas Cookie Orders v4",
+      "type": "合成",
+      "typeEn": "Merge",
+      "subtitle": "Christmas Cookie Orders v4",
+      "image": "preview.webp",
+      "desc": "760660 v4 录屏版。保留四个真实订单、八次食材合成、560 金币完整到账，以及 v3 的 Sera/Zoey 构图调整。隐藏教学遮挡和底部空栏，棋盘保持原始等比格位。动作按 1.3 倍速运行，每次新产物留出识别时间。 使用与前七款相同的 Suno Cozy Christmas Swing AAC，1.3 倍速、保持音高；同一套采样合成音，收款音降低音量。视频 CTA 以 1.3 倍速播放，原声与 BGM 连续混合，最后 0.9 秒淡出。",
+      "operation": "Space 自动演示，Backspace 重试。",
+      "ending": "四单完成、560 金币到账后进入视频 CTA，配乐连续混音并淡出。",
+      "derivedFrom": "christmas-cookie-orders",
+      "entry": "christmas-cookie-fast/index.html",
+      "zip": "下载包/christmas-cookie-fast.zip",
+      "readme": "christmas-cookie-fast/README.md",
+      "htmlBytes": 2273589,
+      "htmlSha256": "75dd096e4b97343271c1504e6449efa1f3d099d04885da5279fd29aeb027e6e5",
+      "zipBytes": 2293466,
+      "zipSha256": "bcc712a732643b33f2ff517e4f96125df132daa3e7a4fdb5943dc8b70e27d28b",
+      "previewSha256": "58645a5fc2185fae75b9c0598bb1d35de4b24a2dadbff43009b27cc652ffd358",
+      "audio": {
+        "backgroundMusic": true,
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "generator": "Suno",
+        "theme": "Cozy Christmas Swing",
+        "sharedFile": "media/cozy-christmas-swing.m4a",
+        "tempoRatio": 1.3,
+        "continueThroughCta": true,
+        "fadeOutSeconds": 0.9
+      },
+      "sizeLimitBytes": 5000000,
+      "updated": "2026-12-01",
+      "revision": "cookie-v4-75dd096e4b",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "brandEndcard": {
+        "type": "video",
+        "playbackRate": 1.3,
+        "sourceSeconds": 4,
+        "transition": "gold-iris",
+        "musicMix": true,
+        "cta": "platform-store"
+      },
+      "recordingSeconds": 20.16,
+      "recordingCover": "christmas-cookie-fast/cover.jpg"
     }
   ],
   "archive": {

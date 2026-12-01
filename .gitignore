@@ -28,6 +28,8 @@
 /christmas-coast-mix/*
 !/christmas-cocoa/
 /christmas-cocoa/*
+!/christmas-cookie-fast/
+/christmas-cookie-fast/*
 !/christmas-cookie-orders/
 /christmas-cookie-orders/*
 !/christmas-dinner-match/
@@ -226,6 +228,11 @@
 !/christmas-cocoa/README.md
 !/christmas-cocoa/index.html
 !/christmas-cocoa/preview.webp
+!/christmas-cookie-fast/ASSET-NOTES.md
+!/christmas-cookie-fast/README.md
+!/christmas-cookie-fast/cover.jpg
+!/christmas-cookie-fast/index.html
+!/christmas-cookie-fast/preview.webp
 !/christmas-cookie-orders/ASSET-NOTES.md
 !/christmas-cookie-orders/README.md
 !/christmas-cookie-orders/index.html
@@ -525,8 +532,11 @@
 !/维护工具/christmas-merge/winter_music.py
 !/维护工具/christmas-merge/yule-log.webp
 !/维护工具/christmas-recording/build.py
+!/维护工具/christmas-recording/cookie-source-v3.html
+!/维护工具/christmas-recording/cookie.py
 !/维护工具/christmas-recording/holiday-pieces.png
 !/维护工具/christmas-recording/mix.py
+!/维护工具/christmas-recording/package-cookie.py
 !/维护工具/christmas-recording/package.py
 !/维护工具/christmas-recording/piece-0-0.webp
 !/维护工具/christmas-recording/piece-0-1.webp

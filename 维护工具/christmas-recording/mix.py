@@ -21,9 +21,10 @@ def main():
   r=json.loads(report.read_bytes());end=r['doneAt'];n=round(end*RATE)
   envelope=np.full(n,.34,dtype=np.float32)
   sfx=np.zeros((n,2),dtype=np.float32)
-  for hit in r['hits']:
-   start=round(hit*RATE);stop=min(n,start+len(pop))
-   sfx[start:stop]+=pop[:stop-start]*.78
+  events=r.get('soundEvents',[{'at':hit,'gain':.78} for hit in r['hits']])
+  for event in events:
+   start=round(event['at']*RATE);stop=min(n,start+len(pop))
+   sfx[start:stop]+=pop[:stop-start]*event['gain']
    stop=min(n,start+round(RATE*.18))
    envelope[start:stop]=np.minimum(envelope[start:stop],np.linspace(.23,.34,stop-start))
   sound=np.tile(bg,(int(np.ceil(n/len(bg))),1))[:n]*envelope[:,None]+sfx
