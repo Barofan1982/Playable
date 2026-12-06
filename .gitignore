@@ -617,3 +617,9 @@
 /island-orders/source/audio/*
 !/island-orders/source/audio/*.mp3
 !/island-orders/source/audio/*.json
+!/christmas-orders/
+/christmas-orders/*
+!/christmas-orders/index.html
+!/christmas-orders/preview.webp
+!/christmas-orders/README.md
+!/christmas-orders/ASSET-NOTES.md

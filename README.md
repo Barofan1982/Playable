@@ -9,7 +9,7 @@
 
 <!-- /jj-20261130 -->
 
-更新：2026 年 12 月 1 日。
+更新：2026 年 12 月 6 日。
 
 仓库：[Barofan1982/Playable](https://github.com/Barofan1982/Playable)。
 
@@ -21,7 +21,7 @@
 - 消除：匹配后道具从盘面消失，包括三消和配对消除；不生成升级道具。
 - 解谜：解开线路、脱困或寻找重力路线。箭头脱困归入此类。
 
-## 77 个试玩
+## 78 个试玩
 
 | 样本 | 类型 | 主要操作 | 说明 |
 | --- | --- | --- | --- |
@@ -102,6 +102,7 @@
 | [圣诞海岸混音版](christmas-coast-mix/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-coast-mix/README.md) |
 | [圣诞饼干工坊 v4](christmas-cookie-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-cookie-fast/README.md) |
 | [海岛双品订单合成](island-orders/index.html) | 合成 | Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries. | [说明](island-orders/README.md) |
+| [圣诞副棋盘订单](christmas-orders/index.html) | 合成 | 点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。 | [说明](christmas-orders/README.md) |
 
 ## 静态网站
 
@@ -738,3 +739,10 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 - 操作：Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.
 - 结尾：Three completed orders and 480 coins; the final board holds. AUTO REPLAY restarts the automatic demo; RETRY resets without starting.
 - [详细说明](island-orders/README.md)
+
+
+### 圣诞副棋盘订单 · 2026-12-06
+
+使用圣诞副棋盘PSD棋子、Chloe/Zoey/Kai顾客及左下Sera接单看板娘的独立订单合成试玩。 字体使用hot_en_full.ttf。单文件离线。2026-12-06按用户指定加入Cozy Afternoon Cafe背景音乐及三条Yumtopia音效；角色保持原样，不使用Spine。支持成品单击/轻触交付；左下Sera静态放大填满六格，提示气泡不遮脸，顶部不显示文字标题。引导手采用用户新素材，交单后显示左右摇晃的点赞手。生成彩球以固定正常大小飞入空格，不做缩放。在线入口：https://playable-684.pages.dev/christmas-orders/ 。
+
+[试玩](christmas-orders/index.html) · [说明](christmas-orders/README.md)

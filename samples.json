@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-12-01",
+  "updated": "2026-12-06",
   "samples": [
     {
       "id": "corn",
@@ -4343,6 +4343,53 @@
       },
       "qualityStatus": "rebuilt-core-sample",
       "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf"
+    },
+    {
+      "id": "christmas-orders",
+      "name": "圣诞副棋盘订单",
+      "nameEn": "Christmas Orders",
+      "type": "合成",
+      "typeEn": "Merge",
+      "locale": "en",
+      "subtitle": "A little Christmas magic",
+      "image": "preview.webp",
+      "desc": "圣诞订单合成：单击所需成品即可交付；左下Sera静态放大填满六格，顶部无文字标题。生成球固定大小飞入空格，用户新引导手与交单摇晃点赞手，指定音效与Cozy Afternoon Cafe音乐，单文件离线。",
+      "features": [
+        "Christmas PSD assets",
+        "Customer orders",
+        "Merge upgrades",
+        "Sera order assistant",
+        "Offline"
+      ],
+      "operation": "点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。",
+      "ending": "三单共360金币到达钱包后显示Christmas Magic并保持，可重玩。",
+      "reference": "Hotel Legacy P18 / 90c591b8ebd608da728414f529422506-202；采用JJ资源独立实现",
+      "entry": "christmas-orders/index.html",
+      "zip": "下载包/christmas-orders.zip",
+      "readme": "christmas-orders/README.md",
+      "htmlBytes": 4285624,
+      "zipBytes": 3323794,
+      "audio": {
+        "backgroundMusic": true,
+        "musicTitle": "Cozy Afternoon Cafe",
+        "musicFile": "Cozy Afternoon Cafe.mp3",
+        "explicitUserRequest": true,
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "pauseWithGameplay": true,
+        "restartOnRetry": true,
+        "effects": {
+          "generate": "common_75833505",
+          "merge": "common_797287552",
+          "serve": "common_74775718"
+        }
+      },
+      "sizeLimitBytes": 5000000,
+      "htmlSha256": "713952d5f355610ad45f25d5cb8ad341cad7d3dc935e91735efa203ba9b79884",
+      "zipSha256": "6b9abfb8758a9eac199fd530b765da16218b0ee7370d6a0cad48fe3c2057cf3b",
+      "revision": "spawn20261206-713952d5f3",
+      "localOnly": false,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=spawn20261206-713952d5f3"
     }
   ],
   "archive": {
