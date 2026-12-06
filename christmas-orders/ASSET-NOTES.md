@@ -16,8 +16,8 @@
 
 ## 用户指定的声音资源 · 2026-12-06
 
-- 原始音效目录：C:/Users/barof/Downloads/Yumtopia美术资源/音频/02_通用游戏音效/。
-- 提交订单使用common_74775718.wav；生成棋子使用common_75833505.wav；合成使用common_797287552.wav。
-- 背景音乐为用户提供并明确指定本样本使用的C:/Users/barof/Downloads/Cozy Afternoon Cafe.mp3。
-- 四份原件原样复制至本地source/audio/并内嵌HTML，SHA256及参数保存在source/audio-manifest.json。
-- 此次授权仅适用于本样本；未加入Spine，图像、角色名单、字体和玩法规则不变。
+- 当前操作音效来自C:/Users/barof/Downloads/MysteryTown_美术资源/美术资源/音效/游戏音效/。
+- 生成：merge_audio_item_spread；分级合成：merge_audio_merge_lv2–lv9；齐备：merge_audio_order_enough；交单：merge_audio_order_complete；金币：common_audio_coinhud_add；无效操作：merge_audio_negtive。
+- 13份WAV原样复制至source/audio/mystery-town/并内嵌HTML，未改变音符、时长或编码；逐文件SHA256记录在source/audio-manifest.json。
+- 背景音乐继续使用用户附件Cozy Afternoon Cafe.mp3，原始字节和gain=0.32保持不变。
+- 本轮仅替换声音与触发映射，不加入Spine，不更换人物、棋子、字体、手势或玩法规则。

@@ -4353,7 +4353,7 @@
       "locale": "en",
       "subtitle": "A little Christmas magic",
       "image": "preview.webp",
-      "desc": "圣诞订单合成：单击所需成品即可交付；左下Sera静态放大填满六格，顶部无文字标题。生成球固定大小飞入空格，用户新引导手与交单摇晃点赞手，指定音效与Cozy Afternoon Cafe音乐，单文件离线。",
+      "desc": "圣诞订单合成：单击所需成品即可交付；左下Sera静态放大填满六格，顶部无文字标题。生成球固定大小飞入空格，用户新引导手与交单摇晃点赞手，Mystery Town分级合成/订单/金币音效，保留Cozy Afternoon Cafe音乐，单文件离线。",
       "features": [
         "Christmas PSD assets",
         "Customer orders",
@@ -4367,8 +4367,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 4285624,
-      "zipBytes": 3323794,
+      "htmlBytes": 4841284,
+      "zipBytes": 3658669,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Cafe",
@@ -4378,18 +4378,39 @@
         "pauseWhenHidden": true,
         "pauseWithGameplay": true,
         "restartOnRetry": true,
+        "soundVersion": "mystery-town-sfx-v1",
         "effects": {
-          "generate": "common_75833505",
-          "merge": "common_797287552",
-          "serve": "common_74775718"
+          "generate": "merge_audio_item_spread",
+          "ready": "merge_audio_order_enough",
+          "serve": "merge_audio_order_complete",
+          "coin": "common_audio_coinhud_add",
+          "error": "merge_audio_negtive",
+          "merge2": "merge_audio_merge_lv2",
+          "merge3": "merge_audio_merge_lv3",
+          "merge4": "merge_audio_merge_lv4",
+          "merge5": "merge_audio_merge_lv5",
+          "merge6": "merge_audio_merge_lv6",
+          "merge7": "merge_audio_merge_lv7",
+          "merge8": "merge_audio_merge_lv8",
+          "merge9": "merge_audio_merge_lv9"
+        },
+        "mergeLevels": {
+          "2": "merge2",
+          "3": "merge3",
+          "4": "merge4",
+          "5": "merge5",
+          "6": "merge6",
+          "7": "merge7",
+          "8": "merge8",
+          "9": "merge9"
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "713952d5f355610ad45f25d5cb8ad341cad7d3dc935e91735efa203ba9b79884",
-      "zipSha256": "6b9abfb8758a9eac199fd530b765da16218b0ee7370d6a0cad48fe3c2057cf3b",
-      "revision": "spawn20261206-713952d5f3",
+      "htmlSha256": "c22bfba9b52072bc840869d58f5389cfae59a91a9e280439886582caacbfe60a",
+      "zipSha256": "d4cbd18aa7272ba61649121efdcc7906d3e187254ce5b86481d8867920c448c7",
+      "revision": "mt-audio20261206-c22bfba9b5",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=spawn20261206-713952d5f3"
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=mt-audio20261206-c22bfba9b5"
     }
   ],
   "archive": {

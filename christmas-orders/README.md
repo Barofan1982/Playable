@@ -52,15 +52,20 @@
 
 ## 声音更新 · 2026-12-06
 
-按用户点名的资源接入，角色与玩法不变，不使用Spine：
+本版使用Mystery Town原始WAV替换操作音效，保留Cozy Afternoon Cafe.mp3及其音量/循环设置。角色、棋盘、手势与生成飞行动效沿用当前版本。
 
 | 事件 | 原始文件 |
 | --- | --- |
-| 提交订单成功 | common_74775718.wav |
-| 礼盒生成棋子 | common_75833505.wav |
-| 有效合成 | common_797287552.wav |
-| 背景音乐 | Cozy Afternoon Cafe.mp3，完整约73.8秒 |
+| 礼盒生成棋子 | merge_audio_item_spread.wav |
+| 合成升级 | merge_audio_merge_lv2.wav–merge_audio_merge_lv9.wav，按结果棋子等级选择 |
+| 订单首次齐备 | merge_audio_order_enough.wav |
+| 单击/轻触提交订单 | merge_audio_order_complete.wav |
+| 金币飞抵钱包 | common_audio_coinhud_add.wav |
+| 无效操作 | merge_audio_negtive.wav |
+| 背景音乐 | 原Cozy Afternoon Cafe.mp3，完整约73.8秒 |
 
-原音频均原样内嵌，没有裁掉音乐内容。首次操作开始播放，交单时背景音乐适度避让音效；通关奖励结算后音乐随结束画面淡出。金币和无效操作继续使用轻量程序短音，金币减少密集叠播。
+内部棋子m0为Lv1，合成得到m1使用Lv2音；m2使用Lv3，依此对应，Lv9以上沿用Lv9音。订单齐备在首次变绿约180ms后提示一次，重排棋子或刷新界面不会重复响；提前交单会取消未播的齐备提示。交单音会收起仍在播放的齐备提示。
 
-来源及SHA256在source/audio-manifest.json。实际浏览器混音捕获与检查在source/qa/actual-page-audio.webm及audio-inspection/。HTML、预览、合集当前条目及ZIP同步更新；本地旧版有备份。当前交付同步至既有GitHub仓库与Playable网站。
+金币采用原音覆盖整批奖励飞行，限制密集叠播。暂停、页面/广告隐藏、继续、重试和结束淡出均与游戏同步。原始WAV原样内嵌，不变调、不剪短；BGM原件及gain=0.32保持不变。
+
+来源与SHA256在source/audio-manifest.json；实际浏览器混音捕获与检查在source/qa/。旧版Yumtopia音效保留在提交58ad78e与本地备份中。当前HTML、预览、合集条目及ZIP同步更新，并发布至既有GitHub仓库与Playable网站。

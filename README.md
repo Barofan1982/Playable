@@ -743,6 +743,6 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 ### 圣诞副棋盘订单 · 2026-12-06
 
-使用圣诞副棋盘PSD棋子、Chloe/Zoey/Kai顾客及左下Sera接单看板娘的独立订单合成试玩。 字体使用hot_en_full.ttf。单文件离线。2026-12-06按用户指定加入Cozy Afternoon Cafe背景音乐及三条Yumtopia音效；角色保持原样，不使用Spine。支持成品单击/轻触交付；左下Sera静态放大填满六格，提示气泡不遮脸，顶部不显示文字标题。引导手采用用户新素材，交单后显示左右摇晃的点赞手。生成彩球以固定正常大小飞入空格，不做缩放。在线入口：https://playable-684.pages.dev/christmas-orders/ 。
+使用圣诞副棋盘PSD棋子、Chloe/Zoey/Kai顾客及左下Sera接单看板娘的独立订单合成试玩。 字体使用hot_en_full.ttf。单文件离线。2026-12-06替换为Mystery Town生成、分级合成、订单齐备、交单和金币音效，保留Cozy Afternoon Cafe背景音乐；角色保持原样，不使用Spine。支持成品单击/轻触交付；左下Sera静态放大填满六格，提示气泡不遮脸，顶部不显示文字标题。引导手采用用户新素材，交单后显示左右摇晃的点赞手。生成彩球以固定正常大小飞入空格，不做缩放。在线入口：https://playable-684.pages.dev/christmas-orders/ 。
 
 [试玩](christmas-orders/index.html) · [说明](christmas-orders/README.md)
