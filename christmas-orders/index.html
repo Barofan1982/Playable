@@ -55,7 +55,7 @@
     function assetKey(type,details){
       if(type!=='merge')return type;
       const level=Number.isFinite(details.level)?Math.floor(details.level)+1:2;
-      return 'merge'+Math.min(9,Math.max(2,level));
+      return 'merge'+Math.min(9,Math.max(2,Math.floor(level/2)+1));
     }
     function play(type,details={}){
       if(!canPlay())return false;
@@ -69,7 +69,7 @@
       node.buffer=buffers[key];gain.gain.value=spec.gain;node.connect(gain).connect(effectsBus);track(node,gain,type);
       node.start(t);
       const event={type,id:spec.id,asset:key,at:t,duration:node.buffer.duration};
-      if(type==='merge'){event.boardLevel=Number.isFinite(details.level)?details.level+1:2;event.sourceLevel=+key.slice(5);}
+      if(type==='merge'){event.boardLevel=Number.isFinite(details.level)?details.level+1:2;event.sourceLevel=+key.slice(5);event.soundTier=event.sourceLevel-1;}
       if(details.order!==undefined)event.order=details.order;
       history.push(event);
       if(type==='serve')duck(node.buffer.duration*.92);else if(type==='merge')duck(.23);else if(type==='ready')duck(.28);
