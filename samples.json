@@ -4369,8 +4369,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 2995732,
-      "zipBytes": 2428308,
+      "htmlBytes": 2995975,
+      "zipBytes": 2428319,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -4416,12 +4416,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "a39d1796e15b6c4a8bff53acb30003faec4d33c197407b44b719e141725ba108",
-      "zipSha256": "54a4f79848636c3d20ec0143fe9fcdac1ddd26e42e966616f7d978a4035fa80c",
-      "revision": "boost-snow20261207-a39d1796e1",
+      "htmlSha256": "dd3913c804ac01b723abf3dfe481a8f0ae41f7f54a4ae44601e8227b07cfd3dc",
+      "zipSha256": "4da4c0056845260e093152edf3aebfd3da6dc13f4a908674e816ecf2edbed7a8",
+      "revision": "absorb-lights20261207-dd3913c804",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=boost-snow20261207-a39d1796e1",
-      "remainingBudgetBytes": 2004268,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=absorb-lights20261207-dd3913c804",
+      "remainingBudgetBytes": 2004025,
       "orderLevels": [
         3,
         7,
@@ -4458,7 +4458,13 @@
         "particles": 44,
         "layer": "behind-board",
         "pauseWhenHidden": true
-      }
+      },
+      "storageBallDropAnimation": {
+        "popScale": 1.1,
+        "milliseconds": 180,
+        "shrink": false
+      },
+      "symmetricGarlandBulbs": 8
     }
   ],
   "archive": {
