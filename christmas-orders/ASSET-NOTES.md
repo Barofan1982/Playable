@@ -18,6 +18,6 @@
 
 - 当前操作音效来自C:/Users/barof/Downloads/MysteryTown_美术资源/美术资源/音效/游戏音效/。
 - 生成：merge_audio_item_spread；分级合成：merge_audio_merge_lv2–lv9；齐备：merge_audio_order_enough；交单：merge_audio_order_complete；金币：common_audio_coinhud_add；无效操作：merge_audio_negtive。
-- 13份WAV原样复制至source/audio/mystery-town/并内嵌HTML，未改变音符、时长或编码；逐文件SHA256记录在source/audio-manifest.json。
-- 背景音乐继续使用用户附件Cozy Afternoon Cafe.mp3，原始字节和gain=0.32保持不变。
+- 13份原始WAV保留在source/audio/mystery-town/，实际播放使用source/audio/mystery-town-mp3/下的128kbps MP3；不变调、不剪短。原WAV和压缩文件SHA256记录在source/audio-manifest.json。
+- 背景音乐于2026-12-07更新为用户附件C:/Users/barof/Downloads/Cozy Afternoon Jazz.wav。原WAV保持不变，转换为128kbps、48kHz、双声道MP3，完整59.96秒；播放gain=0.32。源WAV及MP3的SHA256与体积记录在source/audio-manifest.json。
 - 本轮仅替换声音与触发映射，不加入Spine，不更换人物、棋子、字体、手势或玩法规则。

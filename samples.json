@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "samples": [
     {
       "id": "corn",
@@ -4353,7 +4353,7 @@
       "locale": "en",
       "subtitle": "A little Christmas magic",
       "image": "preview.webp",
-      "desc": "圣诞订单合成：单击所需成品即可交付；左下Sera静态放大填满六格，顶部无文字标题。生成球固定大小飞入空格，用户新引导手与交单摇晃点赞手，Mystery Town分级合成/订单/金币音效，保留Cozy Afternoon Cafe音乐，单文件离线。",
+      "desc": "圣诞订单合成：单击所需成品即可交付；左下Sera静态放大填满六格，顶部无文字标题。生成球固定大小飞入空格，用户新引导手与交单摇晃点赞手，Mystery Town分级合成/订单/金币音效，Cozy Afternoon Jazz背景音乐，单文件离线。",
       "features": [
         "Christmas PSD assets",
         "Customer orders",
@@ -4367,12 +4367,12 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 4841284,
-      "zipBytes": 3658669,
+      "htmlBytes": 2935864,
+      "zipBytes": 2369186,
       "audio": {
         "backgroundMusic": true,
-        "musicTitle": "Cozy Afternoon Cafe",
-        "musicFile": "Cozy Afternoon Cafe.mp3",
+        "musicTitle": "Cozy Afternoon Jazz",
+        "musicFile": "Cozy Afternoon Jazz.mp3",
         "explicitUserRequest": true,
         "independentEffects": true,
         "pauseWhenHidden": true,
@@ -4406,11 +4406,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "c22bfba9b52072bc840869d58f5389cfae59a91a9e280439886582caacbfe60a",
-      "zipSha256": "d4cbd18aa7272ba61649121efdcc7906d3e187254ce5b86481d8867920c448c7",
-      "revision": "mt-audio20261206-c22bfba9b5",
+      "htmlSha256": "5df8db8713c79a9ebc449675220d23c19dd851350c3b93f6075c941159e4c03d",
+      "zipSha256": "c398d1f5e8a055c19f596cb301de3ecbcb873bb5b744c5150cb59df485d4434b",
+      "revision": "jazz20261207-5df8db8713",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=mt-audio20261206-c22bfba9b5"
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=jazz20261207-5df8db8713",
+      "remainingBudgetBytes": 2064136
     }
   ],
   "archive": {
