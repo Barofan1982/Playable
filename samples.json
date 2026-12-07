@@ -4542,12 +4542,12 @@
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 3020543,
-      "zipBytes": 2361058,
-      "htmlSha256": "78b42b9ecc9cd8f9865492a31dff99050605358352bc6fdf4575df2cecbd84e4",
-      "zipSha256": "58b9982de0965d235953fe4b0dc67b9f32424c0294a5b4d918bcf66018ee0e77",
+      "htmlBytes": 3020541,
+      "zipBytes": 2361051,
+      "htmlSha256": "1f70c4327bd2df0fbf17fd0a88b8c4a87ded63c1648d92ed4f02f97e06d9345f",
+      "zipSha256": "f61c3fca5ad202e7ac93a4d41ed13f7bf38ca0e39c5a36dbaa301a32c2ec6587",
       "updated": "2026-12-07",
-      "revision": "native20261207-78b42b9ecc",
+      "revision": "native20261207-1f70c4327b",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": false,
@@ -4562,7 +4562,7 @@
         "mraidReadyGate": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=native20261207-78b42b9ecc",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=native20261207-1f70c4327b",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,

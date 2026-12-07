@@ -755,4 +755,4 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 [Christmas Kitchen](main-orders/index.html) 已按用户MuMu录屏重做主界面、食材与厨具流程、横向双商品订单、合成旋风和交单补位。修正录屏底图导致的双棋盘叠层，选中标记改为四段圆角白色角标。背景单独清理，角色和事件美术优先使用原素材/实录前景，玩法仍可真实交互。
 
-独立HTML共3,020,543字节，无BGM；本地ZIP、预览和清单已同步。完整流程、触屏、SDK可见性、横竖布局和音频门控已通过浏览器检查，渠道真机与iOS静音开关待验收。旧Fruit Orders本地归档保留。
+独立HTML共3,020,541字节，无BGM；本地ZIP、预览和清单已同步。完整流程、触屏、SDK可见性、横竖布局和音频门控已通过浏览器检查，渠道真机与iOS静音开关待验收。旧Fruit Orders本地归档保留。
