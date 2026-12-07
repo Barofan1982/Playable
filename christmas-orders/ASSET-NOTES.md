@@ -6,8 +6,9 @@
 - board对应0141棋盘底分组；generator对应0034礼盒图层。
 - Chloe、Zoey、Kai为顾客；Sera为左下接单看板娘。半身图来自本地既有圣诞角色透明素材。
 - Logo使用合集既有官方Juicy Journey透明Logo；金币使用coast-merge既有本地立体星形金币。
-- hot_en_full.ttf来自本轮已核验的游戏字体原文件，原件保留。实际内嵌hot_en_full-ui.ttf，仅校正数字0–9的垂直轮廓至大写H高度；字母轮廓、全部水平字距不变，派生记录见source/qa/font-derivation.json。
-- 转为WebP仅做无损格式转换，不生成、不重绘、不给原始资源写回改动。
+- hot_en_full.ttf来自本轮已核验的游戏字体原文件，原件保留。实际内嵌hot_en_full-ui.woff（无损压缩容器），仅校正数字0–9的垂直轮廓至大写H高度；字母轮廓、全部水平字距不变，派生记录见source/qa/font-derivation.json。
+- 原圣诞棋子保持无损WebP；新增资源保留原始尺寸，以质量95的WebP压缩，原PNG保留，不生成、不重绘、不给原始资源写回改动。
+- 新增资源来自D:/Test/Juicy Journey/棋子/资源棋子/：钻石50202–50204、体力50102–50104、储量球60104–60106；不使用半钻石50201、半体力50101或+64球60107。金币堆来自coast-merge/source/assets-jj/coin-stack.png。
 
 手势来自用户2026-12-06提供的透明PNG，原件原样保存在source/assets/hand-sprites.png。左侧用于操作引导，右侧用于交单点赞；通过SVG viewBox读取原图区域，不重绘、不修改原图像素。
 
