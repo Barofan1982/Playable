@@ -25,3 +25,6 @@
 
 
 顶部体力与钻石图标取自用户指定的christmas-cookie-fast页面ORDER_ASSETS.energy与gem，裁去透明边缘并转换为质量92的WebP；来源与哈希见asset-manifest.json中的hudEnergy/hudGem。金币继续使用原coin.webp。
+
+
+顶部双金币使用已有coinStack.webp，以SVG viewBox=6 17 122 123裁去透明留白；不重复嵌入资源。订单奖励飞行仍使用单金币。

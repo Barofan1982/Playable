@@ -8,3 +8,6 @@
 
 
 2026-12-07金币贴图来自christmas-orders/source/assets/coin.webp，原始来源为coast-merge/source/assets-jj/gold-coin.png。仅修改ORDER_ASSETS新增goldCoin与coin()绘制函数。
+
+
+顶部hudCoinStack来源为christmas-orders/source/assets/coinStack.webp，即Juicy Journey二阶双金币；按alpha边界无损裁切为122×123，未改变可见像素。
