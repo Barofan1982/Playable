@@ -5,9 +5,9 @@
   const backingLevel = HOLIDAY_MIX_GAIN;
   const tempo = HOLIDAY_MUSIC_RATE;
   let ctx, buffer, current, backing, musicGain;
-  let wantsMusic=false, adHidden=false, ended=false, away=false;
+  let wantsMusic=false, adHidden=false, sdkHidden=false, sdkReady=!window.mraid?.addEventListener, ended=false, away=false;
 
-  function quiet() { return document.hidden || adHidden || ended || away; }
+  function quiet() { return document.hidden || adHidden || sdkHidden || !sdkReady || ended || away; }
 
   function startMusic() {
     if (!wantsMusic || quiet() || !backing || ctx?.state!=='running' || !backing.paused) return;
@@ -30,7 +30,7 @@
       backing.playbackRate = tempo;
       startMusic();
     });
-    backing.src = location.protocol === 'file:' ? offlineTrack : sharedTrack;
+    backing.src = offlineTrack;
     backing.addEventListener('canplay', startMusic);
   }
 
@@ -90,6 +90,17 @@
   function visibility() { if(quiet()){pauseLoop();stop()} else startMusic(); }
   function setHidden(value) { adHidden=!!value;visibility(); }
 
+  const sdk=window.mraid;
+  if(sdk?.addEventListener){
+    sdkReady=false;
+    const ready=()=>{
+      sdkReady=true;
+      sdk.addEventListener('viewableChange',shown=>{sdkHidden=!shown;visibility()});
+      sdk.addEventListener('stateChange',state=>{if(state==='hidden')sdkHidden=true;else if(sdk.isViewable)sdkHidden=!sdk.isViewable();visibility()});
+      sdkHidden=sdk.isViewable?.()===false;visibility();
+    };
+    if(sdk.getState?.()==='loading')sdk.addEventListener('ready',ready);else ready();
+  }
   window.winterFeedback={unlock,play,stop,pause,reset,end,setHidden};
   document.addEventListener('visibilitychange',visibility);
   addEventListener('pagehide',()=>{away=true;visibility()});

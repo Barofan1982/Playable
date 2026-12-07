@@ -3789,11 +3789,11 @@
       "entry": "christmas-beach-treasure/index.html",
       "zip": "下载包/christmas-beach-treasure.zip",
       "readme": "christmas-beach-treasure/README.md",
-      "htmlBytes": 4975062,
-      "htmlSha256": "5e5d5aa0dafe5bf4148fc361e85d70048ae8f801bcd22357472e2cfeddc94cc8",
-      "zipBytes": 3925394,
-      "zipSha256": "f2f1f1d47dfd1d2bdeb5354330791ca8fd6cfc8e857ec645135d880cf7554e8e",
-      "previewSha256": "bd14dc8ea33eafe4482c3c534d197d120d5402ebbe66afb0cee0051265bb87f5",
+      "htmlBytes": 4975609,
+      "htmlSha256": "cd95d167b9e1c6558fa60343e1eb014e10f52569a3c6120b04016e9d5217a60a",
+      "zipBytes": 4033368,
+      "zipSha256": "0ee8c32878ae30811563d481acb017c90461b171bd6ddfdc70fbe82bf8b61fb0",
+      "previewSha256": "de3bbf5015728ff76a030f4537d5029875f3b757b281cd9240e2c787c2479b99",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -3804,11 +3804,20 @@
         "format": "AAC-LC",
         "sourceSeconds": 34,
         "tempoRatio": 1,
-        "loopSeconds": 34
+        "loopSeconds": 34,
+        "delivery": "inlined",
+        "noRuntimeAudioRequests": true,
+        "noAudioBeforeGesture": true,
+        "pauseWhenAdHidden": true,
+        "pauseOnPagehide": true,
+        "resumeWithoutRestart": true,
+        "preserveManualPause": true,
+        "mraidReadyGate": true,
+        "visibilityFixVerified": "2026-12-07"
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "suno-5e5d5aa0da",
+      "updated": "2026-12-07",
+      "revision": "bgm20261207-cd95d167b9",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3832,7 +3841,8 @@
         "cta": "platform-store",
         "after": "all-10-diamonds-landed",
         "resultHoldMs": 500
-      }
+      },
+      "siteUrl": "https://playable-684.pages.dev/christmas-beach-treasure/?v=bgm20261207-cd95d167b9"
     },
     {
       "id": "christmas-coast-merge",
@@ -3908,11 +3918,11 @@
       "entry": "christmas-dinner-match/index.html",
       "zip": "下载包/christmas-dinner-match.zip",
       "readme": "christmas-dinner-match/README.md",
-      "htmlBytes": 2454561,
-      "htmlSha256": "cc96688950d8c5253ee80492d19e62f58db73929895de2c4c6f7e635545b868f",
-      "zipBytes": 2039761,
-      "zipSha256": "c7699bf4c0da3204bdd7c693ddb63c1f701d048e52cffd0a799edb8d7f6cac3e",
-      "previewSha256": "ce76fd76ae4a8e273c572d9f586703111c164a5630018e3919165c0f65531b97",
+      "htmlBytes": 2455452,
+      "htmlSha256": "d861ac2e70034eb5d6424e61af0d65c23cbaa20f445cc59ca95a3e4709b9ba4c",
+      "zipBytes": 2034590,
+      "zipSha256": "65a7122d60d956a85c1d3be1a896470e6aa78b867b96b378d07747f839fe9314",
+      "previewSha256": "3e90fe3e77e482df3142041040dfd7790fa9e70a163bed6304ff26a8de566617",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -3922,7 +3932,16 @@
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
         "continueThroughCta": true,
-        "fadeOutSeconds": 0.9
+        "fadeOutSeconds": 0.9,
+        "delivery": "inlined",
+        "noRuntimeAudioRequests": true,
+        "noAudioBeforeGesture": true,
+        "pauseWhenAdHidden": true,
+        "pauseOnPagehide": true,
+        "resumeWithoutRestart": true,
+        "preserveManualPause": true,
+        "mraidReadyGate": true,
+        "visibilityFixVerified": "2026-12-07"
       },
       "brandEndcard": {
         "type": "video",
@@ -3931,11 +3950,12 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "revision": "record-cc96688950",
-      "updated": "2026-11-30",
+      "revision": "bgm20261207-d861ac2e70",
+      "updated": "2026-12-07",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "recordingSeconds": 20.74
+      "recordingSeconds": 20.74,
+      "siteUrl": "https://playable-684.pages.dev/christmas-dinner-match/?v=bgm20261207-d861ac2e70"
     },
     {
       "id": "christmas-tree-tiles",
@@ -3951,11 +3971,11 @@
       "entry": "christmas-tree-tiles/index.html",
       "zip": "下载包/christmas-tree-tiles.zip",
       "readme": "christmas-tree-tiles/README.md",
-      "htmlBytes": 1916733,
-      "htmlSha256": "fe05603ce2c3b81d2c6e4cb9f0ff9f99e60553d19d7f23166476c24f29ab1d42",
-      "zipBytes": 1737849,
-      "zipSha256": "fdfafd8de3201c9a5d61da5c6b5cb66300a2c3167795725a6caae686d3274512",
-      "previewSha256": "37ab007b87e88152a29aff46f2defdad238bdaf20fbacd4da7f3ff46c63b53a7",
+      "htmlBytes": 1917624,
+      "htmlSha256": "af2bb84a9e8c72ca79ae65e01be7938fa1920c7673d277a60c9f82c20da813a2",
+      "zipBytes": 1730362,
+      "zipSha256": "7614a82de8d1f463b682c4553c947b5c12c4327b434bb0640bcd882fadeed02d",
+      "previewSha256": "5abba861dd385c312b0fd65c36aff75b07e1eff3a0b07016b58047e715b73b12",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -3965,7 +3985,16 @@
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
         "continueThroughCta": true,
-        "fadeOutSeconds": 0.9
+        "fadeOutSeconds": 0.9,
+        "delivery": "inlined",
+        "noRuntimeAudioRequests": true,
+        "noAudioBeforeGesture": true,
+        "pauseWhenAdHidden": true,
+        "pauseOnPagehide": true,
+        "resumeWithoutRestart": true,
+        "preserveManualPause": true,
+        "mraidReadyGate": true,
+        "visibilityFixVerified": "2026-12-07"
       },
       "brandEndcard": {
         "type": "video",
@@ -3974,11 +4003,12 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "revision": "record-fe05603ce2",
-      "updated": "2026-11-30",
+      "revision": "bgm20261207-af2bb84a9e",
+      "updated": "2026-12-07",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "recordingSeconds": 20.49
+      "recordingSeconds": 20.49,
+      "siteUrl": "https://playable-684.pages.dev/christmas-tree-tiles/?v=bgm20261207-af2bb84a9e"
     },
     {
       "id": "christmas-orchard",
@@ -3994,11 +4024,11 @@
       "entry": "christmas-orchard/index.html",
       "zip": "下载包/christmas-orchard.zip",
       "readme": "christmas-orchard/README.md",
-      "htmlBytes": 1972440,
-      "htmlSha256": "ec552a10cfe165b66275f013eeb38ddd596c9758742977b07263e885f5b71935",
-      "zipBytes": 1700723,
-      "zipSha256": "7523d6ceb81de88398fd8b69581a33aa14c450c5f6895e4776c6ce7b3476e7b5",
-      "previewSha256": "2f1f1020bed6f2b6ae4c5e627d918f69da89baf849bdfba5159bc5a90321f3e4",
+      "htmlBytes": 1973331,
+      "htmlSha256": "ca5d6e2580da4d132194ce482da90ee292ed47d356e015ed373c0df49fe6c3fe",
+      "zipBytes": 1699276,
+      "zipSha256": "2a0b9b30be21c7495c0a44ea50e4899d6f776f5c7050ce898fec014bc64ceb4b",
+      "previewSha256": "13af374e746d5663a2df058197b85926e011127beaf699b92ecb1ed9742e2723",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4008,7 +4038,16 @@
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
         "continueThroughCta": true,
-        "fadeOutSeconds": 0.9
+        "fadeOutSeconds": 0.9,
+        "delivery": "inlined",
+        "noRuntimeAudioRequests": true,
+        "noAudioBeforeGesture": true,
+        "pauseWhenAdHidden": true,
+        "pauseOnPagehide": true,
+        "resumeWithoutRestart": true,
+        "preserveManualPause": true,
+        "mraidReadyGate": true,
+        "visibilityFixVerified": "2026-12-07"
       },
       "brandEndcard": {
         "type": "video",
@@ -4017,11 +4056,12 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "revision": "record-ec552a10cf",
-      "updated": "2026-11-30",
+      "revision": "bgm20261207-ca5d6e2580",
+      "updated": "2026-12-07",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "recordingSeconds": 19.58
+      "recordingSeconds": 19.58,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orchard/?v=bgm20261207-ca5d6e2580"
     },
     {
       "id": "christmas-sushi-wreath",
@@ -4138,11 +4178,11 @@
       "entry": "christmas-workshop-fast/index.html",
       "zip": "下载包/christmas-workshop-fast.zip",
       "readme": "christmas-workshop-fast/README.md",
-      "htmlBytes": 4976078,
-      "htmlSha256": "58ee9364dc41f0715d7276eff07f8c7f65f11ec65227c242d581ce88014231b3",
-      "zipBytes": 4039325,
-      "zipSha256": "ae344762fac49397a8d9332879282f8824957ce94d1c3d924b9562b9e05ae24e",
-      "previewSha256": "11cc1bd1d20f41ce552c66efa2d117d538d46698b209e3e654f6e91835502bac",
+      "htmlBytes": 4976969,
+      "htmlSha256": "fdb7e7200a76956fa28a8d868241110e12fa717240895aceed561857d5eb5c14",
+      "zipBytes": 4033646,
+      "zipSha256": "7a0da806ec78070d50f4506154b677bf18dfccaa224ee6e7d5dc134735ed7c17",
+      "previewSha256": "de3bbf5015728ff76a030f4537d5029875f3b757b281cd9240e2c787c2479b99",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4152,11 +4192,20 @@
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
         "continueThroughCta": true,
-        "fadeOutSeconds": 0.9
+        "fadeOutSeconds": 0.9,
+        "delivery": "inlined",
+        "noRuntimeAudioRequests": true,
+        "noAudioBeforeGesture": true,
+        "pauseWhenAdHidden": true,
+        "pauseOnPagehide": true,
+        "resumeWithoutRestart": true,
+        "preserveManualPause": true,
+        "mraidReadyGate": true,
+        "visibilityFixVerified": "2026-12-07"
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "record-58ee9364dc",
+      "updated": "2026-12-07",
+      "revision": "bgm20261207-fdb7e7200a",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4178,7 +4227,8 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "recordingSeconds": 19.68
+      "recordingSeconds": 19.68,
+      "siteUrl": "https://playable-684.pages.dev/christmas-workshop-fast/?v=bgm20261207-fdb7e7200a"
     },
     {
       "id": "christmas-coast-mix",
