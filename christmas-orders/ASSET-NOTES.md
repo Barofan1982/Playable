@@ -6,7 +6,7 @@
 - board对应0141棋盘底分组；generator对应0034礼盒图层。
 - Chloe、Zoey、Kai为顾客；Sera为左下接单看板娘。半身图来自本地既有圣诞角色透明素材。
 - Logo使用合集既有官方Juicy Journey透明Logo；金币使用coast-merge既有本地立体星形金币。
-- hot_en_full.ttf来自本轮已核验的游戏字体原文件，原样内嵌。
+- hot_en_full.ttf来自本轮已核验的游戏字体原文件，原件保留。实际内嵌hot_en_full-ui.ttf，仅校正数字0–9的垂直轮廓至大写H高度；字母轮廓、全部水平字距不变，派生记录见source/qa/font-derivation.json。
 - 转为WebP仅做无损格式转换，不生成、不重绘、不给原始资源写回改动。
 
 手势来自用户2026-12-06提供的透明PNG，原件原样保存在source/assets/hand-sprites.png。左侧用于操作引导，右侧用于交单点赞；通过SVG viewBox读取原图区域，不重绘、不修改原图像素。
@@ -20,4 +20,4 @@
 - 生成：merge_audio_item_spread；分级合成：merge_audio_merge_lv2–lv9；齐备：merge_audio_order_enough；交单：merge_audio_order_complete；金币：common_audio_coinhud_add；无效操作：merge_audio_negtive。
 - 13份原始WAV保留在source/audio/mystery-town/，实际播放使用source/audio/mystery-town-mp3/下的128kbps MP3；不变调、不剪短。原WAV和压缩文件SHA256记录在source/audio-manifest.json。
 - 背景音乐于2026-12-07更新为用户附件C:/Users/barof/Downloads/Cozy Afternoon Jazz.wav。原WAV保持不变，转换为128kbps、48kHz、双声道MP3，完整59.96秒；播放gain=0.32。源WAV及MP3的SHA256与体积记录在source/audio-manifest.json。
-- 本轮仅替换声音与触发映射，不加入Spine，不更换人物、棋子、字体、手势或玩法规则。
+- 2026-12-06完成音效替换；2026-12-07更新BGM、订单目标及数字字形高度。不加入Spine，不更换人物、棋子原画或手势素材。
