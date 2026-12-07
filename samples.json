@@ -4252,10 +4252,10 @@
       "entry": "christmas-cookie-fast/index.html",
       "zip": "下载包/christmas-cookie-fast.zip",
       "readme": "christmas-cookie-fast/README.md",
-      "htmlBytes": 2273589,
-      "htmlSha256": "75dd096e4b97343271c1504e6449efa1f3d099d04885da5279fd29aeb027e6e5",
-      "zipBytes": 2293466,
-      "zipSha256": "bcc712a732643b33f2ff517e4f96125df132daa3e7a4fdb5943dc8b70e27d28b",
+      "htmlBytes": 2325866,
+      "htmlSha256": "7a460c5c3cfd3771c326c764aa5741d3cfb7e028afe4761b5a8c3700d0d5ccb8",
+      "zipBytes": 2336876,
+      "zipSha256": "51a1c41e02beb8a3bd3c23c5742592c29b090b82501c80c88ae4034511f5a9b0",
       "previewSha256": "58645a5fc2185fae75b9c0598bb1d35de4b24a2dadbff43009b27cc652ffd358",
       "audio": {
         "backgroundMusic": true,
@@ -4270,7 +4270,7 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-01",
-      "revision": "cookie-v4-75dd096e4b",
+      "revision": "coin20261207-7a460c5c3c",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4294,7 +4294,8 @@
         "cta": "platform-store"
       },
       "recordingSeconds": 20.16,
-      "recordingCover": "christmas-cookie-fast/cover.jpg"
+      "recordingCover": "christmas-cookie-fast/cover.jpg",
+      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-fast/?v=coin20261207-7a460c5c3c"
     },
     {
       "id": "island-orders",
@@ -4367,8 +4368,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 2981316,
-      "zipBytes": 2421830,
+      "htmlBytes": 2996528,
+      "zipBytes": 2430796,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -4414,12 +4415,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "fe27a20ae1cd964be40e963cda44abf7473b41f658123670a7a8ed1f3a65a473",
-      "zipSha256": "dc286b6b0cb66f7996bdfafb7274a7a2f9720fc6e9159e796c5466d4866bb2b3",
-      "revision": "paired-sfx20261207-fe27a20ae1",
+      "htmlSha256": "22474fd7c7f048a211afab1993fc2c3a6812cc12b775f022c054507347339a10",
+      "zipSha256": "47d1c8e16120bd468099df4898738b7e3ffde2643cb9b32afa963cad8950ebe2",
+      "revision": "hud20261207-22474fd7c7",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=paired-sfx20261207-fe27a20ae1",
-      "remainingBudgetBytes": 2018684,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=hud20261207-22474fd7c7",
+      "remainingBudgetBytes": 2003472,
       "orderLevels": [
         3,
         7,
@@ -4441,7 +4442,14 @@
         "claim": "double-tap",
         "diamondWallet": true,
         "initialOccupiedCells": 37
-      }
+      },
+      "headerLayout": [
+        "energy",
+        "coins",
+        "diamonds"
+      ],
+      "headerLogo": false,
+      "initialScalePrecomputed": true
     }
   ],
   "archive": {

@@ -22,3 +22,6 @@
 - 13份原始WAV保留在source/audio/mystery-town/，实际播放使用source/audio/mystery-town-mp3/下的128kbps MP3；不变调、不剪短。原WAV和压缩文件SHA256记录在source/audio-manifest.json。
 - 背景音乐于2026-12-07更新为用户附件C:/Users/barof/Downloads/Cozy Afternoon Jazz.wav。原WAV保持不变，转换为128kbps、48kHz、双声道MP3，完整59.96秒；播放gain=0.32。源WAV及MP3的SHA256与体积记录在source/audio-manifest.json。
 - 2026-12-06完成音效替换；2026-12-07更新BGM、订单目标及数字字形高度。不加入Spine，不更换人物、棋子原画或手势素材。
+
+
+顶部体力与钻石图标取自用户指定的christmas-cookie-fast页面ORDER_ASSETS.energy与gem，裁去透明边缘并转换为质量92的WebP；来源与哈希见asset-manifest.json中的hudEnergy/hudGem。金币继续使用原coin.webp。

@@ -13,3 +13,8 @@ Space 开始/暂停，Backspace 重试。完整录屏实测 20.13 秒。只在�
 ## 复现
 
 运行 python 维护工具/christmas-recording/cookie.py。构建源为维护工具/christmas-recording/cookie-source-v3.html，与原版目录独立。旧 v3 不覆盖。
+
+
+## 金币图样更新 · 2026-12-07
+
+金币统一使用christmas-orders的立体星形金币。只新增这一贴图并替换coin绘制函数，其他页面代码经反向替换与原始字节一致；初始状态和第一单流程验证通过。cover.jpg与CTA保持原有资源。重新从旧cookie-source-v3构建时应同步此金币替换。
