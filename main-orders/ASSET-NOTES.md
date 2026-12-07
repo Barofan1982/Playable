@@ -11,3 +11,9 @@
 - 116张运行用图片及动画的来源、处理方式和哈希保留在本地`source/native/asset-manifest.json`。HTML中全部转为内嵌数据，不请求这些本地路径。
 
 2026-12-07重新核对：[Unity试玩规范](https://docs.unity.com/en-us/user-acquisition/creatives/specifications/playable)、[AppLovin素材规范](https://legacy-support.axon.ai/en/growth/promoting-your-apps/creatives/best-practices-and-guidelines)。本轮完成浏览器离线、玩法、触屏、横竖布局、SDK可见性和音频门控检查，真实渠道SDK与iOS静音开关尚未进行设备验收。
+
+## 2026-12-07加载与界面修订
+
+人物H264片段和Web Audio解码不再列为全局开场门槛。三位顾客静态兜底帧由各自现有idle片段首帧恢复原Alpha，圣诞Sera使用已有hostPoster；正常解码时仍播放原动画，不添加BGM。以实录的可见轮廓为准分别设定Zoey、Chloe、Kai画布尺寸，避免透明留白导致等宽画布中的身高失衡。蝴蝶置于人物层后并保留点击入口。
+
+JUICY TIME弹窗、播放分支和三张内嵌前景图已移除，原始参考与本地历史资产保留。冰箱背包、岛屿弹窗均支持Close或点击遮罩关闭。

@@ -4525,7 +4525,7 @@
       "locale": "en",
       "subtitle": "Juicy Journey · Christmas Kitchen",
       "image": "preview.webp",
-      "desc": "依据实际录屏重做主界面：食材合成、双段旋风、厨具加工、双商品订单及顾客补位；单层棋盘与四角圆角选中标记。",
+      "desc": "按实录制作烹饪合成与双商品订单；修复媒体加载阻塞、角色比例及蝴蝶层级，冰箱和岛屿支持Close/外部关闭，移除JUICY TIME。",
       "features": [
         "原生主界面比例",
         "双商品订单",
@@ -4533,7 +4533,6 @@
         "合成旋风",
         "烹饪进度",
         "单击交单",
-        "JUICY TIME",
         "AUTO PLAY"
       ],
       "operation": "拖动同级物品合成，把原料投入厨具加工；完成后点厨具取菜，单击齐备商品或订单提交两件商品。背包可存取物品。Space控制自动演示，Backspace重试；手机单指长按650毫秒控制演示，双指长按重试。",
@@ -4542,12 +4541,12 @@
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 3020541,
-      "zipBytes": 2361051,
-      "htmlSha256": "1f70c4327bd2df0fbf17fd0a88b8c4a87ded63c1648d92ed4f02f97e06d9345f",
-      "zipSha256": "f61c3fca5ad202e7ac93a4d41ed13f7bf38ca0e39c5a36dbaa301a32c2ec6587",
+      "htmlBytes": 2962380,
+      "zipBytes": 2316085,
+      "htmlSha256": "2d9d3b182762d3d53cfd18b2a9ec50a47f198dafb30309b5c88e81a6a19a4052",
+      "zipSha256": "be959a1f6a181a3d3e81ec705eddee374d40f49ee7a0e5212df6cedbc6cf3973",
       "updated": "2026-12-07",
-      "revision": "native20261207-1f70c4327b",
+      "revision": "fix20261207-2d9d3b1827",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": false,
@@ -4562,7 +4561,7 @@
         "mraidReadyGate": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=native20261207-1f70c4327b",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=fix20261207-2d9d3b1827",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,
@@ -4570,7 +4569,13 @@
         "cooking": true,
         "mergeVortex": true,
         "singleInteractiveBoard": true,
-        "selection": "four rounded disconnected white corners"
+        "selection": "four rounded disconnected white corners",
+        "nonBlockingMediaLoad": true,
+        "originalPosterFallback": true,
+        "perRolePortraitScale": true,
+        "butterflyBehindPortraits": true,
+        "dismissPanelsOnBackdrop": true,
+        "juicyTime": false
       }
     }
   ],
