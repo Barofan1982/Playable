@@ -21,7 +21,7 @@
 - 消除：匹配后道具从盘面消失，包括三消和配对消除；不生成升级道具。
 - 解谜：解开线路、脱困或寻找重力路线。箭头脱困归入此类。
 
-## 78 个试玩
+## 79 个试玩
 
 | 样本 | 类型 | 主要操作 | 说明 |
 | --- | --- | --- | --- |
@@ -103,6 +103,7 @@
 | [圣诞饼干工坊 v4](christmas-cookie-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-cookie-fast/README.md) |
 | [海岛双品订单合成](island-orders/index.html) | 合成 | Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries. | [说明](island-orders/README.md) |
 | [圣诞副棋盘订单](christmas-orders/index.html) | 合成 | 点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。 | [说明](christmas-orders/README.md) |
+| [主界面水果订单](main-orders/index.html) | 合成 | 点击生成、拖动合成、单击交单；Space控制自动演示，Backspace重试。 | [说明](main-orders/README.md) |
 
 ## 静态网站
 
@@ -110,7 +111,7 @@
 
 各样本的 index.html 内嵌运行所需的图片、操作音效和代码，单文件离线可玩；合集首页的预览图和商标是额外的网站展示文件，需要与首页一起托管。
 
-GitHub 中保存首页、77 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
+GitHub 中保存首页、79 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
 
 ## 附加视频
 
@@ -749,3 +750,9 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 
 2026-12-07：圣诞礼物工坊寻宝、圣诞配对烹饪、圣诞石牌连锁、圣诞水果山谷、圣诞工坊加速版已修复BGM广告不可见停声与恢复；改用已有内嵌AAC，保留原曲、音量、速度、玩法和CTA。首次交互、手动暂停/重试、页面离开与尾版阶段均已核对。
+
+## 主界面水果订单（2026-12-07）
+
+[Fruit Orders](main-orders/index.html) 使用主界面PSD与GIF角色动画，包含LV3、LV6、LV12订单、单击交单、分级合成音效和分批奖励飞入。Sera为主角，Chloe、Zoey、Kai为顾客。网页保留原竖版布局，MRAID横屏重排保留63格。单文件2,313,229字节，无BGM。
+
+本地素材、触屏、完整自动流程及SDK可见性检查已完成；真实渠道和iOS静音开关尚未验收。

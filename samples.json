@@ -4515,6 +4515,52 @@
         "shrink": false
       },
       "symmetricGarlandBulbs": 8
+    },
+    {
+      "id": "main-orders",
+      "name": "主界面水果订单",
+      "nameEn": "Fruit Orders",
+      "type": "合成",
+      "typeEn": "Merge",
+      "locale": "en",
+      "subtitle": "Juicy Journey · Fruit Orders",
+      "image": "preview.webp",
+      "desc": "主界面PSD和GIF人物动画，水果生成、12级合成链与三位顾客订单；交单反馈、奖励飞入和分级音效。",
+      "features": [
+        "PSD主界面",
+        "人物状态动画",
+        "LV3/LV6/LV12订单",
+        "分级合成音效",
+        "单击交单",
+        "AUTO PLAY"
+      ],
+      "operation": "点击水果篮生成、拖动同级水果合成；订单齐备后单击商品或订单交付。电脑Space控制自动演示，Backspace重试；手机单指长按650毫秒控制演示，双指长按重试。",
+      "ending": "完成三位顾客订单后显示Freshly served!，可PLAY NOW或重玩。",
+      "reference": "Juicy Journey 主界面棋盘PSD与order_gif",
+      "entry": "main-orders/index.html",
+      "zip": "下载包/main-orders.zip",
+      "readme": "main-orders/README.md",
+      "htmlBytes": 2313229,
+      "zipBytes": 1793478,
+      "htmlSha256": "97c5335bfef25e9333d0aac044f8b921617a887c7e3749f51ef9d5d689f618ec",
+      "zipSha256": "031b8a48773e59c2cd2ecee2b01e65125e57ac290dc7402ae5a89c87a6ccb9ac",
+      "updated": "2026-12-07",
+      "revision": "main20261207-97c5335bfe",
+      "displayMode": "portrait-web-sdk-responsive",
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "delivery": "inlined",
+        "noRuntimeAudioRequests": true,
+        "noAudioBeforeGesture": true,
+        "pauseWhenHidden": true,
+        "pauseWhenAdHidden": true,
+        "pauseOnPagehide": true,
+        "preserveManualPause": true,
+        "mraidReadyGate": true
+      },
+      "sizeLimitBytes": 5000000,
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=main20261207-97c5335bfe"
     }
   ],
   "archive": {

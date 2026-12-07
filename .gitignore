@@ -623,3 +623,9 @@
 !/christmas-orders/preview.webp
 !/christmas-orders/README.md
 !/christmas-orders/ASSET-NOTES.md
+!/main-orders/
+/main-orders/*
+!/main-orders/ASSET-NOTES.md
+!/main-orders/README.md
+!/main-orders/index.html
+!/main-orders/preview.webp
