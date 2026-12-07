@@ -4369,8 +4369,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 2994911,
-      "zipBytes": 2428309,
+      "htmlBytes": 2995732,
+      "zipBytes": 2428308,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -4416,12 +4416,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "f214ec39464176ee3e775a8a8fadcd3fcda5a40f8a667ef699d3ff503b0b30e4",
-      "zipSha256": "c643f761435e1244b12d1492e53b064b6162dd5a58a94ae2b9c52b6e33ab1b04",
-      "revision": "doublecoin20261207-f214ec3946",
+      "htmlSha256": "a39d1796e15b6c4a8bff53acb30003faec4d33c197407b44b719e141725ba108",
+      "zipSha256": "54a4f79848636c3d20ec0143fe9fcdac1ddd26e42e966616f7d978a4035fa80c",
+      "revision": "boost-snow20261207-a39d1796e1",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=doublecoin20261207-f214ec3946",
-      "remainingBudgetBytes": 2005089,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=boost-snow20261207-a39d1796e1",
+      "remainingBudgetBytes": 2004268,
       "orderLevels": [
         3,
         7,
@@ -4452,7 +4452,13 @@
       "headerLogo": false,
       "initialScalePrecomputed": true,
       "headerCoinTier": 2,
-      "bottomInstructionText": false
+      "bottomInstructionText": false,
+      "storageBallDropToGenerator": true,
+      "backgroundSnow": {
+        "particles": 44,
+        "layer": "behind-board",
+        "pauseWhenHidden": true
+      }
     }
   ],
   "archive": {
