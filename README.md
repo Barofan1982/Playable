@@ -103,7 +103,7 @@
 | [圣诞饼干工坊 v4](christmas-cookie-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-cookie-fast/README.md) |
 | [海岛双品订单合成](island-orders/index.html) | 合成 | Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries. | [说明](island-orders/README.md) |
 | [圣诞副棋盘订单](christmas-orders/index.html) | 合成 | 点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。 | [说明](christmas-orders/README.md) |
-| [主界面水果订单](main-orders/index.html) | 合成 | 点击生成、拖动合成、单击交单；Space控制自动演示，Backspace重试。 | [说明](main-orders/README.md) |
+| [圣诞主界面烹饪订单](main-orders/index.html) | 合成 | 合成食材、投入厨具、取菜后单击双商品交单；Space控制自动演示，Backspace重试。 | [说明](main-orders/README.md) |
 
 ## 静态网站
 
@@ -751,8 +751,8 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 2026-12-07：圣诞礼物工坊寻宝、圣诞配对烹饪、圣诞石牌连锁、圣诞水果山谷、圣诞工坊加速版已修复BGM广告不可见停声与恢复；改用已有内嵌AAC，保留原曲、音量、速度、玩法和CTA。首次交互、手动暂停/重试、页面离开与尾版阶段均已核对。
 
-## 主界面水果订单（2026-12-07）
+## 圣诞主界面烹饪订单（2026-12-07实录重建）
 
-[Fruit Orders](main-orders/index.html) 使用主界面PSD与GIF角色动画，包含LV3、LV6、LV12订单、单击交单、分级合成音效和分批奖励飞入。Sera为主角，Chloe、Zoey、Kai为顾客。网页保留原竖版布局，MRAID横屏重排保留63格。单文件2,313,229字节，无BGM。
+[Christmas Kitchen](main-orders/index.html) 已按用户MuMu录屏重做主界面、食材与厨具流程、横向双商品订单、合成旋风和交单补位。修正录屏底图导致的双棋盘叠层，选中标记改为四段圆角白色角标。背景单独清理，角色和事件美术优先使用原素材/实录前景，玩法仍可真实交互。
 
-本地素材、触屏、完整自动流程及SDK可见性检查已完成；真实渠道和iOS静音开关尚未验收。
+独立HTML共3,020,543字节，无BGM；本地ZIP、预览和清单已同步。完整流程、触屏、SDK可见性、横竖布局和音频门控已通过浏览器检查，渠道真机与iOS静音开关待验收。旧Fruit Orders本地归档保留。
