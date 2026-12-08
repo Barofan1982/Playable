@@ -4525,8 +4525,10 @@
       "locale": "en",
       "subtitle": "Juicy Journey · Christmas Kitchen",
       "image": "preview.webp",
-      "desc": "Sera厨师恢复原PSD绿色描金框，人物腰部收在进度条后方；含圣诞Loading、英文Logo、顶部五栏、烹饪合成与双商品订单。",
+      "desc": "所有物品只通过真实拖动移动、交换和合成，点击仅选中或触发功能；顶部体力与钻石加号已移除。含Sera厨师框体、圣诞Loading、顶部五栏和烹饪订单。",
       "features": [
+        "所有物品仅拖动移位",
+        "体力钻石无加号",
         "Sera原框体与腰部遮挡",
         "圣诞Loading与英文Logo",
         "顶部五栏对齐",
@@ -4547,18 +4549,18 @@
         "烹饪过程音",
         "AUTO PLAY"
       ],
-      "operation": "拖动同级物品合成，把原料投入厨具加工；选中锅具后点击别处不移动锅具，需要拖动才能移动或合并；完成后点厨具取菜，单击齐备商品或订单提交两件商品。打开Ice Box按发光格和手指取出两口锅，2/2后点Close回到棋盘继续合成；可提前关闭并重新打开接着取。Space控制自动演示，Backspace重试；手机单指长按650毫秒控制演示，双指长按重试。",
+      "operation": "拖动同级物品合成，把原料投入厨具加工；物品点击只选中，移动/交换/合并和食材入锅都需拖动；点空格取消选中；完成后点厨具取菜，单击齐备商品或订单提交两件商品。打开Ice Box按发光格和手指取出两口锅，2/2后点Close回到棋盘继续合成；可提前关闭并重新打开接着取。Space控制自动演示，Backspace重试；手机单指长按650毫秒控制演示，双指长按重试。",
       "ending": "完成三单后显示Keep cooking!，可PLAY NOW或重玩。",
       "reference": "用户MuMu实录 Juicy Journey(10).mp4 · 1080×1920 · 30fps逐帧参考",
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 3975814,
-      "zipBytes": 3093932,
-      "htmlSha256": "23d0d87183654887c119bce20b83ba6276b9c64e7a8ced812fe5de0b9335c038",
-      "zipSha256": "5d46354251adbbe20afd1f2a28156f873599420a01b33a4c40ceecfcdb338145",
+      "htmlBytes": 3975347,
+      "zipBytes": 3093815,
+      "htmlSha256": "3e65de50c44b698301a63cba892f427b52cd9decc3b971901aaeef71d49d1654",
+      "zipSha256": "672f8aafc42d52dfb8c4aace4f15b2fcf0d1fea9309eb30a6d7c084bc5ab8d80",
       "updated": "2026-12-08",
-      "revision": "seraframe20261208-23d0d87183",
+      "revision": "drag20261208-3e65de50c4",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": true,
@@ -4580,7 +4582,7 @@
         "retryWaitsForGesture": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=seraframe20261208-23d0d87183",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=drag20261208-3e65de50c4",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,
@@ -4591,7 +4593,7 @@
         "selection": "four rounded disconnected white corners",
         "nonBlockingMediaLoad": true,
         "progressiveInlineVideo": true,
-        "criticalBootBytes": 954548,
+        "criticalBootBytes": 954081,
         "originalPosterFallback": true,
         "perRolePortraitScale": true,
         "butterflyTimer": false,
@@ -4639,7 +4641,12 @@
         "hudEqualResourceWidths": true,
         "hostFrameFromPsd": true,
         "hostFrameBytes": 2104,
-        "hostPortraitClippedAtProgress": true
+        "hostPortraitClippedAtProgress": true,
+        "allItemsDragOnly": true,
+        "tapSelectedThenMove": false,
+        "tapIngredientToCook": false,
+        "energyPlus": false,
+        "diamondPlus": false
       }
     }
   ],
