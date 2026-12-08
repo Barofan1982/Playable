@@ -31,3 +31,5 @@ Ice Box教程复用已确认的白色手掌素材，使用独立的弹窗前景�
 锅具弹窗标题仅调整CSS为深色无描边，未替换字体或锅具图片。删除黄色光晕装饰；点击选中锅具后再点其他格不调用移动逻辑，拖动流程保持。
 
 Sera厨师来源：D:/Test/Juicy Journey/Sera_chef/json/Sera_chef.json、Sera_chef.atlas.txt与Sera_chef.png。渲染原始loop动作，不重绘或修改服装。发布版使用246×376透明画面、左右RGB/Alpha封装H264（实际视频492×376），替换原录屏抠出的圣诞Sera；低兼容环境使用同动作首帧WebP。源文件哈希与渲染参数见source/native/asset-manifest.json及source/native/qa/sera-chef-20261208/。
+
+启动段目前84张首屏/首操作图片，另31张高阶图片随后接入；全部115张资源仍为WebP。76张道具生成同尺寸q82运行副本，图片合计由726,238字节降为600,646字节，透明通道逐张验证一致；原WebP保留在assets/，运行副本放assets-runtime/。人物、字体、背景和UI美术不变。首帧图片在ASSETS中只存一份，人物配置引用同一URI。Sera与每个顾客动作分段执行，音效和音乐分别接入；全部数据继续内嵌，不依赖外部请求。冷启动记录见source/native/qa/startup-20261208/。

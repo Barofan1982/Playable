@@ -4525,8 +4525,10 @@
       "locale": "en",
       "subtitle": "Juicy Journey · Christmas Kitchen",
       "image": "preview.webp",
-      "desc": "原始PNG图集与Spine渲染的Sera厨师待机动画，含烹饪合成、双商品订单、圣诞音乐、Ice Box引导、深色无描边标题和稳定首帧。",
+      "desc": "首屏资源前置，非首屏图片、声音与各角色动画分段接入；Sera厨师、烹饪合成、双商品订单、圣诞音乐和Ice Box引导保留。",
       "features": [
+        "首屏启动优化",
+        "分段媒体接入",
         "Sera厨师动画",
         "锅具拖动移动",
         "深色无描边标题",
@@ -4548,12 +4550,12 @@
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 4126388,
-      "zipBytes": 3208758,
-      "htmlSha256": "ac47c3b469d7947cc89f76b54832e1eeff7d384457d663cb74a5a863a70d68f8",
-      "zipSha256": "d96960b0b1ca35cb7bf344eae00d6c253053f13c74796e91496a9624aab40fbf",
+      "htmlBytes": 3880613,
+      "zipBytes": 3018949,
+      "htmlSha256": "5ef03280157d997ecb7d5cfdd923d575072e7b19fd3d7c4ccfe9736824121208",
+      "zipSha256": "be66c6e823278d2a8deeaa614bbd6c3aaa1c9e43e14532e1f181b5c4d3cc7d31",
       "updated": "2026-12-08",
-      "revision": "chef20261208-ac47c3b469",
+      "revision": "boot20261208-5ef0328015",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": true,
@@ -4575,7 +4577,7 @@
         "retryWaitsForGesture": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=chef20261208-ac47c3b469",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=boot20261208-5ef0328015",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,
@@ -4586,7 +4588,7 @@
         "selection": "four rounded disconnected white corners",
         "nonBlockingMediaLoad": true,
         "progressiveInlineVideo": true,
-        "criticalBootBytes": 1504543,
+        "criticalBootBytes": 859347,
         "originalPosterFallback": true,
         "perRolePortraitScale": true,
         "butterflyTimer": false,
@@ -4616,7 +4618,15 @@
           246,
           376
         ],
-        "hostArtProportional": true
+        "hostArtProportional": true,
+        "progressiveAssets": true,
+        "separateActorClips": true,
+        "initialImageCount": 84,
+        "deferredImageCount": 31,
+        "webpImageBytes": 600646,
+        "startupBeforeCriticalBytes": 1504543,
+        "startupSlowTestBeforeSeconds": 8.591,
+        "startupSlowTestAfterSeconds": 4.811
       }
     }
   ],
