@@ -33,3 +33,5 @@ Ice Box教程复用已确认的白色手掌素材，使用独立的弹窗前景�
 Sera厨师来源：D:/Test/Juicy Journey/Sera_chef/json/Sera_chef.json、Sera_chef.atlas.txt与Sera_chef.png。渲染原始loop动作，不重绘或修改服装。发布版使用246×376透明画面、左右RGB/Alpha封装H264（实际视频492×376），替换原录屏抠出的圣诞Sera；低兼容环境使用同动作首帧WebP。源文件哈希与渲染参数见source/native/asset-manifest.json及source/native/qa/sera-chef-20261208/。
 
 启动段目前84张首屏/首操作图片，另31张高阶图片随后接入；全部115张资源仍为WebP。76张道具生成同尺寸q82运行副本，图片合计由726,238字节降为600,646字节，透明通道逐张验证一致；原WebP保留在assets/，运行副本放assets-runtime/。人物、字体、背景和UI美术不变。首帧图片在ASSETS中只存一份，人物配置引用同一URI。Sera与每个顾客动作分段执行，音效和音乐分别接入；全部数据继续内嵌，不依赖外部请求。冷启动记录见source/native/qa/startup-20261208/。
+
+圣诞Loading画面提取自圣诞节Loading.psd/细化/图层44内嵌PSB的完整原画，未重绘；从原画直接生成480×678 WebP。官方英文Logo单独生成480×255 WebP并由HTML叠加，未沿用中文标识、版本号、适龄图标、固定进度或底部文字。图层原稿与智能对象保留。顶部只调整CSS网格和资源条尺寸位置，不改图标、数值或字体。证据见source/native/qa/christmas-loader-20261208/。
