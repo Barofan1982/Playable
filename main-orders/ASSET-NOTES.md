@@ -4,11 +4,11 @@
 - 棋子、食材、厨具、菜品与资源来自`D:/Test/Juicy Journey/棋子/`原始PNG；订单框、资源图标、字体等沿用主界面PSD拆层和此前已确认的UI素材。
 - 圣诞Sera：取用户录屏前6秒待机，裁切并恢复透明通道，编码为30fps RGB+Alpha H264。未将常服GIF改称圣诞服装，也没有给主角编造摆动动作。
 - Zoey、Chloe、Kai：沿用`order_gif`转制的12fps RGB+Alpha片段，入场、待机、交单按实际状态播放。Canvas组件不随棋盘更新重建。
-- Shining Path面板：从原生录屏分离，去掉外侧被压暗的游戏背景。后方仍是当前真实盘面；交互、队列和奖励由本地游戏状态驱动。JUICY TIME原始分离素材仅保留本地历史，当前试玩不内嵌、不触发。
+- Shining Path与JUICY TIME原生分离素材仅保留本地历史，当前试玩不内嵌、不触发。
 - 圣诞背景：使用内置`image_gen`仅清理参考录屏中的人物、棋盘、订单、按钮、计数与文字，保留房间与绿色竖条背景。工作区原图为`source/native/assets/scene-clean-native.png`，压缩WebP独立内嵌；提示词、原始来源与工具记录在本地`source/native/background-edit-record.json`。背景里没有第二张棋盘。
 - 合成旋风为Canvas独立绘制的渐细弧形拖尾，前后层围绕合并中心包裹，再衔接旧物消失与新物弹出；不是复制截图中的静态圆环。
-- 字体使用hot_en_full规范化UI WOFF；音效继续沿用此前确认的Mystery Town生成、合成分级音符、齐单、交单与金币音效，未添加BGM。
-- 116张运行用图片及动画的来源、处理方式和哈希保留在本地`source/native/asset-manifest.json`。HTML中全部转为内嵌数据，不请求这些本地路径。
+- 字体使用hot_en_full规范化UI WOFF；音效继续沿用此前确认的Mystery Town生成、合成分级音符、齐单、交单与金币音效，本次按要求加入Cozy Christmas Swing圣诞BGM及Yumtopia烹饪声。
+- 115张运行用图片及动画的来源、处理方式和哈希保留在本地`source/native/asset-manifest.json`。HTML中全部转为内嵌数据，不请求这些本地路径。
 
 2026-12-07重新核对：[Unity试玩规范](https://docs.unity.com/en-us/user-acquisition/creatives/specifications/playable)、[AppLovin素材规范](https://legacy-support.axon.ai/en/growth/promoting-your-apps/creatives/best-practices-and-guidelines)。本轮完成浏览器离线、玩法、触屏、横竖布局、SDK可见性和音频门控检查，真实渠道SDK与iOS静音开关尚未进行设备验收。
 
@@ -18,4 +18,8 @@
 
 JUICY TIME弹窗、播放分支和三张内嵌前景图已移除，原始参考与本地历史资产保留。Ice Box冰箱、岛屿弹窗均支持Close或点击遮罩关闭。
 
-内嵌视频单独置于第二段脚本，通过原播放器的load方法接入；第一段只带图片、字体、音效与播放元数据。这样无需等整份视频数据下载完再执行棋盘，且不新增外链、切换角色或重建画布。流式HTTP检查时，尾段保持未发送，棋盘已完成生成操作；释放尾段后人物动画正常恢复。
+内嵌音乐置于第二段、人物视频置于第三段脚本，通过原播放器的load方法接入；第一段只带图片、字体、音效与播放元数据。这样无需等整份视频数据下载完再执行棋盘，且不新增外链、切换角色或重建画布。流式HTTP检查时，尾段保持未发送，棋盘已完成生成操作；释放尾段后人物动画正常恢复。
+
+2026-12-08音画修订：烹饪开始播放Yumtopia的common_307645473煮沸冒泡声，处理为5秒循环；加工完成、加速结束或重试后停止，多锅并行时共享一层过程音。音乐使用本地Cozy Christmas Swing.wav，处理为约33.65秒无缝循环；首次真实操作后开始，隐藏/暂停时保留进度停声，结尾淡出，重试后等待下一次操作。
+
+NPC订单奖励的加速球和事件代币均显示数量，1也不省略。蝴蝶及倒计时入口已删除，其面板图片不再内嵌；事件代币奖励保留在订单和结算反馈中，不再飞向该入口。其余角色、棋盘与Milk尺寸修复保持。
