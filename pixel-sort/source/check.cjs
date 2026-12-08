@@ -10,14 +10,15 @@ async function clickPatch(page, id, touch = false) {
   const box = await page.locator('#board').boundingBox();
   const point = await page.evaluate(id => {
     const group = level.groups[id];
-    return group.cells.reduce((best, cell) => {
+    const cell = group.cells.reduce((best, cell) => {
       const distance = index => Math.hypot(index % level.size - group.x,
         Math.floor(index / level.size) - group.y);
       return distance(cell) < distance(best) ? cell : best;
     });
+    return { x: (cell % level.size + .5) / level.size, y: (Math.floor(cell / level.size) + .5) / level.size };
   }, id);
-  const x = box.x + (point % 64 + .5) * box.width / 64;
-  const y = box.y + (Math.floor(point / 64) + .5) * box.height / 64;
+  const x = box.x + point.x * box.width;
+  const y = box.y + point.y * box.height;
   await (touch ? page.touchscreen.tap(x, y) : page.mouse.click(x, y));
 }
 
@@ -86,8 +87,6 @@ async function checkLayout(page, width, height) {
     watch(page);
     await page.goto(url);
     await checkLayout(page, 360, 640);
-    assert.equal(await page.evaluate(() => level.size), 64);
-    assert.equal(await page.evaluate(() => level.capacity), 100);
     const layout = await page.evaluate(() => {
       const initial = new Int16Array(level.total).fill(-1);
       for (const group of level.groups) for (const cell of group.cells) {
@@ -96,11 +95,15 @@ async function checkLayout(page, width, height) {
       }
       const correct = initial.filter((color, cell) => color === level.target[cell]).length;
       const counts = array => Array.from(array).reduce((out, color) => (out[color]++, out), Array(level.colors.length).fill(0));
-      return { correct, remaining: initial.filter(color => color < 0).length,
+      return { size: level.size, total: level.total, capacity: level.capacity,
+        correct, remaining: initial.filter(color => color < 0).length,
         supply: counts(initial), needed: counts(level.target), groups: level.groups.length,
         guide: level.guide, rescue: level.rescueRoute, jam: level.jamRoute, sizes: level.groups.map(group => group.cells.length),
       };
     });
+    assert.equal(layout.size, 32);
+    assert.equal(layout.total, 1024);
+    assert.equal(layout.capacity, 100);
     assert.equal(layout.correct, 0);
     assert.equal(layout.remaining, 0);
     assert.deepEqual(layout.supply, layout.needed);
@@ -122,8 +125,8 @@ async function checkLayout(page, width, height) {
       const side = board.width / level.size;
       const x = cell % level.size * side, y = Math.floor(cell / level.size) * side;
       const ctx = board.getContext('2d');
-      const base = ctx.getImageData(x, y + 6, 1, 1).data;
-      const gem = ctx.getImageData(x + 6, y + 8, 1, 1).data;
+      const base = ctx.getImageData(x, y + Math.floor(side / 2), 1, 1).data;
+      const gem = ctx.getImageData(x + Math.floor(side / 2), y + Math.floor(side * .7), 1, 1).data;
       const target = level.colors[level.target[cell]];
       return [1, 3, 5].every((offset, i) => base[i] === parseInt(target.slice(offset, offset + 2), 16))
         && [0, 1, 2].some(i => gem[i] !== base[i]);
@@ -143,12 +146,17 @@ async function checkLayout(page, width, height) {
     await page.locator('#zoom[aria-pressed="true"]').waitFor();
     assert.equal(await readLoad(page), 0);
     if (process.env.PIXEL_SORT_ZOOM_SHOT) await page.screenshot({ path: process.env.PIXEL_SORT_ZOOM_SHOT });
-    await page.locator('#zoom').tap();
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: fingers(75) });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: fingers(20) });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await page.locator('#zoom[aria-pressed="false"]').waitFor();
+    assert.equal(await readLoad(page), 0);
     await clickPatch(page, layout.guide[0], true);
     await waitLoad(page, layout.sizes[layout.guide[0]]);
     await page.waitForTimeout(500);
     await clickPatch(page, layout.guide[1], true);
-    await page.waitForFunction(() => parseInt(document.querySelector('#fill').textContent, 10) < 64);
+    const guideLoad = layout.guide.reduce((sum, id) => sum + layout.sizes[id], 0);
+    await page.waitForFunction(load => parseInt(document.querySelector('#fill').textContent, 10) < load, guideLoad);
     await page.waitForFunction(() => {
       const context = window.audioProbe;
       if (!context) return false;
@@ -162,7 +170,7 @@ async function checkLayout(page, width, height) {
 
     await ready(page);
     for (const id of layout.rescue.slice(0, -1)) await clickPatch(page, id, true);
-    await waitLoad(page, 96);
+    await waitLoad(page, layout.rescue.slice(0, -1).reduce((sum, id) => sum + layout.sizes[id], 0));
     await clickPatch(page, layout.rescue.at(-1), true);
     const spike = await readLoad(page);
     assert(spike > 100);
@@ -171,7 +179,8 @@ async function checkLayout(page, width, height) {
     await page.locator('#retry').tap();
     await ready(page);
     for (const id of layout.jam) await clickPatch(page, id, true);
-    await waitLoad(page, 128);
+    const jamLoad = layout.jam.reduce((sum, id) => sum + layout.sizes[id], 0);
+    await waitLoad(page, jamLoad);
     await page.locator('#result').waitFor({ state: 'visible', timeout: 6000 });
     if (process.env.PIXEL_SORT_FULL_SHOT) await page.screenshot({ path: process.env.PIXEL_SORT_FULL_SHOT });
     await page.locator('#retry').tap();
@@ -208,7 +217,7 @@ async function checkLayout(page, width, height) {
     assert.equal(await readLoad(desktop), 0);
     await desktop.locator('#zoom').click();
     await clickPatch(desktop, layout.guide[0]);
-    await waitLoad(desktop, 32);
+    await waitLoad(desktop, layout.sizes[layout.guide[0]]);
     await desktop.locator('#auto').click();
     await desktop.evaluate(() => { adMock.viewable = false; adMock.fire('viewableChange', false); });
     await desktop.waitForTimeout(380);
@@ -225,10 +234,10 @@ async function checkLayout(page, width, height) {
     assert.match(await desktop.evaluate(() => adMock.opened[0]), /com\.quzizi\.juicyjourney\.google/);
     assert.deepEqual(remote, []);
     assert.deepEqual(errors, []);
-    console.log(JSON.stringify({ board: 64, pictureCells: 4096, modules: layout.groups, initiallyCorrect: 0,
-      capacity: 100, phone: '360x640', landscape: '844x390', manualRefill: true,
-      visibleSocketColor: true, pinchZoom: true, wheelZoom: true, zoomDoesNotPickUpGems: true,
-      overloadRecovery: spike, failedLoad: 128, retry: true, autoFromManualState: true,
+    console.log(JSON.stringify({ board: layout.size, pictureCells: layout.total, modules: layout.groups, initiallyCorrect: 0,
+      capacity: layout.capacity, phone: '360x640', landscape: '844x390', manualRefill: true,
+      visibleSocketColor: true, pinchInAndOut: true, wheelZoom: true, zoomDoesNotPickUpGems: true,
+      overloadRecovery: spike, failedLoad: jamLoad, retry: true, autoFromManualState: true,
       viewabilityPause: true, musicRestoredAtPreviousOffset: true, musicDuration: music.duration,
       userInitiatedAudio: true, noRuntimeRequests: true, clickOnlyStoreCTA: true }));
   } finally {

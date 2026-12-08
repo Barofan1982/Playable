@@ -6,7 +6,7 @@ const { buildLevel } = require('./level.cjs');
 const source = __dirname;
 const root = path.resolve(source, '..');
 const project = path.resolve(root, '..', '..');
-const art = JSON.parse(fs.readFileSync(path.join(source, 'art', 'sera-oli-christmas.json'), 'utf8'));
+const art = JSON.parse(fs.readFileSync(path.join(source, 'art', 'sera-oli-christmas-32.json'), 'utf8'));
 const colors = art.palette.map(color => color.hex);
 const target = art.cells.flat();
 const size = art.width;

@@ -4665,7 +4665,7 @@
       "typeEn": "Sorting",
       "subtitle": "Christmas Pixel Sort",
       "image": "preview.webp",
-      "desc": "Preview and restore all 4,096 pixels of the Sera and Oli Christmas picture.",
+      "desc": "Preview and restore all 1,024 pixels of the Sera and Oli Christmas picture.",
       "features": [
         "Full-board scramble",
         "100-slot belt",
@@ -4679,14 +4679,14 @@
       "entry": "pixel-sort/index.html",
       "zip": "下载包/pixel-sort.zip",
       "readme": "pixel-sort/README.md",
-      "htmlBytes": 3186994,
-      "zipBytes": 2461372,
-      "htmlSha256": "37e1caa03079bab1ae7e84bc375154c617fbaef8d445559641aa12f9f295bcaa",
-      "zipSha256": "a24842144b6dd36cff88aeaf775d4a5cdec8f54456c5512b5f93a7dd8dc9f5d0",
-      "previewSha256": "7573d0fa0c37c682e45dc67cf46291893fdb970d81b833b1e810d003db07df95",
+      "htmlBytes": 3154434,
+      "zipBytes": 2450270,
+      "htmlSha256": "26da23c3f2c9b98191639fd4b542f98ddf930ed5352ef7af67709fd13e698ad9",
+      "zipSha256": "843d3e19d6d0925ad4892e250d6fa6d8e6938cae280952e48cb15b32c115526c",
+      "previewSha256": "22ba639fdfc9b5b757783bcec2c1c8e2977b7acd5e597df519b5039e0ebdc603",
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-08",
-      "revision": "pixel-sort-target-colors-37e1caa030",
+      "revision": "pixel-sort-32-26da23c3f2",
       "displayMode": "responsive",
       "locale": "en",
       "audio": {
@@ -4705,11 +4705,11 @@
         "m6Review": "browser-reviewed"
       },
       "board": {
-        "columns": 64,
-        "rows": 64,
-        "movablePixels": 4096,
+        "columns": 32,
+        "rows": 32,
+        "movablePixels": 1024,
         "initiallyCorrectPixels": 0,
-        "modules": 201,
+        "modules": 85,
         "beltCapacity": 100
       }
     }
