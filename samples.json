@@ -4656,6 +4656,62 @@
         "hideEmptyItemDetails": true,
         "generatorTapSelectsAndShowsCharges": true
       }
+    },
+    {
+      "id": "pixel-sort",
+      "name": "圣诞像素整理",
+      "nameEn": "Christmas Pixel Sort",
+      "type": "整理",
+      "typeEn": "Sorting",
+      "subtitle": "Christmas Pixel Sort",
+      "image": "preview.webp",
+      "desc": "Preview and restore all 4,096 pixels of the Sera and Oli Christmas picture.",
+      "features": [
+        "Full-board scramble",
+        "100-slot belt",
+        "Auto Play",
+        "Retry",
+        "Zoom"
+      ],
+      "operation": "Review the picture, shuffle every color patch, then refill the matching sockets.",
+      "ending": "Restore all 4,096 cells. A full belt with no matching open socket fails.",
+      "reference": "2026-12-08 supplied gameplay recording and Christmas illustration",
+      "entry": "pixel-sort/index.html",
+      "zip": "下载包/pixel-sort.zip",
+      "readme": "pixel-sort/README.md",
+      "htmlBytes": 3185429,
+      "zipBytes": 2459531,
+      "htmlSha256": "e331e7991dbd1f060e769ce7d9c6bbd95ec5be18d752eb95e4bd8373640c23da",
+      "zipSha256": "d5912c80696b04231358a01c2de34fa1f22b26a0fcb6057288aa89208a557043",
+      "previewSha256": "7573d0fa0c37c682e45dc67cf46291893fdb970d81b833b1e810d003db07df95",
+      "sizeLimitBytes": 5000000,
+      "updated": "2026-12-08",
+      "revision": "m6-sfx-20261208-e331e7991",
+      "displayMode": "responsive",
+      "locale": "en",
+      "audio": {
+        "backgroundMusic": true,
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "musicSource": "bgm_main_christmas.mp3",
+        "musicDurationSeconds": 142.8,
+        "backgroundGain": 0.28,
+        "inlineOriginalMP3": true,
+        "noAudioBeforeGesture": true,
+        "pauseWhenAdHidden": true,
+        "resumeFromPreviousPosition": true,
+        "m6EventManifest": "source/jj-audio-manifest.json",
+        "m6Effects": 3,
+        "m6Review": "browser-reviewed"
+      },
+      "board": {
+        "columns": 64,
+        "rows": 64,
+        "movablePixels": 4096,
+        "initiallyCorrectPixels": 0,
+        "modules": 201,
+        "beltCapacity": 100
+      }
     }
   ],
   "archive": {

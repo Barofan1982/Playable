@@ -1,0 +1,180 @@
+{
+  "id": "pixel-sort",
+  "before_html_sha256": "4c466a12754b04070ead19232410a4a58f9feba9eafbb0ff65491d796c61fd3c",
+  "audio_events": [
+    {
+      "event": "pick",
+      "source": "D:\\Test\\Juicy Journey\\音效\\M6\\原始文件\\Assets\\HotUpdate\\AssetPack\\Common\\Sound\\SFX\\Sfx_chess_draw.mp3",
+      "sha256": "9a26b87c55fb47bec387e3e91d6dc0aff7fc4b95a249155ee0e8f18647ee1e0c",
+      "source_refs": [
+        {
+          "sheet": "棋子音效",
+          "row": 35,
+          "url": "https://wccbj09ag5.feishu.cn/wiki/VQUUwoX46iHNB4kWNCbcFfernhh?sheet=1",
+          "raw_filename": "Sfx_chess_draw",
+          "names": [
+            "Sfx_chess_draw"
+          ],
+          "description": "拿起普通棋子，（两个棋子触碰时播音效）",
+          "playback": "不循环once",
+          "production_status": "已完成",
+          "integration_status": "待定",
+          "source_cells": [
+            "棋子音效",
+            "拿起普通棋子，（两个棋子触碰时播音效）",
+            "Sfx_chess_draw",
+            "不循环once",
+            null,
+            "已完成",
+            "待定",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "sheet": "副棋盘通用UI",
+          "row": 29,
+          "url": "https://wccbj09ag5.feishu.cn/wiki/VQUUwoX46iHNB4kWNCbcFfernhh?sheet=rrY9Cg",
+          "raw_filename": "Sfx_chess_draw",
+          "names": [
+            "Sfx_chess_draw"
+          ],
+          "description": "拿起普通棋子，\n（两个棋子触碰时播音效）",
+          "playback": "",
+          "production_status": "",
+          "integration_status": "",
+          "source_cells": [
+            "通用资源奖励音效",
+            null,
+            "拿起普通棋子，\n（两个棋子触碰时播音效）",
+            "Sfx_chess_draw",
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "is_silent": false,
+      "original_duration_s": 0.485708,
+      "runtime_duration_s": 0.485708,
+      "gain": 0.27,
+      "minimum_interval_ms": 120,
+      "loop": false,
+      "reason": "Short wooden tap for physically taking an object.",
+      "technical_qc": "decoded library asset and actual model audition; runtime pending"
+    },
+    {
+      "event": "fit",
+      "source": "D:\\Test\\Juicy Journey\\音效\\M6\\原始文件\\Assets\\HotUpdate\\AssetPack\\Common\\Sound\\SFX\\Sfx_dig_treasure_puzzle.mp3",
+      "sha256": "80abc18f0c1782c8f99c6a88548987b7dc3d84b15bdc954656dfca9200044c7b",
+      "source_refs": [
+        {
+          "sheet": "活动",
+          "row": 25,
+          "url": "https://wccbj09ag5.feishu.cn/wiki/VQUUwoX46iHNB4kWNCbcFfernhh?sheet=pnTVhZ",
+          "raw_filename": "Sfx_dig_treasure_puzzle",
+          "names": [
+            "Sfx_dig_treasure_puzzle"
+          ],
+          "description": "对上拼图奖励",
+          "playback": "不循环once",
+          "production_status": "已完成",
+          "integration_status": "已完成",
+          "source_cells": [
+            null,
+            "活动音效",
+            "对上拼图奖励",
+            "Sfx_dig_treasure_puzzle",
+            "不循环once",
+            null,
+            "已完成",
+            "已完成",
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "is_silent": false,
+      "original_duration_s": 0.34375,
+      "runtime_duration_s": 0.34375,
+      "gain": 0.3,
+      "minimum_interval_ms": 115,
+      "loop": false,
+      "reason": "Short matching chime at the correct socket or puzzle placement.",
+      "technical_qc": "decoded library asset and actual model audition; runtime pending"
+    },
+    {
+      "event": "complete",
+      "source": "D:\\Test\\Juicy Journey\\音效\\M6\\原始文件\\Assets\\HotUpdate\\AssetPack\\Common\\Sound\\SFX\\Sfx_progressact_bar_full.mp3",
+      "sha256": "546f3750037cbf46a68e79642ef61357f4fc140e8bc9e687ed7bdcba275a156a",
+      "source_refs": [
+        {
+          "sheet": "活动",
+          "row": 32,
+          "url": "https://wccbj09ag5.feishu.cn/wiki/VQUUwoX46iHNB4kWNCbcFfernhh?sheet=pnTVhZ",
+          "raw_filename": "Sfx_progressact_bar_full",
+          "names": [
+            "Sfx_progressact_bar_full"
+          ],
+          "description": "进度条满，获得宝箱的音效",
+          "playback": "不循环once",
+          "production_status": "已完成",
+          "integration_status": "已完成",
+          "source_cells": [
+            null,
+            "活动音效",
+            "进度条满，获得宝箱的音效",
+            "Sfx_progressact_bar_full",
+            "不循环once",
+            null,
+            "已完成",
+            "已完成",
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "is_silent": false,
+      "original_duration_s": 1.0625,
+      "runtime_duration_s": 1.0625,
+      "gain": 0.3,
+      "minimum_interval_ms": 300,
+      "loop": false,
+      "reason": "Completed objective, with a one-shot reward chime.",
+      "technical_qc": "decoded library asset and actual model audition; runtime pending"
+    }
+  ],
+  "retained": [
+    "Belt jam: compact low downward sound, already aligned with an abrupt mechanical jam.",
+    "Music: original bgm_main_christmas.mp3, original bytes, 28% gain, existing control flow."
+  ],
+  "merge_result_rank_mapping": {},
+  "change_anchors": [
+    "note(348, 0, .11, .11, .53);\n    note(663, .028, .11, .052, .77);",
+    "[523.25, 659.25, 783.99, 1046.50].forEach((hz, i) => note(hz, i * .08, .31, .075, 1));",
+    "note(860 + (filled % 6) * 64, 0, .086, .047, 1.12);"
+  ],
+  "runtime_verification": {
+    "suite": "source/check.cjs",
+    "real_chrome": true,
+    "full_run": true,
+    "tested": [
+      "mobile and landscape",
+      "initial silence",
+      "belt overload and retry",
+      "autoplay after manual play",
+      "ad viewability",
+      "music resumes at stored offset",
+      "success CTA on explicit click only",
+      "offline"
+    ],
+    "per_effect": "Pickup and socket placements reached playback in the real browser probe; full run completed."
+  }
+}

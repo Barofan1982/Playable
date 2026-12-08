@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas Pixel Sort | Juicy Journey</title>
+<style>
+:root{color-scheme:dark;--cream:#fff0d5;--dim:#a3cfc1;--gold:#ffcc72;--mint:#86e3d2}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:radial-gradient(ellipse at 50% -12%,#24695e 0,#123d3b 43%,#071f27 86%);font-family:"Trebuchet MS",system-ui,sans-serif;color:var(--cream);user-select:none;-webkit-user-select:none}
+button{font:inherit;cursor:pointer;color:inherit;touch-action:manipulation;border:0;border-radius:12px;font-weight:800}
+button:focus-visible,canvas:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+button:active{transform:translateY(1px)}
+button[hidden],[hidden]{display:none!important}
+button:disabled{opacity:.54;cursor:default}
+#stage{isolation:isolate;position:relative;width:100%;height:100%;height:100dvh;margin:auto;max-width:570px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:clamp(6px,1.65vh,15px);padding:max(13px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+header{width:min(100%,460px);display:flex;align-items:center;gap:11px;min-height:50px}
+header img{width:70px;height:48px;object-fit:contain;flex:none}
+h1{margin:0;font-size:clamp(18px,5vw,27px);line-height:1.03;letter-spacing:-.03em}
+#zoom{margin-left:auto;flex:none;min-width:48px;min-height:44px;background:#1c5550;box-shadow:inset 0 0 0 1px #99dfcb44;padding:0 9px;font-size:13px}
+#picture{position:relative;width:min(100%,460px,calc(100vh - 198px));width:min(100%,460px,calc(100dvh - 198px));aspect-ratio:1;flex:none;isolation:isolate;border:3px solid #edcc98;border-radius:11px;overflow:hidden;background:#513a30;box-shadow:0 0 0 3px #0d2728,0 12px 32px #061b1ca8}
+#board{display:block;width:100%;height:100%;touch-action:none;cursor:pointer;image-rendering:auto}
+#picture.zoomed #board{cursor:grab}
+#picture.complete{border-color:#fce09a;box-shadow:0 0 0 3px #9d6c3c,0 0 42px #f8cf6a52}
+#result{position:absolute;z-index:2;inset:0;display:grid;place-items:center;background:#1b100a83;padding:20px}
+#result strong{font-size:clamp(21px,6vw,31px);display:block;margin-bottom:4px}
+#result div{max-width:260px;padding:16px;text-align:center;background:#2c2326;border:1px solid #ff9e80;border-radius:15px;box-shadow:0 4px 20px #130908b9}
+#result p{margin:0;font-size:14px;color:#ffcec1;line-height:1.4}
+#console{width:min(100%,460px);display:grid;gap:clamp(4px,1.1vh,9px)}
+.belt-label{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:800;margin:0 2px}
+#fill{font-variant-numeric:tabular-nums;min-width:64px;text-align:right;color:var(--gold)}
+#fill.hot{color:#ff9d8c}
+#belt{display:block;width:100%;height:auto;aspect-ratio:6.25;max-height:66px;overflow:visible}
+#hint{margin:0;text-align:center;color:var(--dim);font-size:clamp(12px,3.5vw,14px);line-height:1.25;min-height:18px}
+#hint.solved{color:var(--gold);font-weight:800}
+#actions{display:flex;align-items:center;justify-content:center;gap:8px}
+#actions button{min-height:44px;padding:0 13px;font-size:14px;flex:1}
+#auto{background:linear-gradient(#83e4cc,#4fa995);color:#0b332f}
+#retry{background:#234d49;box-shadow:inset 0 0 0 1px #96dac057}
+#stage[data-phase="preview"] #retry{background:linear-gradient(#ffe1a4,#ffbe68);color:#47301e}
+#stage[data-phase="preview"] #auto{background:#234d49;color:var(--cream);box-shadow:inset 0 0 0 1px #96dac057}
+#install{background:linear-gradient(#ffe4a5,#ffc56b);color:#553210}
+#fx{position:absolute;z-index:4;inset:0;width:100%;height:100%;pointer-events:none}
+@media(orientation:landscape) and (max-height:570px){
+ #stage{max-width:900px;display:grid;grid-template-columns:minmax(0,1fr) minmax(166px,230px);grid-template-rows:1fr 1fr;gap:8px 19px;align-items:center;justify-items:center;padding-left:max(17px,env(safe-area-inset-left));padding-right:max(17px,env(safe-area-inset-right))}
+ #picture{grid-column:1;grid-row:1/3;width:min(100%,calc(100vh - 32px));width:min(100%,calc(100dvh - 32px))}
+ header{grid-column:2;grid-row:1;align-self:end}
+ #console{grid-column:2;grid-row:2;align-self:start}
+ header img{width:55px}
+ h1{font-size:clamp(16px,3vw,22px)}
+ #actions button{padding:0 6px;font-size:12px}
+}
+@media(max-height:370px) and (orientation:landscape){#stage{gap:5px 15px}#console{gap:4px}}
+</style>
+</head>
+<body>
+<main id="stage">
+  <header>
+    <img src="__LOGO__" alt="Juicy Journey">
+    <h1>Christmas<br>Pixel Sort</h1>
+    <button id="zoom" aria-label="Zoom in on picture" aria-pressed="false">Zoom</button>
+  </header>
+  <div id="picture">
+    <canvas id="board" width="768" height="768" aria-label="Christmas picture. Tap a raised cluster of gems."></canvas>
+    <div id="result" role="status" hidden><div><strong>Belt full</strong><p>No gems on the belt match an open space.</p></div></div>
+  </div>
+  <section id="console" aria-label="Sorting belt">
+    <div class="belt-label"><span>Color Belt</span><span id="fill">0 / __CAPACITY__</span></div>
+    <canvas id="belt" width="750" height="120" aria-hidden="true"></canvas>
+    <p id="hint" role="status">Look at the picture, then shuffle it.</p>
+    <div id="actions">
+      <button id="auto">Auto Play</button><button id="retry">Shuffle &amp; Play</button>
+      <button id="install" hidden>Play Now</button>
+    </div>
+  </section>
+  <canvas id="fx" aria-hidden="true"></canvas>
+</main>
+<script>const level=__LEVEL__;</script>
+<script id="music-data" type="application/octet-stream">__MUSIC__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>
