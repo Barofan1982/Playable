@@ -131,7 +131,7 @@
   const cream = [255, 246, 221], shade = [37, 25, 39];
   const warm = colors.map((_, i) => tint(i, cream, .22));
   const dark = colors.map((_, i) => tint(i, shade, .28));
-  const beds = colors.map((_, i) => tint(i, shade, .46));
+  const beds = colors.map((_, i) => tint(i, shade, .31));
   const slots = Array(capacity).fill(null);
   const entry = capacity / 2;
   const ringPerimeter = 2 * (686 - 64) + Math.PI * 70;
@@ -143,6 +143,7 @@
   let lastFrame = 0, frameId = 0, soundAt = 0;
   let pan = { scale: 1, x: 0, y: 0 };
   let gesture = null, rects = null;
+  const pointers = new Map();
   let audioContext = null;
   let musicBuffer = null, musicLoading = false, musicUnavailable = false;
   let musicNode = null, musicGain = null, musicStartedAt = 0, musicOffset = 0, musicPaused = false;
@@ -249,6 +250,7 @@
       frameId = 0;
       lastFrame = 0;
       gesture = null;
+      pointers.clear();
       stopNotes();
       stopMusic();
       if (audioContext && audioContext.state === 'running') audioContext.suspend().catch(() => {});
@@ -272,13 +274,18 @@
     else ready();
   }
 
-  function setZoom(scale, x = size / 2, y = size / 2) {
+  function setZoom(scale, x = size / 2, y = size / 2, anchorX = .5, anchorY = .5) {
+    scale = clamp(scale, 1, 4);
     const span = size / scale;
-    pan = { scale, x: clamp(x - span / 2, 0, size - span), y: clamp(y - span / 2, 0, size - span) };
-    picture.classList.toggle('zoomed', scale > 1);
-    zoomButton.textContent = scale > 1 ? 'Fit' : 'Zoom';
-    zoomButton.setAttribute('aria-label', scale > 1 ? 'Fit full picture' : 'Zoom in on picture');
-    zoomButton.setAttribute('aria-pressed', String(scale > 1));
+    const zoomed = scale > 1;
+    const statusChanged = zoomed !== (pan.scale > 1);
+    pan = { scale, x: clamp(x - span * anchorX, 0, size - span), y: clamp(y - span * anchorY, 0, size - span) };
+    if (statusChanged) {
+      picture.classList.toggle('zoomed', zoomed);
+      zoomButton.textContent = zoomed ? 'Fit' : 'Zoom';
+      zoomButton.setAttribute('aria-label', zoomed ? 'Fit full picture' : 'Zoom in on picture');
+      zoomButton.setAttribute('aria-pressed', String(zoomed));
+    }
   }
 
   function reset() {
@@ -296,6 +303,7 @@
     auto = noSolution = false;
     jamAt = -1;
     gesture = null;
+    pointers.clear();
     setZoom(1);
     fullRepaint = true;
     changedCells = [];
@@ -307,6 +315,9 @@
     if (!isActive() || round !== 'preview') return;
     interacted = true;
     auto = demonstrate;
+    gesture = null;
+    pointers.clear();
+    setZoom(1);
     round = 'shuffling';
     clock = 0;
     boardState.fill(1);
@@ -334,7 +345,7 @@
     const finished = round === 'won' || round === 'failed';
     install.hidden = !finished;
     autoButton.hidden = finished;
-    zoomButton.disabled = round !== 'playing';
+    zoomButton.disabled = !canZoom();
     setText(autoButton, auto ? 'Pause' : 'Auto Play');
     setText(retry, round === 'preview' ? 'Shuffle & Play' : 'Retry');
     hint.classList.toggle('solved', round === 'won');
@@ -345,7 +356,7 @@
       count >= capacity ? 'Belt full. Let matching gems land.' :
       noSolution ? 'No clear route from here. Try again.' :
       pan.scale > 1 ? 'Drag to pan. Tap a raised patch.' :
-      removedCount === 0 ? 'Tap a color patch.' :
+      removedCount === 0 ? 'Tap gems to reveal their target colors.' :
       filled === 0 ? 'Open a matching color to clear the belt.' :
       Math.max(1, Math.floor(100 * filled / total)) + '% restored');
   }
@@ -380,19 +391,23 @@
   }
 
   function drawCell(cell) {
-      const state = boardState[cell], color = target[cell];
-      const x = cell % size * cellPixels, y = Math.floor(cell / size) * cellPixels;
+    const state = boardState[cell], color = target[cell];
+    const x = cell % size * cellPixels, y = Math.floor(cell / size) * cellPixels;
+    if (state === 1 || state === 2 || state === 3) {
+      artCtx.fillStyle = colors[color];
+      artCtx.fillRect(x, y, cellPixels, cellPixels);
+      const inset = cellPixels * .13;
+      const side = cellPixels - 2 * inset;
       if (state === 1) {
-        artCtx.fillStyle = dark[groups[groupOf[cell]].color];
-        artCtx.fillRect(x, y, cellPixels, cellPixels);
-        colorTile(artCtx, x, y, cellPixels, groups[groupOf[cell]].color, true);
-      } else if (state === 2 || state === 3) {
-        artCtx.fillStyle = warm[color];
-        artCtx.fillRect(x, y, cellPixels, cellPixels);
+        colorTile(artCtx, x + inset, y + inset, side, groups[groupOf[cell]].color, true);
+      } else {
         artCtx.fillStyle = beds[color];
-        rounded(artCtx, x + 1.1, y + 1.1, cellPixels - 2.2, cellPixels - 2.2, 2);
+        rounded(artCtx, x + inset, y + inset, side, side, side * .24);
         artCtx.fill();
-      } else colorTile(artCtx, x, y, cellPixels, color, false);
+      }
+    } else {
+      colorTile(artCtx, x, y, cellPixels, color, false);
+    }
   }
 
   function drawArtwork() {
@@ -446,12 +461,13 @@
   }
 
   function drawBoard() {
-    if (round === 'preview') { boardCtx.drawImage(previewLayer, 0, 0); return; }
-    if (fullRepaint || changedCells.length) drawArtwork();
+    if (round !== 'preview' && (fullRepaint || changedCells.length)) drawArtwork();
     if (round === 'shuffling') { drawShuffle(); return; }
     const span = board.width / pan.scale;
-    boardCtx.drawImage(layer, pan.x * cellPixels, pan.y * cellPixels, span, span,
+    const image = round === 'preview' ? previewLayer : layer;
+    boardCtx.drawImage(image, pan.x * cellPixels, pan.y * cellPixels, span, span,
       0, 0, board.width, board.height);
+    if (round === 'preview') return;
     boardCtx.save();
     boardCtx.scale(pan.scale, pan.scale);
     boardCtx.translate(-pan.x * cellPixels, -pan.y * cellPixels);
@@ -723,14 +739,46 @@
     syncUI();
   }
 
+  function canZoom() { return round === 'preview' || round === 'playing' || round === 'won'; }
+
+  function boardPosition(clientX, clientY) {
+    const box = board.getBoundingClientRect();
+    return { x: clamp((clientX - box.left) / box.width, 0, 1),
+      y: clamp((clientY - box.top) / box.height, 0, 1) };
+  }
+
+  function pinchPosition() {
+    const [a, b] = pointers.values();
+    return { ...boardPosition((a.x + b.x) / 2, (a.y + b.y) / 2),
+      distance: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)) };
+  }
+
+  function startDrag(point, moved) {
+    gesture = { ...point, panX: pan.x, panY: pan.y, moved };
+  }
+
   board.addEventListener('pointerdown', event => {
-    if (!isActive() || round !== 'playing' || gesture) return;
-    const x = event.clientX, y = event.clientY;
-    gesture = { id: event.pointerId, x, y, panX: pan.x, panY: pan.y, moved: false };
+    if (!isActive() || !canZoom() || pointers.size >= 2 || event.button !== 0) return;
+    const point = { x: event.clientX, y: event.clientY };
+    pointers.set(event.pointerId, point);
     board.setPointerCapture(event.pointerId);
+    if (pointers.size === 1) {
+      startDrag(point, false);
+    } else {
+      const center = pinchPosition();
+      const span = size / pan.scale;
+      gesture = { pinch: true, scale: pan.scale, distance: center.distance,
+        x: pan.x + center.x * span, y: pan.y + center.y * span, moved: true };
+    }
   });
   board.addEventListener('pointermove', event => {
-    if (gesture?.id !== event.pointerId) return;
+    if (!gesture || !pointers.has(event.pointerId)) return;
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (gesture.pinch) {
+      const center = pinchPosition();
+      setZoom(gesture.scale * center.distance / gesture.distance, gesture.x, gesture.y, center.x, center.y);
+      return;
+    }
     const dx = event.clientX - gesture.x, dy = event.clientY - gesture.y;
     if (Math.hypot(dx, dy) > 7) gesture.moved = true;
     if (!gesture.moved || pan.scale === 1) return;
@@ -738,11 +786,15 @@
     pan.x = clamp(gesture.panX - dx * span / box.width, 0, size - span);
     pan.y = clamp(gesture.panY - dy * span / box.height, 0, size - span);
   });
-  board.addEventListener('pointerup', event => {
-    if (gesture?.id !== event.pointerId) return;
-    const moved = gesture.moved;
+  function finishPointer(event) {
+    if (!pointers.delete(event.pointerId)) return;
+    const moved = gesture?.moved;
+    if (pointers.size) {
+      startDrag(pointers.values().next().value, true);
+      return;
+    }
     gesture = null;
-    if (moved || !isActive()) return;
+    if (moved || event.type !== 'pointerup' || !isActive() || round !== 'playing') return;
     const id = hitTest(event.clientX, event.clientY);
     if (id < 0) return;
     interacted = true;
@@ -750,15 +802,24 @@
     musicPaused = false;
     enableEffects();
     tapGroup(id);
-  });
-  board.addEventListener('pointercancel', () => gesture = null);
+  }
+  board.addEventListener('pointerup', finishPointer);
+  board.addEventListener('pointercancel', finishPointer);
+  board.addEventListener('lostpointercapture', finishPointer);
+  board.addEventListener('wheel', event => {
+    if (!isActive() || !canZoom() || pointers.size) return;
+    event.preventDefault();
+    const anchor = boardPosition(event.clientX, event.clientY);
+    const span = size / pan.scale;
+    const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? 120 : 1);
+    setZoom(pan.scale * Math.exp(-clamp(delta, -240, 240) * .004),
+      pan.x + anchor.x * span, pan.y + anchor.y * span, anchor.x, anchor.y);
+    syncUI();
+  }, { passive: false });
   zoomButton.addEventListener('click', () => {
-    if (!isActive() || round !== 'playing') return;
+    if (!isActive() || !canZoom()) return;
     if (pan.scale > 1) setZoom(1);
-    else {
-      const group = groups.find((_, id) => !removed[id]);
-      setZoom(2, group ? group.x : size / 2, group ? group.y : size / 2);
-    }
+    else setZoom(2);
     syncUI();
   });
   autoButton.addEventListener('click', toggleAuto);

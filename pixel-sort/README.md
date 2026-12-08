@@ -1,6 +1,6 @@
 # Christmas Pixel Sort
 
-Look at the complete 64 × 64 Sera and Oli picture. Choose Shuffle & Play to replace every pixel with a gem of a different color. Tap a color patch to send its gems to the 100-slot belt, where gems return to exposed sockets of their own color. Zoom magnifies the picture for touch. Drag to pan and choose Fit to see the whole image again.
+Look at the complete 64 × 64 Sera and Oli picture. Choose Shuffle & Play to scatter the gems. Each raised gem is slightly smaller than its cell so the target color remains visible around it. Tap a color patch to send its gems to the 100-slot belt, where gems return to exposed sockets of their own color. Tap Zoom for 2×, pinch on a phone or scroll the mouse wheel on the picture to go up to 4×. Drag to move the zoomed view and tap Fit to see the whole picture.
 
 The 201 patches contain all 4,096 gems, with exactly the same color counts as the target. One pickup can push the belt over capacity. While that happens, matching gems already on the belt or waiting to enter can still fill their sockets. The round fails only when the belt remains full and can no longer place a gem. Auto Play chooses moves from the current board and uses the same actions as manual play. Retry returns to the picture preview. The complete image stays visible after the last gem lands.
 

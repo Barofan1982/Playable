@@ -173,7 +173,9 @@
       "ad viewability",
       "music resumes at stored offset",
       "success CTA on explicit click only",
-      "offline"
+      "offline",
+      "target color exposed around raised gems",
+      "pinch and wheel zoom do not collect gems"
     ],
     "per_effect": "Pickup and socket placements reached playback in the real browser probe; full run completed."
   }

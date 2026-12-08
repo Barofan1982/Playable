@@ -116,9 +116,33 @@ async function checkLayout(page, width, height) {
     const music = await page.evaluate(() => musicStarts[0]);
     assert.equal(music.offset, 0);
     assert(music.duration > 142 && music.duration < 144);
+    await page.waitForFunction(() => {
+      const board = document.querySelector('#board');
+      const cell = Math.floor(level.size / 2) * level.size + Math.floor(level.size / 2);
+      const side = board.width / level.size;
+      const x = cell % level.size * side, y = Math.floor(cell / level.size) * side;
+      const ctx = board.getContext('2d');
+      const base = ctx.getImageData(x, y + 6, 1, 1).data;
+      const gem = ctx.getImageData(x + 6, y + 8, 1, 1).data;
+      const target = level.colors[level.target[cell]];
+      return [1, 3, 5].every((offset, i) => base[i] === parseInt(target.slice(offset, offset + 2), 16))
+        && [0, 1, 2].some(i => gem[i] !== base[i]);
+    });
     if (process.env.PIXEL_SORT_SHUFFLE_SHOT) await page.screenshot({ path: process.env.PIXEL_SORT_SHUFFLE_SHOT });
     await page.locator('#zoom').tap();
     assert.equal(await page.locator('#zoom').getAttribute('aria-pressed'), 'true');
+    await page.locator('#zoom').tap();
+    const cdp = await phone.newCDPSession(page);
+    const box = await page.locator('#board').boundingBox();
+    const fingers = gap => [-1, 1].map((direction, id) => ({
+      x: box.x + box.width / 2 + direction * gap, y: box.y + box.height / 2, id,
+    }));
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: fingers(28) });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: fingers(75) });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await page.locator('#zoom[aria-pressed="true"]').waitFor();
+    assert.equal(await readLoad(page), 0);
+    if (process.env.PIXEL_SORT_ZOOM_SHOT) await page.screenshot({ path: process.env.PIXEL_SORT_ZOOM_SHOT });
     await page.locator('#zoom').tap();
     await clickPatch(page, layout.guide[0], true);
     await waitLoad(page, layout.sizes[layout.guide[0]]);
@@ -177,6 +201,12 @@ async function checkLayout(page, width, height) {
     });
     await ready(desktop);
     await desktop.waitForFunction(() => window.musicStarts?.length);
+    const boardBox = await desktop.locator('#board').boundingBox();
+    await desktop.mouse.move(boardBox.x + boardBox.width / 2, boardBox.y + boardBox.height / 2);
+    await desktop.mouse.wheel(0, -205);
+    await desktop.locator('#zoom[aria-pressed="true"]').waitFor();
+    assert.equal(await readLoad(desktop), 0);
+    await desktop.locator('#zoom').click();
     await clickPatch(desktop, layout.guide[0]);
     await waitLoad(desktop, 32);
     await desktop.locator('#auto').click();
@@ -197,6 +227,7 @@ async function checkLayout(page, width, height) {
     assert.deepEqual(errors, []);
     console.log(JSON.stringify({ board: 64, pictureCells: 4096, modules: layout.groups, initiallyCorrect: 0,
       capacity: 100, phone: '360x640', landscape: '844x390', manualRefill: true,
+      visibleSocketColor: true, pinchZoom: true, wheelZoom: true, zoomDoesNotPickUpGems: true,
       overloadRecovery: spike, failedLoad: 128, retry: true, autoFromManualState: true,
       viewabilityPause: true, musicRestoredAtPreviousOffset: true, musicDuration: music.duration,
       userInitiatedAudio: true, noRuntimeRequests: true, clickOnlyStoreCTA: true }));
