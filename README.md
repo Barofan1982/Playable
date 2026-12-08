@@ -104,7 +104,7 @@
 | [海岛双品订单合成](island-orders/index.html) | 合成 | Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries. | [说明](island-orders/README.md) |
 | [圣诞副棋盘订单](christmas-orders/index.html) | 合成 | 点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。 | [说明](christmas-orders/README.md) |
 | [圣诞主界面烹饪订单](main-orders/index.html) | 合成 | 合成食材、投入厨具、取菜后单击双商品交单；Space控制自动演示，Backspace重试。 | [说明](main-orders/README.md) |
-| [像素餐厅](pixel-sort/index.html) | 整理 | Preview the café, shuffle 1,024 gems, then restore it through the 100-slot belt. | [说明](pixel-sort/README.md) |
+| [像素小狗](pixel-sort/index.html) | 整理 | Preview the puppy, then shuffle and sort 1,024 gems through the 100-slot belt. | [说明](pixel-sort/README.md) |
 
 ## 静态网站
 

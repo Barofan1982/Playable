@@ -6,10 +6,25 @@ const { buildLevel } = require('./level.cjs');
 const source = __dirname;
 const root = path.resolve(source, '..');
 const project = path.resolve(root, '..', '..');
-const art = JSON.parse(fs.readFileSync(path.join(source, 'art', 'pixel-cafe.json'), 'utf8'));
-const colors = art.palette.map(color => color.hex);
-const target = art.cells.flat();
-const size = art.width;
+const size = 32;
+const art = path.join(source, 'art', 'pixel-puppy-32.png');
+const header = fs.readFileSync(art);
+if (header.readUInt32BE(16) !== size || header.readUInt32BE(20) !== size) {
+  throw new Error(`Expected a ${size}×${size} puppy PNG`);
+}
+const decoded = spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-i', art,
+  '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', 'pipe:1'], { windowsHide: true });
+if (decoded.status || decoded.stdout?.length !== size * size * 3) {
+  throw new Error(`Could not read puppy RGB pixels: ${decoded.error || decoded.stderr}`);
+}
+const palette = new Map();
+const target = [];
+for (let offset = 0; offset < decoded.stdout.length; offset += 3) {
+  const color = '#' + decoded.stdout.toString('hex', offset, offset + 3);
+  if (!palette.has(color)) palette.set(color, palette.size);
+  target.push(palette.get(color));
+}
+const colors = [...palette.keys()];
 const capacity = 100;
 const { groups, guide, jamRoute, rescueRoute, seed } = buildLevel(target, size, colors, capacity);
 const level = { size, colors, target, groups, guide, jamRoute, rescueRoute, total: target.length, capacity };
