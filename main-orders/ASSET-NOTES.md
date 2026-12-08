@@ -29,3 +29,5 @@ Ice Box教程复用已确认的白色手掌素材，使用独立的弹窗前景�
 首屏采用CSS固定比例容器与裁切，再由尺寸稳定检查一次性显示；不新增整体缩放入场动画。调整尺度时不重复拆建棋盘或分配特效画布，切换实际横竖布局时才重排。尺寸对比与逐帧记录保留在本地source/native/qa/icebox-guide-20261208/。
 
 锅具弹窗标题仅调整CSS为深色无描边，未替换字体或锅具图片。删除黄色光晕装饰；点击选中锅具后再点其他格不调用移动逻辑，拖动流程保持。
+
+Sera厨师来源：D:/Test/Juicy Journey/Sera_chef/json/Sera_chef.json、Sera_chef.atlas.txt与Sera_chef.png。渲染原始loop动作，不重绘或修改服装。发布版使用246×376透明画面、左右RGB/Alpha封装H264（实际视频492×376），替换原录屏抠出的圣诞Sera；低兼容环境使用同动作首帧WebP。源文件哈希与渲染参数见source/native/asset-manifest.json及source/native/qa/sera-chef-20261208/。

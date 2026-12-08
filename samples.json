@@ -4525,8 +4525,9 @@
       "locale": "en",
       "subtitle": "Juicy Journey · Christmas Kitchen",
       "image": "preview.webp",
-      "desc": "烹饪合成与双商品订单，含圣诞音乐和烹饪过程声；锅具仅拖动时移动，点击其他格子仅取消或切换选中；弹窗标题为深色无描边，保留Ice Box取锅引导及稳定首帧。",
+      "desc": "原始PNG图集与Spine渲染的Sera厨师待机动画，含烹饪合成、双商品订单、圣诞音乐、Ice Box引导、深色无描边标题和稳定首帧。",
       "features": [
+        "Sera厨师动画",
         "锅具拖动移动",
         "深色无描边标题",
         "Ice Box取物引导",
@@ -4547,12 +4548,12 @@
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 3359184,
-      "zipBytes": 2618385,
-      "htmlSha256": "6f95b1e5fca4b46f29862472774257c22640689ed6d44bf3365796604f927857",
-      "zipSha256": "06350c85424807886930b190f982d34609356434f983473045b302babf0f4a0a",
+      "htmlBytes": 4126388,
+      "zipBytes": 3208758,
+      "htmlSha256": "ac47c3b469d7947cc89f76b54832e1eeff7d384457d663cb74a5a863a70d68f8",
+      "zipSha256": "d96960b0b1ca35cb7bf344eae00d6c253053f13c74796e91496a9624aab40fbf",
       "updated": "2026-12-08",
-      "revision": "pan20261208-6f95b1e5fc",
+      "revision": "chef20261208-ac47c3b469",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": true,
@@ -4574,7 +4575,7 @@
         "retryWaitsForGesture": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=pan20261208-6f95b1e5fc",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=chef20261208-ac47c3b469",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,
@@ -4585,7 +4586,7 @@
         "selection": "four rounded disconnected white corners",
         "nonBlockingMediaLoad": true,
         "progressiveInlineVideo": true,
-        "criticalBootBytes": 1462519,
+        "criticalBootBytes": 1504543,
         "originalPosterFallback": true,
         "perRolePortraitScale": true,
         "butterflyTimer": false,
@@ -4606,7 +4607,16 @@
         "uniqueInitialPans": [
           "Square Pan",
           "Small Pan"
-        ]
+        ],
+        "hostSource": "Sera_chef Spine 4.2.39 PNG atlas",
+        "hostAnimation": "loop",
+        "hostAnimationFps": 30,
+        "hostAnimationFrames": 319,
+        "hostRenderedSize": [
+          246,
+          376
+        ],
+        "hostArtProportional": true
       }
     }
   ],
