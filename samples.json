@@ -4525,8 +4525,9 @@
       "locale": "en",
       "subtitle": "Juicy Journey · Christmas Kitchen",
       "image": "preview.webp",
-      "desc": "圣诞Loading原画配官方英文Logo，玩法就绪即切入；顶部五栏与棋盘两侧对齐，三资源条等宽。含Sera厨师动画、烹饪合成、双商品订单、音乐和Ice Box引导。",
+      "desc": "Sera厨师恢复原PSD绿色描金框，人物腰部收在进度条后方；含圣诞Loading、英文Logo、顶部五栏、烹饪合成与双商品订单。",
       "features": [
+        "Sera原框体与腰部遮挡",
         "圣诞Loading与英文Logo",
         "顶部五栏对齐",
         "首屏启动优化",
@@ -4552,12 +4553,12 @@
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 3972775,
-      "zipBytes": 3092050,
-      "htmlSha256": "8de62096ba1ff18607807b3c0de17c04115557abbdf203aa8d32e8beb3c34f15",
-      "zipSha256": "89b44e3b5d041fabd0782e5a46f573061eec0b994fe1a2e1c5d47c01fc9f2b94",
+      "htmlBytes": 3975814,
+      "zipBytes": 3093932,
+      "htmlSha256": "23d0d87183654887c119bce20b83ba6276b9c64e7a8ced812fe5de0b9335c038",
+      "zipSha256": "5d46354251adbbe20afd1f2a28156f873599420a01b33a4c40ceecfcdb338145",
       "updated": "2026-12-08",
-      "revision": "xmasui20261208-8de62096ba",
+      "revision": "seraframe20261208-23d0d87183",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": true,
@@ -4579,7 +4580,7 @@
         "retryWaitsForGesture": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=xmasui20261208-8de62096ba",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=seraframe20261208-23d0d87183",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,
@@ -4590,7 +4591,7 @@
         "selection": "four rounded disconnected white corners",
         "nonBlockingMediaLoad": true,
         "progressiveInlineVideo": true,
-        "criticalBootBytes": 951509,
+        "criticalBootBytes": 954548,
         "originalPosterFallback": true,
         "perRolePortraitScale": true,
         "butterflyTimer": false,
@@ -4623,9 +4624,9 @@
         "hostArtProportional": true,
         "progressiveAssets": true,
         "separateActorClips": true,
-        "initialImageCount": 84,
+        "initialImageCount": 85,
         "deferredImageCount": 31,
-        "webpImageBytes": 600646,
+        "webpImageBytes": 602750,
         "startupBeforeCriticalBytes": 1504543,
         "startupSlowTestBeforeSeconds": 8.544,
         "startupSlowTestAfterSeconds": 5.417,
@@ -4635,7 +4636,10 @@
         "loadingLogoBytes": 23154,
         "loadingOnlyWhileBooting": true,
         "hudAlignedToBoard": true,
-        "hudEqualResourceWidths": true
+        "hudEqualResourceWidths": true,
+        "hostFrameFromPsd": true,
+        "hostFrameBytes": 2104,
+        "hostPortraitClippedAtProgress": true
       }
     }
   ],
