@@ -11,3 +11,14 @@ Gameplay effects are authored with Web Audio oscillators and short filtered nois
 Reference family M02: the 7×9 merge board and simultaneous customer orders. The remake intentionally changes the branded art, starts without already-completed requested products, uses two products per customer, and awards coins on completed orders. It does not claim frame-identical reconstruction of the original recording.
 
 The source and rejection context are retained in the [Feishu selection/review document](https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf).
+
+## M6音效来源 · 2026-12-08
+
+当前项目音效从`D:/Test/Juicy Journey/音效/音效库.json`按真实事件取用。原文件不变；项目副本转为24kHz单声道MP3（主要48kbps，紧预算两款32kbps），完整来源、SHA256、源表行号、增益及保留项见`source/audio/effects-manifest.json`和协同逐事件CSV。BGM、图像、字体、动画及CTA视频未替换。
+
+
+## 2026-12-11 反馈修复
+
+加入Cozy Afternoon Jazz轻爵士音乐，使用80kbps立体声AAC；首次真实操作后响起，暂停/后台保留进度，结束900ms淡出，重试等待下一次操作。合成按产物等级使用素材库M6声音，保持逐级独立映射。角色配音仍关闭。
+
+本版使用趣滋滋公司API开发并审查；全部媒体内嵌，单文件严格小于5,000,000字节。已在桌面Chromium完成完整玩法、暂停/恢复、重试与横竖屏检查；真实移动广告WebView尚未实机验收。

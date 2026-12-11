@@ -31,3 +31,21 @@ Run `node source/build.cjs` to rebuild the standalone HTML. Run `node source/rul
 Verified real mouse drag/double-tap delivery through all three orders; CDP mobile touch with reverse merges and relocated products; rejection of unrelated products dropped into ready orders; 15/30 resource collection; Auto Play interruption and recovery; hidden/pause freeze; 320×568, 390×844 and 844×390 layouts; offline completion without HTTP requests. Rule checks also cover 30 perturbed board arrangements and duplicate-reward prevention.
 
 The visual review and uncut manual/character recordings are in the [Feishu review document](https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf). This is the rebuilt core sample; the earlier rejected business pilots remain outside the production catalog.
+
+## 音效审查更新 · 2026-12-08
+
+本次按真实事件取用自有音效库，排除静音文件；按产物等级配音，不按累计合成次数或旧“两级一档”规则。结果LV2–LV12一一对应M6 02–12，超出部分按用户确认复用最高档。没有合成升级的消除玩法只使用相应消除提示，不虚构等级。
+
+现有BGM、角色语音政策及CTA素材保持；新增处理仅涉及事件语义、首触、隐藏/恢复、重试、结束及混音。保留的短错误音和特殊原声已在逐事件报告说明。
+
+- 当前音效manifest：`source/audio/effects-manifest.json`。
+- 从集合根目录独立重建：`node island-orders/source/build.cjs`。旧共享构建器生成的版本需再应用本目录音效补丁；不要直接覆盖本版本。
+- 本地审查记录：`../../音效/审查协同/20261208/christmas/`，含逐事件CSV、等级映射、原始来源哈希、真实浏览器录音与测试限制。
+- 本样例的音效审查结果随2026-12-11修复版本同步；其它样例仍按协同安排处理。
+
+
+## 2026-12-11 反馈修复
+
+加入Cozy Afternoon Jazz轻爵士音乐，使用80kbps立体声AAC；首次真实操作后响起，暂停/后台保留进度，结束900ms淡出，重试等待下一次操作。合成按产物等级使用素材库M6声音，保持逐级独立映射。角色配音仍关闭。
+
+本版使用趣滋滋公司API开发并审查；全部媒体内嵌，单文件严格小于5,000,000字节。已在桌面Chromium完成完整玩法、暂停/恢复、重试与横竖屏检查；真实移动广告WebView尚未实机验收。

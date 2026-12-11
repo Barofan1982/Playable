@@ -1,0 +1,77 @@
+{
+  "version": "m6-result-level-v1",
+  "assets": {
+    "merge2": {
+      "id": "Sfx_chess_merge_02",
+      "file": "audio/m6/Sfx_chess_merge_02.mp3",
+      "gain": 1.4,
+      "cooldown": 0.025,
+      "sha256": "7c2fdc2575cf8f16e93da30da0368cb5f698c3929a2c0567569aef289cbd9d0b",
+      "duration": 1.265625,
+      "bytes": 8156
+    },
+    "merge3": {
+      "id": "Sfx_chess_merge_03",
+      "file": "audio/m6/Sfx_chess_merge_03.mp3",
+      "gain": 1.4,
+      "cooldown": 0.025,
+      "sha256": "7164bdba3f9b3458a5e46f9cf8f0d6844c680391ad079775558ea0ba9a9bfa49",
+      "duration": 1.103583,
+      "bytes": 7148
+    },
+    "generate": {
+      "id": "Sfx_generator_generate",
+      "file": "audio/m6/Sfx_generator_generate.mp3",
+      "gain": 3.2,
+      "cooldown": 0.045,
+      "sha256": "842ae0708ab02e1473ac3409f68f33b4f46dc38cfe9d1264a1fd925ed08355f7",
+      "duration": 0.695312,
+      "bytes": 4700
+    },
+    "serve": {
+      "id": "Sfx_order_submit",
+      "file": "audio/m6/Sfx_order_submit.mp3",
+      "gain": 1.6,
+      "cooldown": 0.15,
+      "sha256": "dea80a510e5cd5bc39f949c76563853f42511011518877f0c67139391a0d70e7",
+      "duration": 1.328125,
+      "bytes": 8588
+    },
+    "coin": {
+      "id": "Sfx_coin_get",
+      "file": "audio/m6/Sfx_coin_get.mp3",
+      "gain": 2.2,
+      "cooldown": 0.45,
+      "sha256": "d0a4c0df5a51e0f4355d3933d60e57d2edd06f3a903c814b7b6f05a58309d254",
+      "duration": 0.84375,
+      "bytes": 5708
+    },
+    "diamond": {
+      "id": "Sfx_diamond_get",
+      "file": "audio/m6/Sfx_diamond_get.mp3",
+      "gain": 2.4,
+      "cooldown": 0.1,
+      "sha256": "bfaca77f20a24f0520e84f6403f86a7cc4e1d0664178033f42756b701d48b9a3",
+      "duration": 1.359375,
+      "bytes": 8732
+    },
+    "energy": {
+      "id": "Sfx_energy_get",
+      "file": "audio/m6/Sfx_energy_get.mp3",
+      "gain": 2.2,
+      "cooldown": 0.06,
+      "sha256": "b88f35b916ebdc8dcd35b12c1acb942d46613c207b29e67a5780bd364f59694b",
+      "duration": 0.414396,
+      "bytes": 3116
+    },
+    "select": {
+      "id": "Sfx_chess_select",
+      "file": "audio/m6/Sfx_chess_select.mp3",
+      "gain": 0.9,
+      "cooldown": 0.06,
+      "sha256": "ce19800c608a521c8c731f1ba67a3f2bc386f90b80f3f7bca12545e5101d394c",
+      "duration": 0.357604,
+      "bytes": 2684
+    }
+  }
+}

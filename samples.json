@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "samples": [
     {
       "id": "corn",
@@ -3782,17 +3782,17 @@
       "typeEn": "Merge",
       "subtitle": "Christmas Gift Workshop",
       "image": "preview.webp",
-      "desc": "在挂满花环的圣诞礼物工坊里拼出宝箱。壁炉、圣诞树和包装好的礼物围住棋盘，棋格带有金线和雪花刺绣。开局钱包有 120 金币。",
+      "desc": "钱包及开箱后飞行的奖励均改为单颗尖底切面钻石。沿用钱包原材质与标签位置，十颗奖励仍逐颗到账，共计300钻石。",
       "operation": "拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
       "ending": "第四块宝箱揭开后，展示半开和全开箱体。10 颗钻石逐颗飞入钱包，共计 300 钻石，到账后展示余额约 0.5 秒再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。",
       "derivedFrom": "beach-treasure",
       "entry": "christmas-beach-treasure/index.html",
       "zip": "下载包/christmas-beach-treasure.zip",
       "readme": "christmas-beach-treasure/README.md",
-      "htmlBytes": 4975609,
-      "htmlSha256": "cd95d167b9e1c6558fa60343e1eb014e10f52569a3c6120b04016e9d5217a60a",
-      "zipBytes": 4033368,
-      "zipSha256": "0ee8c32878ae30811563d481acb017c90461b171bd6ddfdc70fbe82bf8b61fb0",
+      "htmlBytes": 4832749,
+      "htmlSha256": "f3e49ea18ab315dc83c5d5bf2e0f597a25bae342583ef892d06ee9af1093a774",
+      "zipBytes": 4027006,
+      "zipSha256": "23f8a20f0ae24372acdf0f171726958d4f24a7c695cf231c5bd7f9cb6588a418",
       "previewSha256": "de3bbf5015728ff76a030f4537d5029875f3b757b281cd9240e2c787c2479b99",
       "audio": {
         "backgroundMusic": true,
@@ -3813,11 +3813,36 @@
         "resumeWithoutRestart": true,
         "preserveManualPause": true,
         "mraidReadyGate": true,
-        "visibilityFixVerified": "2026-12-07"
+        "visibilityFixVerified": "2026-12-07",
+        "effectsLibrary": "M6",
+        "effects": {
+          "coin": "Sfx_coin_get",
+          "diamond": "Sfx_diamond_get",
+          "select": "Sfx_chess_select",
+          "open": "Sfx_gift_open",
+          "unlock": "Sfx_chess_unlock",
+          "merge2": "Sfx_chess_merge_02",
+          "merge3": "Sfx_chess_merge_03",
+          "merge4": "Sfx_chess_merge_04",
+          "merge5": "Sfx_chess_merge_05",
+          "merge6": "Sfx_chess_merge_06"
+        },
+        "soundVersion": "m6-result-level-v1",
+        "mergePolicy": {
+          "maxDeclaredResult": 6,
+          "mapping": {
+            "2": "merge2",
+            "3": "merge3",
+            "4": "merge4",
+            "5": "merge5",
+            "6": "merge6"
+          },
+          "above12": "explicit user cap at M6 12"
+        }
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-07",
-      "revision": "bgm20261207-cd95d167b9",
+      "updated": "2026-12-11",
+      "revision": "fix-20261211-f3e49ea18a",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3842,7 +3867,9 @@
         "after": "all-10-diamonds-landed",
         "resultHoldMs": 500
       },
-      "siteUrl": "https://playable-684.pages.dev/christmas-beach-treasure/?v=bgm20261207-cd95d167b9"
+      "siteUrl": "https://playable-684.pages.dev/christmas-beach-treasure/?v=fix-20261211-f3e49ea18a",
+      "remainingBudgetBytes": 167251,
+      "feedbackFixDate": "2026-12-11"
     },
     {
       "id": "christmas-coast-merge",
@@ -3911,17 +3938,17 @@
       "type": "消除",
       "typeEn": "Match",
       "image": "preview.webp",
-      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。",
+      "desc": "爆炸后的主图先渐隐到零，再结束阶段；追加有衰减的暖色冲击环和余焰，粒子跨阶段继续消散。保留实际目标、消除数量、落子与结算时点，避免阶段切换时突然截断。",
       "operation": "Space 自动演示，Backspace 重试。",
       "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
       "derivedFrom": "merge-cook",
       "entry": "christmas-dinner-match/index.html",
       "zip": "下载包/christmas-dinner-match.zip",
       "readme": "christmas-dinner-match/README.md",
-      "htmlBytes": 2455452,
-      "htmlSha256": "d861ac2e70034eb5d6424e61af0d65c23cbaa20f445cc59ca95a3e4709b9ba4c",
-      "zipBytes": 2034590,
-      "zipSha256": "65a7122d60d956a85c1d3be1a896470e6aa78b867b96b378d07747f839fe9314",
+      "htmlBytes": 2447109,
+      "htmlSha256": "4b06852d8c506cfd8670cff4c02ac76c00a71fe280b9f21565cddf0eb82baf55",
+      "zipBytes": 1993335,
+      "zipSha256": "69644bb44c0865db446dc1182cb71fd3f593ee84a49e9685a8d7e953749710d4",
       "previewSha256": "3e90fe3e77e482df3142041040dfd7790fa9e70a163bed6304ff26a8de566617",
       "audio": {
         "backgroundMusic": true,
@@ -3941,7 +3968,17 @@
         "resumeWithoutRestart": true,
         "preserveManualPause": true,
         "mraidReadyGate": true,
-        "visibilityFixVerified": "2026-12-07"
+        "visibilityFixVerified": "2026-12-07",
+        "effectsLibrary": "M6",
+        "effects": {
+          "clear": "Sfx_generator_generate"
+        },
+        "soundVersion": "m6-result-level-v1",
+        "mergePolicy": {
+          "maxDeclaredResult": 0,
+          "mapping": {},
+          "above12": "explicit user cap at M6 12"
+        }
       },
       "brandEndcard": {
         "type": "video",
@@ -3950,12 +3987,15 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "revision": "bgm20261207-d861ac2e70",
-      "updated": "2026-12-07",
+      "revision": "fix-20261211-4b06852d8c",
+      "updated": "2026-12-11",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 20.74,
-      "siteUrl": "https://playable-684.pages.dev/christmas-dinner-match/?v=bgm20261207-d861ac2e70"
+      "siteUrl": "https://playable-684.pages.dev/christmas-dinner-match/?v=fix-20261211-4b06852d8c",
+      "sizeLimitBytes": 5000000,
+      "remainingBudgetBytes": 2552891,
+      "feedbackFixDate": "2026-12-11"
     },
     {
       "id": "christmas-tree-tiles",
@@ -4070,17 +4110,17 @@
       "type": "合成",
       "typeEn": "Merge",
       "image": "preview.webp",
-      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。16 个姜饼、圣诞树、礼盒和节日甜点替换原寿司图集。",
+      "desc": "恢复左上原生金币展示框，金币飞向原来的钱包位置并累计数字；重试恢复初始余额。",
       "operation": "Space 自动演示，Backspace 重试。",
       "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
       "derivedFrom": "sushi-clear",
       "entry": "christmas-sushi-wreath/index.html",
       "zip": "下载包/christmas-sushi-wreath.zip",
       "readme": "christmas-sushi-wreath/README.md",
-      "htmlBytes": 3828428,
-      "htmlSha256": "d69fb7dc162633aa56075eb78c6b250e4eaa9e61d862a9cc75036cb1fd2df3bd",
-      "zipBytes": 3244217,
-      "zipSha256": "2bc59c99f874c0c5f4502e14d110f6d1b7f7b018385f0c013a771454e2264880",
+      "htmlBytes": 3857395,
+      "htmlSha256": "6e03f31147d539f0073d9a1a3d2586cb1f04ca4c89f66a11abec68150726ac92",
+      "zipBytes": 3224922,
+      "zipSha256": "c7601c1821bfd1fc1b58e31fc6210a722c574fd9516f8d52986837884f669cad",
       "previewSha256": "1e584636fc830dbbdc2b5791330aadb922c2977cfb4a0f3e73fd02a70dec2a56",
       "audio": {
         "backgroundMusic": true,
@@ -4091,7 +4131,24 @@
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
         "continueThroughCta": true,
-        "fadeOutSeconds": 0.9
+        "fadeOutSeconds": 0.9,
+        "effectsLibrary": "M6",
+        "effects": {
+          "serve": "Sfx_order_submit",
+          "merge2": "Sfx_chess_merge_02",
+          "merge3": "Sfx_chess_merge_03",
+          "merge4": "Sfx_chess_merge_04"
+        },
+        "soundVersion": "m6-result-level-v1",
+        "mergePolicy": {
+          "maxDeclaredResult": 4,
+          "mapping": {
+            "2": "merge2",
+            "3": "merge3",
+            "4": "merge4"
+          },
+          "above12": "explicit user cap at M6 12"
+        }
       },
       "brandEndcard": {
         "type": "video",
@@ -4100,11 +4157,15 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "revision": "record-d69fb7dc16",
-      "updated": "2026-11-30",
+      "revision": "fix-20261211-6e03f31147",
+      "updated": "2026-12-11",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "recordingSeconds": 22.55
+      "recordingSeconds": 22.55,
+      "siteUrl": "https://playable-684.pages.dev/christmas-sushi-wreath/?v=fix-20261211-6e03f31147",
+      "sizeLimitBytes": 5000000,
+      "remainingBudgetBytes": 1142605,
+      "feedbackFixDate": "2026-12-11"
     },
     {
       "id": "christmas-treasure-fast",
@@ -4238,17 +4299,17 @@
       "typeEn": "Merge",
       "subtitle": "Christmas Coast Merge",
       "image": "preview.webp",
-      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。",
+      "desc": "隐藏顶部订单区域，移除外围留边和装饰边框；棋盘容器及内嵌引擎填满当前视口，保留原生坐标适配、完整盘面与结算。",
       "operation": "Space 自动演示，Backspace 重试。",
       "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
       "derivedFrom": "christmas-coast-merge",
       "entry": "christmas-coast-mix/index.html",
       "zip": "下载包/christmas-coast-mix.zip",
       "readme": "christmas-coast-mix/README.md",
-      "htmlBytes": 3920674,
-      "htmlSha256": "6d642c6b3f4e555e9606a084d8a0552268186fba62b4f6382dc67bd09b676110",
-      "zipBytes": 3163898,
-      "zipSha256": "e2e36023f338f601b372856981a9520de703776d5599f8f1c2ef4248049876d5",
+      "htmlBytes": 3967539,
+      "htmlSha256": "3f0c510e0b5e44e9ab6364b759788a9876177804ae4f3c9c5691ada78bba2a8b",
+      "zipBytes": 3133420,
+      "zipSha256": "2759fe0aea075572e268e83565f90e893beeb3bf6e1b8038a587f4dd4780d16a",
       "previewSha256": "40c729544bfefa4773e95849a39111391bb69e7a51029b776beea1b2055299ff",
       "audio": {
         "backgroundMusic": true,
@@ -4259,11 +4320,31 @@
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
         "continueThroughCta": true,
-        "fadeOutSeconds": 0.9
+        "fadeOutSeconds": 0.9,
+        "effectsLibrary": "M6",
+        "effects": {
+          "coin": "Sfx_coin_get",
+          "diamond": "Sfx_diamond_get",
+          "merge2": "Sfx_chess_merge_02",
+          "merge3": "Sfx_chess_merge_03",
+          "merge4": "Sfx_chess_merge_04",
+          "merge5": "Sfx_chess_merge_05"
+        },
+        "soundVersion": "m6-result-level-v1",
+        "mergePolicy": {
+          "maxDeclaredResult": 5,
+          "mapping": {
+            "2": "merge2",
+            "3": "merge3",
+            "4": "merge4",
+            "5": "merge5"
+          },
+          "above12": "explicit user cap at M6 12"
+        }
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "record-6d642c6b3f",
+      "updated": "2026-12-11",
+      "revision": "fix-20261211-3f0c510e0b",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4285,7 +4366,10 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "recordingSeconds": 22.97
+      "recordingSeconds": 22.97,
+      "siteUrl": "https://playable-684.pages.dev/christmas-coast-mix/?v=fix-20261211-3f0c510e0b",
+      "remainingBudgetBytes": 1032461,
+      "feedbackFixDate": "2026-12-11"
     },
     {
       "id": "christmas-cookie-fast",
@@ -4356,7 +4440,7 @@
       "typeEn": "Merge",
       "subtitle": "Island Orders",
       "image": "preview.webp",
-      "desc": "Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and independent gameplay effects.",
+      "desc": "加入Cozy Afternoon Jazz轻爵士音乐，使用80kbps立体声AAC；首次真实操作后响起，暂停/后台保留进度，结束900ms淡出，重试等待下一次操作。合成按产物等级使用素材库M6声音，保持逐级独立映射。角色配音仍关闭。",
       "features": [
         "Two-product orders",
         "Real 2-to-1 upgrades",
@@ -4370,20 +4454,39 @@
       "entry": "island-orders/index.html",
       "zip": "下载包/island-orders.zip",
       "readme": "island-orders/README.md",
-      "htmlBytes": 1976807,
-      "zipBytes": 1649470,
+      "htmlBytes": 2879279,
+      "zipBytes": 2308654,
       "audio": {
-        "backgroundMusic": false,
+        "backgroundMusic": true,
         "independentEffects": true,
         "pauseWhenHidden": true,
-        "characterSpeech": false
+        "characterSpeech": false,
+        "effectsLibrary": "M6",
+        "musicTitle": "Cozy Afternoon Jazz",
+        "explicitUserRequest": true,
+        "noAudioBeforeGesture": true,
+        "pauseWithGameplay": true,
+        "stopOnFinish": true,
+        "retryWaitsForGesture": true,
+        "musicBitrateKbps": 80,
+        "effects": {
+          "merge2": "Sfx_chess_merge_02",
+          "merge3": "Sfx_chess_merge_03",
+          "generate": "Sfx_generator_generate",
+          "serve": "Sfx_order_submit",
+          "coin": "Sfx_coin_get",
+          "diamond": "Sfx_diamond_get",
+          "energy": "Sfx_energy_get",
+          "select": "Sfx_chess_select"
+        },
+        "soundVersion": "m6-result-level-v1"
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "70f6d19739d223be4df1cb2b8cd7e02f722125375f09102fa1d98295e1e05d5d",
-      "zipSha256": "f41c3a04f25bdd6a30acf7af1ac2f6315436fb2518982daeb891eb7adc6e71d6",
+      "htmlSha256": "4712bb9db32e20ba9ea35684a1b04c8acc662f54b9acffc0d329c8bdcf6240d8",
+      "zipSha256": "58f9134d46351ce1af159db041b5e23634f5a0bb8337cc0f49b7815a65f90843",
       "previewSha256": "999cef39b8930ae28444d8d37bc149451559f669e288d0356837365ff3ebb3de",
-      "updated": "2026-12-01",
-      "revision": "island-orders-chloe-scale-20261201",
+      "updated": "2026-12-11",
+      "revision": "fix-20261211-4712bb9db3",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4394,7 +4497,10 @@
         }
       },
       "qualityStatus": "rebuilt-core-sample",
-      "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf"
+      "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf",
+      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=fix-20261211-4712bb9db3",
+      "remainingBudgetBytes": 2120721,
+      "feedbackFixDate": "2026-12-11"
     },
     {
       "id": "christmas-orders",
@@ -4405,7 +4511,7 @@
       "locale": "en",
       "subtitle": "A little Christmas magic",
       "image": "preview.webp",
-      "desc": "圣诞订单合成：三单分别为LV3、LV7、最高阶LV14；集中主线与可合成资源填充，顶部钻石栏，资源双击收取，仅+8/+16/+32球，钻石和体力从第二档起用。数字高度与大写字母对齐。单击所需成品即可交付；左下Sera静态放大填满六格，顶部无文字标题。生成球固定大小飞入空格，用户新引导手与交单摇晃点赞手，Mystery Town分级合成/订单/金币音效，Cozy Afternoon Jazz背景音乐，单文件离线。",
+      "desc": "首屏先显示简短Loading提示并加载可操作棋盘；音乐与十段圣诞NPC视频改用首屏之后的内嵌数据分段接入，不等待整包加载。BGM改为同曲80kbps立体声AAC，音量不变。引导手缩为原来的80%，指尖坐标保持，层级高于棋子、拖动物品和飞行图标。保留最新Chloe/Zoey/Kai圣诞序列帧与Sera。",
       "features": [
         "Christmas PSD assets",
         "Customer orders",
@@ -4419,59 +4525,64 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 2995975,
-      "zipBytes": 2428319,
+      "htmlBytes": 3762312,
+      "zipBytes": 2964351,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
-        "musicFile": "Cozy Afternoon Jazz.mp3",
+        "musicFile": "Cozy Afternoon Jazz-80k.m4a",
         "explicitUserRequest": true,
         "independentEffects": true,
         "pauseWhenHidden": true,
         "pauseWithGameplay": true,
         "restartOnRetry": true,
-        "soundVersion": "mystery-town-sfx-paired-v2",
+        "soundVersion": "m6-result-level-v1",
         "effects": {
-          "generate": "merge_audio_item_spread",
-          "ready": "merge_audio_order_enough",
-          "serve": "merge_audio_order_complete",
-          "coin": "common_audio_coinhud_add",
           "error": "merge_audio_negtive",
-          "merge2": "merge_audio_merge_lv2",
-          "merge3": "merge_audio_merge_lv3",
-          "merge4": "merge_audio_merge_lv4",
-          "merge5": "merge_audio_merge_lv5",
-          "merge6": "merge_audio_merge_lv6",
-          "merge7": "merge_audio_merge_lv7",
-          "merge8": "merge_audio_merge_lv8",
-          "merge9": "merge_audio_merge_lv9"
+          "generate": "Sfx_generator_generate",
+          "ready": "Sfx_order_can_submit",
+          "serve": "Sfx_order_submit",
+          "coin": "Sfx_coin_get",
+          "diamond": "Sfx_diamond_get",
+          "energy": "Sfx_energy_get",
+          "charge": "Sfx_generator_charging",
+          "merge2": "Sfx_chess_merge_02",
+          "merge3": "Sfx_chess_merge_03",
+          "merge4": "Sfx_chess_merge_04",
+          "merge5": "Sfx_chess_merge_05",
+          "merge6": "Sfx_chess_merge_06",
+          "merge7": "Sfx_chess_merge_07",
+          "merge8": "Sfx_chess_merge_08",
+          "merge9": "Sfx_chess_merge_09",
+          "merge10": "Sfx_chess_merge_10",
+          "merge11": "Sfx_chess_merge_11",
+          "merge12": "Sfx_chess_merge_12"
         },
+        "effectsLibrary": "M6",
+        "musicBitrateKbps": 80,
         "mergeLevels": {
           "2": "merge2",
-          "3": "merge2",
-          "4": "merge3",
-          "5": "merge3",
-          "6": "merge4",
-          "7": "merge4",
-          "8": "merge5",
-          "9": "merge5",
-          "10": "merge6",
-          "11": "merge6",
-          "12": "merge7",
-          "13": "merge7",
-          "14": "merge8",
-          "15": "merge8",
-          "16": "merge9",
-          "17": "merge9"
+          "3": "merge3",
+          "4": "merge4",
+          "5": "merge5",
+          "6": "merge6",
+          "7": "merge7",
+          "8": "merge8",
+          "9": "merge9",
+          "10": "merge10",
+          "11": "merge11",
+          "12": "merge12",
+          "13": "merge12",
+          "14": "merge12"
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "dd3913c804ac01b723abf3dfe481a8f0ae41f7f54a4ae44601e8227b07cfd3dc",
-      "zipSha256": "4da4c0056845260e093152edf3aebfd3da6dc13f4a908674e816ecf2edbed7a8",
-      "revision": "absorb-lights20261207-dd3913c804",
+      "htmlSha256": "bc489e7e9991d02b77c8a7d56902a81c9aac39b2c36adc4c5fe245ea4d1870b1",
+      "zipSha256": "af9ace9c83ff421eb437544f9180276d062b5637e94840a60e27ab0182c6ccee",
+      "revision": "fix-20261211-bc489e7e99",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=absorb-lights20261207-dd3913c804",
-      "remainingBudgetBytes": 2004025,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=fix-20261211-bc489e7e99",
+      "remainingBudgetBytes": 1237688,
       "orderLevels": [
         3,
         7,
@@ -4514,7 +4625,21 @@
         "milliseconds": 180,
         "shrink": false
       },
-      "symmetricGarlandBulbs": 8
+      "symmetricGarlandBulbs": 8,
+      "updated": "2026-12-11",
+      "feedbackFixDate": "2026-12-11",
+      "npcAnimation": {
+        "source": "订单npc序列帧/圣诞皮",
+        "roles": [
+          "Chloe",
+          "Zoey",
+          "Kai"
+        ],
+        "clips": 10,
+        "sourceFrames": 1627,
+        "fps": 30,
+        "fpsIsImportAssumption": true
+      }
     },
     {
       "id": "main-orders",
