@@ -17,23 +17,23 @@
         "操作音效"
       ],
       "operation": "左右拖动一个圆环；沿对齐的同色连线拖动。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "Good Job!；可重玩或继续消除。",
+      "ending": "玉米连线消除达标，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280",
       "entry": "corn/index.html",
       "zip": "下载包/corn.zip",
       "readme": "corn/README.md",
-      "htmlBytes": 124104,
-      "zipBytes": 74418,
+      "htmlBytes": 202448,
+      "zipBytes": 155267,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "dbe490c8616f422c02b9c49e19e37705feb5de612503b4d6d5bb29793fbb8bfc",
-      "zipSha256": "472c267bc04d15cbb7cba1651d073f1e3b18e4eddf8fd4648ad662351985a151",
-      "updated": "2026-11-30",
-      "revision": "controls-dbe490c861",
+      "htmlSha256": "270f20874ccb6a76816311151f991ee0afb3e7cfbc1fe99a9fa4c13507bd415c",
+      "zipSha256": "d01b6e63c228c9e8c139c1bb5b91274ce32f3099ae283c7e208c6db6522c5fa8",
+      "updated": "2026-12-12",
+      "revision": "finish-270f20874ccb",
       "displayMode": "portrait-contained",
       "nameEn": "Corn Rings",
       "typeEn": "Match",
@@ -50,6 +50,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4797552,
+      "siteUrl": "https://playable-684.pages.dev/corn/?v=finish-270f20874ccb",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Rings Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffd75b",
+          "#e8842f",
+          "#ffb914",
+          "#fff1cb",
+          "#412612",
+          "#9ee745"
+        ],
+        "hold": true
       }
     },
     {
@@ -70,23 +91,23 @@
         "操作音效"
       ],
       "operation": "按住画面拖动控制移动；电脑也可用方向键或 WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "达成目标后可继续经营或重新开始。",
+      "ending": "饮料摊完成经营目标，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640",
       "entry": "market/index.html",
       "zip": "下载包/market.zip",
       "readme": "market/README.md",
-      "htmlBytes": 142157,
-      "zipBytes": 84405,
+      "htmlBytes": 216957,
+      "zipBytes": 162911,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "9b62d137f7a2382035f478e02be31d01b631c2297117d8ef4deca449cfe32df2",
-      "zipSha256": "b552549b65f746e143e3d31ada3103f4b364e793c6f521828656ded3bd1900ec",
-      "updated": "2026-11-30",
-      "revision": "controls-9b62d137f7",
+      "htmlSha256": "1d11f873c4c3f84a6048708fdf0040851d006c74938f8bd4f0c07fb6d0f5aab8",
+      "zipSha256": "ae41c4fe7988704438ac32532d7d10f98ee93d1a096670eb28a1120e62603b27",
+      "updated": "2026-12-12",
+      "revision": "finish-1d11f873c4c3",
       "displayMode": "responsive-landscape",
       "nameEn": "Juice Bar Rush",
       "typeEn": "Tycoon",
@@ -103,6 +124,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4783043,
+      "siteUrl": "https://playable-684.pages.dev/market/?v=finish-1d11f873c4c3",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Drinks Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#ff93bc",
+          "#dc5269",
+          "#ffd843",
+          "#ffe0d8",
+          "#42172d",
+          "#44e6ae"
+        ],
+        "hold": true
       }
     },
     {
@@ -120,23 +162,23 @@
         "操作音效"
       ],
       "operation": "左右拖动选择落点，松手下落；ROTATE 旋转，DROP 落下。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "清空初始墙面后可进入下一面；堆到顶部会提示失败重试。",
+      "ending": "墙面清空或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "甜甜-45920-俄罗斯方块-20250410.mp4",
       "entry": "block/index.html",
       "zip": "下载包/block.zip",
       "readme": "block/README.md",
-      "htmlBytes": 179861,
-      "zipBytes": 123280,
+      "htmlBytes": 257800,
+      "zipBytes": 217610,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "bd277483affa66a9481256ce7d7790fcbb7bc3e6e5b898596e953c8c75a58baa",
-      "zipSha256": "2b1fb761fd50f4fbbc5d9ba70539a1ff79c6f78ec64bbbe124d8e4524c920af4",
-      "updated": "2026-11-30",
-      "revision": "controls-bd277483af",
+      "htmlSha256": "1cdff096161a3b99278e2a83429aedcfea35b3993d54549660d3f6512ff08715",
+      "zipSha256": "c66b8fde026a5ef03872ddbab8074c1c76a06c09b688526b377139a126f55b14",
+      "updated": "2026-12-12",
+      "revision": "finish-1cdff096161a",
       "displayMode": "portrait-contained",
       "nameEn": "Falling Blocks",
       "typeEn": "Blocks",
@@ -153,6 +195,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4742200,
+      "siteUrl": "https://playable-684.pages.dev/block/?v=finish-1cdff096161a",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Wall Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#7976ed",
+          "#38368d",
+          "#ffd24a",
+          "#dfe8ff",
+          "#21183f",
+          "#42e5cb"
+        ],
+        "hold": true
       }
     },
     {
@@ -169,23 +232,23 @@
         "操作音效"
       ],
       "operation": "左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "蝴蝶动画播放完后保持最后一帧，手动 RETRY 才重开。",
+      "ending": "蝴蝶揭晓动画播放完毕，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Puzzle Games_ Jigsaw Puzzles · 720 × 1280",
       "entry": "jigsaw/index.html",
       "zip": "下载包/jigsaw.zip",
       "readme": "jigsaw/README.md",
-      "htmlBytes": 1003332,
-      "zipBytes": 757667,
+      "htmlBytes": 1083068,
+      "zipBytes": 825375,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "b9dbc9efd46a843dfd0e8ccabf9b77879e55e31ceed8574715dd5d804047742f",
-      "zipSha256": "f31ec91d6ac79601c959a63dd3069c5e060d3f1718bb19612578424dded0c84b",
-      "updated": "2026-11-30",
-      "revision": "controls-b9dbc9efd4",
+      "htmlSha256": "920e7c18e0304b954d1bfc7ff657e6315cbd5fe103e6138551c25d32b375d002",
+      "zipSha256": "928d460935b40c25a5e65c9be668ca634c4525a4a316480021bdf7083b8110bf",
+      "updated": "2026-12-12",
+      "revision": "finish-920e7c18e030",
       "displayMode": "portrait-contained",
       "nameEn": "Butterfly Jigsaw",
       "typeEn": "Jigsaw",
@@ -202,6 +265,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 3916932,
+      "siteUrl": "https://playable-684.pages.dev/jigsaw/?v=finish-920e7c18e030",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Butterfly Magic!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#d09af6",
+          "#8261c6",
+          "#ffce55",
+          "#ffe2ec",
+          "#381947",
+          "#ff8978"
+        ],
+        "hold": true
       }
     },
     {
@@ -218,23 +302,23 @@
         "操作音效"
       ],
       "operation": "左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "约 6 秒雨景动画后定格，手动 RETRY 才重开。",
+      "ending": "雨景拼图揭晓后，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "沿用拼图参考视频玩法；图片由用户提供",
       "entry": "rain-jigsaw/index.html",
       "zip": "下载包/rain-jigsaw.zip",
       "readme": "rain-jigsaw/README.md",
-      "htmlBytes": 728604,
-      "zipBytes": 547893,
+      "htmlBytes": 807957,
+      "zipBytes": 627396,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "1d45fb4289ea1b99437d9b71ec538b3476e184493403e85d56d956506e700db5",
-      "zipSha256": "00212d37fbc0a32277d6e544e4df59c7211b19b4b8780498673745d82a1a1a52",
-      "updated": "2026-11-30",
-      "revision": "controls-1d45fb4289",
+      "htmlSha256": "5b3c52c6021ab179c9a4f6fb7302aedf99ca83dd4d6c3c631f43567a3cb18db2",
+      "zipSha256": "1c82fb599ef38980ac57e45c8a0eae1c35f34c38bdad31eedddffdd3a38d91b1",
+      "updated": "2026-12-12",
+      "revision": "finish-5b3c52c6021a",
       "displayMode": "portrait-contained",
       "nameEn": "Rainy Jigsaw",
       "typeEn": "Jigsaw",
@@ -251,6 +335,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4192043,
+      "siteUrl": "https://playable-684.pages.dev/rain-jigsaw/?v=finish-5b3c52c6021a",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Puzzle Solved!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#93badb",
+          "#42658e",
+          "#ffc456",
+          "#dcefff",
+          "#152d49",
+          "#ffdc44"
+        ],
+        "hold": true
       }
     },
     {
@@ -267,23 +372,23 @@
         "操作音效"
       ],
       "operation": "把一个食材拖到另一个相同食材上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "随消除逐步露出圣诞合影，清盘后金色光圈展开至完整海报。",
+      "ending": "所有食材清盘，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Flambé®_ Merge and Cook · 360 × 640",
       "entry": "merge-cook/index.html",
       "zip": "下载包/merge-cook.zip",
       "readme": "merge-cook/README.md",
-      "htmlBytes": 987872,
-      "zipBytes": 751943,
+      "htmlBytes": 1061060,
+      "zipBytes": 841202,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "637c77848288b71c2fe7cedb6df40669a3f31d0cf6264acd9723d7fc1671a2ac",
-      "zipSha256": "234d49c72a3b3073d8785738eef3686f90c52b60862f3a93e52f10e3fdc8d7d3",
-      "revision": "controls-637c778482",
-      "updated": "2026-11-30",
+      "htmlSha256": "0c095f25572c1ccc091c09c709ee3697ecc50d472e9509d086c78fcfcab28ec6",
+      "zipSha256": "d364189ff1a19a05a5897c8b76ee7d316ab9125b2bef006c1f03649b4a9ca8b9",
+      "revision": "finish-0c095f25572c",
+      "updated": "2026-12-12",
       "displayMode": "portrait-contained",
       "nameEn": "Merge & Cook",
       "typeEn": "Match",
@@ -302,11 +407,26 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Kitchen Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#ffad79",
+          "#bb4a3e",
+          "#ffce36",
+          "#ffecd2",
+          "#422018",
+          "#73dc53"
+        ],
         "hold": true
-      }
+      },
+      "remainingBudgetBytes": 3938940,
+      "siteUrl": "https://playable-684.pages.dev/merge-cook/?v=finish-0c095f25572c"
     },
     {
       "id": "drink-merge",
@@ -322,23 +442,23 @@
         "操作音效"
       ],
       "operation": "左右拖动选择位置，松手发射；同级进入范围后磁吸合成并继续滑行，NEXT 预览下一杯。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成一个订单后保持 Good Job!；可继续合并或手动重试，越线有失败提示。",
+      "ending": "饮品完成交付，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02",
       "entry": "drink-merge/index.html",
       "zip": "下载包/drink-merge.zip",
       "readme": "drink-merge/README.md",
-      "htmlBytes": 720663,
-      "zipBytes": 544008,
+      "htmlBytes": 795093,
+      "zipBytes": 626758,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "e54a6c2dd7366aa52d984d630fb964704d328150fd2b53d0f4ad708c85dd70b6",
-      "zipSha256": "d9d5eeea4631e51d27c2751ef694bbed68daf24bb704d04d71f0a29f3ee52e44",
-      "updated": "2026-11-30",
-      "revision": "controls-e54a6c2dd7",
+      "htmlSha256": "984dd2028ea916808f8e771577cd9785890f97f61083451efa9b91da628a5b27",
+      "zipSha256": "d40fd5ad65806c951f451b3e7e4ba9aeb2d65cbb40dc790654a6ce5ebee091d5",
+      "updated": "2026-12-12",
+      "revision": "finish-984dd2028ea9",
       "displayMode": "portrait-contained",
       "nameEn": "Drink Merge",
       "typeEn": "Merge",
@@ -355,6 +475,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4204907,
+      "siteUrl": "https://playable-684.pages.dev/drink-merge/?v=finish-984dd2028ea9",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Order Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#a0ef75",
+          "#36b88b",
+          "#fc4b9c",
+          "#ddfbe7",
+          "#173a31",
+          "#ffc942"
+        ],
+        "hold": true
       }
     },
     {
@@ -372,23 +513,23 @@
         "操作音效"
       ],
       "operation": "点击一列前端连续同类食材。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成 52 单后 Good Job! 定格，手动 RETRY 重开；50 格满且无法供餐有失败重试。",
+      "ending": "寿司订单结算完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02 · e017dcd9",
       "entry": "sushi-belt/index.html",
       "zip": "下载包/sushi-belt.zip",
       "readme": "sushi-belt/README.md",
-      "htmlBytes": 2555582,
-      "zipBytes": 1964824,
+      "htmlBytes": 2632910,
+      "zipBytes": 2005640,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "0fd5781aa16bf0bb9cf402298617bd642b3dd0cc62d469fad3fb417637792030",
-      "zipSha256": "f34b9186f8cb6a6677d737faa4c5e62e297fb971bab6b9463f69f979fcd28ec7",
-      "updated": "2026-11-30",
-      "revision": "controls-0fd5781aa1",
+      "htmlSha256": "f59f97fdf1160029e640c92f8413440c869649277e6fe8405dc38e63ab5748df",
+      "zipSha256": "93cd1cc2463d765b96761df5bcbb9c1144be6f109053ffdfdd59afc53de60f7b",
+      "updated": "2026-12-12",
+      "revision": "finish-f59f97fdf116",
       "displayMode": "responsive-landscape",
       "nameEn": "Sushi Belt",
       "typeEn": "Tycoon",
@@ -405,6 +546,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 2367090,
+      "siteUrl": "https://playable-684.pages.dev/sushi-belt/?v=finish-f59f97fdf116",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Sushi Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#ffb6a7",
+          "#d66878",
+          "#148e86",
+          "#fff0d9",
+          "#392326",
+          "#3edebd"
+        ],
+        "hold": true
       }
     },
     {
@@ -421,23 +583,23 @@
         "操作音效"
       ],
       "operation": "点击找齐五类各两件；HINT 提示位置，AUTO PLAY 每秒收集一件。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "找齐 10 件后 Good Job! 定格；只有手动点击 RETRY 才重新开始。",
+      "ending": "找齐十件物品，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640 · 2026-10-02 · 00d726c5",
       "entry": "hidden-laundry/index.html",
       "zip": "下载包/hidden-laundry.zip",
       "readme": "hidden-laundry/README.md",
-      "htmlBytes": 2030608,
-      "zipBytes": 1564387,
+      "htmlBytes": 2107031,
+      "zipBytes": 1668090,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "f2c30684ffd763b1c4f760c7b0a6fbf5698a819ca024449287ef7141c8b4676e",
-      "zipSha256": "f3e34207a447999cf7ff0d1ae249ccbdb4c1e9b1dc2ead0cae5de91a36800158",
-      "updated": "2026-11-30",
-      "revision": "controls-f2c30684ff",
+      "htmlSha256": "7085a767af0bb8b2ed41adb4ede0f7eaad78c79815c910793987582baba4fb47",
+      "zipSha256": "369a3e0eb91a38016bb9cba2eb7493fbd015ae5588ee714df4ae355257e35e14",
+      "updated": "2026-12-12",
+      "revision": "finish-7085a767af0b",
       "displayMode": "portrait-contained",
       "nameEn": "Hidden Laundry",
       "typeEn": "Hidden Objects",
@@ -454,6 +616,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 2892969,
+      "siteUrl": "https://playable-684.pages.dev/hidden-laundry/?v=finish-7085a767af0b",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "All Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#c2e4ff",
+          "#718dd2",
+          "#fb6ca7",
+          "#e3f3ff",
+          "#223352",
+          "#ffda52"
+        ],
+        "hold": true
       }
     },
     {
@@ -471,7 +654,7 @@
         "操作音效"
       ],
       "operation": "按住拖动瞄准，松开发射；点击发射圈或 SWAP 切换杯子。 已消失颜色自动舍弃并补杯。 自动演示遇到遮挡会继续落杯，不因缺少同色落点停止。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "全部清空后 Good Job! 保持最后画面；手动 RETRY 重开，满桥提示失败。",
+      "ending": "本局射击结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02 · 2f12e840",
       "entry": "cup-shooter/index.html",
       "zip": "下载包/cup-shooter.zip",
@@ -482,12 +665,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlBytes": 101722,
-      "zipBytes": 71045,
-      "htmlSha256": "8cda4df340977649a30541e59edeb4469128f4d77817672651f5e44752459985",
-      "updated": "2026-11-30",
-      "zipSha256": "f06a88916f0f834297b7aed127817f2fa990f4ff422103a70b713501edca82b7",
-      "revision": "controls-8cda4df340",
+      "htmlBytes": 176709,
+      "zipBytes": 188839,
+      "htmlSha256": "37918ac495be42f33b209b37eab42f1f3d03eeef96cd2420ce5e9d5ae44e1c1d",
+      "updated": "2026-12-12",
+      "zipSha256": "26bf5b2b1d92616f58506ec769f71989e954fdc4a2178055a91ba473ea195de8",
+      "revision": "finish-37918ac495be",
       "displayMode": "portrait-contained",
       "nameEn": "Cup Shooter",
       "typeEn": "Match",
@@ -504,6 +687,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4823291,
+      "siteUrl": "https://playable-684.pages.dev/cup-shooter/?v=finish-37918ac495be",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Cups Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#57dfed",
+          "#267fc0",
+          "#ff8454",
+          "#ddf8f3",
+          "#142e43",
+          "#ffc82e"
+        ],
+        "hold": true
       }
     },
     {
@@ -526,7 +730,7 @@
         "操作音效"
       ],
       "operation": "拖动、点地或 WASD 移动建设与补货；STAFF 付费雇佣收款员和清洁员。AUTO 完整经营，满足开张条件后可点 OPEN HOTEL。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成前九项建设，筹足 3000、满意人数 110、服务人数 110、住宿 5 次后开张；顶部显示进度，可点 OPEN HOTEL。Good Job! 显示实际满意人数，酒店全景定格，手动 RETRY 重开。",
+      "ending": "酒店完成开张，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640 · 2026-10-02 · b2bc1719",
       "entry": "hotel-tycoon/index.html",
       "zip": "下载包/hotel-tycoon.zip",
@@ -537,12 +741,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "htmlBytes": 178770,
-      "zipBytes": 100652,
-      "htmlSha256": "124f0df8878d4d86afa18b9a4ad10613cc5494352fc0f7ffe2b0fa425ef30346",
-      "zipSha256": "dcbc6d13bc292a8fe93dcbdcf8f2290163df05046a9391e59493dd93e071e1a5",
-      "revision": "controls-124f0df887",
+      "updated": "2026-12-12",
+      "htmlBytes": 255335,
+      "zipBytes": 182164,
+      "htmlSha256": "a8b2aec7b472e64f7ca1a2f88e3c58fc73bf9f7060a23ec5df3df74b51df1cb3",
+      "zipSha256": "23f469e6dc4c74899aafa80d00548fd7a2e4ed5f5a996b398c39835f001cc16d",
+      "revision": "finish-a8b2aec7b472",
       "displayMode": "responsive-landscape",
       "nameEn": "Hotel Tycoon",
       "typeEn": "Tycoon",
@@ -559,6 +763,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4744665,
+      "siteUrl": "https://playable-684.pages.dev/hotel-tycoon/?v=finish-a8b2aec7b472",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Hotel Open!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#a997ea",
+          "#50437d",
+          "#f6bc36",
+          "#fff0d6",
+          "#2d2041",
+          "#ffd753"
+        ],
+        "hold": true
       }
     },
     {
@@ -582,7 +807,7 @@
         "操作音效"
       ],
       "operation": "拖动、点地或 WASD 移动，收割并搬花束出售。TEAM 菜单雇工、扩容至六路并行售卖；AUTO 完整经营。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成 17 项建设，满意顾客达到 300 人、金色和蓝色花束各售出 100 束，支付 5,000 现金开张花卉节；Good Job! 最后一帧保持到手动 RETRY。",
+      "ending": "花店建设完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02 · be63587c",
       "entry": "flower-shop/index.html",
       "zip": "下载包/flower-shop.zip",
@@ -593,12 +818,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "htmlBytes": 161398,
-      "zipBytes": 111925,
-      "htmlSha256": "49aec7f22c304c5d7e9b025e698cb40120907ce1f44fa899925f3c8c48492b2e",
-      "zipSha256": "40ff56e146fcc739e2f76b75a692e98e9d46e3b7bf57e9a1ed15a8e363782f88",
-      "revision": "controls-49aec7f22c",
+      "updated": "2026-12-12",
+      "htmlBytes": 247178,
+      "zipBytes": 189724,
+      "htmlSha256": "7d4c3689d937ebd0f3f6f86f8ff50df279f26e3efdb63a433696cfa8f9e828a6",
+      "zipSha256": "9aba096ef9c332cafb7501aefc9262f9006f501411dfdc59714a56ed011c7462",
+      "revision": "finish-7d4c3689d937",
       "displayMode": "responsive-landscape",
       "nameEn": "Flower Shop",
       "typeEn": "Tycoon",
@@ -615,6 +840,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4752822,
+      "siteUrl": "https://playable-684.pages.dev/flower-shop/?v=finish-7d4c3689d937",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Bouquets Ready!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#ffb1d0",
+          "#be609f",
+          "#f7cb46",
+          "#ffe4de",
+          "#451c37",
+          "#7de36a"
+        ],
+        "hold": true
       }
     },
     {
@@ -632,7 +878,7 @@
         "操作音效"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
+      "ending": "完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-72c41c615a2c397d94f66396531cd853.mp4",
       "entry": "seaside-cafe/index.html",
       "zip": "下载包/seaside-cafe.zip",
@@ -643,12 +889,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "htmlBytes": 173550,
-      "zipBytes": 94490,
-      "htmlSha256": "0393ceba95542620b700904e44dd560bb27b6d9d19e64c12612bcd125fb6e963",
-      "zipSha256": "36bd19ab5de91309b9a19638ab822c89e76b7f75af0fc38b70a247f6e1d4746c",
-      "revision": "controls-0393ceba95",
+      "updated": "2026-12-12",
+      "htmlBytes": 248117,
+      "zipBytes": 169385,
+      "htmlSha256": "0326e59ff79080b1485a3c8ad67d484110fe75c712974118b48e7d4aa54a82a6",
+      "zipSha256": "8e31c92ad5e91d02973e719a78800935bf6bfe1144a688f2ad75828935f2c346",
+      "revision": "finish-0326e59ff790",
       "displayMode": "responsive-landscape",
       "nameEn": "Seaside Cafe",
       "typeEn": "Tycoon",
@@ -665,6 +911,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4751883,
+      "siteUrl": "https://playable-684.pages.dev/seaside-cafe/?v=finish-0326e59ff790",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Orders Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#a5ece4",
+          "#218eaa",
+          "#ffae4c",
+          "#fff0d2",
+          "#163b45",
+          "#ff846e"
+        ],
+        "hold": true
       }
     },
     {
@@ -682,7 +949,7 @@
         "操作音效"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
+      "ending": "完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-9d352880fbb2ec3ae97f246e914abe5c.mp4",
       "entry": "juice-factory/index.html",
       "zip": "下载包/juice-factory.zip",
@@ -693,12 +960,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "htmlBytes": 173504,
-      "zipBytes": 95259,
-      "htmlSha256": "b9800da4aa3321f0a1fef978e034039ee9e99ca094f685775c6ea1f6ef2569e6",
-      "zipSha256": "46c68f6d1809cf5646e3b68d3fc3161e29c57ea8752d360f59c4b89f7f887302",
-      "revision": "controls-b9800da4aa",
+      "updated": "2026-12-12",
+      "htmlBytes": 249403,
+      "zipBytes": 171322,
+      "htmlSha256": "3cab5b17cddcff34f641c7b78b0430665fa9c9dd85fccf76bc98142105dbbdc8",
+      "zipSha256": "61affb4163f8d1a5ff1eeca01c5bd16765711f49265ba85a3702841ace70247c",
+      "revision": "finish-3cab5b17cddc",
       "displayMode": "responsive-landscape",
       "nameEn": "Orange Rush",
       "typeEn": "Tycoon",
@@ -715,6 +982,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4750597,
+      "siteUrl": "https://playable-684.pages.dev/juice-factory/?v=finish-3cab5b17cddc",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Juice Ready!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffbe46",
+          "#ed671e",
+          "#408d26",
+          "#ffefc7",
+          "#492606",
+          "#b0e948"
+        ],
+        "hold": true
       }
     },
     {
@@ -732,7 +1020,7 @@
         "操作音效"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
+      "ending": "完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-27f97051ee29cce90d867893db931dd6.mp4",
       "entry": "burger-diner/index.html",
       "zip": "下载包/burger-diner.zip",
@@ -743,12 +1031,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "htmlBytes": 173902,
-      "zipBytes": 95056,
-      "htmlSha256": "37b46947c0107b94e9d0180f63ca72b73a16ca291e80dae2f631d855e96b7539",
-      "zipSha256": "7b82b264b06a792e72e7e78c6c27cf5151a74e75833c1c33d7caa8227d131b33",
-      "revision": "controls-37b46947c0",
+      "updated": "2026-12-12",
+      "htmlBytes": 249743,
+      "zipBytes": 173393,
+      "htmlSha256": "acdba29e0af7e8699e83af62921fd6b5549533997cc4f0969b6030a83d239ccf",
+      "zipSha256": "2d3c32d39ff82e98ea4ad45cf280deae9a4be2b459295e8836c70e35f3043385",
+      "revision": "finish-acdba29e0af7",
       "displayMode": "responsive-landscape",
       "nameEn": "Burger Diner",
       "typeEn": "Tycoon",
@@ -765,6 +1053,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4750257,
+      "siteUrl": "https://playable-684.pages.dev/burger-diner/?v=finish-acdba29e0af7",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Burgers Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#ff9a64",
+          "#ad384a",
+          "#ffbe2a",
+          "#ffe7c6",
+          "#432316",
+          "#82de4c"
+        ],
+        "hold": true
       }
     },
     {
@@ -782,7 +1091,7 @@
         "操作音效"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成扩建后持续经营，顾客和员工继续工作；手动点击重试。",
+      "ending": "完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-75bf545d30197228eb9345886aac8f5e.mp4",
       "entry": "greenhouse-florist/index.html",
       "zip": "下载包/greenhouse-florist.zip",
@@ -793,12 +1102,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "htmlBytes": 174512,
-      "zipBytes": 95960,
-      "htmlSha256": "0ec0ebcdb80d29a58ff3aebccb278b4643140ce26264342ed82ad31903511584",
-      "zipSha256": "25c737a292f389dbde6712fdf04bc5af206a555cdf97fd8142496662239a9b9c",
-      "revision": "controls-0ec0ebcdb8",
+      "updated": "2026-12-12",
+      "htmlBytes": 261003,
+      "zipBytes": 180086,
+      "htmlSha256": "10681b5f69d6b40964464bc3f0fa52609e6d9b18ad5f750cd54b78c8190feae1",
+      "zipSha256": "c3c14d44e979ec81f1edaa2418b8fc4429dd8c38e74ae444268300ec4098f59f",
+      "revision": "finish-10681b5f69d6",
       "displayMode": "responsive-landscape",
       "nameEn": "Greenhouse Florist",
       "typeEn": "Tycoon",
@@ -815,6 +1124,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4738997,
+      "siteUrl": "https://playable-684.pages.dev/greenhouse-florist/?v=finish-10681b5f69d6",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Flowers Sold!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#d0e891",
+          "#459a74",
+          "#ff7d66",
+          "#e4f7dc",
+          "#1c3829",
+          "#52e3a5"
+        ],
+        "hold": true
       }
     },
     {
@@ -832,7 +1162,7 @@
         "操作音效"
       ],
       "operation": "拖动商品到货架，三个相同商品清空一格。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "success": "16 组商品全部整理完成",
       "failure": "时间或移动步数耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Goods Puzzle_ Sort Challenge™-360 X 640-2026-10-03-71f6a213ca51b5ba8f8b84f99534fb4b.mp4",
@@ -845,12 +1175,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-c4ae667448",
-      "htmlBytes": 138854,
-      "zipBytes": 82622,
-      "htmlSha256": "c4ae6674484ae5e6425bcb75eaf26a97e4e0e0f0cfa74606513082cde7d90fa4",
-      "zipSha256": "089d56202f1cb05e89d239905bb4975005fe8f4e73bf2c5804649b7b120869dc",
+      "updated": "2026-12-12",
+      "revision": "finish-8255c6d7c26d",
+      "htmlBytes": 221794,
+      "zipBytes": 159410,
+      "htmlSha256": "8255c6d7c26d5f1b8b97abfc6aab52050dad5c53ba51ed2a83a6d7304bc408a4",
+      "zipSha256": "3655f0a38f55bd11d03846fc592a40019414ee391e1649215f9add3728ae7b49",
       "displayMode": "responsive-landscape",
       "nameEn": "Goods Sort",
       "typeEn": "Match",
@@ -867,6 +1197,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4778206,
+      "siteUrl": "https://playable-684.pages.dev/goods-sort/?v=finish-8255c6d7c26d",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Goods Sorted!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#e5adcc",
+          "#89598d",
+          "#fbd04c",
+          "#ffe5d8",
+          "#38243d",
+          "#55e2c8"
+        ],
+        "hold": true
       }
     },
     {
@@ -884,7 +1235,7 @@
         "操作音效"
       ],
       "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "success": "70 块出口障碍清空，Sera 逃离落石区域",
       "failure": "落石接触人物、时间或移动步数耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-360 X 450-2026-10-03-dff41cb0d7438c7c1297aa961a37b767.mp4",
@@ -897,12 +1248,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-f47b19646e",
-      "htmlBytes": 140511,
-      "zipBytes": 83767,
-      "htmlSha256": "f47b19646e4b0d2e2181ebc4eafc0bf1ab678b7769d1df67cba4795c2330b2e0",
-      "zipSha256": "d816dae673981517baadd1cfdaed29a0dbde79f7e267e20762b261d32c1713fd",
+      "updated": "2026-12-12",
+      "revision": "finish-380cf1bffba3",
+      "htmlBytes": 214682,
+      "zipBytes": 167227,
+      "htmlSha256": "380cf1bffba38f278febd5a40f3e30642c9ba8df2f33f93fb21937ca316955ed",
+      "zipSha256": "af3a0a293bc718eabd01bdf04dcf5a5927a9953a5797f1d59bd31d47220f45a4",
       "displayMode": "portrait-contained",
       "nameEn": "Avalanche Rescue",
       "typeEn": "Match",
@@ -919,6 +1270,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4785318,
+      "siteUrl": "https://playable-684.pages.dev/avalanche-rescue/?v=finish-380cf1bffba3",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Rescue Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "snow",
+        "theme": [
+          "#b6dcff",
+          "#5379bc",
+          "#ff784c",
+          "#e5f3ff",
+          "#182d51",
+          "#ffd947"
+        ],
+        "hold": true
       }
     },
     {
@@ -936,7 +1308,7 @@
         "操作音效"
       ],
       "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "success": "八块石板击碎且水塔排空，Sera 脱困",
       "failure": "水位达到危险线、时间或步数耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-720 X 900-2026-10-03-edbbaa9cdae25993d7d67c125173e781.mp4",
@@ -949,12 +1321,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-37348609a0",
-      "htmlBytes": 135191,
-      "zipBytes": 81751,
-      "htmlSha256": "37348609a0cbda902de5d979307a3ce16499ed2bcba210b9451d52930be08802",
-      "zipSha256": "20af7e488d7e2c1fb2d6429ab073ad8fd5e95c5df8e2f7b2668a75643fd9768f",
+      "updated": "2026-12-12",
+      "revision": "finish-4cadd0901f16",
+      "htmlBytes": 207455,
+      "zipBytes": 157513,
+      "htmlSha256": "4cadd0901f168be74f65f9eb8e8bfadf801225e49803b2290127569fa12cb4e0",
+      "zipSha256": "9e9fe21e412421689aef3797c3ebb8b731a60fcfeafc42764a87090fb169c167",
       "displayMode": "portrait-contained",
       "nameEn": "Water Tower",
       "typeEn": "Match",
@@ -971,6 +1343,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4792545,
+      "siteUrl": "https://playable-684.pages.dev/water-tower/?v=finish-4cadd0901f16",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Tower Filled!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#6ddde1",
+          "#2b69a7",
+          "#ffcf45",
+          "#dcf4ff",
+          "#122f47",
+          "#48e4b2"
+        ],
+        "hold": true
       }
     },
     {
@@ -988,7 +1381,7 @@
         "操作音效"
       ],
       "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "success": "释放三批水球并熄灭火焰",
       "failure": "火势达到危险线、时间或步数耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-320 X 480-2026-10-03-0a87ddea385b9ad4eca804866df90e72.mp4",
@@ -1001,12 +1394,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-f625d8a18b",
-      "htmlBytes": 135189,
-      "zipBytes": 81741,
-      "htmlSha256": "f625d8a18b1f220ced26c00a39f4147d4e72a1e5812f7c2d31536653feb2daab",
-      "zipSha256": "8e704ce3676cc631bf21f4659a817ec59c64b9779348c4a24346c61a2c0e4041",
+      "updated": "2026-12-12",
+      "revision": "finish-d6cb1c1251b4",
+      "htmlBytes": 206252,
+      "zipBytes": 163303,
+      "htmlSha256": "d6cb1c1251b471aeafb06970a484a139b18ff7d3c4bb968b15be47191eeb5429",
+      "zipSha256": "8acb1b5d8497047d3b7a3b21a62c108753f2ee0228128ef46659693bdc29980e",
       "displayMode": "portrait-contained",
       "nameEn": "Fire Rescue",
       "typeEn": "Match",
@@ -1023,6 +1416,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4793748,
+      "siteUrl": "https://playable-684.pages.dev/ball-fire-rescue/?v=finish-d6cb1c1251b4",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Rescue Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ff9974",
+          "#9e3b59",
+          "#ffce3a",
+          "#ffe2d7",
+          "#411e2d",
+          "#41e0ce"
+        ],
+        "hold": true
       }
     },
     {
@@ -1040,7 +1454,7 @@
         "操作音效"
       ],
       "operation": "点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "success": "两间机关房完成，Sera 沿冷却的出路离开",
       "failure": "打开危险闸、时间或步数耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-320 X 480-2026-10-03-1b36c5149437a46847d4d8a514d00cb6.mp4",
@@ -1053,12 +1467,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-66d8117aa8",
-      "htmlBytes": 140535,
-      "zipBytes": 83699,
-      "htmlSha256": "66d8117aa8e47aff03d7b4f6e73250e13e35140a3243b227ea28311408eda127",
-      "zipSha256": "57c60c39ca08f15171b8da3c5a7ec5795e06d887704d79134fd4d956d2335d46",
+      "updated": "2026-12-12",
+      "revision": "finish-7afc8a35a9a5",
+      "htmlBytes": 214949,
+      "zipBytes": 165652,
+      "htmlSha256": "7afc8a35a9a51b3cc03ff790d6bafd276009c0802eebd3ed22612235ad7b9f3f",
+      "zipSha256": "d17aaaf930a6dcbf91ee891ffaed1796c2fe08a11e0077d5f7265856732c9209",
       "displayMode": "portrait-contained",
       "nameEn": "Water Valve Rescue",
       "typeEn": "Match",
@@ -1075,6 +1489,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4785051,
+      "siteUrl": "https://playable-684.pages.dev/water-valve-rescue/?v=finish-7afc8a35a9a5",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Flow Restored!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#a6eefa",
+          "#138bc4",
+          "#f4ca45",
+          "#dcf6ff",
+          "#102f47",
+          "#29e6cc"
+        ],
+        "hold": true
       }
     },
     {
@@ -1092,7 +1527,7 @@
         "操作音效"
       ],
       "operation": "点击两张相同自由牌；上方无遮挡、至少一侧开放。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "success": "68 张麻将牌全部配对清空",
       "failure": "五次错配、无可用配对且洗牌耗尽，或超时",
       "reference": "C:\\Users\\barof\\Downloads\\Vita Mahjong-360 X 640-2026-10-03-eddd8cf2e02f4bed982799c01da9ce80.mp4",
@@ -1105,12 +1540,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-c323298523",
-      "htmlBytes": 138895,
-      "zipBytes": 82642,
-      "htmlSha256": "c323298523176e8310ba0cdd0c575ecd29f4664274f1794adcd287ab14a711d0",
-      "zipSha256": "a729a0529ecea03ecca7f229422fa11bc357e869a48e8512a39c776734e650fb",
+      "updated": "2026-12-12",
+      "revision": "finish-6d6cd850ff3c",
+      "htmlBytes": 215071,
+      "zipBytes": 154528,
+      "htmlSha256": "6d6cd850ff3c215c61d1b873fd7b1bbb72c7155267c838defae8a0d8ea73c49d",
+      "zipSha256": "1d3d214adcfeb3564ede0fa1451daf7cea9f8a88414bf0e19484ea557459115f",
       "displayMode": "responsive-landscape",
       "nameEn": "Mahjong Pairs",
       "typeEn": "Match",
@@ -1127,6 +1562,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4784929,
+      "siteUrl": "https://playable-684.pages.dev/mahjong-pairs/?v=finish-6d6cd850ff3c",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Pairs Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#bce9b8",
+          "#36765b",
+          "#edbb3d",
+          "#fff1cf",
+          "#10382c",
+          "#72e45a"
+        ],
+        "hold": true
       }
     },
     {
@@ -1144,7 +1600,7 @@
         "操作音效"
       ],
       "operation": "先解开 28 箭头，再挑战 200 箭头；放大、拖动、双指缩放查看路径，三次碰撞失败。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "第一关完成后点击 HELL MODE 进入 200 箭头第二关；最终胜负保留到手动重试当前关，结尾动画 0.7 秒。",
+      "ending": "保留第一关的 HELL MODE 入口，第二关通关或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "success": "先完成 28 箭头第一关，再解开 200 箭头地狱关",
       "failure": "三次碰撞或时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Amaze GO!-720 X 1280-2026-10-03-07a5b468f667a67992b1fbf27cc09943.mp4",
@@ -1157,12 +1613,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-8bcd5b8ba2",
-      "htmlBytes": 365094,
-      "zipBytes": 149910,
-      "htmlSha256": "8bcd5b8ba2393e0fa37d401456526146242833d2dc9b38fe5517495cd1d538b1",
-      "zipSha256": "2ef95285ef16026d241799146cc4ea09166992bac0796eb6482cfa6e61ee001b",
+      "updated": "2026-12-12",
+      "revision": "finish-06eaa646aa91",
+      "htmlBytes": 439298,
+      "zipBytes": 212710,
+      "htmlSha256": "06eaa646aa918819b68112acdb363cbaf708493fe534b19ec98f91c5a80c3c9d",
+      "zipSha256": "adf5735ca639c6569b5affbd3c036a28574628d4f8daacd866a33c653f458aab",
       "hellPreview": "arrow-escape/preview-hell.png",
       "levels": [
         {
@@ -1195,6 +1651,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4560702,
+      "siteUrl": "https://playable-684.pages.dev/arrow-escape/?v=finish-06eaa646aa91",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "All Arrows Free!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#bcb3fa",
+          "#4c388f",
+          "#ffc842",
+          "#e4edff",
+          "#251840",
+          "#ffd844"
+        ],
+        "hold": true
       }
     },
     {
@@ -1214,7 +1691,7 @@
         "操作音效"
       ],
       "operation": "左右滑动选贴纸，用弯头镊子从下方拖进对应位置；先放货架再摆商品。音乐按钮只控制配乐，操作音效默认有效。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "36 张全部到位后显示 Good Job!，保留完整商店，手动 RETRY 才重开。",
+      "ending": "全部贴纸就位，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "My Sticker Room - Decor Game · 720 × 1280",
       "entry": "sticker-shop/index.html",
       "zip": "下载包/sticker-shop.zip",
@@ -1225,12 +1702,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-8f5a063c4d",
-      "htmlBytes": 807400,
-      "zipBytes": 602011,
-      "htmlSha256": "8f5a063c4dbe6cdc96ead4103e25eacb57eb5d910c5a9b6e001a53d47341a1dd",
-      "zipSha256": "04f418fc5fc49ad9c7658a5e5de49b67a492cf45e1178ca815df68b896100a37",
+      "updated": "2026-12-12",
+      "revision": "finish-98382e9c76ea",
+      "htmlBytes": 884088,
+      "zipBytes": 655418,
+      "htmlSha256": "98382e9c76eae7935c4bc73e10e37dd5657c4a29aa9bf2f841814e1b63a18aac",
+      "zipSha256": "faeb46eea22efb790704340f0a3ca57518a4e09031c88ff4db34de3604e6c1c3",
       "displayMode": "responsive-landscape",
       "nameEn": "Sticker Shop",
       "typeEn": "Decor",
@@ -1247,6 +1724,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4115912,
+      "siteUrl": "https://playable-684.pages.dev/sticker-shop/?v=finish-98382e9c76ea",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Album Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#ffc1df",
+          "#e15e94",
+          "#39dfbd",
+          "#ffe2db",
+          "#451c3a",
+          "#ff8d7b"
+        ],
+        "hold": true
       }
     },
     {
@@ -1267,7 +1765,7 @@
         "操作音效"
       ],
       "operation": "按住一个点自由画线到同色点；不能碰到不同颜色的点或交叉已有连线。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "全部点对连好即成功；三次碰撞后失败。手动切下一关，最后一关保留画面；自动试玩可连续完成六关。",
+      "ending": "六关全部完成或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Collect Em All! Clear the Dots · 720 × 1280",
       "entry": "dot-link/index.html",
       "zip": "下载包/dot-link.zip",
@@ -1278,12 +1776,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-2abac86432",
-      "htmlBytes": 287505,
-      "zipBytes": 101196,
-      "htmlSha256": "2abac86432ccb366bb7c90961d4c0611c47806a730663999b859a4f4d8a77107",
-      "zipSha256": "9258e89ac3e063d93bf5c3b14588217d4efbd11e93e88730e5dd9bc2f6a184b4",
+      "updated": "2026-12-12",
+      "revision": "finish-919cceeca564",
+      "htmlBytes": 363826,
+      "zipBytes": 161767,
+      "htmlSha256": "919cceeca5642c458b9d5466ee9618e6d3247a448963367ca30649c4ea5273d7",
+      "zipSha256": "a98e2c1201e1246c0c56c619bcc261e29220f4e1d42cb018657d8caa320ededa",
       "displayMode": "portrait-contained",
       "nameEn": "Dot Link",
       "typeEn": "Connect",
@@ -1300,6 +1798,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4636174,
+      "siteUrl": "https://playable-684.pages.dev/dot-link/?v=finish-919cceeca564",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Dots Linked!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#b4baff",
+          "#4868c6",
+          "#ff936d",
+          "#d9f8eb",
+          "#142840",
+          "#39e9db"
+        ],
+        "hold": true
       }
     },
     {
@@ -1323,7 +1842,7 @@
         "操作音效"
       ],
       "operation": "滑动、方向按钮或方向键移动；吃完所有苹果进入旋涡，利用身体留在平台上方保持支撑。第八关手机默认放大，MAP 查看全景、PLAY 返回；拖动小地图查看远处。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "吃完苹果进入出口成功；坠落出界或触碰尖刺失败。支持撤销重试；自动试玩连续完成八关，最后画面保持。",
+      "ending": "第八关通关，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Snake Puzzle_ Slither to Eat · 360 × 640 与 480 × 360",
       "entry": "snake-puzzle/index.html",
       "zip": "下载包/snake-puzzle.zip",
@@ -1334,12 +1853,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-c557ef1bd0",
-      "htmlBytes": 123788,
-      "htmlSha256": "c557ef1bd022e2e66414b000a49561679c3f23fdb3da61567e5a590b90432f47",
-      "zipBytes": 83638,
-      "zipSha256": "fcd333f575d88a6634db6924d56b21740d1d1ac96d1e651cb27160f14080c052",
+      "updated": "2026-12-12",
+      "revision": "finish-e759b752fea8",
+      "htmlBytes": 196255,
+      "htmlSha256": "e759b752fea883daf57eba75ae56b59bdefaacd2adcd514fa1af2be76c16a77c",
+      "zipBytes": 141630,
+      "zipSha256": "20a4317114c2665d68eb57a49079b6a0a30c742bcc62e4584fd8dc81727d06c6",
       "displayMode": "responsive-landscape",
       "nameEn": "Snake Puzzle",
       "typeEn": "Puzzle",
@@ -1356,6 +1875,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4803745,
+      "siteUrl": "https://playable-684.pages.dev/snake-puzzle/?v=finish-e759b752fea8",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Exit Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#d0ee80",
+          "#428d44",
+          "#f8c635",
+          "#e2f8d7",
+          "#1b391f",
+          "#a6ea43"
+        ],
+        "hold": true
       }
     },
     {
@@ -1380,7 +1920,7 @@
         "操作音效"
       ],
       "operation": "拖动同类原料合并为备料，集齐两种备料后烹饪并提交四份订单。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成四单后金色光圈展开，圣诞海报定格。",
+      "ending": "四份订单完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Yumtopia · Merge & Cook · 360 × 640",
       "entry": "stack-merge/index.html",
       "zip": "下载包/stack-merge.zip",
@@ -1391,12 +1931,12 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-b3d7baf50d",
-      "htmlBytes": 938687,
-      "htmlSha256": "b3d7baf50dfb98c4c83611e78d378924fd1e1fa466d4de3cdde10755fb2cd2ad",
-      "zipBytes": 711597,
-      "zipSha256": "62b944510613131966bc117800c1887c2e386a8f7f07b4b6230846b21ebdd720",
+      "updated": "2026-12-12",
+      "revision": "finish-8ad170432bd8",
+      "htmlBytes": 1021562,
+      "htmlSha256": "8ad170432bd83c5e3098594ba952f7767a58c927dc8c0451f1d285eda0076389",
+      "zipBytes": 794482,
+      "zipSha256": "3e09af4e2f3948329dcccfdfdca2ae53543c8a4010ad08108043b5f8f2e70c24",
       "displayMode": "responsive-landscape",
       "nameEn": "Stack Merge",
       "typeEn": "Merge",
@@ -1415,11 +1955,26 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Orders Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#ffbf96",
+          "#bd577e",
+          "#ffdc54",
+          "#ffead2",
+          "#462333",
+          "#47df9c"
+        ],
         "hold": true
-      }
+      },
+      "remainingBudgetBytes": 3978438,
+      "siteUrl": "https://playable-684.pages.dev/stack-merge/?v=finish-8ad170432bd8"
     },
     {
       "id": "bridge-race",
@@ -1440,24 +1995,24 @@
         "操作音效"
       ],
       "operation": "按住画面拖动控制 Sera，电脑也可用方向键/WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "先到终点成功；对手先到或失足失败。无倒计时。结果保持，手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Bridge Race · 360 × 640 · 2026-10-08",
       "entry": "bridge-race/index.html",
       "zip": "下载包/bridge-race.zip",
       "readme": "bridge-race/README.md",
-      "htmlBytes": 51300,
+      "htmlBytes": 127491,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-03cdd2720f",
+      "updated": "2026-12-12",
+      "revision": "finish-66e88f311b04",
       "displayMode": "portrait-fullscreen",
-      "zipBytes": 21633,
-      "htmlSha256": "03cdd2720f3f124f65fcea741e27a41d4e565181d60d3c36547a1a3c3e0d7aa3",
-      "zipSha256": "d164e7fdbdb44fd3dad5e6708b7bd30dc346511b62415ef913345810c702c096",
+      "zipBytes": 90762,
+      "htmlSha256": "66e88f311b043501ff42ee01f01773452318d473c28ebd382945297b27f25dda",
+      "zipSha256": "67fdd3e738272c7dc21467c5e30be81afd816b30226396caf8a05c6c26d45d62",
       "nameEn": "Snow Bridge Race",
       "typeEn": "Race",
       "locale": "en",
@@ -1473,6 +2028,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4872509,
+      "siteUrl": "https://playable-684.pages.dev/bridge-race/?v=finish-66e88f311b04",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Race Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "snow",
+        "theme": [
+          "#d1f2ff",
+          "#5078bf",
+          "#ffce50",
+          "#e0f1ff",
+          "#192b50",
+          "#42dfc1"
+        ],
+        "hold": true
       }
     },
     {
@@ -1493,24 +2069,24 @@
         "操作音效"
       ],
       "operation": "点击餐厅开始；点击柜台优先处理队列。底部 WORKER / SPEED 购买升级。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "服务48位客人成功；6位离开失败。结果停留直到手动RETRY。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "柜台员工升级餐厅 · b4065ecfbbfbb8d70e078b6706d82725 · 360 × 640",
       "entry": "worker-rush/index.html",
       "zip": "下载包/worker-rush.zip",
       "readme": "worker-rush/README.md",
-      "htmlBytes": 58697,
+      "htmlBytes": 133588,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-798e3426d6",
+      "updated": "2026-12-12",
+      "revision": "finish-5f911152ad48",
       "displayMode": "portrait-contained",
-      "zipBytes": 24043,
-      "htmlSha256": "798e3426d6f7bf77b76ec30aceeb25ef6170fd0ae4ccad935896e79932072454",
-      "zipSha256": "cc05198b0f833d12fd248f67312776388ddb8e5f2b5a885082f3b635837e0742",
+      "zipBytes": 99766,
+      "htmlSha256": "5f911152ad48964df2064c0b9c2fbd28cea5fb17113a98e6fdc1607c95730ba6",
+      "zipSha256": "5e11e656a53a426463ffb9f73b39ff6cb624cb4a5eb999d81ebd90d06229792a",
       "nameEn": "Worker Rush",
       "typeEn": "Tycoon",
       "locale": "en",
@@ -1526,6 +2102,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4866412,
+      "siteUrl": "https://playable-684.pages.dev/worker-rush/?v=finish-5f911152ad48",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Shift Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffe28c",
+          "#bd682f",
+          "#2ec7b4",
+          "#ffedc6",
+          "#3c291b",
+          "#ffd043"
+        ],
+        "hold": true
       }
     },
     {
@@ -1538,7 +2135,7 @@
       "image": "preview.webp",
       "zip": "下载包/steak-grill.zip",
       "readme": "steak-grill/README.md",
-      "revision": "controls-e0c0611884",
+      "revision": "finish-665ef3a96a8d",
       "operation": "点击生肉入烤位，熟透夹到盘子，按订单加酱并出餐。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "features": [
         "三位烧烤",
@@ -1551,19 +2148,19 @@
         "人工操作音效"
       ],
       "displayMode": "portrait-contained",
-      "ending": "满足五单成功；数量、熟度或配料错误累计三次失败。结果保持，手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "用户视频 d1269005e5d997a4f708ad426f87afa4.mp4 · 三烤位海边牛排",
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sizeLimitBytes": 5000000,
-      "htmlBytes": 267658,
+      "htmlBytes": 343328,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
-      "zipBytes": 198453,
-      "htmlSha256": "e0c061188418e2fd1ba2ab782dbeb270c338b0a8a1e60cfdb17822f62ef7000d",
-      "zipSha256": "8b7a8cb1290c4ddfdc758ddf1023f74eb81db5ab2b9fb3a5a0da93ad36afe399",
+      "zipBytes": 268971,
+      "htmlSha256": "665ef3a96a8d2c508d27128487d42b8194b98cffae17d90c5748e2350eaff726",
+      "zipSha256": "f3fabbacf4762e8e76b0d3fa2c7172e92ebc5d58c4709b4c631ef0ad8248ab14",
       "nameEn": "Steak Grill",
       "typeEn": "Cooking",
       "locale": "en",
@@ -1579,6 +2176,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4656672,
+      "siteUrl": "https://playable-684.pages.dev/steak-grill/?v=finish-665ef3a96a8d",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Steak Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffab70",
+          "#a33c32",
+          "#ffbf46",
+          "#ffe3d5",
+          "#451e1c",
+          "#ffda52"
+        ],
+        "hold": true
       }
     },
     {
@@ -1598,7 +2216,7 @@
         "操作音效"
       ],
       "operation": "点击食材加入网篮；点击锅开始煮，绿圈熟透后点提篮；选黄酱或红酱，点击订单提交。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成五单成功，三次错误失败；保持最终场景，手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Foodstars · 用户参考 2a2fa5a13d92179b54ea760e4685d5c7.mp4",
       "entry": "hot-pot/index.html",
       "zip": "下载包/hot-pot.zip",
@@ -1609,13 +2227,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-04bd6ffd7a",
+      "updated": "2026-12-12",
+      "revision": "finish-1d8635b528bf",
       "displayMode": "portrait-contained",
-      "htmlBytes": 386213,
-      "zipBytes": 291291,
-      "htmlSha256": "04bd6ffd7a0031e6d29c5a4c007244ea432689bba53754fa7cca2f616ff5dade",
-      "zipSha256": "d2f9eb81a66d8892c71b70263ad32c019fc73067c625cad9d05152827fbf94f0",
+      "htmlBytes": 465562,
+      "zipBytes": 364516,
+      "htmlSha256": "1d8635b528bf227e3a7e723c745863610879b42d8d53efbc2352705917dedf4b",
+      "zipSha256": "93501c96195014eeb80505dbf06d698f0ac2755c25c9f54c6f217ac03caf9f25",
       "nameEn": "Hot Pot",
       "typeEn": "Cooking",
       "locale": "en",
@@ -1631,6 +2249,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4534438,
+      "siteUrl": "https://playable-684.pages.dev/hot-pot/?v=finish-1d8635b528bf",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Hot Pot Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#ff9eaa",
+          "#ac3552",
+          "#ffc453",
+          "#ffe1cf",
+          "#461c2b",
+          "#4ee6a4"
+        ],
+        "hold": true
       }
     },
     {
@@ -1650,7 +2289,7 @@
         "操作音效"
       ],
       "operation": "点击餐盘的顶层物料，配齐当前双物料订单。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "完成三关成功；备餐区四格满且不能交单失败。结果保留，手动重试。",
+      "ending": "三关通关或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "50ffad6d0b6f81b8e9ed5f4c46e3155d.mp4 · Food Sort",
       "entry": "food-sort/index.html",
       "zip": "下载包/food-sort.zip",
@@ -1661,13 +2300,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-bdce7c525e",
+      "updated": "2026-12-12",
+      "revision": "finish-f60837c0be4d",
       "displayMode": "portrait-contained",
-      "htmlBytes": 355975,
-      "zipBytes": 269269,
-      "htmlSha256": "bdce7c525e1700259edfd11d20c779b79885b8d686e5c5a70dad33e1f542fda7",
-      "zipSha256": "e88532552d12c884883afc0117f9c58a1165353f913a7dc979f9d626a5ad32f5",
+      "htmlBytes": 430122,
+      "zipBytes": 346432,
+      "htmlSha256": "f60837c0be4db9faf437c410388b6b257663b9d28ee282836cc5b2b6f45f007b",
+      "zipSha256": "38dabff15123ab925aad03c221d07f67a8c7f1967f19737c37b21c2c544539c8",
       "nameEn": "Food Sort",
       "typeEn": "Puzzle",
       "locale": "en",
@@ -1683,6 +2322,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4569878,
+      "siteUrl": "https://playable-684.pages.dev/food-sort/?v=finish-f60837c0be4d",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Food Sorted!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#ffdaaa",
+          "#d67e41",
+          "#37c88a",
+          "#fff2ce",
+          "#402914",
+          "#85e74e"
+        ],
+        "hold": true
       }
     },
     {
@@ -1701,7 +2361,7 @@
         "操作音效"
       ],
       "operation": "点击半透明色块释放；拖动可调整水平落点。第二关待释放砖块连续跟随慢速斜带凹口，可直接点击，落稳后再释放下一块。对照顶部目标完成机关。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "每关成功短暂显示绿勾进入下一关；第五关完成后保持场景。错误显示大红叉，点击 RETRY 重玩。",
+      "ending": "第五关通关或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Color Block Builder · 用户参考 14caeb623a1322565137d9bdc2256b2d.mp4",
       "entry": "block-builder/index.html",
       "zip": "下载包/block-builder.zip",
@@ -1712,13 +2372,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-bfc9b27d8f",
+      "updated": "2026-12-12",
+      "revision": "finish-594e0b80668c",
       "displayMode": "portrait-contained",
-      "htmlBytes": 118003,
-      "zipBytes": 42270,
-      "htmlSha256": "bfc9b27d8f592590db248bb697c29e83b71b91fb3f45070bd2f05a114ec58750",
-      "zipSha256": "9dbf441ee01a6ec087fbd38fcda6636ddec8e840fba4b6b3a5d3ed5c596b01a2",
+      "htmlBytes": 195954,
+      "zipBytes": 103481,
+      "htmlSha256": "594e0b80668c641ba28763f68c50ddbc3eb1f91fadf30491164a04d4bd70926f",
+      "zipSha256": "cbf415fc9233c2ce97065eb683e747a4d8b792a326bd9d0a5aea3c11f655d105",
       "nameEn": "Color Block Builder",
       "typeEn": "Physics",
       "locale": "en",
@@ -1734,6 +2394,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4804046,
+      "siteUrl": "https://playable-684.pages.dev/block-builder/?v=finish-594e0b80668c",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Build Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#9fd5ff",
+          "#5265bf",
+          "#ffbe3b",
+          "#ffebc9",
+          "#24274b",
+          "#ff8c70"
+        ],
+        "hold": true
       }
     },
     {
@@ -1754,7 +2435,7 @@
         "结构容错判定"
       ],
       "operation": "点击悬空积木释放；按支撑关系搭出目标。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "十个积木全部接触、持续落稳且整体颜色结构一致成功。细小碰撞间隙不判失败，真正错误仍打叉，结果保持直到手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Color Block Builder · 用户参考 66358dcf4e39bca21a237eb8b1919f3e.mp4",
       "entry": "shape-drop/index.html",
       "zip": "下载包/shape-drop.zip",
@@ -1765,13 +2446,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-671ab5455b",
+      "updated": "2026-12-12",
+      "revision": "finish-746105c98ccc",
       "displayMode": "portrait-contained",
-      "htmlBytes": 115500,
-      "zipBytes": 42083,
-      "htmlSha256": "671ab5455bf6c82b0733f182afaeb826ce2606fc594b839eb84d523ecc37a0b3",
-      "zipSha256": "80626313d2c06f588ccfb880b5b5c903da3fbf52ddf59adc202b18abeade647c",
+      "htmlBytes": 191174,
+      "zipBytes": 103527,
+      "htmlSha256": "746105c98ccc6b05f4ebdceb49398cbdb05647ca392568cc472ec489cd3e5e36",
+      "zipSha256": "11157f626db191c409ed5f57d0a23ea86f1f45d1db43c0bd34ec6b84d6ccbb17",
       "nameEn": "Shape Drop",
       "typeEn": "Physics",
       "locale": "en",
@@ -1787,6 +2468,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4808826,
+      "siteUrl": "https://playable-684.pages.dev/shape-drop/?v=finish-746105c98ccc",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Shapes Placed!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#d7b5ff",
+          "#8958bb",
+          "#56e4cd",
+          "#dff2ff",
+          "#302044",
+          "#ffe050"
+        ],
+        "hold": true
       }
     },
     {
@@ -1806,7 +2508,7 @@
         "碎石音效"
       ],
       "operation": "点击一列投下顶部石牌；落牌与同图案相连时粉碎。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "累计清除 42 块石牌成功；某列堆到石槽顶沿失败，反馈保持直到重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tile Explorer · 第1条视频 7a25f55c2e63d796a377e61ccfced6d9.mp4",
       "entry": "stone-tiles/index.html",
       "zip": "下载包/stone-tiles.zip",
@@ -1817,13 +2519,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-f07189d40e",
+      "updated": "2026-12-12",
+      "revision": "finish-706c187aea28",
       "displayMode": "portrait-contained",
-      "htmlBytes": 99915,
-      "zipBytes": 68407,
-      "htmlSha256": "f07189d40e5ce50c4c25afe8b34b2e33b08d55c39d2f0358dce9ffdd201c8732",
-      "zipSha256": "7e974af57a84aa774dae99435cd24bac369f9c34d75f879f08800ae86ec288e2",
+      "htmlBytes": 178248,
+      "zipBytes": 163074,
+      "htmlSha256": "706c187aea28643e65cc51d922d52ec17f17ce32de919648faadacf8638757ed",
+      "zipSha256": "f96d1944f73fdd3e7244c4c51276fb27b423f4d622e3030dce72df5cb5ae3b4f",
       "nameEn": "Stone Tiles",
       "typeEn": "Match",
       "locale": "en",
@@ -1839,6 +2541,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4821752,
+      "siteUrl": "https://playable-684.pages.dev/stone-tiles/?v=finish-706c187aea28",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Tiles Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#bbc7c9",
+          "#576f77",
+          "#f2bd43",
+          "#e9f4d9",
+          "#263934",
+          "#40dfb2"
+        ],
+        "hold": true
       }
     },
     {
@@ -1859,7 +2582,7 @@
         "操作音效"
       ],
       "operation": "点击未被盖住的水果牌。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "全部384张牌消除成功；七格填满且无法三同消除失败。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "bfbeb3d1d7b6af8ea3c76ac3dd66b7c9.mp4 · 视频2 · 26.11秒",
       "entry": "tile-pyramid/index.html",
       "zip": "下载包/tile-pyramid.zip",
@@ -1870,13 +2593,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-f6194ecf6c",
+      "updated": "2026-12-12",
+      "revision": "finish-2b3c5cc47b4b",
       "displayMode": "portrait-contained",
-      "htmlBytes": 456387,
-      "zipBytes": 343906,
-      "htmlSha256": "f6194ecf6c704ef125c6782434d0cfd76aed6a4ebcaf304596abaa29c4c99c70",
-      "zipSha256": "5980c4f9104c9570cc4db730649980d2a916f348e09a734cee0074b97fa848f7",
+      "htmlBytes": 528993,
+      "zipBytes": 426242,
+      "htmlSha256": "2b3c5cc47b4bd0b61a1e0d56adf327438e08b3f4f97630ce78a8d095b0388015",
+      "zipSha256": "f561277bf6070db4c6c7946c8fb2f9783c06129da9f000055dab1f2a66874129",
       "nameEn": "Fruit Pyramid",
       "typeEn": "Match",
       "locale": "en",
@@ -1892,6 +2615,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4471007,
+      "siteUrl": "https://playable-684.pages.dev/tile-pyramid/?v=finish-2b3c5cc47b4b",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Pyramid Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffd977",
+          "#dc7444",
+          "#bc48b9",
+          "#fff0ce",
+          "#4a2636",
+          "#48df9b"
+        ],
+        "hold": true
       }
     },
     {
@@ -1910,7 +2654,7 @@
         "操作音效"
       ],
       "operation": "点击上方当前目标对应的水果，每种收集3张。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "六种水果全部填满成功；选错3次失败。结果保留，手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tile Explorer_ Tiles Clear!-720 X 1280-2026-10-12-8db55b8706a359a128cbc5a1384ad46e.mp4",
       "entry": "tile-fruit/index.html",
       "zip": "下载包/tile-fruit.zip",
@@ -1921,13 +2665,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-b79ccbac38",
+      "updated": "2026-12-12",
+      "revision": "finish-07a76ad4f480",
       "displayMode": "portrait-contained",
-      "htmlBytes": 704855,
-      "zipBytes": 540554,
-      "htmlSha256": "b79ccbac380c62ae7d72ffb2c8fed0b5f3e3beda3fd746317ea0e7b8a494f4e5",
-      "zipSha256": "255b6828fdd69c811ae731ff2e0455d09d30e9cdab38056ca745184568bbaea9",
+      "htmlBytes": 780860,
+      "zipBytes": 638180,
+      "htmlSha256": "07a76ad4f4801e456e9918cd1dc6eaf76197168cf38fdec0e0a058474adb92ab",
+      "zipSha256": "f352d1c303cceee6bf2c73ace69b68745583a70c1ef5dd163d1004ac781bfc23",
       "nameEn": "Fruit Fill",
       "typeEn": "Match",
       "locale": "en",
@@ -1943,6 +2687,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4219140,
+      "siteUrl": "https://playable-684.pages.dev/tile-fruit/?v=finish-07a76ad4f480",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Fruit Matched!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#ffb4b3",
+          "#ca4e69",
+          "#ffe15d",
+          "#ffe4dc",
+          "#4b2030",
+          "#64e36f"
+        ],
+        "hold": true
       }
     },
     {
@@ -1963,7 +2728,7 @@
         "操作音效"
       ],
       "operation": "按住一张花牌，拖过水平、竖直或斜向相邻的同花，至少3张后松手。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "22步内清完六个目标成功；步数用完或无合法连线失败。结果保留，手动重试。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tile Explorer_ Tiles Clear!-720 X 1280-2026-10-12-f69db982ae23614e82d2727e67a9e4c5.mp4",
       "entry": "tile-garden/index.html",
       "zip": "下载包/tile-garden.zip",
@@ -1974,13 +2739,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-d486630940",
+      "updated": "2026-12-12",
+      "revision": "finish-304a30818b8b",
       "displayMode": "portrait-contained",
-      "htmlBytes": 206652,
-      "zipBytes": 153241,
-      "htmlSha256": "d4866309409866ca3e6869dcaf70b1146e92bd8dd195c66c7489c705073c1147",
-      "zipSha256": "ec2062cf9b0bfac6d3887f7bfc77250575bdbbdba809dc4fae9f7c27c5fc7de9",
+      "htmlBytes": 289254,
+      "zipBytes": 277122,
+      "htmlSha256": "304a30818b8ba58d40339a45bca0ff6ce2bf5f2d9f8def773f6eec670d292aa8",
+      "zipSha256": "22d8fcd29350cc46bb936e2cc11db2c53eeac57dad077d35a1d331d27ab2757a",
       "nameEn": "Flower Chain",
       "typeEn": "Match",
       "locale": "en",
@@ -1996,6 +2761,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4710746,
+      "siteUrl": "https://playable-684.pages.dev/tile-garden/?v=finish-304a30818b8b",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "In Full Bloom!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#edbde8",
+          "#558b69",
+          "#f8bc49",
+          "#e2f6d8",
+          "#293426",
+          "#ff927d"
+        ],
+        "hold": true
       }
     },
     {
@@ -2016,7 +2802,7 @@
         "操作音效"
       ],
       "operation": "点击金框牌区的一列，当前水果落在该列最高牌上方。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "清空全部水果牌成功；落牌令一列到顶失败。",
+      "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "b50e289eeaa09beed1097652e364bf7b.mp4 · 视频5 · 30.12秒",
       "entry": "tile-valley/index.html",
       "zip": "下载包/tile-valley.zip",
@@ -2027,13 +2813,13 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-a86d20d1cf",
+      "updated": "2026-12-12",
+      "revision": "finish-fb74fa1e9ed7",
       "displayMode": "portrait-contained",
-      "htmlBytes": 354235,
-      "zipBytes": 266072,
-      "htmlSha256": "a86d20d1cf56af1fe40df813c8501f405d6bfc5450cc212b01cb6dfbde3c871a",
-      "zipSha256": "954b66731512a79cf0e384235b298d9b8fe4cab7b46fa81bd19b538a5b7bc082",
+      "htmlBytes": 430234,
+      "zipBytes": 361200,
+      "htmlSha256": "fb74fa1e9ed7e73f06c968118d257a6b513efb91df7c49a6c94972f2fa3610f3",
+      "zipSha256": "802a35bfe87534bdd2cc595571750aa88bfc0aef76f61c95a0e55cec738c534f",
       "nameEn": "Fruit Valley",
       "typeEn": "Match",
       "locale": "en",
@@ -2049,6 +2835,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4569766,
+      "siteUrl": "https://playable-684.pages.dev/tile-valley/?v=finish-fb74fa1e9ed7",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Harvest Time!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#f6dc9f",
+          "#649c47",
+          "#ef8754",
+          "#edf7cf",
+          "#293917",
+          "#ffd844"
+        ],
+        "hold": true
       }
     },
     {
@@ -2065,13 +2872,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 4780645,
+      "htmlBytes": 4583717,
       "descriptionEn": "Drag matching cooking items to merge and fill the original orders.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
       "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2082,23 +2889,34 @@
       "zip": "下载包/chef-merge.zip",
       "readme": "chef-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 1,
-      "htmlSha256": "024d657da01b9895bfb1c6ca6842d273cd3102b4142eae18015ffeb0cf4b1ca9",
+      "htmlSha256": "c9ede42b16d102de034bb312183b0c4f47a75ed7822c8faef3f7283e99dcbe26",
       "typeEn": "Merge",
-      "zipBytes": 3945494,
-      "zipSha256": "df11bf83ed1558af5b1db205dfd7f833db5ee0de6d3fb9093b17831567a59836",
+      "zipBytes": 3749735,
+      "zipSha256": "0c47ad6f4736922e2d24f0d3588c4a64c6bd3206d053039bc88f23d81e7bbd68",
       "previewSha256": "f924052da31b1bee20eed3357bcbc5576c987f97a4a86551486ec796fb4d0437",
-      "revision": "controls-024d657da0",
+      "revision": "finish-c9ede42b16d1",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Merge Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#a9e6db",
+          "#317b90",
+          "#ffbd4c",
+          "#ffe9d6",
+          "#16333e",
+          "#ff9a76"
+        ],
         "hold": true
       },
       "controls": {
@@ -2112,7 +2930,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 416283,
+      "siteUrl": "https://playable-684.pages.dev/chef-merge/?v=finish-c9ede42b16d1"
     },
     {
       "id": "sushi-clear",
@@ -2128,13 +2948,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 2840825,
+      "htmlBytes": 2643685,
       "descriptionEn": "Merge matching sushi, then tap completed dishes to clear them.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
       "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2145,23 +2965,34 @@
       "zip": "下载包/sushi-clear.zip",
       "readme": "sushi-clear/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 2,
-      "htmlSha256": "fd13fe379ba8225ee82237f46dc2a1308f021623d86bbacf03647d023f42be9b",
+      "htmlSha256": "38fa7d560224e3a7a3d3685a4b80f71eae8bdaced53123d43dc6cb645f11be89",
       "typeEn": "Merge",
-      "zipBytes": 2374352,
-      "zipSha256": "34bbb408fd28d073df9200dc2234cd0ad555113797647cf8d7773a9d91948de3",
+      "zipBytes": 2193857,
+      "zipSha256": "65f541bdd6bfdbb515d7b805fe8deaf89d280dba29e8638f5ca009c783581b8f",
       "previewSha256": "83524c562c334733175b099b02f11937114bc37820676698333119391973866a",
-      "revision": "controls-fd13fe379b",
+      "revision": "finish-38fa7d560224",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Sushi Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#ffa3a0",
+          "#6144a6",
+          "#ffc44d",
+          "#ffe6df",
+          "#2b143b",
+          "#43e5b4"
+        ],
         "hold": true
       },
       "controls": {
@@ -2175,7 +3006,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 2356315,
+      "siteUrl": "https://playable-684.pages.dev/sushi-clear/?v=finish-38fa7d560224"
     },
     {
       "id": "harbor-merge",
@@ -2191,13 +3024,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 4931824,
+      "htmlBytes": 4734338,
       "descriptionEn": "Merge repair tools and follow the original cleanup targets.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
       "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2208,23 +3041,34 @@
       "zip": "下载包/harbor-merge.zip",
       "readme": "harbor-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 3,
-      "htmlSha256": "f32236e0c0e7b0895e6d3343f5ac452ab78f90a66a8b888a861e914a445cca20",
+      "htmlSha256": "4219da7b433d2e917f280b271753eea0bbee0c3ed4909e46ffdd32af90de4ed9",
       "typeEn": "Merge",
-      "zipBytes": 4084131,
-      "zipSha256": "c92dfc19ca4f5a5314d30a6deb491425b92d3988c21fd6accc6e75bc6e45b2c1",
+      "zipBytes": 3886443,
+      "zipSha256": "089e01e0f4b4794ffbaffc6e2bd7fd4e50cac5cd652228d44ab45e743b16d047",
       "previewSha256": "7548ccba6bc7787f4fa22ef077846b74622e23d74bbf47d6cd3d7bd4462411ab",
-      "revision": "controls-f32236e0c0",
+      "revision": "finish-4219da7b433d",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Harbor Ready!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#79dfff",
+          "#175e9a",
+          "#ffb73d",
+          "#dff4ff",
+          "#102c43",
+          "#ffda45"
+        ],
         "hold": true
       },
       "controls": {
@@ -2238,7 +3082,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 265662,
+      "siteUrl": "https://playable-684.pages.dev/harbor-merge/?v=finish-4219da7b433d"
     },
     {
       "id": "harbor-rescue",
@@ -2255,13 +3101,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3877252,
+      "htmlBytes": 3679638,
       "descriptionEn": "Choose a repair and merge tools to complete the original rescue round.",
       "verified": true,
       "type": "解谜",
       "desc": "Original gameplay with Juicy Journey artwork.",
       "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2272,23 +3118,34 @@
       "zip": "下载包/harbor-rescue.zip",
       "readme": "harbor-rescue/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 4,
-      "htmlSha256": "d67daef8d944d1cac6d0f891b191b8defab8cc8a1839559f614f65746ce0c34e",
+      "htmlSha256": "fc5bee7c7e0fa111363dcf8a45d2f977518260d28d7467af9250a9f8b664aaf9",
       "typeEn": "Puzzle",
-      "zipBytes": 3212500,
-      "zipSha256": "53966253396cc5cac4664b2948d4e7407eda805535f1c61081c4a90f17ab5512",
+      "zipBytes": 3023308,
+      "zipSha256": "445954af407c0abfe029a061c0bde6a80ce215ce9895668a923b3c5258274999",
       "previewSha256": "b5c20fa968a3a4ae771dec2ee857c100f35450480efc6ad75ef50c0bc2451560",
-      "revision": "controls-d67daef8d9",
+      "revision": "finish-fc5bee7c7e0f",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Rescue Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffbd73",
+          "#125b65",
+          "#ff6259",
+          "#dbf8ec",
+          "#123331",
+          "#54e38a"
+        ],
         "hold": true
       },
       "controls": {
@@ -2302,7 +3159,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1320362,
+      "siteUrl": "https://playable-684.pages.dev/harbor-rescue/?v=finish-fc5bee7c7e0f"
     },
     {
       "id": "recipe-merge",
@@ -2322,7 +3181,7 @@
         "短玩法音效"
       ],
       "operation": "Tap each ingredient shown on the ticket, then the top bread. Merge matching pieces in the onion mini-game. AUTO PLAY follows the original recipe and legal merge hints. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip · Merge Cooking · inspection #5",
       "entry": "recipe-merge/index.html",
       "zip": "下载包/recipe-merge.zip",
@@ -2333,26 +3192,37 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-52a5fe029b",
+      "updated": "2026-12-12",
+      "revision": "finish-e61a9b76c355",
       "displayMode": "portrait-contained",
-      "htmlBytes": 4780009,
+      "htmlBytes": 4579562,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 5,
-      "htmlSha256": "52a5fe029b04e52b3abcff94bc87addf8ad85298fb7c63fd42e81b9f3998349b",
+      "htmlSha256": "e61a9b76c35504f31353980ac54c86f10f08639b8897be8ad01f4dfb8b9b8168",
       "typeEn": "Cooking",
-      "zipBytes": 3719153,
-      "zipSha256": "73949f3f570b4af45a2044f725935d00082bc18fa6a61a24dcc43e97153d7f76",
+      "zipBytes": 3466789,
+      "zipSha256": "5b6e9b2c7fdd7bfccbb598085f62e49637adf45dc8c191af26f62938855730ce",
       "previewSha256": "f8f91a0573293d613410a123279eb53f6ceff37a36b1ea0038d4f20d6e284849",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Order Ready!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#ffd377",
+          "#578845",
+          "#f28b28",
+          "#fff0cc",
+          "#362213",
+          "#81df49"
+        ],
         "hold": true
       },
       "controls": {
@@ -2366,7 +3236,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 420438,
+      "siteUrl": "https://playable-684.pages.dev/recipe-merge/?v=finish-e61a9b76c355"
     },
     {
       "id": "recipe-match",
@@ -2386,7 +3258,7 @@
         "短玩法音效"
       ],
       "operation": "Tap exposed ingredients shown on the ticket. Collect three of each, tap the cooked dish, then collect the payment. AUTO PLAY follows the original guide targets and visible pixels. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip · Merge Cooking · inspection #6",
       "entry": "recipe-match/index.html",
       "zip": "下载包/recipe-match.zip",
@@ -2397,26 +3269,37 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-36017d3b68",
+      "updated": "2026-12-12",
+      "revision": "finish-a51d7c2855ea",
       "displayMode": "portrait-contained",
-      "htmlBytes": 4105517,
+      "htmlBytes": 3906196,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 6,
-      "htmlSha256": "36017d3b68fb67e85e4c7039d43a5abfde0b006d04d6d12babc30ec6ea95f8d1",
+      "htmlSha256": "a51d7c2855ea1787491cfa97cb39fae393bfef8f61d9bd5e1b7c91e2d249b1c4",
       "typeEn": "Cooking",
-      "zipBytes": 3187908,
-      "zipSha256": "a7b71d50d0fcee6bbc7845b706ab31b5604883859c3e61dc6d4ae2933086415d",
+      "zipBytes": 2950352,
+      "zipSha256": "a20aaaeefdcbbddc3c9e2124b6f9c1a37d952118c8a4a986a7448a6ea2a1e0dd",
       "previewSha256": "03b925fcb2872d12b335fabc214c4e83d8369a86ac80d848919f2f5102a63aee",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Recipe Matched!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#b2edc2",
+          "#3e6ba8",
+          "#ff836a",
+          "#e1f8ed",
+          "#182e45",
+          "#ffd950"
+        ],
         "hold": true
       },
       "controls": {
@@ -2430,7 +3313,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1093804,
+      "siteUrl": "https://playable-684.pages.dev/recipe-match/?v=finish-a51d7c2855ea"
     },
     {
       "id": "recipe-stack",
@@ -2450,7 +3335,7 @@
         "短玩法音效"
       ],
       "operation": "Place the tortilla first. Add the ingredients shown on the ticket, then fold and serve. AUTO PLAY uses the same ingredient controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip · Merge Cooking · inspection #7",
       "entry": "recipe-stack/index.html",
       "zip": "下载包/recipe-stack.zip",
@@ -2461,26 +3346,37 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-9f75fdadce",
+      "updated": "2026-12-12",
+      "revision": "finish-76fb990ff66d",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3713203,
+      "htmlBytes": 3514438,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 7,
-      "htmlSha256": "9f75fdadce5388cecb26df5ec58deb5664f687185aeb9bfc8e09f7d27aa96549",
+      "htmlSha256": "76fb990ff66de4051b58ec5b7887406f2c04fb07f262212ef3091b481e92c54a",
       "typeEn": "Cooking",
-      "zipBytes": 2885384,
-      "zipSha256": "8f16be4120394192232e4034a9cc50ab757f15b4a35e075082678515ad8c06e6",
+      "zipBytes": 2656127,
+      "zipSha256": "ce31861e17cc976dadb44b158ad98480c12a545267945df125c9039d4297632e",
       "previewSha256": "2119d2b1cfd9b6a9dfece10065051a4eeb676c003a08b28b3b698030b4571fe7",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Order Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ff9d50",
+          "#b43d61",
+          "#ffdc46",
+          "#fff0ce",
+          "#3d1b29",
+          "#69e853"
+        ],
         "hold": true
       },
       "controls": {
@@ -2494,7 +3390,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1485562,
+      "siteUrl": "https://playable-684.pages.dev/recipe-stack/?v=finish-76fb990ff66d"
     },
     {
       "id": "recipe-kitchen",
@@ -2514,7 +3412,7 @@
         "短玩法音效"
       ],
       "operation": "Drag a matching piece onto another to merge. Tap a completed target to collect it. AUTO PLAY follows the original legal merge and collection hints. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip · Merge Cooking · inspection #8",
       "entry": "recipe-kitchen/index.html",
       "zip": "下载包/recipe-kitchen.zip",
@@ -2525,26 +3423,37 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-7e6716e029",
+      "updated": "2026-12-12",
+      "revision": "finish-f2599b0e4b60",
       "displayMode": "portrait-contained",
-      "htmlBytes": 2956599,
+      "htmlBytes": 2757216,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 8,
-      "htmlSha256": "7e6716e0292161844f5219a761caa2cbf70c1cf7243fecd6e428d7cd4c078660",
+      "htmlSha256": "f2599b0e4b6013769e142d8b95ebe1adfe8f3c0e2d996471fd32fd2a8694ef79",
       "typeEn": "Merge",
-      "zipBytes": 2303206,
-      "zipSha256": "e17c43158270c252ba4113c333019cb417605ec5e69ba581455c0f9556fe2283",
+      "zipBytes": 2088234,
+      "zipSha256": "e5e5becfb4539210c2e31a1345de6bfd4dc2afd9053daec45cef99d4b9abb157",
       "previewSha256": "6cefb0bb2a4554bfbc0570785941e87430df6a6c6d4a12a35d51f010000d98fc",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Dish Ready!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#bdadf6",
+          "#7651a8",
+          "#ffc153",
+          "#e6f2ff",
+          "#281a42",
+          "#3de4ca"
+        ],
         "hold": true
       },
       "controls": {
@@ -2558,7 +3467,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 2242784,
+      "siteUrl": "https://playable-684.pages.dev/recipe-kitchen/?v=finish-f2599b0e4b60"
     },
     {
       "id": "recipe-tiles",
@@ -2578,7 +3489,7 @@
         "短玩法音效"
       ],
       "operation": "Add the ingredients shown on the ticket. Tap the lid to cook, then tap the pan to serve. AUTO PLAY waits for the original cooking and serving callbacks. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip · Merge Cooking · inspection #9",
       "entry": "recipe-tiles/index.html",
       "zip": "下载包/recipe-tiles.zip",
@@ -2589,26 +3500,37 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-c4ca322891",
+      "updated": "2026-12-12",
+      "revision": "finish-313bcdb5626f",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3603013,
+      "htmlBytes": 3408238,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 9,
-      "htmlSha256": "c4ca3228911ae13378c16584f02d328e0693482282d88630dda85cb40ad20836",
+      "htmlSha256": "313bcdb5626f38c9a6d11df3bd51727f73f308fc85ca549d5512bb3f335564a0",
       "typeEn": "Cooking",
-      "zipBytes": 2804137,
-      "zipSha256": "1cc34309c5e48cf66d855a1800ad0981150232007cf641d8d4cd7a321d598c07",
+      "zipBytes": 2579890,
+      "zipSha256": "bdf6e856a7003509ba441d96ab0c37bd96ccb889203062d57c5b0059d75e3490",
       "previewSha256": "fc53ada85212d2e966274b32c119028534c07be09b204798fe4c64301598555c",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Orders Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#ffb293",
+          "#713e3b",
+          "#ffc04a",
+          "#ffe4d5",
+          "#371f1b",
+          "#ffd73f"
+        ],
         "hold": true
       },
       "controls": {
@@ -2622,7 +3544,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1591762,
+      "siteUrl": "https://playable-684.pages.dev/recipe-tiles/?v=finish-313bcdb5626f"
     },
     {
       "id": "coast-memory",
@@ -2638,13 +3562,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3577461,
+      "htmlBytes": 3381222,
       "descriptionEn": "Spin the bottle, turn cards, and match the original pairs.",
       "verified": true,
       "type": "解谜",
       "desc": "Original gameplay with Juicy Journey artwork.",
       "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2655,23 +3579,34 @@
       "zip": "下载包/coast-memory.zip",
       "readme": "coast-memory/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 10,
-      "htmlSha256": "535d8884a83aa2f15e7e23b77f8eba7727d83b51ba798fd3c4d3cb8c99ee2807",
+      "htmlSha256": "4c0d813eaaa9e0f53bb16379822ac87996661aaf5163538387706c09f55cf42d",
       "typeEn": "Puzzle",
-      "zipBytes": 2946896,
-      "zipSha256": "f8f9b3c56db8a487c7dbcce11c46037fc4d6a6e3ed21d2a480ac6a5e8f50e27b",
+      "zipBytes": 2761010,
+      "zipSha256": "14a6af1491fb861e7a29707f119a5dc924e834babd606e90f27067d0a0390d09",
       "previewSha256": "33e4486a4264d6ef2ce6b7c6940a4f03eb78217800e4ea8b937a814aae1b0e68",
-      "revision": "controls-535d8884a8",
+      "revision": "finish-4c0d813eaaa9",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "All Pairs Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#b0caff",
+          "#5664a9",
+          "#ffac68",
+          "#e0eeff",
+          "#202b4a",
+          "#5ce3cc"
+        ],
         "hold": true
       },
       "controls": {
@@ -2685,7 +3620,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1618778,
+      "siteUrl": "https://playable-684.pages.dev/coast-memory/?v=finish-4c0d813eaaa9"
     },
     {
       "id": "shell-merge",
@@ -2701,13 +3638,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 2426079,
+      "htmlBytes": 2228732,
       "descriptionEn": "Merge matching sea life and shells in the original board.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
       "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2718,23 +3655,34 @@
       "zip": "下载包/shell-merge.zip",
       "readme": "shell-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 11,
-      "htmlSha256": "86f0573472a7c6801345f917c574c294defe101f5728e4f909e44b8084340b1e",
+      "htmlSha256": "6a048869d3b50d731a37460a7e23cf9d56e120dd34fc5efaacdeeb50a64bedaf",
       "typeEn": "Merge",
-      "zipBytes": 2010892,
-      "zipSha256": "6f7409fd14be51b3ec3dfe4b4146a696c4aabbec19cd309c98fab17e2e0c5b55",
+      "zipBytes": 1833667,
+      "zipSha256": "d1ece27e5010cdcc2f72d2cd5d8ccfc85179c0f55d7b8cf7c8a33fb2dbbea905",
       "previewSha256": "1ffbe3c805c07ba4395cf18a800152d0308404dd0fabd6e6a6eaaf3fb9945305",
-      "revision": "controls-86f0573472",
+      "revision": "finish-6a048869d3b5",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Shells Merged!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#f8bfdf",
+          "#288894",
+          "#ff997b",
+          "#ffe5ed",
+          "#3c1d34",
+          "#54e6bd"
+        ],
         "hold": true
       },
       "controls": {
@@ -2748,7 +3696,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 2771268,
+      "siteUrl": "https://playable-684.pages.dev/shell-merge/?v=finish-6a048869d3b5"
     },
     {
       "id": "coast-merge",
@@ -2764,13 +3714,13 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3074434,
+      "htmlBytes": 2874960,
       "descriptionEn": "Drag matching cooking pieces to advance the full original merge board.",
       "verified": true,
       "type": "合成",
       "desc": "Original gameplay with Juicy Journey artwork.",
       "operation": "Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2781,23 +3731,34 @@
       "zip": "下载包/coast-merge.zip",
       "readme": "coast-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 12,
-      "htmlSha256": "d907e5a9dc1cd9b2a0ac3c2035b734987d250447d90b27b7dd73867aab20ad99",
+      "htmlSha256": "30f006dd447f51b0ecca08c10225b94dd3c697ae9e30bbaf483aca5d7b40439b",
       "typeEn": "Merge",
-      "zipBytes": 2535059,
-      "zipSha256": "0ba54d2df8995ed0c3cce7268481d5f2c360f79faff4552331517480734c225c",
+      "zipBytes": 2350991,
+      "zipSha256": "9a243a606264865e0a3198b7b6cb9e3e0943d073c4ba2be4ec7670b4c57e1c0f",
       "previewSha256": "bf90ff57fcebb24c7158ffb3133983344ccdf203527c7c1e5c839af271e5ebb5",
-      "revision": "controls-d907e5a9dc",
+      "revision": "finish-30f006dd447f",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Merge Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#a7f1d9",
+          "#147096",
+          "#ffd05b",
+          "#def7e9",
+          "#13363c",
+          "#ffcf42"
+        ],
         "hold": true
       },
       "controls": {
@@ -2811,7 +3772,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 2125040,
+      "siteUrl": "https://playable-684.pages.dev/coast-merge/?v=finish-30f006dd447f"
     },
     {
       "id": "lava-pins",
@@ -2830,7 +3793,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip / Tasty Travels / entry 13",
       "entry": "lava-pins/index.html",
       "zip": "下载包/lava-pins.zip",
@@ -2841,10 +3804,10 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-edb4ad6b84",
+      "updated": "2026-12-12",
+      "revision": "finish-b1553a57744f",
       "displayMode": "portrait-contained",
-      "htmlBytes": 4174304,
+      "htmlBytes": 3971866,
       "descEn": "Pull the pins, launch the rescue, then swap drinks to clear the stones.",
       "qa": {
         "nativeAutoStatus": "passed",
@@ -2859,19 +3822,30 @@
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 13,
-      "htmlSha256": "edb4ad6b849c30fcec45f5f796744d05e1dcaad518bbbbd964881ca1a2d17eb4",
+      "htmlSha256": "b1553a57744f6499a4fb8db3a6f84e38bbdcb57eab3b7bf24206d5827adcc234",
       "typeEn": "Puzzle",
-      "zipBytes": 3216536,
-      "zipSha256": "9549125164d0f0c17fba174da39e576e698d05f125cbfeddfb1b11cfb739935a",
+      "zipBytes": 2975875,
+      "zipSha256": "0dd158fa9aa4bf237a604801728640884a7f943991959fe703873f1dcc4a0fd6",
       "previewSha256": "bf6844d65bf05a0125e6afccad39882cb86cf41fd3011436b4edd2d50fedac9f",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Rescue Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ff8147",
+          "#562747",
+          "#ffd13d",
+          "#ffe1d1",
+          "#3b1925",
+          "#ffc932"
+        ],
         "hold": true
       },
       "controls": {
@@ -2885,7 +3859,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1028134,
+      "siteUrl": "https://playable-684.pages.dev/lava-pins/?v=finish-b1553a57744f"
     },
     {
       "id": "juice-drop",
@@ -2904,7 +3880,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip / Tasty Travels / entry 14",
       "entry": "juice-drop/index.html",
       "zip": "下载包/juice-drop.zip",
@@ -2915,28 +3891,39 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-af317505e9",
+      "updated": "2026-12-12",
+      "revision": "finish-fc1bd789905a",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3600988,
+      "htmlBytes": 3402502,
       "descEn": "Drop and merge Juicy Journey drinks with the original tabletop physics and order rewards.",
       "controlHeight": 48,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 14,
-      "htmlSha256": "af317505e92d9a35326d613a6274f4d4e514615ce847bc614e0756426fc58fe8",
+      "htmlSha256": "fc1bd789905a006f7a80d8ad00053249aa6a4538ccfac9896a96639c29a44b00",
       "typeEn": "Merge",
-      "zipBytes": 2768142,
-      "zipSha256": "cd4099f200d3585345fa3a3ea8dac85dfc193e8c6310ca4bcf712ec32a115bd6",
+      "zipBytes": 2541864,
+      "zipSha256": "dc947c7c89440752c2ebfe9447bb67eb4bc3a711983fe71a3216ef2bf67664bc",
       "previewSha256": "c23e41aa8c9fb114742e652c34bc209412eec08e68f1223c14ebacaefcfc8e27",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Juice Merged!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#ffe169",
+          "#f16b3c",
+          "#a55bea",
+          "#fff1c6",
+          "#412538",
+          "#4ce4a7"
+        ],
         "hold": true
       },
       "controls": {
@@ -2950,7 +3937,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1597498,
+      "siteUrl": "https://playable-684.pages.dev/juice-drop/?v=finish-fc1bd789905a"
     },
     {
       "id": "hidden-room",
@@ -2969,7 +3958,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip / Tasty Travels / entry 15",
       "entry": "hidden-room/index.html",
       "zip": "下载包/hidden-room.zip",
@@ -2980,28 +3969,39 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-36747ecb1a",
+      "updated": "2026-12-12",
+      "revision": "finish-456a25cc7288",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3225119,
+      "htmlBytes": 3029546,
       "descEn": "Find 10 objects in the illustrated room. Match the items shown at the top.",
       "controlHeight": 48,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 15,
-      "htmlSha256": "36747ecb1aa70427f0a0c6549de7c982381fc9305be664c95dad4a47ee42e577",
+      "htmlSha256": "456a25cc7288b85d1ccc516ce35b1979e92b8c36f3df26e99cf3ef944edb2e8f",
       "typeEn": "Hidden Objects",
-      "zipBytes": 2482122,
-      "zipSha256": "bc766207d6b380473835268606f4b274d739db31dd63d8549292459d93561ccc",
+      "zipBytes": 2266702,
+      "zipSha256": "4929f3ceb873a966bb157c1f1a23e0dc25f56a21b629d5265f5d3f7437016aa3",
       "previewSha256": "e5ea50de1877d1ec9cbf883bfca0b87650d9e08a807940917b1f1adfc9364604",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "All Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#bbb0e1",
+          "#45326c",
+          "#eeb747",
+          "#fff0d5",
+          "#2c1f3f",
+          "#ffd451"
+        ],
         "hold": true
       },
       "character": {
@@ -3025,7 +4025,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1970454,
+      "siteUrl": "https://playable-684.pages.dev/hidden-room/?v=finish-456a25cc7288"
     },
     {
       "id": "fruit-well",
@@ -3044,7 +4046,7 @@
         "Retry",
         "Gameplay effects"
       ],
-      "ending": "The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Playable.zip / Tasty Travels / entry 16",
       "entry": "fruit-well/index.html",
       "zip": "下载包/fruit-well.zip",
@@ -3055,10 +4057,10 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-3eef2054e6",
+      "updated": "2026-12-12",
+      "revision": "finish-c5a0888b9685",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3914056,
+      "htmlBytes": 3716935,
       "descEn": "Drop fruit into the stone-filled well, merge matching fruit and open the next chamber.",
       "qa": {
         "nativeAutoStatus": "passed",
@@ -3073,19 +4075,30 @@
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 16,
-      "htmlSha256": "3eef2054e6321dc6f38aa0d51c46db76aa7e3497df30cb1b0f899b7a3cebb0a4",
+      "htmlSha256": "c5a0888b9685b46629324cef84e1b6ad73ee73b374bd49dea3903d8242bee42c",
       "typeEn": "Merge",
-      "zipBytes": 2980651,
-      "zipSha256": "6017558e44f7fbe58f961269d76dfda44758685a555cbfbec7192502a0e103ea",
+      "zipBytes": 2751687,
+      "zipSha256": "cec9d0b75fbb2cc93091a53ebee2de64ef1de6b392f949d01133fb08e0d3d796",
       "previewSha256": "9c397f7a66208d3782eb5a2393113627d8206a4106442580b5dcc2bd9f5e73d5",
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
-        "originalEndLayersSuppressed": true,
-        "gameplayLogo": "high-resolution Juicy Journey",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Fruit Fusion!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#c6ed77",
+          "#36774f",
+          "#ffae37",
+          "#e8f8d9",
+          "#233721",
+          "#ffcf40"
+        ],
         "hold": true
       },
       "controls": {
@@ -3099,7 +4112,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 1283065,
+      "siteUrl": "https://playable-684.pages.dev/fruit-well/?v=finish-c5a0888b9685"
     },
     {
       "id": "juice-sort",
@@ -3120,7 +4135,7 @@
         "English UI",
         "Independent sound effects"
       ],
-      "ending": "Fill both collectors to 22/22; show the result. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "两处收集目标完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Magic Sort!-2026-10-14-9276eb35c61fab81bb83ee45cfe7e810.html.html",
       "entry": "juice-sort/index.html",
       "zip": "下载包/juice-sort.zip",
@@ -3131,14 +4146,14 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-a994f8b779",
+      "updated": "2026-12-12",
+      "revision": "finish-a1a7642cadd8",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 2744871,
-      "htmlSha256": "a994f8b7792c030666db3cd8a71f5178b59b70fef86693a827624be5296bfc39",
-      "zipBytes": 1992790,
-      "zipSha256": "a81302f64735dd078c072ae7a0ade340ab62140cdd9288e4a02de484a8ee7843",
+      "htmlBytes": 2546135,
+      "htmlSha256": "a1a7642cadd8127a9d4d01842f37777c3285a4dafe1bbb94df6f9dfa16f46493",
+      "zipBytes": 1817038,
+      "zipSha256": "36f870d64ff8ebcaf55aff603c8a2acf8d673e618b48fc12a9eacfc51d45d654",
       "previewSha256": "f01fc533d08f8db4e6627d0dcf72b1212f39b44f8159d85f11296a4e16760674",
       "qa": {
         "naturalAutoStatus": "passed",
@@ -3155,10 +4170,23 @@
         "resultRetry": true
       },
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Juice Sorted!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#efa6ef",
+          "#7554c9",
+          "#4fe3d1",
+          "#ffe4f1",
+          "#301b4d",
+          "#ff926f"
+        ],
         "hold": true
       },
       "controls": {
@@ -3172,7 +4200,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 2453865,
+      "siteUrl": "https://playable-684.pages.dev/juice-sort/?v=finish-a1a7642cadd8"
     },
     {
       "id": "beach-treasure",
@@ -3195,7 +4225,7 @@
         "English UI",
         "Independent sound effects"
       ],
-      "ending": "Reveal all four chest sections and finish the diamond reward flight, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "四块宝箱揭晓且钻石到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "entry": "beach-treasure/index.html",
       "zip": "下载包/beach-treasure.zip",
       "readme": "beach-treasure/README.md",
@@ -3205,14 +4235,14 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-0b936dbb85",
+      "updated": "2026-12-12",
+      "revision": "finish-61640ab4f18f",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 4602362,
-      "htmlSha256": "0b936dbb8588dc91146bf391cb67adeeff93e5314f2fa51a3422e6201b597f47",
-      "zipBytes": 2668538,
-      "zipSha256": "1bcb12ef7e76deb28c0de97444d8e3fe0591e7470ad8504a7c39638d925f5fc4",
+      "htmlBytes": 4403091,
+      "htmlSha256": "61640ab4f18f709f50091996cdd1e5f77519a4cc38ad0980e2777c01ebcb8409",
+      "zipBytes": 2513270,
+      "zipSha256": "fd38d3fedb01a73dba7af45d6f77a47b1f6060aa03c1ec0b3fe03baf2502841f",
       "previewSha256": "5b00768bbf63cb685f804c6dc4647183ad11c0b2ebc2a150fc6cecf4cf050979",
       "qa": {
         "passed": true,
@@ -3234,10 +4264,23 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Treasure Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#ffe08f",
+          "#2babb1",
+          "#ffb535",
+          "#fff0cc",
+          "#273a31",
+          "#5ce889"
+        ],
         "hold": true
       },
       "controls": {
@@ -3251,7 +4294,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 596909,
+      "siteUrl": "https://playable-684.pages.dev/beach-treasure/?v=finish-61640ab4f18f"
     },
     {
       "id": "treasure-map",
@@ -3274,7 +4319,7 @@
         "English UI",
         "Independent sound effects"
       ],
-      "ending": "Open all three treasures and finish their reward feedback, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "三个宝箱奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "entry": "treasure-map/index.html",
       "zip": "下载包/treasure-map.zip",
       "readme": "treasure-map/README.md",
@@ -3284,14 +4329,14 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-7b21be9274",
+      "updated": "2026-12-12",
+      "revision": "finish-dcaeac92b678",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 4498178,
-      "htmlSha256": "7b21be92746ee7b699fbee8db76415ca01c433d81fba41aa8292b6d844afd65f",
-      "zipBytes": 3466633,
-      "zipSha256": "71ce5edd4a858cf86558ede88dc597a29463ba8feec87f6847f016294b069d2c",
+      "htmlBytes": 4302439,
+      "htmlSha256": "dcaeac92b6784bdd3119199e3a3b2dc6fa6e1ef95aa7613ae56c2e90407fdae1",
+      "zipBytes": 3251258,
+      "zipSha256": "5a8e973e1c060403e976a447c47f63618645dd846f159f19b1c0fcd4ec7201b6",
       "previewSha256": "f01725e1c56f662b80d99dae375b323c40f8c9fe83b01ec21dd9f794f8c42b0d",
       "qa": {
         "passed": true,
@@ -3313,10 +4358,23 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
         "settlementMinMs": 2600,
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Treasure Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#e7b078",
+          "#805449",
+          "#ffc63d",
+          "#ffedcd",
+          "#39251e",
+          "#43dabc"
+        ],
         "hold": true
       },
       "controls": {
@@ -3330,7 +4388,9 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
-      }
+      },
+      "remainingBudgetBytes": 697561,
+      "siteUrl": "https://playable-684.pages.dev/treasure-map/?v=finish-dcaeac92b678"
     },
     {
       "id": "shelf-sort",
@@ -3350,15 +4410,15 @@
         "English UI"
       ],
       "operation": "Drag goods into empty spots. Three identical items in one compartment are packed. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "Complete all three shelves for Good Job. Running out of moves shows Try Again. Results stay until manual input.",
+      "ending": "三个货架完成或步数用尽，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Flower Sort · same-type sorting reference; original implementation and level layouts.",
       "entry": "shelf-sort/index.html",
       "zip": "下载包/shelf-sort.zip",
       "readme": "shelf-sort/README.md",
-      "htmlBytes": 123154,
-      "htmlSha256": "fe35cc79baf4beafa0c95002380964760c2d6f581a762acbb741af6c31661b56",
-      "zipBytes": 84666,
-      "zipSha256": "f6fe7900f73de7adccd92322a1b27a79e9c734f7a6fef85ed9300f0b5ee5e746",
+      "htmlBytes": 201484,
+      "htmlSha256": "bcc09e36c7bc2f2f0628c7aeb3e434c3f81435c9939eab5606db0a41235c6608",
+      "zipBytes": 157777,
+      "zipSha256": "49dac79b56eab951692a4a362f15c3f1ebe2436d90dbb826f19cc38210456296",
       "previewSha256": "e527ce59b71e01de5330c100c225c44fa641d4d4b806398341e6a1e2bef0c89d",
       "audio": {
         "backgroundMusic": false,
@@ -3366,8 +4426,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-fe35cc79ba",
+      "updated": "2026-12-12",
+      "revision": "finish-bcc09e36c7bc",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3381,6 +4441,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 4798516,
+      "siteUrl": "https://playable-684.pages.dev/shelf-sort/?v=finish-bcc09e36c7bc",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Shelves Sorted!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#a1d1ff",
+          "#4368b4",
+          "#ff936f",
+          "#e1efff",
+          "#15294b",
+          "#ffe251"
+        ],
+        "hold": true
       }
     },
     {
@@ -3405,15 +4486,15 @@
         "Retry"
       ],
       "operation": "Drag identical items to upgrade. Double-tap a requested finished item, or tap a green order, to serve both items. Merge energy and gems; double-tap to claim 15 or 30. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "Complete four orders for 560 coins. A 750 ms golden iris reveals the static holiday poster and holds.",
+      "ending": "四单完成且 560 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "JJ-en-254-merge多订单提交-赵翰禹-S-v1-20260902.mp4",
       "entry": "order-merge/index.html",
       "zip": "下载包/order-merge.zip",
       "readme": "order-merge/README.md",
-      "htmlBytes": 724643,
-      "htmlSha256": "4aa3e1a392da476a0bb6eda827b42148883aa881502e989809ceae731b142826",
-      "zipBytes": 546256,
-      "zipSha256": "3a7ec5bdc5fcddeafb66f3222629610ff003ff670f181a4d7b26c52119b3d7f0",
+      "htmlBytes": 523915,
+      "htmlSha256": "0090c7af0c195b123ba83cff2e95cd56be5821f9a4898ef50c3014c2e3df54f1",
+      "zipBytes": 420840,
+      "zipSha256": "2707bc1131a2a5921dc21a6ff5f81070a966ab0152aac04c94fd6f82f46b2f6c",
       "previewSha256": "1ab874af2834e87f280615e2ba6caf68c32cea6f2865fd98a73347169fe81171",
       "audio": {
         "backgroundMusic": false,
@@ -3421,8 +4502,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-4aa3e1a392",
+      "updated": "2026-12-12",
+      "revision": "finish-0090c7af0c19",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3438,11 +4519,26 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Orders Filled!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffb9a0",
+          "#ca567c",
+          "#ffca4a",
+          "#ffe9df",
+          "#402033",
+          "#55df76"
+        ],
         "hold": true
-      }
+      },
+      "remainingBudgetBytes": 4476085,
+      "siteUrl": "https://playable-684.pages.dev/order-merge/?v=finish-0090c7af0c19"
     },
     {
       "id": "food-merge-demo",
@@ -3452,7 +4548,7 @@
       "typeEn": "Merge",
       "subtitle": "Merge & Discover",
       "image": "preview.webp",
-      "desc": "参考 Foodstars 原片重建的 33 秒竖版合成演绎。连续直线白手套引导，合成落点周边绿色草地揭示、金币飞行；宝箱逐块变色、抖动落灰，最后合成自动开箱爆奖励，无 CTA。使用 JJ 本地物料与英文 logo。",
+      "desc": "参考 Foodstars 原片重建的 33 秒竖版合成演绎。连续直线白手套引导，合成落点周边绿色草地揭示、金币飞行；宝箱逐块变色、抖动落灰，最后一次合成开箱，奖励到账后显示下载弹窗。使用 JJ 本地物料与英文 logo。",
       "features": [
         "33-second guided playback",
         "Hidden controls",
@@ -3470,15 +4566,15 @@
         "Retry"
       ],
       "operation": "Starts paused. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "The final merge unlocks the chest. It opens and bursts 100 rewards into the wallets; the open-chest scene holds without a CTA. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
+      "ending": "宝箱开启且奖励到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Foodstars_原片_003_fc7421e7.mp4",
       "entry": "food-merge-demo/index.html",
       "zip": "下载包/food-merge-demo.zip",
       "readme": "food-merge-demo/README.md",
-      "htmlBytes": 1132946,
-      "htmlSha256": "c655092954c5780a93e6e0e6be23d2f3a43bd8a2f87a0db727702e44b4018868",
-      "zipBytes": 863938,
-      "zipSha256": "677ff06374e4ed8a8b08a575251cb113d9e89182f1a27db541790c395b0de7ed",
+      "htmlBytes": 1208455,
+      "htmlSha256": "ea12450a406327b459097a304ec6c855ca18e5d442250ee689100305f3d0e9a1",
+      "zipBytes": 914878,
+      "zipSha256": "1dccd1aeb0a2370b3099f761b96c213088e61350db4a3c3bcd110a3d446c0dbf",
       "previewSha256": "74fab3e616702dba3dcbe364510a793fe4055cfa5cb1439db82c59ee86ea9f67",
       "audio": {
         "backgroundMusic": true,
@@ -3493,8 +4589,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-c655092954",
+      "updated": "2026-12-12",
+      "revision": "finish-ea12450a4063",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3508,6 +4604,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 3791545,
+      "siteUrl": "https://playable-684.pages.dev/food-merge-demo/?v=finish-ea12450a4063",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Chest Opened!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#71e5d2",
+          "#197eac",
+          "#ffc52f",
+          "#fff0cb",
+          "#102936",
+          "#3ee77c"
+        ],
+        "hold": true
       }
     },
     {
@@ -3534,15 +4651,15 @@
         "Empty-town ending"
       ],
       "operation": "Tap visible objects by category. Current orders accept matching objects; others use seven storage slots. Auto Play demonstrates the full cleanup. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.",
-      "ending": "Archive all 99 objects and empty the storage tray. The town stays empty with only streets and foundations. Seven stored objects are allowed. Trying to collect an eighth off-order object triggers Retry; current orders remain available with full storage.",
+      "ending": "小镇清理结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "User-provided town sorting concept and office-clutter screenshot",
       "entry": "town-clear/index.html",
       "zip": "下载包/town-clear.zip",
       "readme": "town-clear/README.md",
-      "htmlBytes": 1214078,
-      "htmlSha256": "1462844ee8803076431426d1e711503676865473b4600cc7fafb1ddf6f21b400",
-      "zipBytes": 774577,
-      "zipSha256": "d55de00037d080021986fee0484ebb540912582a1a89a473077b715a3120deb5",
+      "htmlBytes": 1293541,
+      "htmlSha256": "b773a2d2b7a5e13e32b912ef629103e047555e218371b58116fe8b6192de1037",
+      "zipBytes": 865103,
+      "zipSha256": "41776b706f084480e633ea7f475f17ccc5b23c15bfce814c0d28e65c38d18799",
       "previewSha256": "daf4d9d39e167e0d312dd036d47d345ae3cbb410e5b8ca0a1af02d5702d73a46",
       "audio": {
         "backgroundMusic": false,
@@ -3550,8 +4667,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "controls-1462844ee8",
+      "updated": "2026-12-12",
+      "revision": "finish-b773a2d2b7a5",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3565,6 +4682,27 @@
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
         }
+      },
+      "remainingBudgetBytes": 3706459,
+      "siteUrl": "https://playable-684.pages.dev/town-clear/?v=finish-b773a2d2b7a5",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Town Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#ffc78d",
+          "#ce757f",
+          "#167f98",
+          "#ffebd8",
+          "#342123",
+          "#42dfc0"
+        ],
+        "hold": true
       }
     },
     {
@@ -3577,15 +4715,15 @@
       "image": "preview.webp",
       "desc": "樱桃红雪花棋盘配双订单。保留桃子、牛奶、角色与资源，用拐杖糖、星形饼干、树桩蛋糕和红色礼盒装点订单及棋面。 Sera 穿白绒金边披肩，Kai 穿蓝白雪花针织衫，Zoey 穿粉色冬青斗篷，Sophia 穿松绿节日开衫。",
       "operation": "拖动相同食材升级。集齐两件成品，双击所需成品或点击绿色订单交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "完成四单、560 金币到账后，金色光圈展开至圣诞海报。",
+      "ending": "四单完成且 560 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "order-merge",
       "entry": "christmas-cookie-orders/index.html",
       "zip": "下载包/christmas-cookie-orders.zip",
       "readme": "christmas-cookie-orders/README.md",
-      "htmlBytes": 1036440,
-      "htmlSha256": "d6db89abd54cb755883c0806c8d7e179d15573be8c056396fbf3f27c2ffd1682",
-      "zipBytes": 859027,
-      "zipSha256": "df0c72033b442884f86bcd34b8e1d5e62926481b87bea87170f3c2ce02b46f07",
+      "htmlBytes": 853783,
+      "htmlSha256": "238c3aec2f8d0865912340edbc44bfbdf327d2fbb78503e1b2132f91bfc70c70",
+      "zipBytes": 696894,
+      "zipSha256": "85a0168f58bfabd31cb5d239227aefb96e24d11182ffed8e9b5f0670856a7365",
       "previewSha256": "357168d3fdd7435a5117ca3cb1a6a928335df7288c54f829ce650239b98ed850",
       "audio": {
         "backgroundMusic": false,
@@ -3593,8 +4731,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "christmas-d6db89abd5",
+      "updated": "2026-12-12",
+      "revision": "finish-238c3aec2f8d",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3610,11 +4748,26 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Cookies Ready!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "snow",
+        "theme": [
+          "#f5a8bd",
+          "#a94765",
+          "#ffc548",
+          "#ffe0d5",
+          "#391e29",
+          "#67e781"
+        ],
         "hold": true
-      }
+      },
+      "remainingBudgetBytes": 4146217,
+      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-orders/?v=finish-238c3aec2f8d"
     },
     {
       "id": "christmas-supper",
@@ -3626,15 +4779,15 @@
       "image": "preview.webp",
       "desc": "在松针绿桌布和红边叠盘上备餐。保留原来的牛肉、面粉、土豆、番茄及顾客，四份成菜配星形节日饼干。 Zuri 穿紫绒披肩，Chloe 穿红色雪花毛衣并保留相机，Oli 和海鸥戴上节日帽与围巾，交单时由白绒披肩造型的 Sera 出场。",
       "operation": "拖动相同的顶层食材合成备料，集齐食谱中的两项后烹饪并上菜。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "完成四份晚宴订单后，金色光圈展开至圣诞海报。",
+      "ending": "四份晚宴订单完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "stack-merge",
       "entry": "christmas-supper/index.html",
       "zip": "下载包/christmas-supper.zip",
       "readme": "christmas-supper/README.md",
-      "htmlBytes": 1227865,
-      "htmlSha256": "5e0ed31a9377a23e7f8f80936ec33b67889a0fc1548c5c2342e60e9636ac8436",
-      "zipBytes": 993151,
-      "zipSha256": "d4291feef20afff28a7eb650b251f113d6d2d0efbff7ec69a319a0cc4be11d00",
+      "htmlBytes": 1311858,
+      "htmlSha256": "f862201228a53773c9a56482a12d1b28cd11862f2509b85cc02579f66678ddad",
+      "zipBytes": 1028605,
+      "zipSha256": "78ec2f2e7a8bd43a6f19cc5a6e451fde9f971de07f8411fcc7222c348603e209",
       "previewSha256": "e85c0ac89870a2d78dfc19333fba1966cc67cc918be08485a2c9ca7f88ac36a1",
       "audio": {
         "backgroundMusic": false,
@@ -3642,8 +4795,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "christmas-5e0ed31a93",
+      "updated": "2026-12-12",
+      "revision": "finish-f862201228a5",
       "displayMode": "responsive-landscape",
       "locale": "en",
       "controls": {
@@ -3659,11 +4812,26 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Dinner Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffc16f",
+          "#a94c45",
+          "#28b6a1",
+          "#fff1cb",
+          "#39241b",
+          "#56e1cf"
+        ],
         "hold": true
-      }
+      },
+      "remainingBudgetBytes": 3688142,
+      "siteUrl": "https://playable-684.pages.dev/christmas-supper/?v=finish-f862201228a5"
     },
     {
       "id": "christmas-cocoa",
@@ -3675,15 +4843,15 @@
       "image": "preview.webp",
       "desc": "在圣诞橱窗前瞄准发射，共有十级饮品。沿用原版杯子和磁吸物理，加入薄荷姜饼杯与红色拐杖糖热可可目标杯。",
       "operation": "左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "目标杯送达并完成收款反馈后，金色光圈展开至圣诞海报。",
+      "ending": "热可可送达、收款反馈结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "drink-merge",
       "entry": "christmas-cocoa/index.html",
       "zip": "下载包/christmas-cocoa.zip",
       "readme": "christmas-cocoa/README.md",
-      "htmlBytes": 827497,
-      "htmlSha256": "3fba8844b401416f6666e4f366825e84ff9ea8d6bcb8560d80a2c861815339d5",
-      "zipBytes": 688087,
-      "zipSha256": "ce2e64ff46e8f7d528ebc11052744de723d9c48f17fb926c7c1131b45432eb8b",
+      "htmlBytes": 916483,
+      "htmlSha256": "53efab010d71b05bce3425707d3be98fa73f05d4e83615d66851962d1bf75d93",
+      "zipBytes": 736953,
+      "zipSha256": "d3876cc52131d0c6ea2d3d9089fb77e0aab96bd70fa72ad3fc11939dd19c78c2",
       "previewSha256": "a0a413ef1fd5ee21d68b7895d31a299a5b06dfe7a6d74ea04d41259d417cb16e",
       "audio": {
         "backgroundMusic": false,
@@ -3691,8 +4859,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "christmas-3fba8844b4",
+      "updated": "2026-12-12",
+      "revision": "finish-53efab010d71",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3708,11 +4876,26 @@
         }
       },
       "brandEndcard": {
-        "type": "static-image",
-        "transition": "gold-iris",
-        "transitionMs": 750,
+        "type": "reward-modal",
+        "title": "Cocoa Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "snow",
+        "theme": [
+          "#deafe5",
+          "#755093",
+          "#ffb544",
+          "#ffe8d6",
+          "#33203e",
+          "#ffce40"
+        ],
         "hold": true
-      }
+      },
+      "remainingBudgetBytes": 4083517,
+      "siteUrl": "https://playable-684.pages.dev/christmas-cocoa/?v=finish-53efab010d71"
     },
     {
       "id": "christmas-treasure-merge",
@@ -3724,15 +4907,15 @@
       "image": "preview.webp",
       "desc": "原来的绿地换成樱桃红雪花锁区。每次成功合成都揭开相邻的雪白底格，箱体随进度恢复颜色。",
       "operation": "拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "第 11 次合成后，宝箱揭开，金币和钻石飞入钱包。100 份奖励全部到账并展示最终余额约 0.65 秒后播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。",
+      "ending": "宝箱奖励全部到账并展示余额，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "food-merge-demo",
       "entry": "christmas-treasure-merge/index.html",
       "zip": "下载包/christmas-treasure-merge.zip",
       "readme": "christmas-treasure-merge/README.md",
-      "htmlBytes": 1989139,
-      "htmlSha256": "0fdf89aa9db43bcad6848a30eb7b0e6762532abbcfda009e67ed13d0f6e9f0c8",
-      "zipBytes": 1554456,
-      "zipSha256": "65ab165180e23b6ffcbadb16c62f09ba479ee0e87cdefa086e5268605a693662",
+      "htmlBytes": 1003092,
+      "htmlSha256": "3676dbb11a36c42494879817bea3a6f671a0edc4e5702d3379fbf427e98179a4",
+      "zipBytes": 772971,
+      "zipSha256": "874071ce92fcd064152e357fdd8cc9c51e97cea71873aef86009f96c6746c8c6",
       "previewSha256": "fad7502e6de7dabbd7e430b96c7ea0d07f952d3b77fc2df52bffe5845eaaa24f",
       "audio": {
         "backgroundMusic": true,
@@ -3747,8 +4930,8 @@
         "loopSeconds": 34
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "suno-0fdf89aa9d",
+      "updated": "2026-12-12",
+      "revision": "finish-3676dbb11a36",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3764,15 +4947,28 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "transition": "immediate",
-        "transitionMs": 0,
-        "hold": true,
-        "durationSeconds": 4,
-        "cta": "platform-store",
         "after": "all-100-reward-particles-landed",
-        "resultHoldMs": 650
-      }
+        "resultHoldMs": 650,
+        "type": "reward-modal",
+        "title": "Treasure Found!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#89e0bf",
+          "#216e61",
+          "#ffca34",
+          "#dff7e6",
+          "#132e29",
+          "#ffda43"
+        ],
+        "hold": true
+      },
+      "remainingBudgetBytes": 3996908,
+      "siteUrl": "https://playable-684.pages.dev/christmas-treasure-merge/?v=finish-3676dbb11a36"
     },
     {
       "id": "christmas-beach-treasure",
@@ -3784,16 +4980,16 @@
       "image": "preview.webp",
       "desc": "钱包及开箱后飞行的奖励均改为单颗尖底切面钻石。沿用钱包原材质与标签位置，十颗奖励仍逐颗到账，共计300钻石。",
       "operation": "拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "第四块宝箱揭开后，展示半开和全开箱体。10 颗钻石逐颗飞入钱包，共计 300 钻石，到账后展示余额约 0.5 秒再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。",
+      "ending": "礼物工坊完成奖励结算，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "beach-treasure",
       "entry": "christmas-beach-treasure/index.html",
       "zip": "下载包/christmas-beach-treasure.zip",
       "readme": "christmas-beach-treasure/README.md",
-      "htmlBytes": 4832749,
-      "htmlSha256": "f3e49ea18ab315dc83c5d5bf2e0f597a25bae342583ef892d06ee9af1093a774",
-      "zipBytes": 4027006,
-      "zipSha256": "23f8a20f0ae24372acdf0f171726958d4f24a7c695cf231c5bd7f9cb6588a418",
-      "previewSha256": "de3bbf5015728ff76a030f4537d5029875f3b757b281cd9240e2c787c2479b99",
+      "htmlBytes": 3842939,
+      "htmlSha256": "bfe84e0fbe616210735d24cee5c5c9436f5d4f3ccd77b956bfa6354233358d48",
+      "zipBytes": 3221324,
+      "zipSha256": "0c5ece2f9c9f59e7a9731b72b6e3438878c0f3724d5a224c6160dbfc6b16bc55",
+      "previewSha256": "d0f98bdf7866ba520e9354067ea37b8754f138d836b2204a6762d70e3c6ff6d0",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -3841,8 +5037,8 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-11",
-      "revision": "fix-20261211-f3e49ea18a",
+      "updated": "2026-12-12",
+      "revision": "finish-bfe84e0fbe61",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3858,17 +5054,28 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "transition": "immediate",
-        "transitionMs": 0,
-        "hold": true,
-        "durationSeconds": 4,
-        "cta": "platform-store",
         "after": "all-10-diamonds-landed",
-        "resultHoldMs": 500
+        "resultHoldMs": 500,
+        "type": "reward-modal",
+        "title": "Gifts Unlocked!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#ffbbb0",
+          "#438b9e",
+          "#d93c69",
+          "#ffe3de",
+          "#362339",
+          "#32dfbb"
+        ],
+        "hold": true
       },
-      "siteUrl": "https://playable-684.pages.dev/christmas-beach-treasure/?v=fix-20261211-f3e49ea18a",
-      "remainingBudgetBytes": 167251,
+      "siteUrl": "https://playable-684.pages.dev/christmas-beach-treasure/?v=finish-bfe84e0fbe61",
+      "remainingBudgetBytes": 1157061,
       "feedbackFixDate": "2026-12-11"
     },
     {
@@ -3881,15 +5088,15 @@
       "image": "preview.webp",
       "desc": "开场摆好八份面团和四份折叠面团。顺着五个食谱图标，完成十一组合成，烤出一座红顶姜饼屋。",
       "operation": "将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。",
-      "ending": "最后两组屋板合成姜饼屋，待拼合特效与棋子回弹结束，成品居中放大并停留 1 秒，再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。",
+      "ending": "海岸合成结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "coast-merge",
       "entry": "christmas-coast-merge/index.html",
       "zip": "下载包/christmas-coast-merge.zip",
       "readme": "christmas-coast-merge/README.md",
-      "htmlBytes": 3919964,
-      "htmlSha256": "a4cdb6bac125dc1aafaf2dcc6e95c444d71bedae87cce1b6b0dc1cbf2ea91ac8",
-      "zipBytes": 3078377,
-      "zipSha256": "427759a7a4f1e78ff30744141878b6e766cfe6f199a91b813765ce2d8f026237",
+      "htmlBytes": 2933980,
+      "htmlSha256": "204b6d0cbd3b1176ff951f6432865bafcdc5339c6d892e90cf137372a3b04291",
+      "zipBytes": 2257828,
+      "zipSha256": "166d9e70546f34f38cbcf02b695038b3c8f945c7f058964faa2ffa4c453c7ad2",
       "previewSha256": "d6f89b7b5e75446b691f46934aaef26dd2d3ad09c8deac22535a3ecfdfae60a7",
       "audio": {
         "backgroundMusic": true,
@@ -3904,8 +5111,8 @@
         "loopSeconds": 26.154
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "suno-a4cdb6bac1",
+      "updated": "2026-12-12",
+      "revision": "finish-204b6d0cbd3b",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -3921,15 +5128,28 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "transition": "immediate",
-        "transitionMs": 0,
-        "hold": true,
-        "durationSeconds": 4,
-        "cta": "platform-store",
         "after": "house-animation-complete-and-centered",
-        "resultHoldMs": 1000
-      }
+        "resultHoldMs": 1000,
+        "type": "reward-modal",
+        "title": "Merge Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#a2dbff",
+          "#286ca2",
+          "#f9bb2c",
+          "#deefff",
+          "#122b43",
+          "#42e0b5"
+        ],
+        "hold": true
+      },
+      "remainingBudgetBytes": 2066020,
+      "siteUrl": "https://playable-684.pages.dev/christmas-coast-merge/?v=finish-204b6d0cbd3b"
     },
     {
       "id": "christmas-dinner-match",
@@ -3940,16 +5160,16 @@
       "image": "preview.webp",
       "desc": "爆炸后的主图先渐隐到零，再结束阶段；追加有衰减的暖色冲击环和余焰，粒子跨阶段继续消散。保留实际目标、消除数量、落子与结算时点，避免阶段切换时突然截断。",
       "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
+      "ending": "晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "merge-cook",
       "entry": "christmas-dinner-match/index.html",
       "zip": "下载包/christmas-dinner-match.zip",
       "readme": "christmas-dinner-match/README.md",
-      "htmlBytes": 2447109,
-      "htmlSha256": "4b06852d8c506cfd8670cff4c02ac76c00a71fe280b9f21565cddf0eb82baf55",
-      "zipBytes": 1993335,
-      "zipSha256": "69644bb44c0865db446dc1182cb71fd3f593ee84a49e9685a8d7e953749710d4",
-      "previewSha256": "3e90fe3e77e482df3142041040dfd7790fa9e70a163bed6304ff26a8de566617",
+      "htmlBytes": 1461995,
+      "htmlSha256": "10b7a5757520fa42043e67bd1baf33ec51d6fa36265557c44310a63368278108",
+      "zipBytes": 1202970,
+      "zipSha256": "f6970d5ab86870cf030dcf9a0d67926e49b48eb6a50d093c3f4503cd01fabc0d",
+      "previewSha256": "e372d6b6fc44adfa4181acfc27dedd6e15b944febd3e80781d0c230e313028dd",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -3958,7 +5178,7 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9,
         "delivery": "inlined",
         "noRuntimeAudioRequests": true,
@@ -3981,20 +5201,32 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "cta": "platform-store",
-        "musicMix": true
+        "type": "reward-modal",
+        "title": "Dinner Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#ffc287",
+          "#c6403d",
+          "#f5b745",
+          "#fff1d6",
+          "#742626",
+          "#7ee56b"
+        ],
+        "hold": true
       },
-      "revision": "fix-20261211-4b06852d8c",
-      "updated": "2026-12-11",
+      "revision": "finish-10b7a5757520",
+      "updated": "2026-12-12",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 20.74,
-      "siteUrl": "https://playable-684.pages.dev/christmas-dinner-match/?v=fix-20261211-4b06852d8c",
+      "siteUrl": "https://playable-684.pages.dev/christmas-dinner-match/?v=finish-10b7a5757520",
       "sizeLimitBytes": 5000000,
-      "remainingBudgetBytes": 2552891,
+      "remainingBudgetBytes": 3538005,
       "feedbackFixDate": "2026-12-11"
     },
     {
@@ -4004,17 +5236,17 @@
       "type": "消除",
       "typeEn": "Match",
       "image": "preview.webp",
-      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。",
+      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。",
       "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
+      "ending": "圣诞石牌清除完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "stone-tiles",
       "entry": "christmas-tree-tiles/index.html",
       "zip": "下载包/christmas-tree-tiles.zip",
       "readme": "christmas-tree-tiles/README.md",
-      "htmlBytes": 1917624,
-      "htmlSha256": "af2bb84a9e8c72ca79ae65e01be7938fa1920c7673d277a60c9f82c20da813a2",
-      "zipBytes": 1730362,
-      "zipSha256": "7614a82de8d1f463b682c4553c947b5c12c4327b434bb0640bcd882fadeed02d",
+      "htmlBytes": 923980,
+      "htmlSha256": "7badd323eb7ab9400d13a194d66a8906da32ad558a5f4620067be2058eb4f0d8",
+      "zipBytes": 944686,
+      "zipSha256": "c2a9e3324f836fb9dec250acd15d096791a17b0779aa31a356ad1d9af42e7f42",
       "previewSha256": "5abba861dd385c312b0fd65c36aff75b07e1eff3a0b07016b58047e715b73b12",
       "audio": {
         "backgroundMusic": true,
@@ -4024,7 +5256,7 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9,
         "delivery": "inlined",
         "noRuntimeAudioRequests": true,
@@ -4037,18 +5269,31 @@
         "visibilityFixVerified": "2026-12-07"
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "cta": "platform-store",
-        "musicMix": true
+        "type": "reward-modal",
+        "title": "Tiles Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#c5dcfc",
+          "#5366a7",
+          "#ffb731",
+          "#e5edff",
+          "#202446",
+          "#40e4ce"
+        ],
+        "hold": true
       },
-      "revision": "bgm20261207-af2bb84a9e",
-      "updated": "2026-12-07",
+      "revision": "finish-7badd323eb7a",
+      "updated": "2026-12-12",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 20.49,
-      "siteUrl": "https://playable-684.pages.dev/christmas-tree-tiles/?v=bgm20261207-af2bb84a9e"
+      "siteUrl": "https://playable-684.pages.dev/christmas-tree-tiles/?v=finish-7badd323eb7a",
+      "remainingBudgetBytes": 4076020
     },
     {
       "id": "christmas-orchard",
@@ -4057,17 +5302,17 @@
       "type": "消除",
       "typeEn": "Match",
       "image": "preview.webp",
-      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。录屏关卡保留原选列、横竖三同与固定格位规则，精简为 14 次投放，使用新绘制的圣诞小镇背景。",
+      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。录屏关卡保留原选列、横竖三同与固定格位规则，精简为 14 次投放，使用新绘制的圣诞小镇背景。",
       "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
+      "ending": "水果山谷完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "tile-valley",
       "entry": "christmas-orchard/index.html",
       "zip": "下载包/christmas-orchard.zip",
       "readme": "christmas-orchard/README.md",
-      "htmlBytes": 1973331,
-      "htmlSha256": "ca5d6e2580da4d132194ce482da90ee292ed47d356e015ed373c0df49fe6c3fe",
-      "zipBytes": 1699276,
-      "zipSha256": "2a0b9b30be21c7495c0a44ea50e4899d6f776f5c7050ce898fec014bc64ceb4b",
+      "htmlBytes": 995171,
+      "htmlSha256": "75d0032e153b334599174fa1d338967b03ed0fe386d62f8a739630734c702cae",
+      "zipBytes": 924383,
+      "zipSha256": "7166f5e19ab933630543ed68a83c306e891ce5bc60acb9e4af468685264c7ee7",
       "previewSha256": "13af374e746d5663a2df058197b85926e011127beaf699b92ecb1ed9742e2723",
       "audio": {
         "backgroundMusic": true,
@@ -4077,7 +5322,7 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9,
         "delivery": "inlined",
         "noRuntimeAudioRequests": true,
@@ -4090,18 +5335,31 @@
         "visibilityFixVerified": "2026-12-07"
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "cta": "platform-store",
-        "musicMix": true
+        "type": "reward-modal",
+        "title": "Orchard Cleared!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "petals",
+        "theme": [
+          "#e9ee8d",
+          "#65934e",
+          "#e44d6d",
+          "#e9f7ce",
+          "#24341a",
+          "#ff8974"
+        ],
+        "hold": true
       },
-      "revision": "bgm20261207-ca5d6e2580",
-      "updated": "2026-12-07",
+      "revision": "finish-75d0032e153b",
+      "updated": "2026-12-12",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 19.58,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orchard/?v=bgm20261207-ca5d6e2580"
+      "siteUrl": "https://playable-684.pages.dev/christmas-orchard/?v=finish-75d0032e153b",
+      "remainingBudgetBytes": 4004829
     },
     {
       "id": "christmas-gingerbread",
@@ -4111,17 +5369,17 @@
       "typeEn": "Merge",
       "image": "preview.webp",
       "desc": "合成姜饼、圣诞树、礼盒与节日甜点。满级成品点击交付，金币到达钱包时播放游戏内收集音效。",
-      "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
+      "operation": "跟随手势合成三次，分别点交两个满级成品。Space 自动演示，Backspace 重试。",
+      "ending": "按引导合成三次并提交两次，等钱包显示 2,000 金币，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "sushi-clear",
       "entry": "christmas-gingerbread/index.html",
       "zip": "下载包/christmas-gingerbread.zip",
       "readme": "christmas-gingerbread/README.md",
-      "htmlBytes": 3992984,
-      "htmlSha256": "29b74599a6059e5efb1c071420fc37f92c7e5f52eab991959c892bb252314608",
-      "zipBytes": 3326277,
-      "zipSha256": "3d73de017e024f6dc4cc1fbd1a248737e000d3341cf98356a8000a0e55f7df81",
-      "previewSha256": "860c024f975c22c85f7d7024796011b7687bb9a86765801a2481900f393cff30",
+      "htmlBytes": 2757632,
+      "htmlSha256": "7781361f717bdf21397b721a52cd49afbc4ba6849bd6111599c5eae227cad7f8",
+      "zipBytes": 2350745,
+      "zipSha256": "8c225672e00a5ef949e3291963fb614b66017b0c6bebd7bbd20e6b01df7ba815",
+      "previewSha256": "2e38e3fc64e29fe2517ae4baa68ab3bdf519cd0fb00d83ea5d3bf3e15ce87640",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4130,7 +5388,7 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9,
         "effectsLibrary": "M6",
         "effects": {
@@ -4153,23 +5411,37 @@
         "originalGameFiles": true
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "cta": "platform-store",
-        "musicMix": true
+        "type": "reward-modal",
+        "title": "Orders Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "snow",
+        "theme": [
+          "#ffcf83",
+          "#be4d2c",
+          "#ffb844",
+          "#fff2d7",
+          "#6f3219",
+          "#65e2ad"
+        ],
+        "hold": true
       },
-      "revision": "ginger-20261212-29b74599a6",
+      "revision": "finish-7781361f717b",
       "updated": "2026-12-12",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 22.55,
-      "siteUrl": "https://playable-684.pages.dev/christmas-gingerbread/?v=ginger-20261212-29b74599a6",
+      "siteUrl": "https://playable-684.pages.dev/christmas-gingerbread/?v=finish-7781361f717b",
       "sizeLimitBytes": 5000000,
-      "remainingBudgetBytes": 1007016,
+      "remainingBudgetBytes": 2242368,
       "feedbackFixDate": "2026-12-12",
       "inGameDownloadButton": false,
-      "weather": "light snow"
+      "weather": "light snow",
+      "guidedActions": 5,
+      "requiredHandIns": 2
     },
     {
       "id": "christmas-treasure-fast",
@@ -4179,17 +5451,17 @@
       "typeEn": "Merge",
       "subtitle": "Christmas Treasure Merge",
       "image": "preview.webp",
-      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。",
+      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。",
       "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
+      "ending": "宝箱奖励到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "christmas-treasure-merge",
       "entry": "christmas-treasure-fast/index.html",
       "zip": "下载包/christmas-treasure-fast.zip",
       "readme": "christmas-treasure-fast/README.md",
-      "htmlBytes": 1989766,
-      "htmlSha256": "0704a7d6b16756442f16841dbd59df9cb48d073bc7a7e08032c4f771623c2613",
-      "zipBytes": 1596977,
-      "zipSha256": "d1d50225d20ce0d24a8af84b2f8fe51392b19af795ad9a344c015c1c6531fc14",
+      "htmlBytes": 1003719,
+      "htmlSha256": "4eb7784fbbb7a2bdc19d15ccb0f7cdda74b9961ffb19379218b15112846092af",
+      "zipBytes": 815841,
+      "zipSha256": "d069794ab56d9b91da58f7fe9b4e53ebff1ab7694e4096ee0838180877596d28",
       "previewSha256": "02ef5b183d85a83aac8c5e87ccce37148fdfdef8b083230ce0a6e8fa345b630d",
       "audio": {
         "backgroundMusic": true,
@@ -4199,12 +5471,12 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-11-30",
-      "revision": "record-0704a7d6b1",
+      "updated": "2026-12-12",
+      "revision": "finish-4eb7784fbbb7",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4220,13 +5492,27 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "cta": "platform-store",
-        "musicMix": true
+        "type": "reward-modal",
+        "title": "Chest Opened!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#c2acf8",
+          "#594796",
+          "#ffd13c",
+          "#e8ecff",
+          "#262047",
+          "#ffda45"
+        ],
+        "hold": true
       },
-      "recordingSeconds": 20.06
+      "recordingSeconds": 20.06,
+      "remainingBudgetBytes": 3996281,
+      "siteUrl": "https://playable-684.pages.dev/christmas-treasure-fast/?v=finish-4eb7784fbbb7"
     },
     {
       "id": "christmas-workshop-fast",
@@ -4236,17 +5522,17 @@
       "typeEn": "Merge",
       "subtitle": "Christmas Gift Workshop",
       "image": "preview.webp",
-      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。",
+      "desc": "录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。",
       "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
+      "ending": "礼物工坊完成奖励结算，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "christmas-beach-treasure",
       "entry": "christmas-workshop-fast/index.html",
       "zip": "下载包/christmas-workshop-fast.zip",
       "readme": "christmas-workshop-fast/README.md",
-      "htmlBytes": 4976969,
-      "htmlSha256": "fdb7e7200a76956fa28a8d868241110e12fa717240895aceed561857d5eb5c14",
-      "zipBytes": 4033646,
-      "zipSha256": "7a0da806ec78070d50f4506154b677bf18dfccaa224ee6e7d5dc134735ed7c17",
+      "htmlBytes": 3993737,
+      "htmlSha256": "0201a12b2ed24701d7d3de52f99089d6f3deda5674f1330487028f62d873e6e5",
+      "zipBytes": 3193721,
+      "zipSha256": "a13b0029d0d60c2cd14c44a4f81f2a2cc791baae67e535de128593236ec5d600",
       "previewSha256": "de3bbf5015728ff76a030f4537d5029875f3b757b281cd9240e2c787c2479b99",
       "audio": {
         "backgroundMusic": true,
@@ -4256,7 +5542,7 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9,
         "delivery": "inlined",
         "noRuntimeAudioRequests": true,
@@ -4269,8 +5555,8 @@
         "visibilityFixVerified": "2026-12-07"
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-07",
-      "revision": "bgm20261207-fdb7e7200a",
+      "updated": "2026-12-12",
+      "revision": "finish-0201a12b2ed2",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4286,14 +5572,27 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "cta": "platform-store",
-        "musicMix": true
+        "type": "reward-modal",
+        "title": "Gifts Unlocked!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "stars",
+        "theme": [
+          "#f0acaa",
+          "#347966",
+          "#ffb944",
+          "#d8f6e6",
+          "#163229",
+          "#ff8b75"
+        ],
+        "hold": true
       },
       "recordingSeconds": 19.68,
-      "siteUrl": "https://playable-684.pages.dev/christmas-workshop-fast/?v=bgm20261207-fdb7e7200a"
+      "siteUrl": "https://playable-684.pages.dev/christmas-workshop-fast/?v=finish-0201a12b2ed2",
+      "remainingBudgetBytes": 1006263
     },
     {
       "id": "christmas-coast-mix",
@@ -4305,15 +5604,15 @@
       "image": "preview.webp",
       "desc": "开局用饮料和点心补满中心面团外圈的 18 个空格，保持 12 个可合成面团居中。",
       "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
+      "ending": "海岸合成结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "christmas-coast-merge",
       "entry": "christmas-coast-mix/index.html",
       "zip": "下载包/christmas-coast-mix.zip",
       "readme": "christmas-coast-mix/README.md",
-      "htmlBytes": 3968199,
-      "htmlSha256": "9225deaf8f00874fd08af47919491abe65f743986a2596cab1c7a93e773eac56",
-      "zipBytes": 3153284,
-      "zipSha256": "04e483eb837063c5b0c9397356c5dad836b66d18dd8f692aa028171300227747",
+      "htmlBytes": 2978775,
+      "htmlSha256": "84d277c29ea3ca172c5004466227d80feeb0059d173173ef917422110dbb5601",
+      "zipBytes": 2329072,
+      "zipSha256": "9ef994b163be370386b3a1c20e514ff75535e201c53645584f53c2e39dfd3cd4",
       "previewSha256": "5d23ec965b8bdcff1bdf19f4a5ef6b4b58bfdaa2f24d7271ccade423d2f5cc57",
       "audio": {
         "backgroundMusic": true,
@@ -4323,7 +5622,7 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9,
         "effectsLibrary": "M6",
         "effects": {
@@ -4348,7 +5647,7 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-12",
-      "revision": "view-20261212-9225deaf8f",
+      "revision": "finish-84d277c29ea3",
       "displayMode": "fullscreen",
       "locale": "en",
       "controls": {
@@ -4364,15 +5663,27 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "cta": "platform-store",
-        "musicMix": true
+        "type": "reward-modal",
+        "title": "Merge Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "bubbles",
+        "theme": [
+          "#7de8e4",
+          "#3572b5",
+          "#ff7862",
+          "#d9f5f5",
+          "#10323c",
+          "#ffda3d"
+        ],
+        "hold": true
       },
       "recordingSeconds": 22.97,
-      "siteUrl": "https://playable-684.pages.dev/christmas-coast-mix/?v=view-20261212-9225deaf8f",
-      "remainingBudgetBytes": 1031801,
+      "siteUrl": "https://playable-684.pages.dev/christmas-coast-mix/?v=finish-84d277c29ea3",
+      "remainingBudgetBytes": 2021225,
       "feedbackFixDate": "2026-12-12",
       "layout": {
         "scrollbars": false,
@@ -4394,16 +5705,16 @@
       "image": "preview.webp",
       "desc": "760660 v4 录屏版。保留四个真实订单、八次食材合成、560 金币完整到账，以及 v3 的 Sera/Zoey 构图调整。隐藏教学遮挡和底部空栏，棋盘保持原始等比格位。动作按 1.3 倍速运行，每次新产物留出识别时间。 使用与前七款相同的 Suno Cozy Christmas Swing AAC，1.3 倍速、保持音高；同一套采样合成音，收款音降低音量。视频 CTA 以 1.3 倍速播放，原声与 BGM 连续混合，最后 0.9 秒淡出。",
       "operation": "Space 自动演示，Backspace 重试。",
-      "ending": "四单完成、560 金币到账后进入视频 CTA，配乐连续混音并淡出。",
+      "ending": "四单完成且 560 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "derivedFrom": "christmas-cookie-orders",
       "entry": "christmas-cookie-fast/index.html",
       "zip": "下载包/christmas-cookie-fast.zip",
       "readme": "christmas-cookie-fast/README.md",
-      "htmlBytes": 2359417,
-      "htmlSha256": "6d8d5de8b482b3456ca1dd25718563488ed5d69bd7add3568a9ed340c46e56e3",
-      "zipBytes": 2363267,
-      "zipSha256": "f9428740e46148eaaa8687cd29874c5437bb25242fbd2144f44ed64e831a1286",
-      "previewSha256": "58645a5fc2185fae75b9c0598bb1d35de4b24a2dadbff43009b27cc652ffd358",
+      "htmlBytes": 1378272,
+      "htmlSha256": "9a6a1dfda2fb586e201bac20be833311f094365cfc64e33af8c26c54518e36e6",
+      "zipBytes": 1221541,
+      "zipSha256": "66ac4506e78a6cd1333c6916092cf497f86358a295429ff4de1a89f09389a48b",
+      "previewSha256": "14801ab1f5bf5a31bc5dce1ec6f10b18644cf4d3af84a5e9102929ab81cba451",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4412,12 +5723,12 @@
         "theme": "Cozy Christmas Swing",
         "sharedFile": "media/cozy-christmas-swing.m4a",
         "tempoRatio": 1.3,
-        "continueThroughCta": true,
+        "continueThroughCta": false,
         "fadeOutSeconds": 0.9
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-01",
-      "revision": "doublecoin20261207-6d8d5de8b4",
+      "updated": "2026-12-12",
+      "revision": "finish-9a6a1dfda2fb",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4433,17 +5744,29 @@
         }
       },
       "brandEndcard": {
-        "type": "video",
-        "playbackRate": 1.3,
-        "sourceSeconds": 4,
-        "transition": "gold-iris",
-        "musicMix": true,
-        "cta": "platform-store"
+        "type": "reward-modal",
+        "title": "Cookies Ready!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "snow",
+        "theme": [
+          "#ffe4ba",
+          "#e8795b",
+          "#ffb375",
+          "#fff9e6",
+          "#7c311c",
+          "#6fdfb9"
+        ],
+        "hold": true
       },
       "recordingSeconds": 20.16,
       "recordingCover": "christmas-cookie-fast/cover.jpg",
-      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-fast/?v=doublecoin20261207-6d8d5de8b4",
-      "headerCoinTier": 2
+      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-fast/?v=finish-9a6a1dfda2fb",
+      "headerCoinTier": 2,
+      "remainingBudgetBytes": 3621728
     },
     {
       "id": "island-orders",
@@ -4462,13 +5785,13 @@
         "No BGM"
       ],
       "operation": "Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.",
-      "ending": "All orders served. The reward card shows 480 coins and a DOWNLOAD button. Only a deliberate tap opens the store.",
+      "ending": "三份订单完成且 480 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Foodstars M02 board-order gameplay; adapted JJ artwork and two-product orders",
       "entry": "island-orders/index.html",
       "zip": "下载包/island-orders.zip",
       "readme": "island-orders/README.md",
-      "htmlBytes": 2959414,
-      "zipBytes": 2386920,
+      "htmlBytes": 2959455,
+      "zipBytes": 2331741,
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4496,11 +5819,11 @@
         "musicGain": 0.5
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "a56a070c563c36ee5312107ed95da3f00037d3461522f22abb435e66e3a50272",
-      "zipSha256": "42fc4e83a34dc2d133018adc7364b7fbeab03b9d0ebc057ca08f4371700a24e0",
+      "htmlSha256": "d6eea3280f167b37a6dfe562bc5a94ebbedd8afe76ab2192ce2f22523144f3ff",
+      "zipSha256": "18ccd515fab25d75760a9a1beb01b6d8e5a18917bd9c01000bfc428bcbea72d3",
       "previewSha256": "0c99ef0cc30516793b45b842d8a3aa2675e5289f49d5bbc26216f75a7c443424",
       "updated": "2026-12-12",
-      "revision": "served-20261212-a56a070c56",
+      "revision": "finish-d6eea3280f16",
       "displayMode": "portrait-adaptive",
       "locale": "en",
       "controls": {
@@ -4517,8 +5840,8 @@
       },
       "qualityStatus": "rebuilt-core-sample",
       "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf",
-      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=served-20261212-a56a070c56",
-      "remainingBudgetBytes": 2040586,
+      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=finish-d6eea3280f16",
+      "remainingBudgetBytes": 2040545,
       "feedbackFixDate": "2026-12-12",
       "layout": {
         "bottomMarginAt720px": 18,
@@ -4531,11 +5854,24 @@
         }
       },
       "brandEndcard": {
-        "type": "reward-modal",
-        "cta": "DOWNLOAD",
         "trigger": "success-after-last-coin",
+        "type": "reward-modal",
+        "title": "All Orders Served!",
+        "cta": "DOWNLOAD",
         "store": "platform-store",
-        "mraid": true
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "wave",
+        "theme": [
+          "#f9dd84",
+          "#3faeb2",
+          "#ed5a47",
+          "#fff3cf",
+          "#173233",
+          "#50e477"
+        ],
+        "hold": true
       }
     },
     {
@@ -4556,13 +5892,13 @@
         "Offline"
       ],
       "operation": "点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。",
-      "ending": "三单共360金币到达钱包后显示Christmas Magic并保持，可重玩。",
+      "ending": "三份订单完成且 360 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Hotel Legacy P18 / 90c591b8ebd608da728414f529422506-202；采用JJ资源独立实现",
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 4181540,
-      "zipBytes": 3278342,
+      "htmlBytes": 4267736,
+      "zipBytes": 3261159,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -4613,12 +5949,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "33b6e44370c333b5776caf6653bf270e25d4d3f9535403ad6dfdf249dcff8101",
-      "zipSha256": "3b5de86a73ca88e7a86a5e1647541f740df2d5b0f5f837bcd54a107d2b9b2596",
-      "revision": "view-20261212-33b6e44370",
+      "htmlSha256": "9939cd9959e6287d495162aee45b1d855e38b96c6608c8740aab9fa15a4008ab",
+      "zipSha256": "0e9a7ffde9047c10c5db3eeaa07c46166b4794a64c5b34e23eee67d2140dcd31",
+      "revision": "finish-9939cd9959e6",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=view-20261212-33b6e44370",
-      "remainingBudgetBytes": 818460,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=finish-9939cd9959e6",
+      "remainingBudgetBytes": 732264,
       "orderLevels": [
         3,
         7,
@@ -4689,6 +6025,25 @@
         "bytes": 416587,
         "gesture": "idle loop, no visible hands",
         "framing": "chest-up"
+      },
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Orders Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "snow",
+        "theme": [
+          "#7ee2d5",
+          "#087879",
+          "#ffb331",
+          "#fff3d6",
+          "#105851",
+          "#ffab64"
+        ],
+        "hold": true
       }
     },
     {
@@ -4728,17 +6083,17 @@
         "AUTO PLAY"
       ],
       "operation": "拖动同级物品合成，把原料投入厨具加工；物品点击只选中，移动/交换/合并和食材入锅都需拖动；点空格取消选中；完成后点厨具取菜，单击齐备商品或订单提交两件商品。打开Ice Box按发光格和手指取出两口锅，2/2后点Close回到棋盘继续合成；可提前关闭并重新打开接着取。Space控制自动演示，Backspace重试；手机单指长按650毫秒控制演示，双指长按重试。",
-      "ending": "完成三单后显示Keep cooking!，可PLAY NOW或重玩。",
+      "ending": "三份烹饪订单完成且奖励到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "用户MuMu实录 Juicy Journey(10).mp4 · 1080×1920 · 30fps逐帧参考",
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 3883382,
-      "zipBytes": 3019545,
-      "htmlSha256": "8c3a64b28754c5246a595d1573f7c64404d83767c9f0d408e5e24bfbaf154e64",
-      "zipSha256": "bc5c96196401e19ba2cdfb0e4d23dce3ec3d3d86a665bf0ebe837e9a572b58a0",
-      "updated": "2026-12-08",
-      "revision": "hints20261208-8c3a64b287",
+      "htmlBytes": 3960533,
+      "zipBytes": 2999368,
+      "htmlSha256": "8fa5e3cf698c49384d2718451f8f20511f56246ae784256cec71cc1242f6f233",
+      "zipSha256": "8f916a616b1a5516b9898d0334a702b535180481d0e43ed35d4046fb8410ccb7",
+      "updated": "2026-12-12",
+      "revision": "finish-8fa5e3cf698c",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": true,
@@ -4760,7 +6115,7 @@
         "retryWaitsForGesture": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=hints20261208-8c3a64b287",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=finish-8fa5e3cf698c",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,
@@ -4830,6 +6185,27 @@
         "selectedOnlyCornerFrame": true,
         "hideEmptyItemDetails": true,
         "generatorTapSelectsAndShowsCharges": true
+      },
+      "previewSha256": "e8e63bf70b2d0f133a70af9ac52a2a2ce6c413d6f6580bfc23bdcfec8d9561f0",
+      "remainingBudgetBytes": 1039467,
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Orders Served!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "burst",
+        "theme": [
+          "#ffc687",
+          "#b95d47",
+          "#2aa787",
+          "#fff1d2",
+          "#38251c",
+          "#ffd73e"
+        ],
+        "hold": true
       }
     },
     {
@@ -4849,19 +6225,19 @@
         "Zoom"
       ],
       "operation": "Preview the puppy, then shuffle and sort 1,024 gems through the 100-slot belt.",
-      "ending": "Restore the complete puppy. A full belt with no matching open socket fails.",
+      "ending": "像素拼图结算，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Original 32 by 32 pixel puppy PNG",
       "entry": "pixel-sort/index.html",
       "zip": "下载包/pixel-sort.zip",
       "readme": "pixel-sort/README.md",
-      "htmlBytes": 3153477,
-      "zipBytes": 2449399,
-      "htmlSha256": "4dd8bde186a5b467cb3552c689063208834cd8f638a8728a7afb495f10c6574b",
-      "zipSha256": "844923f9f84b3d71cabc0f177abeff5648f8c105bb5dec0f407925965acaf322",
+      "htmlBytes": 3219216,
+      "zipBytes": 2416407,
+      "htmlSha256": "2ea0804114b955fdc1d7d64428388e698cda056e729318401220d6f803c44d06",
+      "zipSha256": "919819b7dcc2e0765ff08211e7f9b3df40d2571ebdc2be63c49066a798eb5bbb",
       "previewSha256": "65848efb43d3eed2cec3a51ab70bae2015c03986dedcbc0362a0cb81da1bb813",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-08",
-      "revision": "pixel-puppy-4dd8bde186",
+      "updated": "2026-12-12",
+      "revision": "finish-2ea0804114b9",
       "displayMode": "responsive",
       "locale": "en",
       "audio": {
@@ -4886,6 +6262,27 @@
         "initiallyCorrectPixels": 0,
         "modules": 89,
         "beltCapacity": 100
+      },
+      "remainingBudgetBytes": 1780784,
+      "siteUrl": "https://playable-684.pages.dev/pixel-sort/?v=finish-2ea0804114b9",
+      "brandEndcard": {
+        "type": "reward-modal",
+        "title": "Puppy Complete!",
+        "cta": "DOWNLOAD",
+        "store": "platform-store",
+        "mraid": true,
+        "widthRatio": 0.618,
+        "logoWidthRatio": 0.49,
+        "decor": "tiles",
+        "theme": [
+          "#b4b9ff",
+          "#6f59b1",
+          "#ff9c45",
+          "#e4f0ff",
+          "#232342",
+          "#63e880"
+        ],
+        "hold": true
       }
     }
   ],

@@ -1,5 +1,9 @@
 # Island Orders
 
+## 2026-12-12 · All Orders Served!
+
+三份订单完成且 480 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
+
 Independent Juicy Journey portrait merge playable, rebuilt 2026-12-01 from the M02 board-order reference.
 
 Drag two identical same-level items together to create one upgraded product. Each of the three customers requests two products; all six requested products are absent at the start. Double-tap a requested finished product to deliver both, tap the ready order, or drag a requested product onto its customer. Unrelated products cannot be dropped into an order. Finished products are highlighted on the board and checked on the order card.

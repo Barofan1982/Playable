@@ -1,0 +1,135 @@
+<!-- jj-finish:start -->
+<style>
+@font-face{font-family:JJFinal;src:url("@FONT") format("woff");font-display:swap}
+@HIDE
+html.jj-finished #jj-game-logo,html.jj-finished #hand,html.jj-finished #guideHand{visibility:hidden!important}
+</style>
+<script>
+(()=>{
+'use strict';
+const theme=@THEME;
+const read=()=>@READ;
+const reward=()=>@REWARD;
+const doc=document,win=window;
+let host,sub,backdrop,since=0,visible=false,last='',count=0,played=false;
+const inputs=new WeakSet();
+function listen(w){
+ try{
+  if(!w||inputs.has(w.document))return;
+  inputs.add(w.document);
+  for(const key of ['pointerdown','touchstart','keydown','mousedown']) w.addEventListener(key,e=>{
+    if(!visible&&e.isTrusted)played=true;
+  },{capture:true,passive:true});
+ }catch{}
+}
+listen(win);
+for(const frame of doc.querySelectorAll('iframe')){
+ const prep=()=>{
+  listen(frame.contentWindow);
+  // The playable's top window owns the end dialog, not the nested Cocos canvas.
+  let tries=0;
+  function configure(){
+   try{
+    const w=frame.contentWindow;
+    if(w?.cc?.view&&w.cc.game?.canvas&&w.__JJ?.ready){
+     w.cc.view.enableAutoFullScreen?.(false);
+     w.cc.screen?.disableAutoFullScreen?.(w.cc.game.frame);
+    }else if(++tries<90)setTimeout(configure,160);
+   }catch{}
+  }
+  configure();
+ };
+ prep();frame.addEventListener('load',prep);
+}
+@ROUTE
+function build(){
+ host=doc.createElement('div');
+ host.id='jj-finish';
+ host.style.cssText='position:fixed!important;inset:0!important;z-index:2147483647!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;max-width:none!important;max-height:none!important;width:100%!important;height:100%!important;overflow:hidden!important;pointer-events:auto!important;transform:none!important;display:grid!important;place-items:center!important;isolation:isolate!important;touch-action:manipulation!important';
+ sub=host.attachShadow({mode:'open'});
+ sub.innerHTML=`<style>
+ *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+ .veil{position:absolute;inset:0;display:grid;place-items:center;background:#08162d9e;animation:dim .26s ease both}
+ section{position:relative;display:block;box-sizing:border-box;line-height:1;width:34em;margin-top:3.2em;text-align:center;letter-spacing:0;font-family:JJFinal,'Trebuchet MS',sans-serif;font-weight:400;color:var(--ink);border-radius:3.25em;padding:.64em;background:linear-gradient(175deg,#fffadc 0,var(--rim) 44% 80%,#fbb957);box-shadow:0 .53em 0 #824725,0 1.6em 3.7em #09152e69;animation:present .4s cubic-bezier(.2,.8,.28,1.14) both}
+ .logo{position:absolute;z-index:3;pointer-events:none;top:-3.95em;left:25.5%;width:49%;height:8.7em;object-fit:contain;filter:drop-shadow(0 .28em .14em #54275355)}
+ article{position:relative;border-radius:2.68em;overflow:hidden;background:linear-gradient(#fff 28%,var(--paper));box-shadow:inset 0 0 0 .27em #fffce6;padding-bottom:2.1em}
+ .scene{height:16.8em;overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 90%,#ffffffb0,transparent 64%),linear-gradient(var(--sky),var(--sea));border-bottom:.26em solid #fff8dc}
+ .scene:before,.scene:after{content:"";position:absolute;inset:0}
+ .scene:before{background:repeating-conic-gradient(from -9deg at 50% 74%,#fff3 0 9deg,transparent 10deg 24deg)}
+ .wave .scene:before{background:radial-gradient(ellipse at bottom,#ffffffe0 18%,#ffffff33 20% 36%,transparent 38%) 15% bottom/8em 4em repeat-x,radial-gradient(ellipse at bottom,#ffffff55 0 34%,transparent 37%) 0 bottom/7em 6em repeat-x}
+ .bubbles .scene:before,.snow .scene:before{background:radial-gradient(circle at 46% 34%,#fff9 .19em,transparent .28em) 0 0/4.7em 4.2em,radial-gradient(circle at 15% 52%,#fff4 .32em,transparent .42em) 0 0/6.6em 5.5em}
+ .bubbles .scene:after{background:radial-gradient(circle at 36% 36%,transparent 1em,#fff5 1.09em,transparent 1.31em) -2em 0/7.1em 6.4em}
+ .tiles .scene:before{opacity:.55;transform:rotate(-12deg) scale(1.4);background:conic-gradient(#fff3 25%,transparent 0 50%,#fff3 0 75%,transparent 0) 0 0/4.3em 4.3em}
+ .petals .scene:before{background:radial-gradient(ellipse at center,#fff7 0 22%,transparent 25%) 0 0/6em 3em;transform:rotate(-38deg) scale(1.6)}
+ .snow .scene:after{inset:79% -10% -19%;border-radius:55% 50% 0 0;background:#fff9}
+ .scene img{position:absolute;bottom:1.08em;z-index:1;width:8.8em;height:8.8em;object-fit:contain;filter:drop-shadow(0 .42em .24em #45220950)}
+ .scene img:first-child{left:2.8em;transform:rotate(-11deg)}
+ .scene img:nth-child(2){left:calc(50% - 6.05em);width:12.1em;height:12.1em;bottom:.33em;z-index:2;animation:lift .45s .11s ease-out both}
+ .pixel-sort .scene img:nth-child(2){image-rendering:pixelated;clip-path:circle(49%);border-radius:50%}
+ .scene img:nth-child(3){right:2.8em;transform:rotate(11deg)}
+ i{position:absolute;display:block;width:1.55em;height:2.1em;background:#fffbd1;clip-path:polygon(50% 0,63% 36%,100% 50%,64% 61%,50% 100%,36% 61%,0 50%,36% 36%);animation:glint 1.75s ease-in-out infinite alternate}
+ .stars i{clip-path:polygon(50% 0,65% 35%,100% 38%,74% 63%,81% 100%,50% 81%,19% 100%,26% 63%,0 38%,35% 35%)}
+ h2{font:inherit;font-size:2.97em;line-height:1.13;margin:.51em auto .4em;width:94%;white-space:nowrap}
+ .coins{margin:0 auto 1.3em;display:flex;width:max-content;align-items:center;gap:.4em;padding:.1em 1.5em;background:#ffe5a4;border-radius:4em;box-shadow:inset 0 .17em .26em #b7784144,0 .18em #fff}
+ .coins[hidden]{display:none}.coins img{height:3.7em;width:3.7em;object-fit:contain}.coins span{color:#804517;font-size:2.8em}
+ button{display:block;position:relative;margin:.47em auto 0;overflow:hidden;cursor:pointer;touch-action:manipulation;appearance:none;border:.12em solid #fffee7;border-radius:1.4em;width:82%;height:2.18em;min-height:44px;color:#132e30;font:inherit;font-size:3.08em;letter-spacing:.01em;background:linear-gradient(#ffffff60,transparent 47%,#212d380f 49%,transparent),var(--button);box-shadow:inset 0 .09em #ffffff9e,inset 0 -.13em #0c412533,0 .17em #183a389e,0 .26em .3em #42221f45}
+ button:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff7 50%,transparent 63%);animation:sweep 3.4s .4s infinite both}
+ button:active{transform:translateY(.09em)}
+ @keyframes dim{from{background:transparent}}@keyframes present{from{transform:translateY(1em) scale(.94);opacity:.75}to{transform:none;opacity:1}}
+ @keyframes lift{from{transform:translateY(1em);opacity:.75}to{transform:none;opacity:1}}
+ @keyframes glint{to{transform:scale(.58);opacity:.5}}@keyframes sweep{0%{transform:translateX(-110%)}34%,100%{transform:translateX(110%)}}
+ @media(prefers-reduced-motion:reduce){*,button:after{animation:none!important}}
+ </style><div class="veil"><section role="dialog" aria-modal="true" aria-labelledby="label" class="${theme.decor} ${theme.id}">
+ <img class="logo" src="@LOGO" alt="Juicy Journey">
+ <article><div class="scene" aria-hidden="true"><img src="@L"><img src="@M"><img src="@R">
+ <i style="left:10%;top:20%"></i><i style="left:22%;top:32%;animation-delay:-1s"></i><i style="right:9%;top:32%;animation-delay:-.4s"></i><i style="right:19%;top:12%;animation-delay:-1.2s"></i></div>
+ <h2 id="label"></h2><div class="coins" hidden><img src="@COIN" alt="Coins"><span></span></div>
+ <button type="button">DOWNLOAD</button></article></section></div>`;
+ for(const key of ['sky','sea','paper','ink','rim','button'])host.style.setProperty('--'+key,theme[key]);
+ doc.body.appendChild(host);
+ for(const evt of ['pointerdown','pointerup','touchstart','touchend','click'])host.addEventListener(evt,e=>e.stopPropagation());
+ bindIslandEndcard(sub.querySelector('button'),()=>visible && played && !doc.hidden && performance.now()-since>=420);
+}
+function size(){
+ if(!visible)return;
+ const card=sub.querySelector('section'),title=sub.querySelector('h2');
+ card.style.fontSize=Math.min(host.clientWidth*.618/34,host.clientHeight*.0173,Math.max(5.64,host.clientHeight*.010225),12)+'px';
+ title.style.fontSize='2.97em';
+ if(title.scrollWidth>title.clientWidth)title.style.fontSize=(2.94*title.clientWidth/title.scrollWidth)+'em';
+}
+function poll(){
+ const value=read();
+ if(!value){
+   last='';due=0;
+   if(visible){visible=false;doc.documentElement.classList.remove('jj-finished');backdrop?.remove();backdrop=null;host.remove();host=null;sub=null}
+   return;
+ }
+ if(visible||doc.hidden)return;
+ if(value!==last){last=value;due=performance.now()+@DELAY}
+ if(performance.now()<due)return;
+ played=played||navigator.userActivation?.hasBeenActive===true;
+ // The previous video/poster player blanked the paused Cocos canvas.
+ // Keep that frozen frame underneath the scrim without restarting the engine.
+ try{
+  const engine=doc.querySelector('#engine');
+  if(engine&&doc.fullscreenElement===engine)doc.exitFullscreen().catch(()=>{});
+  const scene=engine?.contentDocument;
+  if(scene?.querySelector('canvas')){
+   backdrop=scene.createElement('style');
+   backdrop.textContent='canvas[style*="visibility: hidden"]{visibility:visible!important}';
+   scene.head.appendChild(backdrop);
+  }
+ }catch{}
+ visible=true;count++;since=performance.now();build();doc.documentElement.classList.add('jj-finished');
+ sub.querySelector('h2').textContent=value==='failure'?'So Close!':theme.title;
+ const n=value==='failure'?0:Number(reward());
+ if(n>0&&Number.isFinite(n)){sub.querySelector('.coins').hidden=false;sub.querySelector('span').textContent='+'+n.toLocaleString('en-US')}
+ size();doc.fonts?.load('20px JJFinal').then(size,()=>{});
+}
+let due=0;
+window.__jjFinishCard={state:()=>({id:theme.id,visible,count,kind:last})};
+addEventListener('resize',size);doc.addEventListener('jj:result',poll);
+setInterval(poll,120);
+})();
+</script>
+<!-- jj-finish:end -->

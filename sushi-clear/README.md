@@ -1,11 +1,15 @@
 # Sushi Clear
 
+## 2026-12-12 · Sushi Cleared!
+
+原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
+
 <!-- jj-20261130 -->
 ## 当前版本 · 2026-11-30
 
 电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 
 <!-- /jj-20261130 -->
 

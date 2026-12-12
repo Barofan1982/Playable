@@ -1,5 +1,9 @@
 # Juicy Journey — Rainbow Block Rush
 
+## 2026-12-12 · Wall Cleared!
+
+墙面清空或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
+
 <!-- jj-20261130 -->
 ## 当前版本 · 2026-11-30
 

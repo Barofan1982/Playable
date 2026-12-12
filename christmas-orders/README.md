@@ -1,5 +1,9 @@
 # Christmas Orders · Juicy Journey
 
+## 2026-12-12 · Orders Served!
+
+三份订单完成且 360 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
+
 独立圣诞订单合成试玩。参考Hotel Legacy P18的三顾客、生成物品、合成升级与交单节奏，采用Juicy Journey本地圣诞资源重新实现互动，不播放原广告视频。
 
 ## 操作

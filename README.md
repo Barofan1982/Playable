@@ -5,11 +5,15 @@
 
 电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-26 款使用圣诞静态海报和金色光圈。圣诞宝箱、礼物工坊和海岸合成在各自的成品或奖励展示完成后播放内嵌的圣诞 CTA 视频。三款在线共用 Suno《Cozy Christmas Swing》的 AAC 配乐。七款圣诞录屏版本统一使用 1.3 倍速 Suno 配乐与合成短音，音乐延续至加速视频 CTA，最后 0.9 秒淡出。水果山谷录屏版精简为 14 次投放，寿司棋子更换为节日元素。重建圣诞合成衍生版用 `python 维护工具/christmas-merge/build.py`，宝箱、沙滩和海岸三款衍生版用 `python 维护工具/christmas-merge/winter-coast.py`，其他样本重新构建后用 `python 维护工具/hidden-controls/migrate.py 样本目录名` 恢复当前操作，再刷新预览与归档。
+80 款在本局结束后显示对应主题的下载弹窗。标准竖屏卡片宽约 61.8%，Logo 宽为卡片的 49%。横屏和小屏会为按钮保留触控空间。玩家点击 DOWNLOAD 后才打开对应商店。中间关卡仍可继续，持续经营类以最后一项扩建完成为结算点。
+
+姜饼试玩按引导进行三次合成和两次交付。金币到账且显示 2,000 后再结算。
+
+重新构建单款 HTML 后、更新首页和 ZIP 前，运行 python 维护工具/finish-cards/apply.py 样例目录名。详见[弹窗说明](维护工具/finish-cards/README.md)。
 
 <!-- /jj-20261130 -->
 
-更新：2026 年 12 月 7 日。
+更新于 2026 年 12 月 12 日。
 
 仓库：[Barofan1982/Playable](https://github.com/Barofan1982/Playable)。
 
@@ -96,7 +100,7 @@
 | [圣诞配对烹饪](christmas-dinner-match/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-dinner-match/README.md) |
 | [圣诞石牌连锁](christmas-tree-tiles/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-tree-tiles/README.md) |
 | [圣诞水果山谷](christmas-orchard/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-orchard/README.md) |
-| [姜饼试玩](christmas-gingerbread/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-gingerbread/README.md) |
+| [姜饼试玩](christmas-gingerbread/index.html) | 合成 | 跟随手势合成三次，分别点交两个满级成品。Space 自动演示，Backspace 重试。 | [说明](christmas-gingerbread/README.md) |
 | [圣诞宝箱加速版](christmas-treasure-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-treasure-fast/README.md) |
 | [圣诞工坊加速版](christmas-workshop-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-workshop-fast/README.md) |
 | [圣诞海岸混音版](christmas-coast-mix/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-coast-mix/README.md) |
@@ -131,7 +135,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 逐行转动玉米圆环，对齐颜色，再沿同色连线拖动消除，变成爆米花。 支持 AUTO PLAY 自动操作、暂停继续及手动重试。
 
 - 操作：左右拖动一个圆环；沿对齐的同色连线拖动。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：Good Job!；可重玩或继续消除。
+- 结尾：玉米连线消除达标，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](corn/README.md)
 
 ### 饮料摊经营
@@ -139,7 +143,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 控制角色取饮料、搬运、服务顾客、收款，再升级机器和扩建第二个柜台。 主角使用 Sera 造型，货物和现金随身搬运，抵达购买点后逐叠付款。 Sera 采用交替抬脚、弯膝和反向摆臂，背货时继续走路，停下后回到站姿。 支持 AUTO PLAY 自动操作、暂停继续及手动重试。
 
 - 操作：按住画面拖动控制移动；电脑也可用方向键或 WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：达成目标后可继续经营或重新开始。
+- 结尾：饮料摊完成经营目标，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](market/README.md)
 
 ### 俄罗斯方块
@@ -147,7 +151,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 随机出块，旋转和选择落点。只有整排填满才消除，持续清理初始彩虹墙。 支持 AUTO PLAY 自动操作、暂停继续及手动重试。
 
 - 操作：左右拖动选择落点，松手下落；ROTATE 旋转，DROP 落下。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：清空初始墙面后可进入下一面；堆到顶部会提示失败重试。
+- 结尾：墙面清空或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](block/README.md)
 
 ### 公主蝴蝶拼图
@@ -155,7 +159,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 两阶段补齐 24 块拼图，底部左右滑动选择全部待拼块，完成后播放蝴蝶动画。
 
 - 操作：左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：蝴蝶动画播放完后保持最后一帧，手动 RETRY 才重开。
+- 结尾：蝴蝶揭晓动画播放完毕，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](jigsaw/README.md)
 
 ### 雨夜撑伞拼图
@@ -163,7 +167,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 使用撑伞人物图片完成两阶段拼图，结尾呈现雨线、伞面水花、滴水和地面涟漪。
 
 - 操作：左右浏览全部拼片，向上或斜向拖曳提片；AUTO SOLVE 支持暂停、继续；完成后保持最后一帧。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：约 6 秒雨景动画后定格，手动 RETRY 才重开。
+- 结尾：雨景拼图揭晓后，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](rain-jigsaw/README.md)
 
 ### 海岛配对烹饪
@@ -171,7 +175,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 将相同食材拖到一起消除，获得烤箱、食材篮和烤架奖励，清空 91 格露出海岛人物图。
 
 - 操作：把一个食材拖到另一个相同食材上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：随消除逐步露出圣诞合影，清盘后金色光圈展开至完整海报。
+- 结尾：所有食材清盘，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](merge-cook/README.md)
 
 ### 饮品发射合并
@@ -179,7 +183,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 左右选位、松手发射，杯子紧凑错列，同级磁吸范围恢复并扩大 30%，相互传力，合成后继承惯性继续滑行，最终水果壶交付订单。
 
 - 操作：左右拖动选择位置，松手发射；同级进入范围后磁吸合成并继续滑行，NEXT 预览下一杯。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成一个订单后保持 Good Job!；可继续合并或手动重试，越线有失败提示。
+- 结尾：饮品完成交付，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](drink-merge/README.md)
 
 ### 寿司传送带
@@ -187,7 +191,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 五列随机食材按前端同类组出料，厨师加工后逐份交付；8 位顾客随机入座，完成 52 单，顶部头像、订单和进度分开显示。 中央主厨固定使用用户提供的 Sera 立绘，开局、加工和重试均保持同一角色。
 
 - 操作：点击一列前端连续同类食材。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成 52 单后 Good Job! 定格，手动 RETRY 重开；50 格满且无法供餐有失败重试。
+- 结尾：寿司订单结算完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](sushi-belt/README.md)
 
 ### 洗衣房寻物
@@ -195,7 +199,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 十件物品统一使用同一视角，按架板、台面和篮沿摆放，保留前景遮挡。找齐后显示 Good Job! 并保持最后画面。
 
 - 操作：点击找齐五类各两件；HINT 提示位置，AUTO PLAY 每秒收集一件。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：找齐 10 件后 Good Job! 定格；只有手动点击 RETRY 才重新开始。
+- 结尾：找齐十件物品，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](hidden-laundry/README.md)
 
 ### 杯子泡泡射击
@@ -203,7 +207,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 在海上木桥瞄准发射彩色杯子，切换三杯备选；同色成组消除，失去连接的杯子弹起滚落，逐段清空心形与菱形盘面。
 
 - 操作：按住拖动瞄准，松开发射；点击发射圈或 SWAP 切换杯子。 已消失颜色自动舍弃并补杯。 自动演示遇到遮挡会继续落杯，不因缺少同色落点停止。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：全部清空后 Good Job! 保持最后画面；手动 RETRY 重开，满桥提示失败。
+- 结尾：本局射击结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](cup-shooter/README.md)
 
 ### 海岛酒店经营
@@ -211,7 +215,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 首桌 60、两趟搬钱开局；经历 10 项建设，付费雇佣四类收款员与清洁员。泳池入口有实体开门动画，开张资金为 3000，人数与资金进度集中在顶部，开张按钮融入任务栏。 主角使用 Sera 造型，货物和现金随身搬运，抵达购买点后逐叠付款。 Sera 采用交替抬脚、弯膝和反向摆臂，背货时继续走路，停下后回到站姿。
 
 - 操作：拖动、点地或 WASD 移动建设与补货；STAFF 付费雇佣收款员和清洁员。AUTO 完整经营，满足开张条件后可点 OPEN HOTEL。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成前九项建设，筹足 3000、满意人数 110、服务人数 110、住宿 5 次后开张；顶部显示进度，可点 OPEN HOTEL。Good Job! 显示实际满意人数，酒店全景定格，手动 RETRY 重开。
+- 结尾：酒店完成开张，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](hotel-tycoon/README.md)
 
 ### 花店收割经营
@@ -219,7 +223,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 收割、打包、搬运、出售，逐步雇用八位员工；扩建四块花田和两个柜台，最多六路同时售卖，减少库存堆积，开张花卉节。 主角使用 Sera 造型，货物和现金随身搬运，抵达购买点后逐叠付款。 Sera 采用交替抬脚、弯膝和反向摆臂，背货时继续走路，停下后回到站姿。
 
 - 操作：拖动、点地或 WASD 移动，收割并搬花束出售。TEAM 菜单雇工、扩容至六路并行售卖；AUTO 完整经营。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成 17 项建设，满意顾客达到 300 人、金色和蓝色花束各售出 100 束，支付 5,000 现金开张花卉节；Good Job! 最后一帧保持到手动 RETRY。
+- 结尾：花店建设完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](flower-shop/README.md)
 
 ### 海滨双层果汁餐厅
@@ -227,7 +231,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 上下楼经营海滨餐厅：榨汁、搬运、送餐、收钱、清桌，逐步开启三张餐桌和员工。
 
 - 操作：拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成扩建后持续经营，顾客和员工继续工作；手动点击重试。
+- 结尾：完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](seaside-cafe/README.md)
 
 ### 橙汁工厂与人潮
@@ -235,7 +239,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 经营橙汁工厂，搬运玻璃杯到柜台，解锁果实传送带、四条独立队列和多名员工。
 
 - 操作：拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成扩建后持续经营，顾客和员工继续工作；手动点击重试。
+- 结尾：完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](juice-factory/README.md)
 
 ### 汉堡工厂与汽车取餐
@@ -243,7 +247,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 收集奶酪、番茄、肉饼，三种原料齐备才能制作汉堡；解锁三条点餐队列和汽车取餐窗口。
 
 - 操作：拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成扩建后持续经营，顾客和员工继续工作；手动点击重试。
+- 结尾：完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](burger-diner/README.md)
 
 ### 双层温室花店
@@ -251,7 +255,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 快速批量采花与包装，一趟可搬 24 盆、升级后 48 盆；开局两路自动售卖，逐步扩充四路柜台和三片花田。
 
 - 操作：拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成扩建后持续经营，顾客和员工继续工作；手动点击重试。
+- 结尾：完成最后一项扩建并展示 1.75 秒，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](greenhouse-florist/README.md)
 
 ### 货架三件归类
@@ -259,7 +263,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 拖动货架上的商品，每格放齐三个相同商品即可清空。整理全部 16 组，在时间和步数耗尽前完成。
 
 - 操作：拖动商品到货架，三个相同商品清空一格。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](goods-sort/README.md)
 
 ### 落石通道救援
@@ -267,7 +271,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 落石持续从上方逼近。消除相邻同色图块，让 Sera 沿楼梯前进并清除出口的 70 块障碍；落石碰到人物会立即失败。
 
 - 操作：点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](avalanche-rescue/README.md)
 
 ### 水塔排水救援
@@ -275,7 +279,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 消除各列图块来击碎水塔底部八块石板，形成排水口。水位降下后 Sera 脱困；水满或步数耗尽则失败。
 
 - 操作：点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](water-tower/README.md)
 
 ### 彩球机关灭火
@@ -283,7 +287,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 消除绿色叶片积攒水球，充满后点击横杆释放一批水球。完成三轮降温救出 Sera；红色图块会助长火势。
 
 - 操作：点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](ball-fire-rescue/README.md)
 
 ### 双水阀与熔岩救援
@@ -291,7 +295,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 两间连续机关房：先用黄色图块打开清水闸灭火，再放水冷却熔岩形成出路。消除过多红色图块会打开危险闸。
 
 - 操作：点击相邻同色图块操作机关；彩球样本还要点击充满后的横杆。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](water-valve-rescue/README.md)
 
 ### 层叠麻将配对
@@ -299,7 +303,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 按麻将接龙规则配对 68 张牌：上方无遮挡且至少一侧空着才能选择。五次错配、无法配对或时间耗尽会失败。
 
 - 操作：点击两张相同自由牌；上方无遮挡、至少一侧开放。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：成功或失败后直接显示简短提示，最长 0.7 秒结尾动画，保持画面到手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](mahjong-pairs/README.md)
 
 ### 彩色箭头脱困
@@ -307,7 +311,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 两关缠绕解谜：第一关保持 28 条不规则路线，通关后解锁 200 箭头地狱关。密集线路相互嵌套，可放大到 4 倍并拖动、双指缩放；三次碰撞或超时失败。
 
 - 操作：先解开 28 箭头，再挑战 200 箭头；放大、拖动、双指缩放查看路径，三次碰撞失败。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：第一关完成后点击 HELL MODE 进入 200 箭头第二关；最终胜负保留到手动重试当前关，结尾动画 0.7 秒。
+- 结尾：保留第一关的 HELL MODE 入口，第二关通关或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](arrow-escape/README.md)
 
 ### 贴纸杂货店
@@ -315,7 +319,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 把空调、窗户、家具、商品和 Sera 朋友们的 36 张贴纸放进等距杂货店；五个柜子采用已确认设计，瓶罐按层板高度和深度摆入柜内。
 
 - 操作：左右滑动选贴纸，用弯头镊子从下方拖进对应位置；先放货架再摆商品。音乐按钮只控制配乐，操作音效默认有效。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：36 张全部到位后显示 Good Job!，保留完整商店，手动 RETRY 才重开。
+- 结尾：全部贴纸就位，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](sticker-shop/README.md)
 
 ### 同色双点连线
@@ -323,7 +327,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 自由画线连接同色双点，绕开其他点和已经连好的线。六关外围保留完整绕行空间，第一关自动示范使用笔直连线和清晰折线；大画布与字母圆点，划线使用轻短清脆提示音。
 
 - 操作：按住一个点自由画线到同色点；不能碰到不同颜色的点或交叉已有连线。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：全部点对连好即成功；三次碰撞后失败。手动切下一关，最后一关保留画面；自动试玩可连续完成六关。
+- 结尾：六关全部完成或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](dot-link/README.md)
 
 ### 贪吃蛇重力解谜
@@ -331,7 +335,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 吃苹果长身体，绕砖块转身，用身体搭桥；失去支撑时整条蛇一起下落。前七个短关卡，第八关为 121 苹果城堡，167 步完整路线；手机默认放大跟随，支持小地图查看远处。
 
 - 操作：滑动、方向按钮或方向键移动；吃完所有苹果进入旋涡，利用身体留在平台上方保持支撑。第八关手机默认放大，MAP 查看全景、PLAY 返回；拖动小地图查看远处。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：吃完苹果进入出口成功；坠落出界或触碰尖刺失败。支持撤销重试；自动试玩连续完成八关，最后画面保持。
+- 结尾：第八关通关，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](snake-puzzle/README.md)
 
 ### 堆叠合成接单
@@ -339,7 +343,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 两层堆叠原料，可信双原料配方；海鸥、Zuri、Oli、Chloe 依序接单，Sera 仅出现在提交提示层。
 
 - 操作：拖动同类原料合并为备料，集齐两种备料后烹饪并提交四份订单。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成四单后金色光圈展开，圣诞海报定格。
+- 结尾：四份订单完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](stack-merge/README.md)
 
 ### 雪球搭桥竞速
@@ -347,7 +351,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加一份，消耗铺阶上楼。保留正常步行速度和独立放慢的雪球自转；底部 AUTO PLAY 与 RETRY，沉浸式画面无计时、排名和解释文案。
 
 - 操作：按住画面拖动控制 Sera，电脑也可用方向键/WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：先到终点成功；对手先到或失足失败。无倒计时。结果保持，手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](bridge-race/README.md)
 
 ### 柜台员工升级
@@ -355,7 +359,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 在六条柜台队列中取餐、送餐、收款，并在增员与速度升级之间安排支出。Sera 实际搬运餐品和现金，到购买点逐份付款。48 位满意成功，6 位超时离开失败。
 
 - 操作：点击餐厅开始；点击柜台优先处理队列。底部 WORKER / SPEED 购买升级。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：服务48位客人成功；6位离开失败。结果停留直到手动RETRY。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](worker-rush/README.md)
 
 ### 海边牛排烧烤
@@ -363,7 +367,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 三烤位控制熟度，按顾客逐片加酱或禁酱；五单短流程，三次错误失败。
 
 - 操作：点击生肉入烤位，熟透夹到盘子，按订单加酱并出餐。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：满足五单成功；数量、熟度或配料错误累计三次失败。结果保持，手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](steak-grill/README.md)
 
 ### 火锅配餐
@@ -371,7 +375,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 按顾客点单把食材加入网篮，煮熟提起，添加正确蘸酱再提交。夹生、过火、错配料或错酱累计三次失败，五单完成成功。
 
 - 操作：点击食材加入网篮；点击锅开始煮，绿圈熟透后点提篮；选黄酱或红酱，点击订单提交。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成五单成功，三次错误失败；保持最终场景，手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](hot-pot/README.md)
 
 ### 食材分拣订单
@@ -379,7 +383,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 九盘逐层分拣立体食物，为游戏内客人配齐双物料订单。四格备餐区和后层遮挡带来顺序策略；三关约49秒自动演示。
 
 - 操作：点击餐盘的顶层物料，配齐当前双物料订单。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：完成三关成功；备餐区四格满且不能交单失败。结果保留，手动重试。
+- 结尾：三关通关或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](food-sort/README.md)
 
 ### 色块机关拼形
@@ -387,7 +391,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 按目标图释放色块，利用弹板、斜带、谷底风力、四色顺序和石台爆破完成五关物理拼形。错误显示大红叉，自动示范与手动共用真实刚体碰撞。
 
 - 操作：点击半透明色块释放；拖动可调整水平落点。第二关待释放砖块连续跟随慢速斜带凹口，可直接点击，落稳后再释放下一块。对照顶部目标完成机关。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：每关成功短暂显示绿勾进入下一关；第五关完成后保持场景。错误显示大红叉，点击 RETRY 重玩。
+- 结尾：第五关通关或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](block-builder/README.md)
 
 ### 彩块搭形
@@ -395,7 +399,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 释放悬空彩块，以真实重力和碰撞搭出目标。落稳后比较整体颜色与结构，容许细缝、轻微偏移和整体平移；明显错层、错色或倾倒显示红叉。
 
 - 操作：点击悬空积木释放；按支撑关系搭出目标。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：十个积木全部接触、持续落稳且整体颜色结构一致成功。细小碰撞间隙不判失败，真正错误仍打叉，结果保持直到手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](shape-drop/README.md)
 
 ### 石牌连锁
@@ -403,7 +407,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 粉灰颗粒石牌嵌入灰色石槽。选择一列投下顶部果实石牌，同图案接触粉碎，上方牌重力下落并触发连锁。
 
 - 操作：点击一列投下顶部石牌；落牌与同图案相连时粉碎。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：累计清除 42 块石牌成功；某列堆到石槽顶沿失败，反馈保持直到重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](stone-tiles/README.md)
 
 ### 多层水果金字塔
@@ -411,7 +415,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 沙漠暖色背景，九层高密度白陶瓷水果牌；只取未被盖住的牌，放进七格收纳槽，三个相同图案消除。384张牌构成可验证完整解，支持实际成功与失败。
 
 - 操作：点击未被盖住的水果牌。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：全部384张牌消除成功；七格填满且无法三同消除失败。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](tile-pyramid/README.md)
 
 ### 水果填色收集
@@ -419,7 +423,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 7×7厚陶瓷水果牌，按上方目标逐个收集，为六种大水果由底向上填入颜色。18次合法目标点击完成短局。
 
 - 操作：点击上方当前目标对应的水果，每种收集3张。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：六种水果全部填满成功；选错3次失败。结果保留，手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](tile-fruit/README.md)
 
 ### 花园连线收集
@@ -427,7 +431,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 7×11厚陶瓷花草牌，拖过相邻同花长链，飞入六张目标牌逐张扣数；原位牌列下落和顶部补牌，15步合法解法约30秒。
 
 - 操作：按住一张花牌，拖过水平、竖直或斜向相邻的同花，至少3张后松手。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：22步内清完六个目标成功；步数用完或无合法连线失败。结果保留，手动重试。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](tile-garden/README.md)
 
 ### 山谷水果落牌
@@ -435,7 +439,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 山谷风景与金边半透明牌区，51张水果牌形成两岸台阶。点击一列放下当前水果，横向或纵向三个连续同型消除，其他牌保持原格位；78步可完成整局。
 
 - 操作：点击金框牌区的一列，当前水果落在该列最高牌上方。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
-- 结尾：清空全部水果牌成功；落牌令一列到顶失败。
+- 结尾：本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](tile-valley/README.md)
 
 ### Chef Merge
@@ -443,7 +447,7 @@ Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加
 Original gameplay with Juicy Journey artwork.
 
 - 操作：Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](chef-merge/README.md)
 
 ### Sushi Clear
@@ -451,7 +455,7 @@ Original gameplay with Juicy Journey artwork.
 Original gameplay with Juicy Journey artwork.
 
 - 操作：Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](sushi-clear/README.md)
 
 ### Harbor Merge
@@ -459,7 +463,7 @@ Original gameplay with Juicy Journey artwork.
 Original gameplay with Juicy Journey artwork.
 
 - 操作：Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](harbor-merge/README.md)
 
 ### Harbor Rescue
@@ -467,7 +471,7 @@ Original gameplay with Juicy Journey artwork.
 Original gameplay with Juicy Journey artwork.
 
 - 操作：Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](harbor-rescue/README.md)
 
 ### 三明治订单
@@ -475,7 +479,7 @@ Original gameplay with Juicy Journey artwork.
 按小票选择火腿、酸黄瓜、番茄、洋葱、生菜与酱料，用上层面包封口。首单之后进入原4×4洋葱合成小游戏，再完成第二张订单。
 
 - 操作：Tap each ingredient shown on the ticket, then the top bread. Merge matching pieces in the onion mini-game. AUTO PLAY follows the original recipe and legal merge hints. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](recipe-merge/README.md)
 
 ### 篮筐配餐
@@ -483,7 +487,7 @@ Original gameplay with Juicy Journey artwork.
 从60枚重叠食材中取当前订单所需的食材，每种三份，保留原逐像素遮挡、锅中烹饪、出菜和收钱动画。
 
 - 操作：Tap exposed ingredients shown on the ticket. Collect three of each, tap the cooked dish, then collect the payment. AUTO PLAY follows the original guide targets and visible pixels. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](recipe-match/README.md)
 
 ### 塔可订单
@@ -491,7 +495,7 @@ Original gameplay with Juicy Journey artwork.
 先放玉米饼，再按小票加入肉末、蔬菜、芝士、酱汁与青柠，折饼出菜。保留原配料检查与制作动画。
 
 - 操作：Place the tortilla first. Add the ingredients shown on the ticket, then fold and serve. AUTO PLAY uses the same ingredient controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](recipe-stack/README.md)
 
 ### 日式厨房合成
@@ -499,7 +503,7 @@ Original gameplay with Juicy Journey artwork.
 保留原11×7棋盘、拖动合成、升级、补充掉落和目标收集。核心料理替换为同义JJ风格图标。
 
 - 操作：Drag a matching piece onto another to merge. Tap a completed target to collect it. AUTO PLAY follows the original legal merge and collection hints. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](recipe-kitchen/README.md)
 
 ### 煎锅订单
@@ -507,7 +511,7 @@ Original gameplay with Juicy Journey artwork.
 按订单把原料加入煎锅，盖锅烹饪，再点锅出菜。保留原配方、食材检查、Spine动作与金币反馈。
 
 - 操作：Add the ingredients shown on the ticket. Tap the lid to cook, then tap the pan to serve. AUTO PLAY waits for the original cooking and serving callbacks. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](recipe-tiles/README.md)
 
 ### Coast Memory
@@ -515,7 +519,7 @@ Original gameplay with Juicy Journey artwork.
 Original gameplay with Juicy Journey artwork.
 
 - 操作：Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](coast-memory/README.md)
 
 ### Shell Merge
@@ -523,7 +527,7 @@ Original gameplay with Juicy Journey artwork.
 Original gameplay with Juicy Journey artwork.
 
 - 操作：Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](shell-merge/README.md)
 
 ### Coast Merge
@@ -531,7 +535,7 @@ Original gameplay with Juicy Journey artwork.
 Original gameplay with Juicy Journey artwork.
 
 - 操作：Drag matching pieces together or tap the highlighted original controls. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](coast-merge/README.md)
 
 ### 熔岩抽针救援
@@ -539,7 +543,7 @@ Original gameplay with Juicy Journey artwork.
 Pull the pins, launch the rescue, then swap drinks to clear the stones.
 
 - 操作：Pull the lower pins first, then swap adjacent drinks to clear the stones and rescue the girl. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](lava-pins/README.md)
 
 ### 果汁下落合成
@@ -547,7 +551,7 @@ Pull the pins, launch the rescue, then swap drinks to clear the stones.
 Drop and merge Juicy Journey drinks with the original tabletop physics and order rewards.
 
 - 操作：Drag a drink to aim, then release it. Matching drinks merge into the next level. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](juice-drop/README.md)
 
 ### 房间寻物
@@ -555,7 +559,7 @@ Drop and merge Juicy Journey drinks with the original tabletop physics and order
 Find 10 objects in the illustrated room. Match the items shown at the top.
 
 - 操作：Find and tap the objects shown in the top row. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](hidden-room/README.md)
 
 ### 果实落井
@@ -563,7 +567,7 @@ Find 10 objects in the illustrated room. Match the items shown at the top.
 Drop fruit into the stone-filled well, merge matching fruit and open the next chamber.
 
 - 操作：Drag to aim and release fruit into the well. Matching fruit merges and breaks the stones. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The original delivery and settlement remain visible for at least 2.6 seconds before the end-card; unfinished visible Spine animations extend this to at most 7 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：原有结果和奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](fruit-well/README.md)
 
 ### Juice Sort
@@ -571,7 +575,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 将彩色分层果汁倒入同色瓶子，收集草莓汁与柠檬汁，带上浮气泡和原生玻璃倒瓶动画。
 
 - 操作：Tap a bottle, then an empty or matching top color. Fill both collectors. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：Fill both collectors to 22/22; show the result. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：两处收集目标完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](juice-sort/README.md)
 
 ### Beach Treasure
@@ -579,7 +583,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 在沙滩盘面合并同级道具，解开周边遮挡，完成大宝箱的四个揭露区域。
 
 - 操作：Drag matching items together. Reveal all four chest sections. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：Reveal all four chest sections and finish the diamond reward flight, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：四块宝箱揭晓且钻石到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](beach-treasure/README.md)
 
 ### Treasure Map
@@ -587,7 +591,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 合并道具逐格揭开藏宝图，发现三处宝箱，并收取金币与钻石。
 
 - 操作：Drag matching items together. Discover all three treasures. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：Open all three treasures and finish their reward feedback, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：三个宝箱奖励反馈完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](treasure-map/README.md)
 
 ### 海岛货架整理
@@ -595,7 +599,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 用 Juicy Journey 本地商品整理六个货架隔间。同类三件打包出货，三关短流程；盘面、美术陈列和逻辑独立设计。
 
 - 操作：Drag goods into empty spots. Three identical items in one compartment are packed. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：Complete all three shelves for Good Job. Running out of moves shows Try Again. Results stay until manual input.
+- 结尾：三个货架完成或步数用尽，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](shelf-sort/README.md)
 
 ### 双订单合成
@@ -603,15 +607,15 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 根据 Juicy Journey 多订单提交视频重建。7×9 棋盘，同级合成升级；双订单各需两件成品，交付后金币飞向顶部钱包。四位本地角色依次接单；首单提供桃子合成、牛奶合成、双击奶油交付的三步手指引导。
 
 - 操作：Drag identical items to upgrade. Double-tap a requested finished item, or tap a green order, to serve both items. Merge energy and gems; double-tap to claim 15 or 30. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：Complete four orders for 560 coins. A 750 ms golden iris reveals the static holiday poster and holds.
+- 结尾：四单完成且 560 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](order-merge/README.md)
 
 ### 宝箱合成演绎
 
-参考 Foodstars 原片重建的 33 秒竖版合成演绎。连续直线白手套引导，合成落点周边绿色草地揭示、金币飞行；宝箱逐块变色、抖动落灰，最后合成自动开箱爆奖励，无 CTA。使用 JJ 本地物料与英文 logo。
+参考 Foodstars 原片重建的 33 秒竖版合成演绎。连续直线白手套引导，合成落点周边绿色草地揭示、金币飞行；宝箱逐块变色、抖动落灰，最后一次合成开箱，奖励到账后显示下载弹窗。使用 JJ 本地物料与英文 logo。
 
 - 操作：Starts paused. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：The final merge unlocks the chest. It opens and bursts 100 rewards into the wallets; the open-chest scene holds without a CTA. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
+- 结尾：宝箱开启且奖励到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](food-merge-demo/README.md)
 
 ### 整理小镇
@@ -619,7 +623,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 近景2.5D小镇，99个独立物件、20个语义类别，每类3–7件；三张轮换订单与7格暂存栏。逐个收走居民、动物、车辆、房屋和家具，最终只留街道和地基。
 
 - 操作：Tap visible objects by category. Current orders accept matching objects; others use seven storage slots. Auto Play demonstrates the full cleanup. Space or a one-finger hold toggles Auto Play. Backspace or a two-finger hold resets the game.
-- 结尾：Archive all 99 objects and empty the storage tray. The town stays empty with only streets and foundations. Seven stored objects are allowed. Trying to collect an eighth off-order object triggers Retry; current orders remain available with full storage.
+- 结尾：小镇清理结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](town-clear/README.md)
 
 ### 圣诞饼干工坊
@@ -627,7 +631,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 樱桃红雪花棋盘配双订单。保留桃子、牛奶、角色与资源，用拐杖糖、星形饼干、树桩蛋糕和红色礼盒装点订单及棋面。 Sera 穿白绒金边披肩，Kai 穿蓝白雪花针织衫，Zoey 穿粉色冬青斗篷，Sophia 穿松绿节日开衫。
 
 - 操作：拖动相同食材升级。集齐两件成品，双击所需成品或点击绿色订单交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：完成四单、560 金币到账后，金色光圈展开至圣诞海报。
+- 结尾：四单完成且 560 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-cookie-orders/README.md)
 
 ### 圣诞晚宴厨房
@@ -635,7 +639,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 在松针绿桌布和红边叠盘上备餐。保留原来的牛肉、面粉、土豆、番茄及顾客，四份成菜配星形节日饼干。 Zuri 穿紫绒披肩，Chloe 穿红色雪花毛衣并保留相机，Oli 和海鸥戴上节日帽与围巾，交单时由白绒披肩造型的 Sera 出场。
 
 - 操作：拖动相同的顶层食材合成备料，集齐食谱中的两项后烹饪并上菜。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：完成四份晚宴订单后，金色光圈展开至圣诞海报。
+- 结尾：四份晚宴订单完成，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-supper/README.md)
 
 ### 圣诞热可可摊
@@ -643,7 +647,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 在圣诞橱窗前瞄准发射，共有十级饮品。沿用原版杯子和磁吸物理，加入薄荷姜饼杯与红色拐杖糖热可可目标杯。
 
 - 操作：左右拖动瞄准后松开发射。同级杯子相遇可磁吸合成，合出目标热可可交单。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：目标杯送达并完成收款反馈后，金色光圈展开至圣诞海报。
+- 结尾：热可可送达、收款反馈结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-cocoa/README.md)
 
 ### 圣诞宝箱合成
@@ -651,7 +655,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 原来的绿地换成樱桃红雪花锁区。每次成功合成都揭开相邻的雪白底格，箱体随进度恢复颜色。
 
 - 操作：拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：第 11 次合成后，宝箱揭开，金币和钻石飞入钱包。100 份奖励全部到账并展示最终余额约 0.65 秒后播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。
+- 结尾：宝箱奖励全部到账并展示余额，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-treasure-merge/README.md)
 
 ### 圣诞礼物工坊寻宝
@@ -659,7 +663,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 在挂满花环的圣诞礼物工坊里拼出宝箱。壁炉、圣诞树和包装好的礼物围住棋盘，棋格带有金线和雪花刺绣。开局钱包有 120 金币。
 
 - 操作：拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：第四块宝箱揭开后，展示半开和全开箱体。10 颗钻石逐颗飞入钱包，共计 300 钻石，到账后展示余额约 0.5 秒再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。
+- 结尾：礼物工坊完成奖励结算，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-beach-treasure/README.md)
 
 ### 圣诞海岸合成
@@ -667,31 +671,31 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 开场摆好八份面团和四份折叠面团。顺着五个食谱图标，完成十一组合成，烤出一座红顶姜饼屋。
 
 - 操作：将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。
-- 结尾：最后两组屋板合成姜饼屋，待拼合特效与棋子回弹结束，成品居中放大并停留 1 秒，再播放视频。4 秒圣诞视频中的 Download Now 可打开应用商店。
+- 结尾：海岸合成结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-coast-merge/README.md)
 
 ### 圣诞配对烹饪
 
-录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。
+录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
+- 结尾：晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-dinner-match/README.md)
 
 ### 圣诞石牌连锁
 
-录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。
+录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
+- 结尾：晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-tree-tiles/README.md)
 
 ### 圣诞水果山谷
 
-录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。录屏关卡保留原选列、横竖三同与固定格位规则，精简为 14 次投放，使用新绘制的圣诞小镇背景。
+录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。录屏关卡保留原选列、横竖三同与固定格位规则，精简为 14 次投放，使用新绘制的圣诞小镇背景。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
+- 结尾：晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-orchard/README.md)
 
 ### 姜饼试玩
@@ -699,31 +703,31 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 合成姜饼、圣诞树、礼盒与节日甜点。满级成品点击交付，金币到达钱包时播放游戏内收集音效。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
+- 结尾：晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-gingerbread/README.md)
 
 ### 圣诞宝箱加速版
 
-录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。
+录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
+- 结尾：晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-treasure-fast/README.md)
 
 ### 圣诞工坊加速版
 
-录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。
+录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
+- 结尾：晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-workshop-fast/README.md)
 
 ### 圣诞海岸混音版
 
-录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。
+录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。结算弹窗出现时，配乐在 0.9 秒内淡出。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
+- 结尾：晚宴配对结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-coast-mix/README.md)
 
 ### 圣诞饼干工坊 v4
@@ -731,7 +735,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 760660 v4 录屏版。保留四个真实订单、八次食材合成、560 金币完整到账，以及 v3 的 Sera/Zoey 构图调整。隐藏教学遮挡和底部空栏，棋盘保持原始等比格位。动作按 1.3 倍速运行，每次新产物留出识别时间。 使用与前七款相同的 Suno Cozy Christmas Swing AAC，1.3 倍速、保持音高；同一套采样合成音，收款音降低音量。视频 CTA 以 1.3 倍速播放，原声与 BGM 连续混合，最后 0.9 秒淡出。
 
 - 操作：Space 自动演示，Backspace 重试。
-- 结尾：四单完成、560 金币到账后进入视频 CTA，配乐连续混音并淡出。
+- 结尾：四单完成且 560 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](christmas-cookie-fast/README.md)
 
 ### 海岛双品订单合成
@@ -739,7 +743,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and independent gameplay effects.
 
 - 操作：Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.
-- 结尾：All orders served. The reward card shows 480 coins and a DOWNLOAD button. Only a deliberate tap opens the store.
+- 结尾：三份订单完成且 480 金币到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 - [详细说明](island-orders/README.md)
 
 
@@ -771,7 +775,7 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 ## 2026-12-12 反馈修复
 
-- [christmas-gingerbread](christmas-gingerbread/index.html)：棋盘内真实触碰即可启动原有BGM；金币展示使用Juicy Journey两枚金币堆与原生余额，保留金币飞行到账。阻止第3次交付的过早结束，四类最终成品实际提交、金币数字结算完成后再进入尾版。
+- [christmas-gingerbread](christmas-gingerbread/index.html)：棋盘内真实触碰即可启动原有BGM；金币展示使用Juicy Journey两枚金币堆与原生余额，保留金币飞行到账。按引导合成三次，实际提交两个成品并确认金币到账后结算。
 - [island-orders](island-orders/index.html)：隐藏Auto Play和Retry按钮，使用Space、Backspace以及单指/双指长按。BGM增益0.18→0.50，约提高8.9 dB；保留原曲、M6逐级合成音效与暂停/恢复规则。双指移动取消长按重试。
 - [christmas-orders](christmas-orders/index.html)：左下角替换为官方厨师Sera的Spine渲染动画，保留原六格位置和人物比例；先显示同款海报，再接入内嵌透明动画，不阻塞棋盘首屏。保留三个圣诞NPC、80%引导手及当前音乐。
 - [christmas-coast-mix](christmas-coast-mix/index.html)：移除内外页面滚动条，棋盘与物品按同一坐标布局；自动演示优先向中心附近的合法棋子合成，最后成品位于屏幕中央。保持满屏背景和隐藏顶部订单区。

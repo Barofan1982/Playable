@@ -1,11 +1,15 @@
 # Beach Treasure
 
+## 2026-12-12 · Treasure Found!
+
+四块宝箱揭晓且钻石到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
+
 <!-- jj-20261130 -->
 ## 当前版本 · 2026-11-30
 
 电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 
-Reveal all four chest sections and finish the diamond reward flight, show settlement for at least 2.6 seconds. A 750 ms golden iris reveals the static holiday poster and holds.
+四块宝箱揭晓且钻石到账，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
 
 <!-- /jj-20261130 -->
 

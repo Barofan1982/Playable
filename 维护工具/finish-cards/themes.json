@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "corn",
+    "title": "Rings Cleared!",
+    "sky": "#ffd75b",
+    "sea": "#e8842f",
+    "rim": "#ffb914",
+    "paper": "#fff1cb",
+    "ink": "#412612",
+    "button": "#9ee745",
+    "decor": "burst",
+    "art": [
+      159,
+      161,
+      160
+    ]
+  },
+  {
+    "id": "market",
+    "title": "Drinks Served!",
+    "sky": "#ff93bc",
+    "sea": "#dc5269",
+    "rim": "#ffd843",
+    "paper": "#ffe0d8",
+    "ink": "#42172d",
+    "button": "#44e6ae",
+    "decor": "bubbles",
+    "art": [
+      218,
+      237,
+      230
+    ]
+  },
+  {
+    "id": "block",
+    "title": "Wall Cleared!",
+    "sky": "#7976ed",
+    "sea": "#38368d",
+    "rim": "#ffd24a",
+    "paper": "#dfe8ff",
+    "ink": "#21183f",
+    "button": "#42e5cb",
+    "decor": "tiles",
+    "art": [
+      7,
+      10,
+      6
+    ]
+  },
+  {
+    "id": "jigsaw",
+    "title": "Butterfly Magic!",
+    "sky": "#d09af6",
+    "sea": "#8261c6",
+    "rim": "#ffce55",
+    "paper": "#ffe2ec",
+    "ink": "#381947",
+    "button": "#ff8978",
+    "decor": "petals",
+    "art": [
+      56,
+      87,
+      76
+    ]
+  },
+  {
+    "id": "rain-jigsaw",
+    "title": "Puzzle Solved!",
+    "sky": "#93badb",
+    "sea": "#42658e",
+    "rim": "#ffc456",
+    "paper": "#dcefff",
+    "ink": "#152d49",
+    "button": "#ffdc44",
+    "decor": "wave",
+    "art": [
+      63,
+      86,
+      57
+    ]
+  },
+  {
+    "id": "merge-cook",
+    "title": "Kitchen Cleared!",
+    "sky": "#ffad79",
+    "sea": "#bb4a3e",
+    "rim": "#ffce36",
+    "paper": "#ffecd2",
+    "ink": "#422018",
+    "button": "#73dc53",
+    "decor": "stars",
+    "art": [
+      27,
+      30,
+      16
+    ]
+  },
+  {
+    "id": "drink-merge",
+    "title": "Order Served!",
+    "sky": "#a0ef75",
+    "sea": "#36b88b",
+    "rim": "#fc4b9c",
+    "paper": "#ddfbe7",
+    "ink": "#173a31",
+    "button": "#ffc942",
+    "decor": "bubbles",
+    "art": [
+      221,
+      223,
+      222
+    ]
+  },
+  {
+    "id": "sushi-belt",
+    "title": "Sushi Served!",
+    "sky": "#ffb6a7",
+    "sea": "#d66878",
+    "rim": "#148e86",
+    "paper": "#fff0d9",
+    "ink": "#392326",
+    "button": "#3edebd",
+    "decor": "wave",
+    "art": [
+      104,
+      114,
+      109
+    ]
+  },
+  {
+    "id": "hidden-laundry",
+    "title": "All Found!",
+    "sky": "#c2e4ff",
+    "sea": "#718dd2",
+    "rim": "#fb6ca7",
+    "paper": "#e3f3ff",
+    "ink": "#223352",
+    "button": "#ffda52",
+    "decor": "bubbles",
+    "art": [
+      75,
+      14,
+      73
+    ]
+  },
+  {
+    "id": "cup-shooter",
+    "title": "Cups Cleared!",
+    "sky": "#57dfed",
+    "sea": "#267fc0",
+    "rim": "#ff8454",
+    "paper": "#ddf8f3",
+    "ink": "#142e43",
+    "button": "#ffc82e",
+    "decor": "burst",
+    "art": [
+      218,
+      219,
+      222
+    ]
+  },
+  {
+    "id": "hotel-tycoon",
+    "title": "Hotel Open!",
+    "sky": "#a997ea",
+    "sea": "#50437d",
+    "rim": "#f6bc36",
+    "paper": "#fff0d6",
+    "ink": "#2d2041",
+    "button": "#ffd753",
+    "decor": "stars",
+    "art": [
+      67,
+      13,
+      226
+    ]
+  },
+  {
+    "id": "flower-shop",
+    "title": "Bouquets Ready!",
+    "sky": "#ffb1d0",
+    "sea": "#be609f",
+    "rim": "#f7cb46",
+    "paper": "#ffe4de",
+    "ink": "#451c37",
+    "button": "#7de36a",
+    "decor": "petals",
+    "art": [
+      81,
+      86,
+      82
+    ]
+  },
+  {
+    "id": "seaside-cafe",
+    "title": "Orders Served!",
+    "sky": "#a5ece4",
+    "sea": "#218eaa",
+    "rim": "#ffae4c",
+    "paper": "#fff0d2",
+    "ink": "#163b45",
+    "button": "#ff846e",
+    "decor": "wave",
+    "art": [
+      265,
+      249,
+      262
+    ]
+  },
+  {
+    "id": "juice-factory",
+    "title": "Juice Ready!",
+    "sky": "#ffbe46",
+    "sea": "#ed671e",
+    "rim": "#408d26",
+    "paper": "#ffefc7",
+    "ink": "#492606",
+    "button": "#b0e948",
+    "decor": "burst",
+    "art": [
+      261,
+      262,
+      263
+    ]
+  },
+  {
+    "id": "burger-diner",
+    "title": "Burgers Served!",
+    "sky": "#ff9a64",
+    "sea": "#ad384a",
+    "rim": "#ffbe2a",
+    "paper": "#ffe7c6",
+    "ink": "#432316",
+    "button": "#82de4c",
+    "decor": "tiles",
+    "art": [
+      132,
+      129,
+      158
+    ]
+  },
+  {
+    "id": "greenhouse-florist",
+    "title": "Flowers Sold!",
+    "sky": "#d0e891",
+    "sea": "#459a74",
+    "rim": "#ff7d66",
+    "paper": "#e4f7dc",
+    "ink": "#1c3829",
+    "button": "#52e3a5",
+    "decor": "petals",
+    "art": [
+      87,
+      86,
+      82
+    ]
+  },
+  {
+    "id": "goods-sort",
+    "title": "Goods Sorted!",
+    "sky": "#e5adcc",
+    "sea": "#89598d",
+    "rim": "#fbd04c",
+    "paper": "#ffe5d8",
+    "ink": "#38243d",
+    "button": "#55e2c8",
+    "decor": "tiles",
+    "art": [
+      192,
+      194,
+      193
+    ]
+  },
+  {
+    "id": "avalanche-rescue",
+    "title": "Rescue Complete!",
+    "sky": "#b6dcff",
+    "sea": "#5379bc",
+    "rim": "#ff784c",
+    "paper": "#e5f3ff",
+    "ink": "#182d51",
+    "button": "#ffd947",
+    "decor": "snow",
+    "art": [
+      251,
+      10,
+      252
+    ]
+  },
+  {
+    "id": "water-tower",
+    "title": "Tower Filled!",
+    "sky": "#6ddde1",
+    "sea": "#2b69a7",
+    "rim": "#ffcf45",
+    "paper": "#dcf4ff",
+    "ink": "#122f47",
+    "button": "#48e4b2",
+    "decor": "wave",
+    "art": [
+      231,
+      218,
+      232
+    ]
+  },
+  {
+    "id": "ball-fire-rescue",
+    "title": "Rescue Complete!",
+    "sky": "#ff9974",
+    "sea": "#9e3b59",
+    "rim": "#ffce3a",
+    "paper": "#ffe2d7",
+    "ink": "#411e2d",
+    "button": "#41e0ce",
+    "decor": "burst",
+    "art": [
+      155,
+      8,
+      251
+    ]
+  },
+  {
+    "id": "water-valve-rescue",
+    "title": "Flow Restored!",
+    "sky": "#a6eefa",
+    "sea": "#138bc4",
+    "rim": "#f4ca45",
+    "paper": "#dcf6ff",
+    "ink": "#102f47",
+    "button": "#29e6cc",
+    "decor": "wave",
+    "art": [
+      218,
+      9,
+      251
+    ]
+  },
+  {
+    "id": "mahjong-pairs",
+    "title": "Pairs Found!",
+    "sky": "#bce9b8",
+    "sea": "#36765b",
+    "rim": "#edbb3d",
+    "paper": "#fff1cf",
+    "ink": "#10382c",
+    "button": "#72e45a",
+    "decor": "tiles",
+    "art": [
+      6,
+      7,
+      6
+    ]
+  },
+  {
+    "id": "arrow-escape",
+    "title": "All Arrows Free!",
+    "sky": "#bcb3fa",
+    "sea": "#4c388f",
+    "rim": "#ffc842",
+    "paper": "#e4edff",
+    "ink": "#251840",
+    "button": "#ffd844",
+    "decor": "burst",
+    "art": [
+      251,
+      10,
+      252
+    ]
+  },
+  {
+    "id": "sticker-shop",
+    "title": "Album Complete!",
+    "sky": "#ffc1df",
+    "sea": "#e15e94",
+    "rim": "#39dfbd",
+    "paper": "#ffe2db",
+    "ink": "#451c3a",
+    "button": "#ff8d7b",
+    "decor": "stars",
+    "art": [
+      76,
+      75,
+      77
+    ]
+  },
+  {
+    "id": "dot-link",
+    "title": "Dots Linked!",
+    "sky": "#b4baff",
+    "sea": "#4868c6",
+    "rim": "#ff936d",
+    "paper": "#d9f8eb",
+    "ink": "#142840",
+    "button": "#39e9db",
+    "decor": "bubbles",
+    "art": [
+      56,
+      76,
+      63
+    ]
+  },
+  {
+    "id": "snake-puzzle",
+    "title": "Exit Found!",
+    "sky": "#d0ee80",
+    "sea": "#428d44",
+    "rim": "#f8c635",
+    "paper": "#e2f8d7",
+    "ink": "#1b391f",
+    "button": "#a6ea43",
+    "decor": "wave",
+    "art": [
+      57,
+      58,
+      60
+    ]
+  },
+  {
+    "id": "stack-merge",
+    "title": "Orders Served!",
+    "sky": "#ffbf96",
+    "sea": "#bd577e",
+    "rim": "#ffdc54",
+    "paper": "#ffead2",
+    "ink": "#462333",
+    "button": "#47df9c",
+    "decor": "tiles",
+    "art": [
+      36,
+      128,
+      134
+    ]
+  },
+  {
+    "id": "bridge-race",
+    "title": "Race Complete!",
+    "sky": "#d1f2ff",
+    "sea": "#5078bf",
+    "rim": "#ffce50",
+    "paper": "#e0f1ff",
+    "ink": "#192b50",
+    "button": "#42dfc1",
+    "decor": "snow",
+    "art": [
+      7,
+      2,
+      6
+    ]
+  },
+  {
+    "id": "worker-rush",
+    "title": "Shift Complete!",
+    "sky": "#ffe28c",
+    "sea": "#bd682f",
+    "rim": "#2ec7b4",
+    "paper": "#ffedc6",
+    "ink": "#3c291b",
+    "button": "#ffd043",
+    "decor": "burst",
+    "art": [
+      1,
+      2,
+      247
+    ]
+  },
+  {
+    "id": "steak-grill",
+    "title": "Steak Served!",
+    "sky": "#ffab70",
+    "sea": "#a33c32",
+    "rim": "#ffbf46",
+    "paper": "#ffe3d5",
+    "ink": "#451e1c",
+    "button": "#ffda52",
+    "decor": "burst",
+    "art": [
+      143,
+      153,
+      148
+    ]
+  },
+  {
+    "id": "hot-pot",
+    "title": "Hot Pot Served!",
+    "sky": "#ff9eaa",
+    "sea": "#ac3552",
+    "rim": "#ffc453",
+    "paper": "#ffe1cf",
+    "ink": "#461c2b",
+    "button": "#4ee6a4",
+    "decor": "bubbles",
+    "art": [
+      117,
+      112,
+      118
+    ]
+  },
+  {
+    "id": "food-sort",
+    "title": "Food Sorted!",
+    "sky": "#ffdaaa",
+    "sea": "#d67e41",
+    "rim": "#37c88a",
+    "paper": "#fff2ce",
+    "ink": "#402914",
+    "button": "#85e74e",
+    "decor": "tiles",
+    "art": [
+      133,
+      129,
+      130
+    ]
+  },
+  {
+    "id": "block-builder",
+    "title": "Build Complete!",
+    "sky": "#9fd5ff",
+    "sea": "#5265bf",
+    "rim": "#ffbe3b",
+    "paper": "#ffebc9",
+    "ink": "#24274b",
+    "button": "#ff8c70",
+    "decor": "tiles",
+    "art": [
+      6,
+      7,
+      10
+    ]
+  },
+  {
+    "id": "shape-drop",
+    "title": "Shapes Placed!",
+    "sky": "#d7b5ff",
+    "sea": "#8958bb",
+    "rim": "#56e4cd",
+    "paper": "#dff2ff",
+    "ink": "#302044",
+    "button": "#ffe050",
+    "decor": "stars",
+    "art": [
+      14,
+      6,
+      8
+    ]
+  },
+  {
+    "id": "stone-tiles",
+    "title": "Tiles Cleared!",
+    "sky": "#bbc7c9",
+    "sea": "#576f77",
+    "rim": "#f2bd43",
+    "paper": "#e9f4d9",
+    "ink": "#263934",
+    "button": "#40dfb2",
+    "decor": "tiles",
+    "art": [
+      6,
+      10,
+      6
+    ]
+  },
+  {
+    "id": "tile-pyramid",
+    "title": "Pyramid Cleared!",
+    "sky": "#ffd977",
+    "sea": "#dc7444",
+    "rim": "#bc48b9",
+    "paper": "#fff0ce",
+    "ink": "#4a2636",
+    "button": "#48df9b",
+    "decor": "burst",
+    "art": [
+      96,
+      99,
+      97
+    ]
+  },
+  {
+    "id": "tile-fruit",
+    "title": "Fruit Matched!",
+    "sky": "#ffb4b3",
+    "sea": "#ca4e69",
+    "rim": "#ffe15d",
+    "paper": "#ffe4dc",
+    "ink": "#4b2030",
+    "button": "#64e36f",
+    "decor": "bubbles",
+    "art": [
+      57,
+      66,
+      56
+    ]
+  },
+  {
+    "id": "tile-garden",
+    "title": "In Full Bloom!",
+    "sky": "#edbde8",
+    "sea": "#558b69",
+    "rim": "#f8bc49",
+    "paper": "#e2f6d8",
+    "ink": "#293426",
+    "button": "#ff927d",
+    "decor": "petals",
+    "art": [
+      88,
+      86,
+      208
+    ]
+  },
+  {
+    "id": "tile-valley",
+    "title": "Harvest Time!",
+    "sky": "#f6dc9f",
+    "sea": "#649c47",
+    "rim": "#ef8754",
+    "paper": "#edf7cf",
+    "ink": "#293917",
+    "button": "#ffd844",
+    "decor": "petals",
+    "art": [
+      63,
+      85,
+      58
+    ]
+  },
+  {
+    "id": "chef-merge",
+    "title": "Merge Complete!",
+    "sky": "#a9e6db",
+    "sea": "#317b90",
+    "rim": "#ffbd4c",
+    "paper": "#ffe9d6",
+    "ink": "#16333e",
+    "button": "#ff9a76",
+    "decor": "stars",
+    "art": [
+      20,
+      16,
+      24
+    ]
+  },
+  {
+    "id": "sushi-clear",
+    "title": "Sushi Cleared!",
+    "sky": "#ffa3a0",
+    "sea": "#6144a6",
+    "rim": "#ffc44d",
+    "paper": "#ffe6df",
+    "ink": "#2b143b",
+    "button": "#43e5b4",
+    "decor": "petals",
+    "art": [
+      101,
+      114,
+      103
+    ]
+  },
+  {
+    "id": "harbor-merge",
+    "title": "Harbor Ready!",
+    "sky": "#79dfff",
+    "sea": "#175e9a",
+    "rim": "#ffb73d",
+    "paper": "#dff4ff",
+    "ink": "#102c43",
+    "button": "#ffda45",
+    "decor": "wave",
+    "art": [
+      104,
+      110,
+      123
+    ]
+  },
+  {
+    "id": "harbor-rescue",
+    "title": "Rescue Complete!",
+    "sky": "#ffbd73",
+    "sea": "#125b65",
+    "rim": "#ff6259",
+    "paper": "#dbf8ec",
+    "ink": "#123331",
+    "button": "#54e38a",
+    "decor": "burst",
+    "art": [
+      251,
+      12,
+      104
+    ]
+  },
+  {
+    "id": "recipe-merge",
+    "title": "Order Ready!",
+    "sky": "#ffd377",
+    "sea": "#578845",
+    "rim": "#f28b28",
+    "paper": "#fff0cc",
+    "ink": "#362213",
+    "button": "#81df49",
+    "decor": "tiles",
+    "art": [
+      36,
+      130,
+      38
+    ]
+  },
+  {
+    "id": "recipe-match",
+    "title": "Recipe Matched!",
+    "sky": "#b2edc2",
+    "sea": "#3e6ba8",
+    "rim": "#ff836a",
+    "paper": "#e1f8ed",
+    "ink": "#182e45",
+    "button": "#ffd950",
+    "decor": "tiles",
+    "art": [
+      16,
+      29,
+      40
+    ]
+  },
+  {
+    "id": "recipe-stack",
+    "title": "Order Served!",
+    "sky": "#ff9d50",
+    "sea": "#b43d61",
+    "rim": "#ffdc46",
+    "paper": "#fff0ce",
+    "ink": "#3d1b29",
+    "button": "#69e853",
+    "decor": "burst",
+    "art": [
+      38,
+      128,
+      132
+    ]
+  },
+  {
+    "id": "recipe-kitchen",
+    "title": "Dish Ready!",
+    "sky": "#bdadf6",
+    "sea": "#7651a8",
+    "rim": "#ffc153",
+    "paper": "#e6f2ff",
+    "ink": "#281a42",
+    "button": "#3de4ca",
+    "decor": "stars",
+    "art": [
+      20,
+      22,
+      25
+    ]
+  },
+  {
+    "id": "recipe-tiles",
+    "title": "Orders Served!",
+    "sky": "#ffb293",
+    "sea": "#713e3b",
+    "rim": "#ffc04a",
+    "paper": "#ffe4d5",
+    "ink": "#371f1b",
+    "button": "#ffd73f",
+    "decor": "tiles",
+    "art": [
+      105,
+      112,
+      135
+    ]
+  },
+  {
+    "id": "coast-memory",
+    "title": "All Pairs Found!",
+    "sky": "#b0caff",
+    "sea": "#5664a9",
+    "rim": "#ffac68",
+    "paper": "#e0eeff",
+    "ink": "#202b4a",
+    "button": "#5ce3cc",
+    "decor": "stars",
+    "art": [
+      223,
+      235,
+      66
+    ]
+  },
+  {
+    "id": "shell-merge",
+    "title": "Shells Merged!",
+    "sky": "#f8bfdf",
+    "sea": "#288894",
+    "rim": "#ff997b",
+    "paper": "#ffe5ed",
+    "ink": "#3c1d34",
+    "button": "#54e6bd",
+    "decor": "bubbles",
+    "art": [
+      104,
+      123,
+      118
+    ]
+  },
+  {
+    "id": "coast-merge",
+    "title": "Merge Complete!",
+    "sky": "#a7f1d9",
+    "sea": "#147096",
+    "rim": "#ffd05b",
+    "paper": "#def7e9",
+    "ink": "#13363c",
+    "button": "#ffcf42",
+    "decor": "wave",
+    "art": [
+      67,
+      235,
+      123
+    ]
+  },
+  {
+    "id": "lava-pins",
+    "title": "Rescue Complete!",
+    "sky": "#ff8147",
+    "sea": "#562747",
+    "rim": "#ffd13d",
+    "paper": "#ffe1d1",
+    "ink": "#3b1925",
+    "button": "#ffc932",
+    "decor": "burst",
+    "art": [
+      251,
+      8,
+      252
+    ]
+  },
+  {
+    "id": "juice-drop",
+    "title": "Juice Merged!",
+    "sky": "#ffe169",
+    "sea": "#f16b3c",
+    "rim": "#a55bea",
+    "paper": "#fff1c6",
+    "ink": "#412538",
+    "button": "#4ce4a7",
+    "decor": "bubbles",
+    "art": [
+      59,
+      234,
+      62
+    ]
+  },
+  {
+    "id": "hidden-room",
+    "title": "All Found!",
+    "sky": "#bbb0e1",
+    "sea": "#45326c",
+    "rim": "#eeb747",
+    "paper": "#fff0d5",
+    "ink": "#2c1f3f",
+    "button": "#ffd451",
+    "decor": "stars",
+    "art": [
+      77,
+      4,
+      76
+    ]
+  },
+  {
+    "id": "fruit-well",
+    "title": "Fruit Fusion!",
+    "sky": "#c6ed77",
+    "sea": "#36774f",
+    "rim": "#ffae37",
+    "paper": "#e8f8d9",
+    "ink": "#233721",
+    "button": "#ffcf40",
+    "decor": "petals",
+    "art": [
+      56,
+      66,
+      60
+    ]
+  },
+  {
+    "id": "juice-sort",
+    "title": "Juice Sorted!",
+    "sky": "#efa6ef",
+    "sea": "#7554c9",
+    "rim": "#4fe3d1",
+    "paper": "#ffe4f1",
+    "ink": "#301b4d",
+    "button": "#ff926f",
+    "decor": "bubbles",
+    "art": [
+      219,
+      222,
+      218
+    ]
+  },
+  {
+    "id": "beach-treasure",
+    "title": "Treasure Found!",
+    "sky": "#ffe08f",
+    "sea": "#2babb1",
+    "rim": "#ffb535",
+    "paper": "#fff0cc",
+    "ink": "#273a31",
+    "button": "#5ce889",
+    "decor": "wave",
+    "art": [
+      256,
+      2,
+      247
+    ]
+  },
+  {
+    "id": "treasure-map",
+    "title": "Treasure Found!",
+    "sky": "#e7b078",
+    "sea": "#805449",
+    "rim": "#ffc63d",
+    "paper": "#ffedcd",
+    "ink": "#39251e",
+    "button": "#43dabc",
+    "decor": "stars",
+    "art": [
+      247,
+      13,
+      257
+    ]
+  },
+  {
+    "id": "shelf-sort",
+    "title": "Shelves Sorted!",
+    "sky": "#a1d1ff",
+    "sea": "#4368b4",
+    "rim": "#ff936f",
+    "paper": "#e1efff",
+    "ink": "#15294b",
+    "button": "#ffe251",
+    "decor": "tiles",
+    "art": [
+      160,
+      161,
+      222
+    ]
+  },
+  {
+    "id": "order-merge",
+    "title": "Orders Filled!",
+    "sky": "#ffb9a0",
+    "sea": "#ca567c",
+    "rim": "#ffca4a",
+    "paper": "#ffe9df",
+    "ink": "#402033",
+    "button": "#55df76",
+    "decor": "burst",
+    "art": [
+      248,
+      265,
+      253
+    ]
+  },
+  {
+    "id": "food-merge-demo",
+    "title": "Chest Opened!",
+    "sky": "#71e5d2",
+    "sea": "#197eac",
+    "rim": "#ffc52f",
+    "paper": "#fff0cb",
+    "ink": "#102936",
+    "button": "#3ee77c",
+    "decor": "burst",
+    "art": [
+      257,
+      2,
+      247
+    ]
+  },
+  {
+    "id": "town-clear",
+    "title": "Town Cleared!",
+    "sky": "#ffc78d",
+    "sea": "#ce757f",
+    "rim": "#167f98",
+    "paper": "#ffebd8",
+    "ink": "#342123",
+    "button": "#42dfc0",
+    "decor": "tiles",
+    "art": [
+      1,
+      13,
+      9
+    ]
+  },
+  {
+    "id": "christmas-cookie-orders",
+    "title": "Cookies Ready!",
+    "sky": "#f5a8bd",
+    "sea": "#a94765",
+    "rim": "#ffc548",
+    "paper": "#ffe0d5",
+    "ink": "#391e29",
+    "button": "#67e781",
+    "decor": "snow",
+    "art": [
+      282,
+      285,
+      295
+    ]
+  },
+  {
+    "id": "christmas-supper",
+    "title": "Dinner Served!",
+    "sky": "#ffc16f",
+    "sea": "#a94c45",
+    "rim": "#28b6a1",
+    "paper": "#fff1cb",
+    "ink": "#39241b",
+    "button": "#56e1cf",
+    "decor": "burst",
+    "art": [
+      275,
+      150,
+      272
+    ]
+  },
+  {
+    "id": "christmas-cocoa",
+    "title": "Cocoa Served!",
+    "sky": "#deafe5",
+    "sea": "#755093",
+    "rim": "#ffb544",
+    "paper": "#ffe8d6",
+    "ink": "#33203e",
+    "button": "#ffce40",
+    "decor": "snow",
+    "art": [
+      283,
+      295,
+      296
+    ]
+  },
+  {
+    "id": "christmas-treasure-merge",
+    "title": "Treasure Found!",
+    "sky": "#89e0bf",
+    "sea": "#216e61",
+    "rim": "#ffca34",
+    "paper": "#dff7e6",
+    "ink": "#132e29",
+    "button": "#ffda43",
+    "decor": "stars",
+    "art": [
+      290,
+      293,
+      291
+    ]
+  },
+  {
+    "id": "christmas-beach-treasure",
+    "title": "Gifts Unlocked!",
+    "sky": "#ffbbb0",
+    "sea": "#438b9e",
+    "rim": "#d93c69",
+    "paper": "#ffe3de",
+    "ink": "#362339",
+    "button": "#32dfbb",
+    "decor": "petals",
+    "art": [
+      271,
+      292,
+      270
+    ]
+  },
+  {
+    "id": "christmas-coast-merge",
+    "title": "Merge Complete!",
+    "sky": "#a2dbff",
+    "sea": "#286ca2",
+    "rim": "#f9bb2c",
+    "paper": "#deefff",
+    "ink": "#122b43",
+    "button": "#42e0b5",
+    "decor": "wave",
+    "art": [
+      280,
+      281,
+      273
+    ]
+  },
+  {
+    "id": "christmas-dinner-match",
+    "title": "Dinner Served!",
+    "sky": "#ffc287",
+    "sea": "#c6403d",
+    "rim": "#f5b745",
+    "paper": "#fff1d6",
+    "ink": "#742626",
+    "button": "#7ee56b",
+    "decor": "stars",
+    "art": [
+      278,
+      297,
+      275
+    ]
+  },
+  {
+    "id": "christmas-tree-tiles",
+    "title": "Tiles Cleared!",
+    "sky": "#c5dcfc",
+    "sea": "#5366a7",
+    "rim": "#ffb731",
+    "paper": "#e5edff",
+    "ink": "#202446",
+    "button": "#40e4ce",
+    "decor": "tiles",
+    "art": [
+      270,
+      279,
+      272
+    ]
+  },
+  {
+    "id": "christmas-orchard",
+    "title": "Orchard Cleared!",
+    "sky": "#e9ee8d",
+    "sea": "#65934e",
+    "rim": "#e44d6d",
+    "paper": "#e9f7ce",
+    "ink": "#24341a",
+    "button": "#ff8974",
+    "decor": "petals",
+    "art": [
+      287,
+      289,
+      288
+    ]
+  },
+  {
+    "id": "christmas-gingerbread",
+    "title": "Orders Served!",
+    "sky": "#ffcf83",
+    "sea": "#be4d2c",
+    "rim": "#ffb844",
+    "paper": "#fff2d7",
+    "ink": "#6f3219",
+    "button": "#65e2ad",
+    "decor": "snow",
+    "art": [
+      284,
+      285,
+      297
+    ]
+  },
+  {
+    "id": "christmas-treasure-fast",
+    "title": "Chest Opened!",
+    "sky": "#c2acf8",
+    "sea": "#594796",
+    "rim": "#ffd13c",
+    "paper": "#e8ecff",
+    "ink": "#262047",
+    "button": "#ffda45",
+    "decor": "burst",
+    "art": [
+      256,
+      293,
+      247
+    ]
+  },
+  {
+    "id": "christmas-workshop-fast",
+    "title": "Gifts Unlocked!",
+    "sky": "#f0acaa",
+    "sea": "#347966",
+    "rim": "#ffb944",
+    "paper": "#d8f6e6",
+    "ink": "#163229",
+    "button": "#ff8b75",
+    "decor": "stars",
+    "art": [
+      277,
+      293,
+      272
+    ]
+  },
+  {
+    "id": "christmas-coast-mix",
+    "title": "Merge Complete!",
+    "sky": "#7de8e4",
+    "sea": "#3572b5",
+    "rim": "#ff7862",
+    "paper": "#d9f5f5",
+    "ink": "#10323c",
+    "button": "#ffda3d",
+    "decor": "bubbles",
+    "art": [
+      280,
+      281,
+      290
+    ]
+  },
+  {
+    "id": "christmas-cookie-fast",
+    "title": "Cookies Ready!",
+    "sky": "#ffe4ba",
+    "sea": "#e8795b",
+    "rim": "#ffb375",
+    "paper": "#fff9e6",
+    "ink": "#7c311c",
+    "button": "#6fdfb9",
+    "decor": "snow",
+    "art": [
+      283,
+      284,
+      282
+    ]
+  },
+  {
+    "id": "island-orders",
+    "title": "All Orders Served!",
+    "sky": "#f9dd84",
+    "sea": "#3faeb2",
+    "rim": "#ed5a47",
+    "paper": "#fff3cf",
+    "ink": "#173233",
+    "button": "#50e477",
+    "decor": "wave",
+    "art": [
+      262,
+      249,
+      254
+    ]
+  },
+  {
+    "id": "christmas-orders",
+    "title": "Orders Served!",
+    "sky": "#7ee2d5",
+    "sea": "#087879",
+    "rim": "#ffb331",
+    "paper": "#fff3d6",
+    "ink": "#105851",
+    "button": "#ffab64",
+    "decor": "snow",
+    "art": [
+      276,
+      281,
+      279
+    ]
+  },
+  {
+    "id": "main-orders",
+    "title": "Orders Served!",
+    "sky": "#ffc687",
+    "sea": "#b95d47",
+    "rim": "#2aa787",
+    "paper": "#fff1d2",
+    "ink": "#38251c",
+    "button": "#ffd73e",
+    "decor": "burst",
+    "art": [
+      265,
+      112,
+      262
+    ]
+  },
+  {
+    "id": "pixel-sort",
+    "title": "Puppy Complete!",
+    "sky": "#b4b9ff",
+    "sea": "#6f59b1",
+    "rim": "#ff9c45",
+    "paper": "#e4f0ff",
+    "ink": "#232342",
+    "button": "#63e880",
+    "decor": "tiles",
+    "art": [
+      251,
+      298,
+      252
+    ]
+  }
+]
