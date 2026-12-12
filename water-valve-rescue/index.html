@@ -430,7 +430,7 @@ function rescueUpdate(dt){
  if(S.phase!=='play')return;
  if(rock)updateRocks(dt);
  if(tank){
-   S.water=clamp(S.water+dt*(S.used?-S.used*.123:.012));
+   S.water=clamp(S.water+dt*(S.used?-S.used*.0615:.012));
    if(S.water===0){
      end(true,'The water is gone. Sera is safe!');
      // Present the result on the first dry frame, even if the other drain is still closed.
