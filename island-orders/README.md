@@ -6,7 +6,7 @@ Drag two identical same-level items together to create one upgraded product. Eac
 
 Nine food merges complete the three initial orders. Order rewards total 480 coins, counted as the flying coins reach the wallet. The completed board holds indefinitely. There is no CTA, automatic navigation, or return-to-list control.
 
-Auto Play uses legal actions on the current board. Pause and resume using the same button or Space. At the ending, AUTO REPLAY starts a new automatic demonstration; RETRY or Backspace resets to the first frame without starting playback. Auto Play never starts on load. Mobile has visible 44-pixel controls; landscape contains the entire portrait composition.
+Auto Play uses legal actions on the current board. Space toggles the demonstration. Backspace resets to the first frame without starting playback. Auto Play never starts on load. Mobile uses single and two-finger holds with no visible toolbar; landscape contains the entire portrait composition.
 
 Supply makers cost one energy per ingredient and supply unmet product families. Food merges cost no energy. Same-level energy and gems merge two into one; double-tap to claim 15 before merging or 30 after merging. A single tap never claims a resource. A genuinely unrecoverable board displays failure and can be retried.
 
@@ -56,3 +56,9 @@ The visual review and uncut manual/character recordings are in the [Feishu revie
 隐藏Auto Play和Retry按钮，使用Space、Backspace以及单指/双指长按。BGM增益0.18→0.50，约提高8.9 dB；保留原曲、M6逐级合成音效与暂停/恢复规则。双指移动取消长按重试。
 
 本次使用趣滋滋公司API开发和静态复核；全部媒体内嵌，HTML严格小于5,000,000字节。已完成离线Chromium真实触摸、完整流程和相关视口检查。声音已验证实际输出与音量，当前运行环境不支持主观听感验收；移动广告WebView尚未实机检查。
+
+## 2026-12-12 布局与交互修正
+
+下移 NPC、订单卡和棋盘，移除原按钮留白和底部色带。长屏扩展海岛背景，顶部资源栏固定，点击与奖励飞行位置同步。
+
+720×1280 设计尺寸下玩法区下移 104 像素，棋盘底边留 18 像素。实测三单共计 480 金币。

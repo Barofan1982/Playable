@@ -774,4 +774,11 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 - [christmas-sushi-wreath](christmas-sushi-wreath/index.html)：棋盘内真实触碰即可启动原有BGM；金币展示使用Juicy Journey两枚金币堆与原生余额，保留金币飞行到账。阻止第3次交付的过早结束，四类最终成品实际提交、金币数字结算完成后再进入尾版。
 - [island-orders](island-orders/index.html)：隐藏Auto Play和Retry按钮，使用Space、Backspace以及单指/双指长按。BGM增益0.18→0.50，约提高8.9 dB；保留原曲、M6逐级合成音效与暂停/恢复规则。双指移动取消长按重试。
 - [christmas-orders](christmas-orders/index.html)：左下角替换为官方厨师Sera的Spine渲染动画，保留原六格位置和人物比例；先显示同款海报，再接入内嵌透明动画，不阻塞棋盘首屏。保留三个圣诞NPC、80%引导手及当前音乐。
-- [christmas-coast-mix](christmas-coast-mix/index.html)：移除内外页面滚动条，棋盘核心区域按视口中心等比布局并保留14像素边距；自动演示优先向中心附近的合法棋子合成，最后成品位于屏幕中央。保持满屏背景和隐藏顶部订单区。
+- [christmas-coast-mix](christmas-coast-mix/index.html)：移除内外页面滚动条，棋盘与物品按同一坐标布局；自动演示优先向中心附近的合法棋子合成，最后成品位于屏幕中央。保持满屏背景和隐藏顶部订单区。
+
+## 2026-12-12 布局与交互修正
+
+- [christmas-coast-mix](christmas-coast-mix/index.html) 修复电脑横屏下格子与物品错位。格子、物品和引导手沿用引擎统一缩放，初始面团左右居中，保留满屏布局和隐藏滚动条。
+- [island-orders](island-orders/index.html) 下移 NPC、订单卡和棋盘，移除原按钮留白和底部色带。长屏扩展海岛背景，顶部资源栏固定，点击与奖励飞行位置同步。
+- [christmas-sushi-wreath](christmas-sushi-wreath/index.html) 移除游戏内右下角绿色下载按钮和点击热区，保留尾版下载入口、首触音乐和原订单结算。
+- [christmas-orders](christmas-orders/index.html) 左下角厨师 Sera 采用胸像取景。原始待机动画结合完成动作的抬手手势，空袖口与肘部接缝留在棋盘下沿之外。
