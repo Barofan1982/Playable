@@ -767,3 +767,11 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 - [christmas-coast-mix](christmas-coast-mix/index.html)：隐藏顶部订单区域，移除外围留边和装饰边框；棋盘容器及内嵌引擎填满当前视口，保留原生坐标适配、完整盘面与结算。
 - [christmas-dinner-match](christmas-dinner-match/index.html)：爆炸后的主图先渐隐到零，再结束阶段；追加有衰减的暖色冲击环和余焰，粒子跨阶段继续消散。保留实际目标、消除数量、落子与结算时点，避免阶段切换时突然截断。
 - [christmas-beach-treasure](christmas-beach-treasure/index.html)：钱包及开箱后飞行的奖励均改为单颗尖底切面钻石。沿用钱包原材质与标签位置，十颗奖励仍逐颗到账，共计300钻石。
+
+
+## 2026-12-12 反馈修复
+
+- [christmas-sushi-wreath](christmas-sushi-wreath/index.html)：棋盘内真实触碰即可启动原有BGM；金币展示使用Juicy Journey两枚金币堆与原生余额，保留金币飞行到账。阻止第3次交付的过早结束，四类最终成品实际提交、金币数字结算完成后再进入尾版。
+- [island-orders](island-orders/index.html)：隐藏Auto Play和Retry按钮，使用Space、Backspace以及单指/双指长按。BGM增益0.18→0.50，约提高8.9 dB；保留原曲、M6逐级合成音效与暂停/恢复规则。双指移动取消长按重试。
+- [christmas-orders](christmas-orders/index.html)：左下角替换为官方厨师Sera的Spine渲染动画，保留原六格位置和人物比例；先显示同款海报，再接入内嵌透明动画，不阻塞棋盘首屏。保留三个圣诞NPC、80%引导手及当前音乐。
+- [christmas-coast-mix](christmas-coast-mix/index.html)：移除内外页面滚动条，棋盘核心区域按视口中心等比布局并保留14像素边距；自动演示优先向中心附近的合法棋子合成，最后成品位于屏幕中央。保持满屏背景和隐藏顶部订单区。

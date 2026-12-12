@@ -22,3 +22,10 @@ The source and rejection context are retained in the [Feishu selection/review do
 加入Cozy Afternoon Jazz轻爵士音乐，使用80kbps立体声AAC；首次真实操作后响起，暂停/后台保留进度，结束900ms淡出，重试等待下一次操作。合成按产物等级使用素材库M6声音，保持逐级独立映射。角色配音仍关闭。
 
 本版使用趣滋滋公司API开发并审查；全部媒体内嵌，单文件严格小于5,000,000字节。已在桌面Chromium完成完整玩法、暂停/恢复、重试与横竖屏检查；真实移动广告WebView尚未实机验收。
+
+
+## 2026-12-12 反馈修复
+
+隐藏Auto Play和Retry按钮，使用Space、Backspace以及单指/双指长按。BGM增益0.18→0.50，约提高8.9 dB；保留原曲、M6逐级合成音效与暂停/恢复规则。双指移动取消长按重试。
+
+本次使用趣滋滋公司API开发和静态复核；全部媒体内嵌，HTML严格小于5,000,000字节。已完成离线Chromium真实触摸、完整流程和相关视口检查。声音已验证实际输出与音量，当前运行环境不支持主观听感验收；移动广告WebView尚未实机检查。
