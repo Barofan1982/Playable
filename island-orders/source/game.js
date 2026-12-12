@@ -20,7 +20,7 @@ function shadow(x,y,r=29){oval(x,y,r,5,'#2b5a5219')}
 function orderState(id){return S.orders[id]}
 function status(id){return orderState(id)?.status||'open'}
 function orderX(id){return 10+236*id}
-function customerBox(o){const w=o.person==='chloe'?154:188;return{x:orderX(o.id)+114-w/2,y:o.person==='chloe'?74:56,w,h:w}}
+function customerBox(o){const w=o.person==='chloe'?166:201;return{x:orderX(o.id)+114-w/2,y:222-w,w,h:w}}
 function orderPoint(id){return{x:orderX(id)+114,y:240+PLAY_OFFSET}}
 function setAnnouncement(t){document.querySelector('#announce').textContent=t}
 function controls(){autoButton.disabled=!ready;autoButton.textContent=finishedAt!=null?'AUTO REPLAY':auto?(paused?'RESUME':'PAUSE'):'AUTO PLAY'}
@@ -48,7 +48,7 @@ function refreshGuide(){if(!S||status(0)!=='open'){guide=null;return}const o=ord
  if(JSON.stringify(next)!==JSON.stringify(guide)){guide=next;guideAt=clock}}
 function pointerPoint(e){const r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*canvas.height/r.height-extension}}
 function cellAt(p){const x=Math.floor((p.x-BX)/C),y=Math.floor((p.y-BY)/C);return x>=0&&x<7&&y>=0&&y<9?y*7+x:-1}
-function orderAt(p){const y=p.y-PLAY_OFFSET;if(y<65||y>282)return-1;for(let i=0;i<3;i++)if(p.x>=orderX(i)&&p.x<=orderX(i)+228)return i;return-1}
+function orderAt(p){const y=p.y-PLAY_OFFSET;for(const o of orders){const x=orderX(o.id),b=customerBox(o);if((y>=65&&y<=284&&p.x>=x&&p.x<=x+228)||(y>=b.y&&y<=b.y+b.h&&p.x>=b.x&&p.x<=b.x+b.w))return o.id}return-1}
 function finishPointer(p,end){pointer=null;if(!p.dragged){tapCell(p.index);return}lastTap=null;const oid=orderAt(end),index=findByUid(p.uid);if(oid>=0){const item=S.board[index];if(item&&orders[oid].needs.some(n=>same(n,item)))performServe(oid);else wrong(p.index,'This product is not part of that order.')}else{const target=cellAt(end);if(index>=0&&target>=0)performMove(index,target,p.p);else wrong(p.index)}}
 function moveTouch(t,p){if(!t.moved&&Math.hypot(p.x-t.origin.x,p.y-t.origin.y)>10){t.moved=true;clearHold();if(touchBlocked)return;stopAuto();lastTap=null;if(t.uid!=null&&S.board[t.index]?.uid===t.uid&&!motion&&!serving&&finishedAt==null)pointer={...t,p,dragged:true}}if(!touchBlocked&&pointer?.id===t.id)pointer.p=p}
 canvas.addEventListener('pointerdown',e=>{if(!ready||hidden)return;e.preventDefault();const id=e.pointerId,p=pointerPoint(e),i=cellAt(p),item=S.board[i];if(e.pointerType==='touch'){activate(null);if(!touches.size){touchBlocked=false;pointer=null}const canArm=!touchBlocked;touches.set(id,{id,index:i,origin:p,uid:item&&!item.kind.startsWith('gen-')?item.uid:null,moved:false});canvas.setPointerCapture(id);clearHold();const count=touches.size;if(count>1){touchBlocked=true;pointer=null;lastTap=null}if(canArm&&count<=2&&[...touches.values()].every(t=>!t.moved))holdTimer=setTimeout(()=>{holdTimer=null;if(hidden||touches.size!==count)return;cancelTouch();if(count===2)reset();else toggleAuto()},650);return}if(touches.size)return;activate(e.pointerType==='mouse'?e:null);stopAuto();if(motion||serving||finishedAt!=null)return;const oid=orderAt(p);if(oid>=0){performServe(oid);return}if(i<0)return;if(!item||item.kind.startsWith('gen-')){tapCell(i);return}pointer={id,index:i,uid:item.uid,origin:p,p,dragged:false};canvas.setPointerCapture(id)});

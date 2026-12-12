@@ -778,7 +778,7 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 ## 2026-12-12 布局与交互修正
 
-- [christmas-coast-mix](christmas-coast-mix/index.html) 修复电脑横屏下格子与物品错位。格子、物品和引导手沿用引擎统一缩放，初始面团左右居中，保留满屏布局和隐藏滚动条。
-- [island-orders](island-orders/index.html) 下移 NPC、订单卡和棋盘，移除原按钮留白和底部色带。长屏扩展海岛背景，顶部资源栏固定，点击与奖励飞行位置同步。
-- [christmas-sushi-wreath](christmas-sushi-wreath/index.html) 移除游戏内右下角绿色下载按钮和点击热区，保留尾版下载入口、首触音乐和原订单结算。
-- [christmas-orders](christmas-orders/index.html) 左下角厨师 Sera 采用胸像取景。原始待机动画结合完成动作的抬手手势，空袖口与肘部接缝留在棋盘下沿之外。
+- [christmas-coast-mix](christmas-coast-mix/index.html) 修复电脑横屏下格子与物品错位。格子、物品和引导手沿用引擎统一缩放，初始面团左右居中，保留满屏布局和隐藏滚动条。开局用饮料和点心补满中心面团外圈的 18 个空格，保持 12 个可合成面团居中。
+- [island-orders](island-orders/index.html) 下移 NPC、订单卡和棋盘，移除原按钮留白和底部色带。长屏扩展海岛背景，顶部资源栏固定，点击与奖励飞行位置同步。三位顾客上移，肩膀和上身露出更多。保留订单卡与棋盘的位置，点击顾客或卡片均可交付。
+- [christmas-sushi-wreath](christmas-sushi-wreath/index.html) 移除游戏内右下角绿色下载按钮和点击热区，保留尾版下载入口、首触音乐和原订单结算。去掉樱花花瓣，改为缓慢飘落的小雪。保留原订单、音乐与尾版下载入口。
+- [christmas-orders](christmas-orders/index.html) 左下角厨师 Sera 放大约 10%，保留眨眼、转头等待机动作，双手和袖口都在画面外。

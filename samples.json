@@ -4110,18 +4110,18 @@
       "type": "合成",
       "typeEn": "Merge",
       "image": "preview.webp",
-      "desc": "移除游戏内右下角绿色下载按钮和点击热区，保留尾版下载入口、首触音乐和原订单结算。",
+      "desc": "去掉樱花花瓣，改为缓慢飘落的小雪。保留原订单、音乐与尾版下载入口。",
       "operation": "Space 自动演示，Backspace 重试。",
       "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
       "derivedFrom": "sushi-clear",
       "entry": "christmas-sushi-wreath/index.html",
       "zip": "下载包/christmas-sushi-wreath.zip",
       "readme": "christmas-sushi-wreath/README.md",
-      "htmlBytes": 3949959,
-      "htmlSha256": "27a9682c64c991365be9db81d81c3ee34e47ec01084d2c8e495bfbcae6bc1697",
-      "zipBytes": 3316324,
-      "zipSha256": "b44d1a45324d71a3468750f8409136c972c4f58d16cf3090c6ab57151d17bd4f",
-      "previewSha256": "368c0c1748dff32dc8c62ecda5603d2d6a18a7fcf691a858a246b98ce9fc50dd",
+      "htmlBytes": 3950999,
+      "htmlSha256": "f54405c04fdfefdfb2e9636fd301e4c7dfeb8912873734688b3292db02d4d1ab",
+      "zipBytes": 3307177,
+      "zipSha256": "2ce9de0d42b075c2390f8115eadb947837b9b901bb22b98ac8a39938f8fe7d6f",
+      "previewSha256": "747c8de497fdb886aade3b18376c15748422ce0536b7866e2301eb7376ca9629",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4157,16 +4157,17 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "revision": "layout-20261212-27a9682c64",
+      "revision": "view-20261212-f54405c04f",
       "updated": "2026-12-12",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 22.55,
-      "siteUrl": "https://playable-684.pages.dev/christmas-sushi-wreath/?v=layout-20261212-27a9682c64",
+      "siteUrl": "https://playable-684.pages.dev/christmas-sushi-wreath/?v=view-20261212-f54405c04f",
       "sizeLimitBytes": 5000000,
-      "remainingBudgetBytes": 1050041,
+      "remainingBudgetBytes": 1049001,
       "feedbackFixDate": "2026-12-12",
-      "inGameDownloadButton": false
+      "inGameDownloadButton": false,
+      "weather": "light snow"
     },
     {
       "id": "christmas-treasure-fast",
@@ -4300,18 +4301,18 @@
       "typeEn": "Merge",
       "subtitle": "Christmas Coast Merge",
       "image": "preview.webp",
-      "desc": "修复电脑横屏下格子与物品错位。格子、物品和引导手沿用引擎统一缩放，初始面团左右居中，保留满屏布局和隐藏滚动条。",
+      "desc": "开局用饮料和点心补满中心面团外圈的 18 个空格，保持 12 个可合成面团居中。",
       "operation": "Space 自动演示，Backspace 重试。",
       "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
       "derivedFrom": "christmas-coast-merge",
       "entry": "christmas-coast-mix/index.html",
       "zip": "下载包/christmas-coast-mix.zip",
       "readme": "christmas-coast-mix/README.md",
-      "htmlBytes": 3968231,
-      "htmlSha256": "8e8c0cea81fbe942698c047a7de244b5ddce54b1735b7087c864545d6d65da06",
-      "zipBytes": 3138941,
-      "zipSha256": "d52fe57accbcb198283af6cbe81976ac2ed0cc4e5e7ec710781fed8c113a26bd",
-      "previewSha256": "c5c98a79c2722042707fca6b86ca4c973eb4d8199bccabe486def2f7b1c6f7ee",
+      "htmlBytes": 3968199,
+      "htmlSha256": "9225deaf8f00874fd08af47919491abe65f743986a2596cab1c7a93e773eac56",
+      "zipBytes": 3153284,
+      "zipSha256": "04e483eb837063c5b0c9397356c5dad836b66d18dd8f692aa028171300227747",
+      "previewSha256": "5d23ec965b8bdcff1bdf19f4a5ef6b4b58bfdaa2f24d7271ccade423d2f5cc57",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4345,7 +4346,7 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-12",
-      "revision": "layout-20261212-8e8c0cea81",
+      "revision": "view-20261212-9225deaf8f",
       "displayMode": "fullscreen",
       "locale": "en",
       "controls": {
@@ -4368,15 +4369,17 @@
         "musicMix": true
       },
       "recordingSeconds": 22.97,
-      "siteUrl": "https://playable-684.pages.dev/christmas-coast-mix/?v=layout-20261212-8e8c0cea81",
-      "remainingBudgetBytes": 1031769,
+      "siteUrl": "https://playable-684.pages.dev/christmas-coast-mix/?v=view-20261212-9225deaf8f",
+      "remainingBudgetBytes": 1031801,
       "feedbackFixDate": "2026-12-12",
       "layout": {
         "scrollbars": false,
         "centeredStage": true,
         "autoMergeDestination": "nearest-center-valid-item",
         "sharedGridTransform": true,
-        "centeredIngredientsX": true
+        "centeredIngredientsX": true,
+        "starterBreadCount": 12,
+        "filledAtStart": true
       }
     },
     {
@@ -4448,7 +4451,7 @@
       "typeEn": "Merge",
       "subtitle": "Island Orders",
       "image": "preview.webp",
-      "desc": "下移 NPC、订单卡和棋盘，移除原按钮留白和底部色带。长屏扩展海岛背景，顶部资源栏固定，点击与奖励飞行位置同步。",
+      "desc": "三位顾客上移，肩膀和上身露出更多。保留订单卡与棋盘的位置，点击顾客或卡片均可交付。",
       "features": [
         "Two-product orders",
         "Real 2-to-1 upgrades",
@@ -4462,8 +4465,8 @@
       "entry": "island-orders/index.html",
       "zip": "下载包/island-orders.zip",
       "readme": "island-orders/README.md",
-      "htmlBytes": 2882714,
-      "zipBytes": 2323465,
+      "htmlBytes": 2882762,
+      "zipBytes": 2326480,
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4491,11 +4494,11 @@
         "musicGain": 0.5
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "1131c7492f4ec4f1ed8e1be4a647be75573a375107649056ceec34ce6775594b",
-      "zipSha256": "eee252629087c684dd41aa67e19ba9b43268cf066ed0e734cb49ebabe26f8799",
-      "previewSha256": "1efb4b4da5c6aaad8c8b66ec7dc752fb6894089fae27be9c3794015287978889",
+      "htmlSha256": "273c1e23de36141b13b3fca535b5075924b398b5ae1c39d852dc2245f3ef1747",
+      "zipSha256": "6b053523d151c19b2bad626f5a85358827b34c6b719df06600d6ed1bb75ed53c",
+      "previewSha256": "8a6d49e2e0f1e01e01580f7eaea17c26f41db4f39672119b65d8dba5ed228daa",
       "updated": "2026-12-12",
-      "revision": "layout-20261212-1131c7492f",
+      "revision": "view-20261212-273c1e23de",
       "displayMode": "portrait-adaptive",
       "locale": "en",
       "controls": {
@@ -4512,13 +4515,18 @@
       },
       "qualityStatus": "rebuilt-core-sample",
       "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf",
-      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=layout-20261212-1131c7492f",
-      "remainingBudgetBytes": 2117286,
+      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=view-20261212-273c1e23de",
+      "remainingBudgetBytes": 2117238,
       "feedbackFixDate": "2026-12-12",
       "layout": {
         "bottomMarginAt720px": 18,
         "playOffsetAt720px": 104,
-        "pinnedHud": true
+        "pinnedHud": true,
+        "customerTopAt720px": {
+          "zuri": 21,
+          "kai": 21,
+          "chloe": 56
+        }
       }
     },
     {
@@ -4530,7 +4538,7 @@
       "locale": "en",
       "subtitle": "A little Christmas magic",
       "image": "preview.webp",
-      "desc": "左下角厨师 Sera 采用胸像取景。原始待机动画结合完成动作的抬手手势，空袖口与肘部接缝留在棋盘下沿之外。",
+      "desc": "左下角厨师 Sera 放大约 10%，保留眨眼、转头等待机动作，双手和袖口都在画面外。",
       "features": [
         "Christmas PSD assets",
         "Customer orders",
@@ -4544,8 +4552,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 4244680,
-      "zipBytes": 3327132,
+      "htmlBytes": 4181540,
+      "zipBytes": 3278342,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -4596,12 +4604,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "ae4c3a3e123a6047fc72502d1a66cb4c448299e0bab9effae6dacb700d96d77f",
-      "zipSha256": "66eea77e157620f5422dea9f0853aac912fb63b8a927c5bab126f9321b968862",
-      "revision": "layout-20261212-ae4c3a3e12",
+      "htmlSha256": "33b6e44370c333b5776caf6653bf270e25d4d3f9535403ad6dfdf249dcff8101",
+      "zipSha256": "3b5de86a73ca88e7a86a5e1647541f740df2d5b0f5f837bcd54a107d2b9b2596",
+      "revision": "view-20261212-33b6e44370",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=layout-20261212-ae4c3a3e12",
-      "remainingBudgetBytes": 755320,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=view-20261212-33b6e44370",
+      "remainingBudgetBytes": 818460,
       "orderLevels": [
         3,
         7,
@@ -4659,18 +4667,18 @@
         "fps": 30,
         "fpsIsImportAssumption": true
       },
-      "previewSha256": "33f5552900473e6b3ecb577350674634253bbe32defe173d6ff82b4e2fa6cf9a",
+      "previewSha256": "0285d595490cda92333be13a31029fc9b913782c8d714719cfca520a1a6ead05",
       "hostAnimation": {
         "role": "Sera",
         "outfit": "chef",
         "source": "Sera_chef / Spine 4.2.39",
         "sourceFrames": 319,
         "fps": 30,
-        "width": 272,
+        "width": 248,
         "height": 304,
         "codec": "packed RGB-alpha H.264",
-        "bytes": 462050,
-        "gesture": "loop with raised hand from finished",
+        "bytes": 416587,
+        "gesture": "idle loop, no visible hands",
         "framing": "chest-up"
       }
     },
