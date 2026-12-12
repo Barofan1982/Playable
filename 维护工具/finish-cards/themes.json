@@ -289,7 +289,7 @@
   },
   {
     "id": "water-tower",
-    "title": "Tower Filled!",
+    "title": "Tower Drained!",
     "sky": "#6ddde1",
     "sea": "#2b69a7",
     "rim": "#ffcf45",
