@@ -18,7 +18,7 @@ EDITS=[
  ('dinner','christmas-dinner-match','merge-cook','Christmas Merge & Cook','圣诞配对烹饪','沿用 91 格配对烹饪、道具连消和最后食材收尾。'),
  ('tree','christmas-tree-tiles','stone-tiles','Christmas Stone Tiles','圣诞石牌连锁','沿用原石槽、同图案粉碎、重力连锁和 42 块目标。'),
  ('fruit','christmas-orchard','tile-valley','Christmas Fruit Valley','圣诞水果山谷','沿用 51 张水果牌、两岸阶梯、选列落牌和横竖三连。'),
- ('sushi','christmas-sushi-wreath','sushi-clear','Christmas Sushi Clear','圣诞寿司消除','沿用原 Cocos 棋盘、寿司升级、点击出餐与结算动画。'),
+ ('sushi','christmas-gingerbread','sushi-clear','Gingerbread Merge','姜饼试玩','合成姜饼与圣诞甜点，点击满级成品提交订单。'),
 ]
 
 def image(uri):

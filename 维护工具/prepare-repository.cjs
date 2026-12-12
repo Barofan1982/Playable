@@ -17,11 +17,13 @@ for(const file of ['build.py','winter-coast.py','coast_polish.py','coast-pop.wav
 for(const person of ['sera','kai','zoey','sophia','zuri','chloe','oli','seagull']) files.add('维护工具/christmas-merge/portraits/'+person+'.webp');
 for(const file of ['build.py','kitchen_art.py','winter_art.py','pine-bow.webp','verify.py','package.py']) files.add('维护工具/holiday-puzzles/'+file);
 files.add('media/cozy-christmas-swing.m4a');
-for(const name of ['christmas-treasure-fast','christmas-workshop-fast','christmas-coast-mix','christmas-dinner-match','christmas-tree-tiles','christmas-orchard','christmas-sushi-wreath'])files.add('media/recordings/'+name+'.mp4');
+for(const name of ['christmas-treasure-fast','christmas-workshop-fast','christmas-coast-mix','christmas-dinner-match','christmas-tree-tiles','christmas-orchard','christmas-gingerbread'])files.add('media/recordings/'+name+'.mp4');
 for(const file of fs.readdirSync(path.join(root,'维护工具/christmas-recording'))){
  if(/\.(py|js|webp|png|html)$/.test(file))files.add('维护工具/christmas-recording/'+file);
 }
 
+files.add('_redirects');
+files.add('island-orders/source/assets/hot_en_full-ui.woff');
 files.add('washface.mp4');
 files.add('维护工具/gallery-template.html');
 files.add('维护工具/english-catalog.cjs');

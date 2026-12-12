@@ -38,8 +38,8 @@
 /christmas-orchard/*
 !/christmas-supper/
 /christmas-supper/*
-!/christmas-sushi-wreath/
-/christmas-sushi-wreath/*
+!/christmas-gingerbread/
+/christmas-gingerbread/*
 !/christmas-treasure-fast/
 /christmas-treasure-fast/*
 !/christmas-treasure-merge/
@@ -249,10 +249,10 @@
 !/christmas-supper/README.md
 !/christmas-supper/index.html
 !/christmas-supper/preview.webp
-!/christmas-sushi-wreath/ASSET-NOTES.md
-!/christmas-sushi-wreath/README.md
-!/christmas-sushi-wreath/index.html
-!/christmas-sushi-wreath/preview.webp
+!/christmas-gingerbread/ASSET-NOTES.md
+!/christmas-gingerbread/README.md
+!/christmas-gingerbread/index.html
+!/christmas-gingerbread/preview.webp
 !/christmas-treasure-fast/ASSET-NOTES.md
 !/christmas-treasure-fast/README.md
 !/christmas-treasure-fast/index.html
@@ -374,7 +374,7 @@
 !/media/recordings/christmas-coast-mix.mp4
 !/media/recordings/christmas-dinner-match.mp4
 !/media/recordings/christmas-orchard.mp4
-!/media/recordings/christmas-sushi-wreath.mp4
+!/media/recordings/christmas-gingerbread.mp4
 !/media/recordings/christmas-treasure-fast.mp4
 !/media/recordings/christmas-tree-tiles.mp4
 !/media/recordings/christmas-workshop-fast.mp4
@@ -649,3 +649,5 @@
 !/pixel-sort/source/art/sera-oli-christmas-32.json
 !/pixel-sort/source/art/make-cafe.cjs
 !/pixel-sort/source/art/pixel-cafe.json
+!/_redirects
+!/island-orders/source/assets/hot_en_full-ui.woff

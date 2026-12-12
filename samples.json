@@ -4104,24 +4104,24 @@
       "siteUrl": "https://playable-684.pages.dev/christmas-orchard/?v=bgm20261207-ca5d6e2580"
     },
     {
-      "id": "christmas-sushi-wreath",
-      "name": "圣诞寿司消除",
-      "nameEn": "Christmas Holiday Merge",
+      "id": "christmas-gingerbread",
+      "name": "姜饼试玩",
+      "nameEn": "Gingerbread Merge",
       "type": "合成",
       "typeEn": "Merge",
       "image": "preview.webp",
-      "desc": "去掉樱花花瓣，改为缓慢飘落的小雪。保留原订单、音乐与尾版下载入口。",
+      "desc": "合成姜饼、圣诞树、礼盒与节日甜点。满级成品点击交付，金币到达钱包时播放游戏内收集音效。",
       "operation": "Space 自动演示，Backspace 重试。",
       "ending": "成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。",
       "derivedFrom": "sushi-clear",
-      "entry": "christmas-sushi-wreath/index.html",
-      "zip": "下载包/christmas-sushi-wreath.zip",
-      "readme": "christmas-sushi-wreath/README.md",
-      "htmlBytes": 3950999,
-      "htmlSha256": "f54405c04fdfefdfb2e9636fd301e4c7dfeb8912873734688b3292db02d4d1ab",
-      "zipBytes": 3307177,
-      "zipSha256": "2ce9de0d42b075c2390f8115eadb947837b9b901bb22b98ac8a39938f8fe7d6f",
-      "previewSha256": "747c8de497fdb886aade3b18376c15748422ce0536b7866e2301eb7376ca9629",
+      "entry": "christmas-gingerbread/index.html",
+      "zip": "下载包/christmas-gingerbread.zip",
+      "readme": "christmas-gingerbread/README.md",
+      "htmlBytes": 3992984,
+      "htmlSha256": "29b74599a6059e5efb1c071420fc37f92c7e5f52eab991959c892bb252314608",
+      "zipBytes": 3326277,
+      "zipSha256": "3d73de017e024f6dc4cc1fbd1a248737e000d3341cf98356a8000a0e55f7df81",
+      "previewSha256": "860c024f975c22c85f7d7024796011b7687bb9a86765801a2481900f393cff30",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4137,9 +4137,10 @@
           "serve": "Sfx_order_submit",
           "merge2": "Sfx_chess_merge_02",
           "merge3": "Sfx_chess_merge_03",
-          "merge4": "Sfx_chess_merge_04"
+          "merge4": "Sfx_chess_merge_04",
+          "coin": "Sfx_coin_get"
         },
-        "soundVersion": "m6-result-level-v1",
+        "soundVersion": "m6-original-gingerbread-v2",
         "mergePolicy": {
           "maxDeclaredResult": 4,
           "mapping": {
@@ -4148,7 +4149,8 @@
             "4": "merge4"
           },
           "above12": "explicit user cap at M6 12"
-        }
+        },
+        "originalGameFiles": true
       },
       "brandEndcard": {
         "type": "video",
@@ -4157,14 +4159,14 @@
         "cta": "platform-store",
         "musicMix": true
       },
-      "revision": "view-20261212-f54405c04f",
+      "revision": "ginger-20261212-29b74599a6",
       "updated": "2026-12-12",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 22.55,
-      "siteUrl": "https://playable-684.pages.dev/christmas-sushi-wreath/?v=view-20261212-f54405c04f",
+      "siteUrl": "https://playable-684.pages.dev/christmas-gingerbread/?v=ginger-20261212-29b74599a6",
       "sizeLimitBytes": 5000000,
-      "remainingBudgetBytes": 1049001,
+      "remainingBudgetBytes": 1007016,
       "feedbackFixDate": "2026-12-12",
       "inGameDownloadButton": false,
       "weather": "light snow"
@@ -4451,7 +4453,7 @@
       "typeEn": "Merge",
       "subtitle": "Island Orders",
       "image": "preview.webp",
-      "desc": "三位顾客上移，肩膀和上身露出更多。保留订单卡与棋盘的位置，点击顾客或卡片均可交付。",
+      "desc": "海岛咖啡店的三位顾客各点两份餐。最后一单金币到账后，结算卡展示 480 金币与下载按钮。",
       "features": [
         "Two-product orders",
         "Real 2-to-1 upgrades",
@@ -4460,13 +4462,13 @@
         "No BGM"
       ],
       "operation": "Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.",
-      "ending": "Three completed orders and 480 coins; the final board holds. AUTO REPLAY restarts the automatic demo; RETRY resets without starting.",
+      "ending": "All orders served. The reward card shows 480 coins and a DOWNLOAD button. Only a deliberate tap opens the store.",
       "reference": "Foodstars M02 board-order gameplay; adapted JJ artwork and two-product orders",
       "entry": "island-orders/index.html",
       "zip": "下载包/island-orders.zip",
       "readme": "island-orders/README.md",
-      "htmlBytes": 2882762,
-      "zipBytes": 2326480,
+      "htmlBytes": 2959414,
+      "zipBytes": 2386920,
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4494,11 +4496,11 @@
         "musicGain": 0.5
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "273c1e23de36141b13b3fca535b5075924b398b5ae1c39d852dc2245f3ef1747",
-      "zipSha256": "6b053523d151c19b2bad626f5a85358827b34c6b719df06600d6ed1bb75ed53c",
-      "previewSha256": "8a6d49e2e0f1e01e01580f7eaea17c26f41db4f39672119b65d8dba5ed228daa",
+      "htmlSha256": "a56a070c563c36ee5312107ed95da3f00037d3461522f22abb435e66e3a50272",
+      "zipSha256": "42fc4e83a34dc2d133018adc7364b7fbeab03b9d0ebc057ca08f4371700a24e0",
+      "previewSha256": "0c99ef0cc30516793b45b842d8a3aa2675e5289f49d5bbc26216f75a7c443424",
       "updated": "2026-12-12",
-      "revision": "view-20261212-273c1e23de",
+      "revision": "served-20261212-a56a070c56",
       "displayMode": "portrait-adaptive",
       "locale": "en",
       "controls": {
@@ -4515,8 +4517,8 @@
       },
       "qualityStatus": "rebuilt-core-sample",
       "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf",
-      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=view-20261212-273c1e23de",
-      "remainingBudgetBytes": 2117238,
+      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=served-20261212-a56a070c56",
+      "remainingBudgetBytes": 2040586,
       "feedbackFixDate": "2026-12-12",
       "layout": {
         "bottomMarginAt720px": 18,
@@ -4527,6 +4529,13 @@
           "kai": 21,
           "chloe": 56
         }
+      },
+      "brandEndcard": {
+        "type": "reward-modal",
+        "cta": "DOWNLOAD",
+        "trigger": "success-after-last-coin",
+        "store": "platform-store",
+        "mraid": true
       }
     },
     {

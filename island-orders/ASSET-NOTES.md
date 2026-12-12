@@ -6,7 +6,7 @@ Half-body expression atlases were generated using the local official Zuri-3d.png
 
 Six brief English character clips were AI-generated with OpenAI gpt-4o-mini-tts. The user rejected this voice casting, particularly the child's voice, because it did not fit the characters. These clips are retained as rejected source history and are excluded from release HTML by source/audio/policy.json. Source text, duration and mouth cues remain in source/audio/manifest.json; this does not constitute voice approval. Mouth timing was extracted using [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync). Voice and lip-sync interfaces remain available for future approved assets; the current release has no character speech or speech-driven mouth animation.
 
-Gameplay effects are authored with Web Audio oscillators and short filtered noise. No BGM is included.
+The game uses M6 gameplay sounds and Cozy Afternoon Jazz. The win and invalid-move cues retain their original Web Audio effects.
 
 Reference family M02: the 7×9 merge board and simultaneous customer orders. The remake intentionally changes the branded art, starts without already-completed requested products, uses two products per customer, and awards coins on completed orders. It does not claim frame-identical reconstruction of the original recording.
 
@@ -41,3 +41,9 @@ The source and rejection context are retained in the [Feishu selection/review do
 三位顾客上移，肩膀和上身露出更多。保留订单卡与棋盘的位置，点击顾客或卡片均可交付。
 
 按 720 像素设计宽度，Zuri 和 Kai 的人物框顶边上移 35 像素，Chloe 上移 18 像素。人物底边藏入卡片，点击区域跟随头像。原来的底部间距、体力、奖励与键盘控制保持不变。
+
+## 2026-12-12 订单完成弹窗
+
+三单完成并且最后一枚金币入账后，保留棋盘 460 毫秒，再弹出海岛咖啡店结算卡。使用本关果汁、果冻和水果甜点、Logo、金币、咖啡店场景与 Juicy Journey 的 hot_en_full-ui.woff 字体。下载按钮在进场动画结束后启用。没有自动跳转、全屏跳转或自绘关闭按钮。
+
+玩家点击 DOWNLOAD 后，广告容器通过 mraid.open 打开对应商店，普通网页在新标签打开。Android 指向 Google Play 的 com.quzizi.juicyjourney.google，其余设备默认 App Store 的 6790619552。空格控制演示，Backspace 重置，按钮外单指长按演示、双指长按重试。测试覆盖桌面浏览器、模拟手机视口与模拟 MRAID，未在真实广告 SDK 内运行。

@@ -1,0 +1,5 @@
+/christmas-sushi-wreath /christmas-gingerbread/ 301
+/christmas-sushi-wreath/ /christmas-gingerbread/ 301
+/christmas-sushi-wreath/index.html /christmas-gingerbread/ 301
+/christmas-sushi-wreath/* /christmas-gingerbread/:splat 301
+/media/recordings/christmas-sushi-wreath.mp4 /media/recordings/christmas-gingerbread.mp4 301

@@ -12,7 +12,7 @@ EDITS=[
  ('christmas-dinner-match','christmas-dinner-match','Christmas Merge & Cook',1.8),
  ('christmas-tree-tiles','christmas-tree-tiles','Christmas Stone Tiles',1.55),
  ('christmas-orchard','christmas-orchard','Christmas Fruit Valley',1),
- ('christmas-sushi-wreath','christmas-sushi-wreath','Christmas Holiday Merge',.85),
+ ('christmas-gingerbread','christmas-gingerbread','Gingerbread Merge',.85),
 ]
 ALPHABET=b'!#$%()*+,-./0123456789:;=?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz{|'
 def uri(im):

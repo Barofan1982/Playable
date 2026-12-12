@@ -96,7 +96,7 @@
 | [圣诞配对烹饪](christmas-dinner-match/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-dinner-match/README.md) |
 | [圣诞石牌连锁](christmas-tree-tiles/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-tree-tiles/README.md) |
 | [圣诞水果山谷](christmas-orchard/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-orchard/README.md) |
-| [圣诞寿司消除](christmas-sushi-wreath/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-sushi-wreath/README.md) |
+| [姜饼试玩](christmas-gingerbread/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-gingerbread/README.md) |
 | [圣诞宝箱加速版](christmas-treasure-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-treasure-fast/README.md) |
 | [圣诞工坊加速版](christmas-workshop-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-workshop-fast/README.md) |
 | [圣诞海岸混音版](christmas-coast-mix/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-coast-mix/README.md) |
@@ -694,13 +694,13 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 - 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
 - [详细说明](christmas-orchard/README.md)
 
-### 圣诞寿司消除
+### 姜饼试玩
 
-录屏版，保留原玩法操作。BGM 使用用户提供的 Suno Cozy Christmas Swing，以 1.3 倍速连续播放。合成短音取自用户提供的 MP3。CTA 视频以 1.3 倍速播放，原声与 BGM 混合，最后 0.9 秒同步淡出。16 个姜饼、圣诞树、礼盒和节日甜点替换原寿司图集。
+合成姜饼、圣诞树、礼盒与节日甜点。满级成品点击交付，金币到达钱包时播放游戏内收集音效。
 
 - 操作：Space 自动演示，Backspace 重试。
 - 结尾：成品完成后进入加速 CTA，BGM 连续混音，结尾淡出。
-- [详细说明](christmas-sushi-wreath/README.md)
+- [详细说明](christmas-gingerbread/README.md)
 
 ### 圣诞宝箱加速版
 
@@ -739,7 +739,7 @@ Drop fruit into the stone-filled well, merge matching fruit and open the next ch
 Three simultaneous two-product orders, authentic JJ food art, expressive half-body customers and independent gameplay effects.
 
 - 操作：Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries.
-- 结尾：Three completed orders and 480 coins; the final board holds. AUTO REPLAY restarts the automatic demo; RETRY resets without starting.
+- 结尾：All orders served. The reward card shows 480 coins and a DOWNLOAD button. Only a deliberate tap opens the store.
 - [详细说明](island-orders/README.md)
 
 
@@ -761,7 +761,7 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 ## 2026-12-11 试玩反馈修复
 
-- [christmas-sushi-wreath](christmas-sushi-wreath/index.html)：恢复左上原生金币展示框，金币飞向原来的钱包位置并累计数字；重试恢复初始余额。
+- [christmas-gingerbread](christmas-gingerbread/index.html)：恢复左上原生金币展示框，金币飞向原来的钱包位置并累计数字；重试恢复初始余额。
 - [island-orders](island-orders/index.html)：加入Cozy Afternoon Jazz轻爵士音乐，使用80kbps立体声AAC；首次真实操作后响起，暂停/后台保留进度，结束900ms淡出，重试等待下一次操作。合成按产物等级使用素材库M6声音，保持逐级独立映射。角色配音仍关闭。
 - [christmas-orders](christmas-orders/index.html)：首屏先显示简短Loading提示并加载可操作棋盘；音乐与十段圣诞NPC视频改用首屏之后的内嵌数据分段接入，不等待整包加载。BGM改为同曲80kbps立体声AAC，音量不变。引导手缩为原来的80%，指尖坐标保持，层级高于棋子、拖动物品和飞行图标。保留最新Chloe/Zoey/Kai圣诞序列帧与Sera。
 - [christmas-coast-mix](christmas-coast-mix/index.html)：隐藏顶部订单区域，移除外围留边和装饰边框；棋盘容器及内嵌引擎填满当前视口，保留原生坐标适配、完整盘面与结算。
@@ -771,7 +771,7 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 ## 2026-12-12 反馈修复
 
-- [christmas-sushi-wreath](christmas-sushi-wreath/index.html)：棋盘内真实触碰即可启动原有BGM；金币展示使用Juicy Journey两枚金币堆与原生余额，保留金币飞行到账。阻止第3次交付的过早结束，四类最终成品实际提交、金币数字结算完成后再进入尾版。
+- [christmas-gingerbread](christmas-gingerbread/index.html)：棋盘内真实触碰即可启动原有BGM；金币展示使用Juicy Journey两枚金币堆与原生余额，保留金币飞行到账。阻止第3次交付的过早结束，四类最终成品实际提交、金币数字结算完成后再进入尾版。
 - [island-orders](island-orders/index.html)：隐藏Auto Play和Retry按钮，使用Space、Backspace以及单指/双指长按。BGM增益0.18→0.50，约提高8.9 dB；保留原曲、M6逐级合成音效与暂停/恢复规则。双指移动取消长按重试。
 - [christmas-orders](christmas-orders/index.html)：左下角替换为官方厨师Sera的Spine渲染动画，保留原六格位置和人物比例；先显示同款海报，再接入内嵌透明动画，不阻塞棋盘首屏。保留三个圣诞NPC、80%引导手及当前音乐。
 - [christmas-coast-mix](christmas-coast-mix/index.html)：移除内外页面滚动条，棋盘与物品按同一坐标布局；自动演示优先向中心附近的合法棋子合成，最后成品位于屏幕中央。保持满屏背景和隐藏顶部订单区。
@@ -780,5 +780,10 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 - [christmas-coast-mix](christmas-coast-mix/index.html) 修复电脑横屏下格子与物品错位。格子、物品和引导手沿用引擎统一缩放，初始面团左右居中，保留满屏布局和隐藏滚动条。开局用饮料和点心补满中心面团外圈的 18 个空格，保持 12 个可合成面团居中。
 - [island-orders](island-orders/index.html) 下移 NPC、订单卡和棋盘，移除原按钮留白和底部色带。长屏扩展海岛背景，顶部资源栏固定，点击与奖励飞行位置同步。三位顾客上移，肩膀和上身露出更多。保留订单卡与棋盘的位置，点击顾客或卡片均可交付。
-- [christmas-sushi-wreath](christmas-sushi-wreath/index.html) 移除游戏内右下角绿色下载按钮和点击热区，保留尾版下载入口、首触音乐和原订单结算。去掉樱花花瓣，改为缓慢飘落的小雪。保留原订单、音乐与尾版下载入口。
+- [christmas-gingerbread](christmas-gingerbread/index.html) 移除游戏内右下角绿色下载按钮和点击热区，保留尾版下载入口、首触音乐和原订单结算。去掉樱花花瓣，改为缓慢飘落的小雪。保留原订单、音乐与尾版下载入口。
 - [christmas-orders](christmas-orders/index.html) 左下角厨师 Sera 放大约 10%，保留眨眼、转头等待机动作，双手和袖口都在画面外。
+
+## 2026-12-12 海岛订单与姜饼试玩
+
+- [海岛订单](island-orders/index.html) 海岛咖啡店的三位顾客各点两份餐。最后一单金币到账后，结算卡展示 480 金币与下载按钮。
+- [姜饼试玩](christmas-gingerbread/index.html) 合成姜饼、圣诞树、礼盒与节日甜点。满级成品点击交付，金币到达钱包时播放游戏内收集音效。

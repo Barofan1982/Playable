@@ -4,13 +4,13 @@ Independent Juicy Journey portrait merge playable, rebuilt 2026-12-01 from the M
 
 Drag two identical same-level items together to create one upgraded product. Each of the three customers requests two products; all six requested products are absent at the start. Double-tap a requested finished product to deliver both, tap the ready order, or drag a requested product onto its customer. Unrelated products cannot be dropped into an order. Finished products are highlighted on the board and checked on the order card.
 
-Nine food merges complete the three initial orders. Order rewards total 480 coins, counted as the flying coins reach the wallet. The completed board holds indefinitely. There is no CTA, automatic navigation, or return-to-list control.
+Nine food merges complete the three initial orders. Order rewards total 480 coins, counted as the flying coins reach the wallet. After all coins arrive, the completed board stays behind a reward card. Only a tap on DOWNLOAD opens the store.
 
 Auto Play uses legal actions on the current board. Space toggles the demonstration. Backspace resets to the first frame without starting playback. Auto Play never starts on load. Mobile uses single and two-finger holds with no visible toolbar; landscape contains the entire portrait composition.
 
 Supply makers cost one energy per ingredient and supply unmet product families. Food merges cost no energy. Same-level energy and gems merge two into one; double-tap to claim 15 before merging or 30 after merging. A single tap never claims a resource. A genuinely unrecoverable board displays failure and can be retried.
 
-No background music or music switch. User-triggered gameplay effects pause when the page is hidden. Character speech is disabled and its audio is excluded from release HTML after the generic voice casting was rejected. All runtime assets are embedded; index.html works offline and is below 5,000,000 bytes.
+Cozy Afternoon Jazz starts on interaction. User-triggered gameplay effects pause when the page is hidden. Character speech is disabled and its audio is excluded from release HTML after the generic voice casting was rejected. All runtime assets are embedded; index.html works offline and is below 5,000,000 bytes.
 
 ## Character presentation
 
@@ -68,3 +68,9 @@ The visual review and uncut manual/character recordings are in the [Feishu revie
 三位顾客上移，肩膀和上身露出更多。保留订单卡与棋盘的位置，点击顾客或卡片均可交付。
 
 按 720 像素设计宽度，Zuri 和 Kai 的人物框顶边上移 35 像素，Chloe 上移 18 像素。人物底边藏入卡片，点击区域跟随头像。原来的底部间距、体力、奖励与键盘控制保持不变。
+
+## 2026-12-12 订单完成弹窗
+
+三单完成并且最后一枚金币入账后，保留棋盘 460 毫秒，再弹出海岛咖啡店结算卡。使用本关果汁、果冻和水果甜点、Logo、金币、咖啡店场景与 Juicy Journey 的 hot_en_full-ui.woff 字体。下载按钮在进场动画结束后启用。没有自动跳转、全屏跳转或自绘关闭按钮。
+
+玩家点击 DOWNLOAD 后，广告容器通过 mraid.open 打开对应商店，普通网页在新标签打开。Android 指向 Google Play 的 com.quzizi.juicyjourney.google，其余设备默认 App Store 的 6790619552。空格控制演示，Backspace 重置，按钮外单指长按演示、双指长按重试。测试覆盖桌面浏览器、模拟手机视口与模拟 MRAID，未在真实广告 SDK 内运行。
