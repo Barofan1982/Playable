@@ -1,5 +1,4 @@
 const pinY=()=>Math.round(301+(H-1280)*.38),valveY=()=>Math.round(301+(H-1280)*.39);
-function pinBox(){return{x:234,y:pinY()-58,w:464,h:126}}
 function plinth(y){
  rr(-8,y,738,B-y+24,12,vert(y,74,'#ffc775','#8c483b','#462943'));
  for(let i=0;i<9;i++){
@@ -91,15 +90,24 @@ function trough(x,y,w,h,lava,amt){
  ctx.restore();
  rr(x+14,y+16,8,h-35,4,'#fffeed61');gold(x-3,y-5,w+6,20,8);
 }
+// The fixtures retreat into the ceiling once the danger is gone.
+function mechanismLayer(h){
+ ctx.save();
+ if(S.phase!=='win')return;
+ const t=ease(S.ending/.65);
+ ctx.beginPath();ctx.rect(0,111,720,H-111);ctx.clip();
+ ctx.translate(0,-t*h);ctx.globalAlpha=1-ease((t-.45)/.55)
+}
 function dispenser(){
- const y=pinY(),floor=B-104,x=464;
- const age=T-S.vent,readyPin=S.charge>=8&&S.releases<3,stem=sin(clamp(age/.69)*PI)*.95;
+ const y=pinY(),floor=B-124,x=464;
+ const age=T-S.vent,readyPin=S.board.includes(4)&&S.releases<3,stem=sin(clamp(age/.69)*PI)*.95;
  const amount=Math.max(S.fire,(3-S.releases+S.coolQueue.length)*.207);
  plinth(floor);
  const px=S.phase==='win'?mix(134,338,ease(S.ending/.68)):134;
  const run=S.phase==='win'&&S.ending<.63;
  sera(run?4+Math.floor(T*9)%4:alive(2,0,3),px,floor,Math.min(418,304+(H-1280)*.31),run?9*Math.abs(sin(T*13)):0);
  blaze(floor,amount,270-78*amount);
+ mechanismLayer(y+80);
  // Each ball starts on the same shelf where it was visible before the pin swung away.
  const rows=y>376?4:3, size=Math.min(59,(y-152)/rows);
  const fill=age<.726?0:ease((age-.726)/.347);
@@ -107,9 +115,9 @@ function dispenser(){
  ctx.save();ctx.beginPath();ctx.roundRect(254,127,408,y-136,24);ctx.clip();
  ctx.fillStyle=horiz(254,409,'#70edff75','#5684b942','#30246f65','#5394c655','#a6fcff78');ctx.fill();
  for(let r=0;r<rows;r++)for(let i=0;i<7;i++){
-   const id=r*7+i,active=id<S.charge*rows,xx=284+i*57+6*(r%2),yy=y-45-r*(size-2);
+   const id=r*7+i,xx=284+i*57+6*(r%2),yy=y-45-r*(size-2);
    if(S.releases<3&&fill>0){
-    ctx.globalAlpha=active||readyPin?1:.73;
+
     icon(4,xx,yy-242*(1-fill)+sin(T*2+i+r)*1.7,size+3);
    }
    if(age<.879){
@@ -141,9 +149,14 @@ function dispenser(){
 
  const k=readyPin?1+.055*sin(T*7):1;
  if(readyPin)glow(627,y,84,'#fff158',.98);
- wheel(ctx,628,y,42*k,stem+.35*S.releases,readyPin?'#39ed6a':'#ff9f18');
+ const eyeX=252+376*cos(stem),eyeY=y+376*sin(stem);
+ wheel(ctx,eyeX,eyeY,42*k,stem+.35*S.releases,readyPin?'#39ed6a':'#ff9f18');
+ if(stem>.08)tool(4,eyeX,eyeY,68,stem);
+ else if(S.phase!=='win'){
  capsule(x-27,y,216,59,readyPin?'#0a8f47':'#11517a',readyPin?'#feffad':'#ffc94a');
- icon(2,x-102,y,45);word(readyPin?'TAP PIN':Math.min(8,S.charge)+' / 8',x-1,y,31,'#fffde3',127);
+ tool(4,x-100,y,50);word(readyPin?'READY':S.releases+' / 3',x-1,y,31,'#fffde3',127);
+ }
+ ctx.restore();
 }
 function pit(y,heat){
  const width=436;
@@ -178,29 +191,36 @@ function pit(y,heat){
  }
 }
 function sluice(){
- const lineY=valveY(),floor=B-106,room2=S.room===2,cleared=S.phase==='win'||S.roomTransition>0;
+ const lineY=valveY(),room2=S.room===2,floor=B-(room2?205:128),cleared=S.phase==='win'||S.roomTransition>0;
  const transit=S.phase==='win'?ease(S.ending/.88):0;
- const lavaFail=S.red>=8;
+
  plinth(floor);
  if(room2)pit(floor,S.fire);else blaze(floor,S.fire,264);
  const fleeing=transit>0&&transit<1;
  const pose=fleeing?4+Math.floor(T*10)%4:cleared?11:alive(room2?8:0,2,3);
  sera(pose,132+transit*435,floor,Math.min(382,285+.29*(H-1280)),fleeing?10*Math.abs(sin(T*13)):0);
+ mechanismLayer(lineY+100);
  for(let i=0;i<2;i++){
-  const x=i?582:352,col=i?'#ff5432':'#17caff',n=i?S.red:S.yellow,goal=i?8:S.yellowTarget;
-  const pour=i?lavaFail:S.waterOpen,vol=i?(lavaFail?.24:.78):S.waterOpen?S.fire*.96:.82;
+  const x=i?582:352,col=i?'#ff5432':'#17caff';
+  const pour=!i&&S.waterOpen,vol=i?.78:S.waterOpen?S.fire*.96:.82;
   trough(x-99,133,198,lineY-127,!!i,vol);
   rr(x-37,lineY,74,72,10,horiz(x-37,74,'#954326','#ffc569','#ffebad','#a54719'));
   gold(x-47,lineY+48,94,23,7);
   const y=193+Math.max(0,H-1280)*.125;
   capsule(x,y,161,55,i?'#891e30':'#074887','#ffe591');
-  icon(i?0:1,x-54,y,39);
-  word(Math.min(n,goal)+'/'+goal,x+23,y,28,'#fff',95);
-  wheel(ctx,x,lineY+12,48,(n/goal)*PI*1.54+(pour?T*2:0),col);
-  if(pour&&i===0)spray(x,lineY+71,floor,S.fire);
-  if(pour&&i===1){
-    const f=ease(S.ending/.49);rr(x-26,lineY+67,52,Math.max(4,(floor-lineY-64)*f),16,horiz(x-26,52,'#eb2804','#ffdb13','#ff6701','#ff2101'));blaze(floor,clamp(.8+S.ending),233)
+  word(i?'LAVA':'WATER',x,y,27,'#fff',134);
+  if(i){
+   wheel(ctx,x,lineY+12,44,0,col);icon(8,x,lineY+12,46,54)
+  }else if(pour)tool(4,x,lineY+12,102,Math.min(1,(T-S.openAt)*1.6)*PI*1.28);
+  else{
+   const here=lineY+12;
+   if(S.board.includes(4))glow(x,here,86,'#fffac6',.94);
+   circle(x,here,46,'#114981','#ffd493',6);
+   ctx.save();ctx.setLineDash([9,6]);circle(x,here,33,'#092a5c','#8deaff',4);ctx.restore();
+   cap(x,here,11)
   }
+  if(pour)spray(x,lineY+71,floor,S.fire);
  }
+ ctx.restore();
  if(room2&&S.roomIntro>0&&T-S.roomIntro<1.1){capsule(152,167,193,53,'#23366e','#fff9aa');word('ROOM 2',152,167,24)}
 }

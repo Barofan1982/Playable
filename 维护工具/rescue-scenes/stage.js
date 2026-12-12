@@ -29,8 +29,8 @@ function space(){
  const w=Math.round(720*dpr),h=Math.round(H*dpr);
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
  ctx.setTransform(w/720,0,0,h/H,0,0);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='medium';
- B=H-(rock?512:623);A=B-74;
- if(S){S.cell=rock?68:84;S.boardX=(720-S.cols*S.cell)*.5;S.boardY=B;S.rays=[];}
+ B=H-502;A=B-74;
+ if(S){S.cell=156;S.boardX=(720-S.cols*S.cell)*.5;S.boardY=B;}
 }
 function localPoint(e){const r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)*720/r.width,y:(e.clientY-r.top)*H/r.height}}
 window.__jjView={screen(x,y){const scale=canvas.clientWidth/720;return{x:x*scale,y:y*scale,scale}},inverse:localPoint};
@@ -62,48 +62,57 @@ function cap(x,y,r=8){
  ellipse(x-r*.25,y-r*.57,r*.42,r*.24,'#fffeee');
 }
 function clockInfo(){
- const left=Math.max(0,Math.ceil(rock?Math.min(C.seconds-S.time,rockGap()/4.8):C.seconds-S.time));
- return {left,caption:rock?'OPEN THE EXIT':tank?'BREAK THE SEALS':balls?'PUT OUT THE FIRE':'ROOM '+S.room+' OF 2',
- count:rock?S.removed+' / 70':tank?S.progress+' / 8':balls?S.releases+' / 3':Math.min(S.yellow,S.yellowTarget)+' / '+S.yellowTarget};
+ const secs=rock?rockGap()/3.2:tank?((1-S.water)/.012):balls?(1-S.fire)/.005:C.seconds-S.time;
+ const left=Math.max(0,Math.ceil(Math.min(C.seconds-S.time,secs)));
+ return {left,caption:rock?'UNLOCK THE EXIT':tank?'DRAIN THE TOWER':balls?'PUT OUT THE FIRE':'ROOM '+S.room+' OF 2',
+ count:rock?S.used+' / 2 LOCKS':tank?(S.used?'DRAINING':'USE A WRENCH'):balls?S.releases+' / 3 PULLS':S.waterOpen?'COOLING':'FIT THE WHEEL'};
 }
 function header(){
  ctx.fillStyle=vert(0,169,'#1023498c','#112a581c','#10255300');ctx.fillRect(0,0,720,169);
  ctx.drawImage(logo,16,20,154,154*logo.naturalHeight/logo.naturalWidth);
- const {left,caption,count}=clockInfo();
- const progress=rock?S.removed/70:tank?S.progress/8:balls?S.releases/3:Math.min(1,S.yellow/S.yellowTarget);
- rr(181,20,338,88,29,'#17093958');
- rr(181,14,338,88,29,vert(14,88,'#fffefa','#fff3cf','#ffdaa0'),'#b56827',3);
- rr(184,16,332,80,27,vert(18,83,'#fffdf1','#ffe6b3'),'#fff9e0',3);
- word(caption,350,41,26,'#653524',304);
- rr(199,66,178,19,12,'#874629');rr(202,70,172,13,8,'#b97841');
- if(progress>.005)rr(202,68,Math.max(12,172*progress),15,8,vert(68,15,'#d4ff78','#73df32','#48ad26'));
- word(count,442,75,27,'#73411d',113);
- capsule(616,58,165,76,vert(19,78,'#2b4c81','#102456'),'#ffdc78');
- word(S.moves+' MOVES',616,42,22,'#fffbd9',140);
- const danger=left<=10;
- circle(577,73,12,'#fff6cf');line([[577,66],[577,73],[582,76]],'#533538',3);
- word(left+'s',627,74,27,danger?'#ff8079':'#fff',82);
+ const {left,caption,count}=clockInfo(),win=S.phase==='win';
+ capsule(357,58,346,84,vert(16,84,'#fffcd6','#ffd892','#ffb957'),'#fff6bb');
+ circle(236,58,33,'#fff5df','#cb8b36',3);tool(4,236,58,62);
+ word(caption,390,43,27,'#652f1a',228);
+ word(win?'SERA IS SAFE':count,390,75,24,win?'#087338':'#963f14',213);
+ capsule(622,58,154,78,vert(19,78,'#2b4c81','#102456'),'#ffdc78');
+ const free=win||committed();
+ word(win?'SAFE':free?'RESCUE':'TIME',622,42,21,'#fffbd9',112);
+ if(win)tick(622,74,13);
+ else if(free)word(tank?Math.ceil(S.water*100)+'%':balls?'COOLING':'FLOW',622,74,24,'#9afaff',114);
+ else word(left+'s',622,74,29,left<=10?'#ff8079':'#fff',100);
+}
+function tick(x,y,r){
+ circle(x,y,r,'#19a574','#a8ffcf',3);line([[x-r*.54,y],[x-r*.12,y+r*.36],[x+r*.57,y-r*.44]],'#fff',r*.23)
 }
 function ui(){
- const key=[S.phase,S.moves,S.started,S.autoPaused,auto,S.room,S.charge,S.releases,S.yellow,S.progress,S.message,Math.floor(S.time)].join('-');
- if(key===S.displayKey)return;
- S.displayKey=key;const info=clockInfo();
- $('title').textContent=info.caption;$('progress').textContent=info.count;
- $('status').textContent=info.left+'s · '+S.moves+' MOVES';$('instruction').textContent=C.instruction;
+ const {left,caption,count}=clockInfo(),key=[left,caption,count,auto,S.phase].join('-');
+ if(key===S.displayKey)return;S.displayKey=key;
+ $('title').textContent=caption;$('progress').textContent=count;
+ $('status').textContent=left+'s';$('instruction').textContent=C.instruction;
  $('auto').setAttribute('aria-pressed',String(auto));$('auto').disabled=S.phase!=='play';
 }
 function fresh(){
- Object.assign(S,{age:0,rays:[],dust:[],lastTap:-10,actionAt:-10,blink:0,slide:150,door:0,react:0,nudge:0,
-   drainedAt:Array(8).fill(-10),vent:-10,roomIntro:-10,tip:'',tipUntil:0,over:0});
+ Object.assign(S,{age:0,sounds:[],dust:[],lastTap:-10,actionAt:-10,blink:0,slide:150,door:0,react:0,nudge:0,
+   vent:-10,roomIntro:-10,tip:'',tipUntil:0,over:0});
  space();
 }
 function feedback(t){S.message=t;S.messageUntil=S.time+1.6}
 function tip(t,d=1.33){S.tip=t;S.tipUntil=S.time+d}
-function sera(pose,x,floor,h,hop=0){
+// During rescue, Sera steps in front of the entire mechanism, including the particle pass.
+let heroLayer=null;
+function sera(...args){
+ if(S.phase==='win'||S.roomTransition){heroLayer=args;return}
+ paintHero(...args);
+}
+function paintHero(pose,x,floor,h,hop=0){
  const img=frames[pose],frameH=h*img.height/405,w=img.width*h/405;
- const feet=floor-hop;
- ellipse(x,floor+3,h*.169,h*.031,'#24134144');ellipse(x,floor+2,h*.113,h*.015,'#28183040');
  const centre=[.498,.433,.54,.457,.561,.492,.527,.435,.50,.493,.51,.488][pose];
+ x=clamp(x,7+w*centre,713-w*(1-centre));
+ const feet=floor-hop;
+ S.heroBox={x:x-w*centre,y:feet-frameH+h*.013,w,h:frameH};
+ if(S.phase==='win')glow(x,feet-h*.45,h*.61,'#fff59c',.32);
+ ellipse(x,floor+3,h*.169,h*.031,'#24134144');ellipse(x,floor+2,h*.113,h*.015,'#28183040');
  ctx.drawImage(img,x-w*centre,feet-frameH+h*.013,w,frameH);
 }
 function alive(danger,calm,defend){

@@ -1223,23 +1223,23 @@
     {
       "id": "avalanche-rescue",
       "name": "落石通道救援",
-      "type": "消除",
+      "type": "合成",
       "subtitle": "Avalanche Escape",
       "image": "preview.webp",
-      "desc": "雪洞的落石不断逼近。点击相邻同色图块，Sera 会沿雪阶前进。清完 70 块打开出口，在落石追上之前逃走。",
+      "desc": "合成两把宝石钥匙。第一把解锁后，Sera 会跑下雪阶。第二把打开出口，让她躲开落石。",
       "features": [
-        "真实落石逼近与碰撞",
-        "消除打开出口",
-        "动态危险倒计时",
+        "同级合成",
+        "双锁开门",
+        "点击或拖动装备",
         "自动演示",
-        "操作音效",
+        "分级合成音效",
         "Sera 救援姿势",
         "动态操作提示"
       ],
-      "operation": "点击至少两块相邻同色图块开路。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
+      "operation": "拖动或依次点击两个相同零件进行合成。点合好的宝石钥匙即可使用，也可拖到门锁上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
-      "success": "70 块出口障碍清空，Sera 逃离落石区域",
-      "failure": "落石接触人物、时间或移动步数耗尽",
+      "success": "两把钥匙分别解开两道门锁",
+      "failure": "落石追上 Sera 或时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-360 X 450-2026-10-03-dff41cb0d7438c7c1297aa961a37b767.mp4",
       "entry": "avalanche-rescue/index.html",
       "zip": "下载包/avalanche-rescue.zip",
@@ -1251,16 +1251,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-12",
-      "revision": "rescue-6ab5366556af",
-      "htmlBytes": 1639933,
-      "zipBytes": 1380779,
-      "htmlSha256": "6ab5366556af42cb4e42cf379ef0c87377ee2fbabbd7174a3fa1c14f2aa4d7b6",
-      "zipSha256": "1abe4b984ce6026d19e58cb09a0ab359887f9356bc32a96fd595f295c4aaf8f1",
+      "revision": "equip-99621ddb85a5",
+      "htmlBytes": 1848466,
+      "zipBytes": 1495753,
+      "htmlSha256": "99621ddb85a59c6bba8cc9ba575376a0b477929009c37f7bcbd79619c15ad8f1",
+      "zipSha256": "b74619035f519734b6651b94294868f858d1b3679f4e0727cfe6de3fb92a45fa",
       "displayMode": "portrait-contained",
       "nameEn": "Avalanche Rescue",
-      "typeEn": "Match",
+      "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "71f8e0d43129548f8469d1d2b2ae6821a8583e49c991edc2ec92b841874c9b08",
+      "previewSha256": "425d5054afa2498d5c15a36b3466430ddab06be7373cd3688482950e634caf0b",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1273,8 +1273,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 3360067,
-      "siteUrl": "https://playable-684.pages.dev/avalanche-rescue/?v=rescue-6ab5366556af",
+      "remainingBudgetBytes": 3151534,
+      "siteUrl": "https://playable-684.pages.dev/avalanche-rescue/?v=equip-99621ddb85a5",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Rescue Complete!",
@@ -1292,29 +1292,31 @@
           "#182d51",
           "#ffd947"
         ],
-        "hold": true
+        "hold": true,
+        "successAnchor": "board",
+        "successWidthRatio": 0.5712
       }
     },
     {
       "id": "water-tower",
       "name": "水塔排水救援",
-      "type": "消除",
+      "type": "合成",
       "subtitle": "Water Tower Rescue",
       "image": "preview.webp",
-      "desc": "点击相邻同色图块击碎所在列的封板。每块封板需要 6 次命中，打开排水口会降低水位。击碎 8 块并排空水塔，救出 Sera。",
+      "desc": "合成管钳打开任意一个排水口，水位降至零就获救。第二把管钳可打开另一侧加快排水。",
       "features": [
-        "八块独立石板",
-        "水位与排水反馈",
-        "溺水危险",
+        "同级合成",
+        "单口排水即可获救",
+        "点击或拖动装备",
         "自动演示",
-        "操作音效",
+        "分级合成音效",
         "Sera 救援姿势",
         "动态操作提示"
       ],
-      "operation": "点击相邻同色图块，优先消除未排水列的组合。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
+      "operation": "拖动或依次点击两个相同零件进行合成。点合好的管钳即可使用，也可拖到排水口上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
-      "success": "八块石板击碎且水塔排空，Sera 脱困",
-      "failure": "水位达到危险线、时间或步数耗尽",
+      "success": "水塔排空，开放任意一个排水口即可",
+      "failure": "排水前水位到达危险线或时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-720 X 900-2026-10-03-edbbaa9cdae25993d7d67c125173e781.mp4",
       "entry": "water-tower/index.html",
       "zip": "下载包/water-tower.zip",
@@ -1326,16 +1328,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-12",
-      "revision": "rescue-4a2ba7197ac7",
-      "htmlBytes": 1619734,
-      "zipBytes": 1364499,
-      "htmlSha256": "4a2ba7197ac72d36eddb55fc55d84209cfec91edcc5565327579038ff25e2fa0",
-      "zipSha256": "85386ceb3ac0e3c01156e3cafe3dcf6e0a2884f264d90072a1a5a5d5a5ba3e8e",
+      "revision": "equip-202e85b5aa71",
+      "htmlBytes": 1823643,
+      "zipBytes": 1474419,
+      "htmlSha256": "202e85b5aa71a6d5063c63ce96e41df2d55c8f1aee5e50b17c8d295246ebc9d8",
+      "zipSha256": "0368287b34788a9ff79825ae930c243b87803c93345849c6b71cafb75398799b",
       "displayMode": "portrait-contained",
       "nameEn": "Water Tower",
-      "typeEn": "Match",
+      "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "3cf0c39100806e8d5f6e280ee85b242fa82e0146158fd28896fa950b7bb31333",
+      "previewSha256": "f58e540eeeb96808bef958f104ef545cb7d2decd21b3d41875e5118a5a606518",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1348,8 +1350,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 3380266,
-      "siteUrl": "https://playable-684.pages.dev/water-tower/?v=rescue-4a2ba7197ac7",
+      "remainingBudgetBytes": 3176357,
+      "siteUrl": "https://playable-684.pages.dev/water-tower/?v=equip-202e85b5aa71",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Tower Drained!",
@@ -1367,29 +1369,31 @@
           "#122f47",
           "#48e4b2"
         ],
-        "hold": true
+        "hold": true,
+        "successAnchor": "board",
+        "successWidthRatio": 0.5712
       }
     },
     {
       "id": "ball-fire-rescue",
       "name": "彩球机关灭火",
-      "type": "消除",
+      "type": "合成",
       "subtitle": "Cool Ball Rescue",
       "image": "preview.webp",
-      "desc": "消除绿色四叶草积攒水球，每攒满 8 个点击横杆放水。连续降温三次并扑灭火焰，红心会助长火势。",
+      "desc": "合成金色滑轮吊钩，拉开横杆放下水球。释放三批水球扑灭火焰。",
       "features": [
-        "消除加点击横杆",
-        "三轮水球落下",
-        "红色助长火势",
+        "同级合成",
+        "三轮降温",
+        "点击或拖动装备",
         "自动演示",
-        "操作音效",
+        "分级合成音效",
         "Sera 救援姿势",
         "动态操作提示"
       ],
-      "operation": "点击相连的绿色四叶草，蓄满后点击金色横杆放水。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
+      "operation": "拖动或依次点击两个相同零件进行合成。点合好的滑轮吊钩即可使用，也可拖到横杆上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
-      "success": "释放三批水球并熄灭火焰",
-      "failure": "火势到达危险线、三轮后仍未灭火、时间或步数耗尽",
+      "success": "释放三批水球并扑灭火焰",
+      "failure": "最后一批水球释放前火势失控或时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-320 X 480-2026-10-03-0a87ddea385b9ad4eca804866df90e72.mp4",
       "entry": "ball-fire-rescue/index.html",
       "zip": "下载包/ball-fire-rescue.zip",
@@ -1401,16 +1405,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-12",
-      "revision": "rescue-88e2f69ead48",
-      "htmlBytes": 1601830,
-      "zipBytes": 1364704,
-      "htmlSha256": "88e2f69ead4879e186935510fa7f220cc3957f0b49388eada71cc7386c36ff6b",
-      "zipSha256": "b8c4e5630710518ceae7ad951006126a85802a8245c59856cfd3093e2cfd70f8",
+      "revision": "equip-6f4fcedbc174",
+      "htmlBytes": 1822221,
+      "zipBytes": 1492270,
+      "htmlSha256": "6f4fcedbc1742d3add8a2e1d264675ef05ef514dcb3232ddb315748ddc2714c6",
+      "zipSha256": "82d274238d9eb6c1b34a405c7afcff3c2948cec1b270fdf59ac116c52ea47980",
       "displayMode": "portrait-contained",
       "nameEn": "Fire Rescue",
-      "typeEn": "Match",
+      "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "9b31af30320b8c5487a8d4cbc8ba4495cf6d4952ff0a4cf5bd2fdff6edeeebfc",
+      "previewSha256": "cabd142b0d24bb9332546bfdfd2e7cc9da9e5250929864b98746ba6134ef83dd",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1423,8 +1427,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 3398170,
-      "siteUrl": "https://playable-684.pages.dev/ball-fire-rescue/?v=rescue-88e2f69ead48",
+      "remainingBudgetBytes": 3177779,
+      "siteUrl": "https://playable-684.pages.dev/ball-fire-rescue/?v=equip-6f4fcedbc174",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Rescue Complete!",
@@ -1442,29 +1446,31 @@
           "#411e2d",
           "#41e0ce"
         ],
-        "hold": true
+        "hold": true,
+        "successAnchor": "board",
+        "successWidthRatio": 0.5712
       }
     },
     {
       "id": "water-valve-rescue",
       "name": "双水阀与熔岩救援",
-      "type": "消除",
+      "type": "合成",
       "subtitle": "Water Valve Escape",
       "image": "preview.webp",
-      "desc": "先消除 24 颗黄星放水灭火，再在第二间消除 20 颗黄星，冷却熔岩铺出石路。每间消除 8 颗红心就会误开熔岩阀。",
+      "desc": "合成蓝色阀轮打开水闸。第一间放水灭火，第二间冷却熔岩形成石路。换房时保留棋盘上的零件和成品。",
       "features": [
-        "两间不同机关房",
-        "清水与熔岩闸门",
-        "选错闸门失败",
+        "同级合成",
+        "跨房间保留装备",
+        "点击或拖动装备",
         "自动演示",
-        "操作音效",
+        "分级合成音效",
         "Sera 救援姿势",
         "动态操作提示"
       ],
-      "operation": "点击相连的黄色星星开启蓝色水阀，避开红心。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
+      "operation": "拖动或依次点击两个相同零件进行合成。点合好的蓝色阀轮即可使用，也可拖到水闸上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
-      "success": "两间机关房完成，Sera 沿冷却的出路离开",
-      "failure": "打开危险闸、时间或步数耗尽",
+      "success": "在两间房各装一个阀轮，灭火并冷却熔岩",
+      "failure": "第二间房开闸前时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-320 X 480-2026-10-03-1b36c5149437a46847d4d8a514d00cb6.mp4",
       "entry": "water-valve-rescue/index.html",
       "zip": "下载包/water-valve-rescue.zip",
@@ -1476,16 +1482,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-12",
-      "revision": "rescue-ed1ff5db0c74",
-      "htmlBytes": 1612136,
-      "zipBytes": 1364235,
-      "htmlSha256": "ed1ff5db0c743bbddffe05819b1b14549fd316c68e1d27987770385ca757127d",
-      "zipSha256": "7cb18871bc4cd0fc5283d3833d7f03ea5be091fe03263f0b8079659031505926",
+      "revision": "equip-79e107e6b800",
+      "htmlBytes": 1850230,
+      "zipBytes": 1506091,
+      "htmlSha256": "79e107e6b80094a928c10108b607f746e1484608e3aebf29994174f6cca7f2b1",
+      "zipSha256": "1d2834f80ce0435bc2846e8232e91c501d7a44fea8579a045b92a5dd73261174",
       "displayMode": "portrait-contained",
       "nameEn": "Water Valve Rescue",
-      "typeEn": "Match",
+      "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "ed5c17e1c2fcfb081a17d1e3581bfe964a9001f343b99d037631f517c12f00ce",
+      "previewSha256": "496ac2dff766abf27af1ddcdafb04911bc7e2d4b5215db346b462b5113f17114",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1498,8 +1504,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 3387864,
-      "siteUrl": "https://playable-684.pages.dev/water-valve-rescue/?v=rescue-ed1ff5db0c74",
+      "remainingBudgetBytes": 3149770,
+      "siteUrl": "https://playable-684.pages.dev/water-valve-rescue/?v=equip-79e107e6b800",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Flow Restored!",
@@ -1517,7 +1523,9 @@
           "#102f47",
           "#29e6cc"
         ],
-        "hold": true
+        "hold": true,
+        "successAnchor": "board",
+        "successWidthRatio": 0.5712
       }
     },
     {

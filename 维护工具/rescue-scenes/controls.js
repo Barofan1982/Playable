@@ -1,56 +1,79 @@
 function actionAt(x,y){
- if(!ready||S.phase!=='play'||S.time<S.busy||S.waterOpen||S.roomTransition||balls&&S.releases>=3||tank&&S.progress===8)return false;
- if(balls){
-   const p=pinBox();
-   if(x>=p.x&&x<=p.x+p.w&&y>=p.y&&y<=p.y+p.h){
-     if(S.charge<8){tip('MATCH GREEN TO FILL');return false}
-     return releasePin()
-   }
- }
- const col=Math.floor((x-S.boardX)/S.cell),row=Math.floor((y-S.boardY)/S.cell);
- return col>=0&&col<S.cols&&row>=0&&row<S.rows?blast(row*S.cols+col):false
+ if(!actable())return false;
+ const i=cellAt(x,y),a=S.selected,v=S.board[i];
+ if(!v){S.selected=-1;return false}
+ if(v===4)return equip(i);
+ if(a>=0&&a!==i&&S.board[a]===v)return mergePair(a,i);
+ S.selected=a===i?-1:i;S.lastTap=S.age;return true;
 }
-function autoAction(){if(S.phase==='play'&&S.time>=S.busy)rescueAuto()}
+function drop(a,p){
+ if(!actable())return;
+ const b=cellAt(p.x,p.y),v=S.board[a];
+ S.selected=-1;
+ if(v===4&&p.y<B){
+  const which=tank?(p.x<360?0:1):-1,goal=goalPoint(which);
+  if(Math.hypot(p.x-goal.x,p.y-goal.y)<143||balls&&p.x>232&&Math.abs(p.y-pinY())<79){
+   if(!equip(a,which))tip('DRAIN ALREADY OPEN')
+  }else tip('TAP THE '+toolName);
+  return
+ }
+ if(b<0||b===a)return;
+ if(mergePair(a,b))return;
+ if(!S.board[b]){S.board[b]=v;S.board[a]=0;record('move',{from:a,to:b});return}
+ tip('MERGE TWO ALIKE',.98);
+}
 function update(dt){
  S.frames++;
  if(S.autoPaused||!ready)return;
  const over=S.phase!=='play';
- if(over&&S.ending>=1.56)return;
+ if(over&&S.ending>=1.68)return;
  S.age+=dt;
- if(over){S.ending=Math.min(1.56,S.ending+dt)}
+ if(over)S.ending=Math.min(1.68,S.ending+dt);
  else if(S.started){
   S.time+=dt;rescueUpdate(dt);
-  if(S.phase==='play'&&S.time>=C.seconds)end(false,'Time is up. Try again!');
-  if(auto&&S.phase==='play'&&S.time>=S.nextAuto&&S.time>=S.busy){autoAction();S.nextAuto=S.time+C.autoInterval}
+  if(S.phase==='play'&&S.time>=C.seconds&&!committed())end(false,'Time is up. Try again!');
+  if(auto&&actable()&&S.time>=S.nextAuto){rescueAuto();S.nextAuto=S.time+C.autoInterval}
  }
- for(const f of S.falling)f.t+=dt;
- S.falling=S.falling.filter(f=>f.t<f.life);
  ui()
 }
 function state(){
- return {started:S.started,paused:S.autoPaused,id:C.id,mode,phase:S.phase,time:+S.time.toFixed(3),ending:S.ending,auto,progress:S.progress,goal:C.goal,moves:S.moves,errors:S.errors,seed:S.seed,actions:S.actions,frames:S.frames,board:S.board,cols:S.cols,rows:S.rows,cell:S.cell,boardX:S.boardX,boardY:S.boardY,groups:tileGroups(),busy:S.busy,H,
- heroBounds:rock?rockHeroBounds():null,rockGap:rock?rockGap():null,rockFront:rock?rockFrontAt(S.rockHero.x):null,rockDebris:rock?S.rockDebris:null,
- water:S.water,plates:S.plates,fire:S.fire,charge:S.charge,releases:S.releases,room:S.room,yellow:S.yellow,yellowTarget:S.yellowTarget,red:S.red,waterOpen:S.waterOpen,pin:pinBox(),ready,conserved:S.board.filter(t=>t!==null).length+S.removed+S.discardedTiles===S.generatedTiles}
+ const remaining=S.board.reduce((a,v)=>a+weight(v),0);
+ return {started:S.started,paused:S.autoPaused,id:C.id,mode,phase:S.phase,time:+S.time.toFixed(3),ending:S.ending,auto,progress:S.progress,goal:C.goal,capacity:slotCount,used:S.used,seed:S.seed,actions:S.actions,frames:S.frames,board:S.board,cols:S.cols,rows:S.rows,cell:S.cell,boardX:S.boardX,boardY:B,selected:S.selected,busy:S.busy,H,ready,actable:actable(),travel:S.travel,goalPoint:goalPoint(),heroBox:S.heroBox,drains:S.drains,water:S.water,fire:S.fire,room:S.room,waterOpen:S.waterOpen,releases:S.releases,conserved:remaining+8*(S.used+Number(!!S.travel))===slotCount*8,played:S.sounds,guide:guide()};
 }
 canvas.addEventListener('pointerdown',e=>{
- if(!ready||S.phase!=='play'||!e.isPrimary)return;
- e.preventDefault();pointer={...localPoint(e),id:e.pointerId};canvas.setPointerCapture(e.pointerId)
+ if(!e.isPrimary||!ready||S.phase!=='play')return;
+ e.preventDefault();unlockAudio();
+ const p=localPoint(e),i=cellAt(p.x,p.y);
+ if(i<0||!S.board[i]){
+  S.selected=-1;
+  if(i<0&&actable()&&S.board.includes(4)){
+   const which=tank?(p.x<360?0:1):-1,target=goalPoint(which);
+   if(Math.hypot(p.x-target.x,p.y-target.y)<(tank?96:75))equip(S.board.indexOf(4),which);
+  }
+  return
+ }
+ if(auto||S.autoPaused){auto=false;S.autoPaused=false;S.selected=-1}
+ if(!actable())return;
+ pointer={...p,start:p,i,id:e.pointerId,moved:false};canvas.setPointerCapture(e.pointerId)
+});
+canvas.addEventListener('pointermove',e=>{
+ if(pointer?.id!==e.pointerId)return;
+ const p=localPoint(e);Object.assign(pointer,p);
+ if(Math.hypot(p.x-pointer.start.x,p.y-pointer.start.y)>18)pointer.moved=true;
 });
 canvas.addEventListener('pointerup',e=>{
  if(pointer?.id!==e.pointerId)return;
- const p=localPoint(e),d=Math.hypot(pointer.x-p.x,pointer.y-p.y);pointer=null;
- if(d>40||S.phase!=='play'||!ready)return;
- if(p.y>=S.boardY-6||balls&&p.y>=pinY()-58&&p.y<=pinY()+68){
-  auto=false;S.started=true;S.autoPaused=false;actionAt(p.x,p.y);
- }
- ui();draw()
+ const p=localPoint(e),old=pointer;pointer=null;
+ if(old.moved||Math.hypot(p.x-old.start.x,p.y-old.start.y)>18)drop(old.i,p);
+ else actionAt(old.start.x,old.start.y);
+ ui();draw();
 });
-canvas.addEventListener('pointercancel',()=>pointer=null);
-$('auto').addEventListener('click',()=>{if(S.phase!=='play'||!ready)return;auto=!auto;S.started=true;S.autoPaused=!auto;pointer=null;S.nextAuto=S.time+.15;ui()});
+for(const event of ['pointercancel','lostpointercapture'])canvas.addEventListener(event,e=>{if(pointer?.id===e.pointerId)pointer=null});
+$('auto').addEventListener('click',()=>{if(S.phase!=='play'||!ready)return;unlockAudio();auto=!auto;S.started=true;S.autoPaused=!auto;pointer=null;S.selected=-1;S.nextAuto=S.time+.2;ui()});
 for(const id of['retry','resultRetry'])$(id).addEventListener('click',()=>reset());
-window.__jjTerminal=()=>S&&S.ending>=(S.phase==='win'?.96:.47)?(S.phase==='win'?'success':S.phase==='fail'?'failure':''):'';
+window.__jjTerminal=()=>S&&S.ending>=(S.phase==='win'?(tank?0:.85):.47)?(S.phase==='win'?'success':S.phase==='fail'?'failure':''):'';
 window.__sevenPlayable={state};
-if(qa)Object.assign(window.__sevenPlayable,{reset,advance(seconds){for(let i=0;i<Math.ceil(seconds*60);i++)update(Math.min(1/60,seconds-i/60));draw();return state()},setAuto(v){auto=v;S.started=true;S.autoPaused=!v;S.nextAuto=S.time+.15;ui()},act(x,y){S.started=true;return actionAt(x,y)},releasePin,autoAction,coordinates:{tilePoint}});
+if(qa)Object.assign(window.__sevenPlayable,{reset,advance(seconds){for(let i=0;i<Math.ceil(seconds*60);i++)update(Math.min(1/60,seconds-i/60));draw();return state()},coordinates:{tilePoint,goalPoint}});
 function resize(){space();if(ready)draw()}
 addEventListener('resize',resize);new ResizeObserver(resize).observe(stage);
 document.addEventListener('visibilitychange',()=>last=performance.now());

@@ -6,29 +6,183 @@ function ellipse(x,y,rx,ry,fill,angle=0){ctx.beginPath();ctx.ellipse(x,y,rx,ry,a
 function line(points,col,w=3){ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.strokeStyle=col;ctx.lineWidth=w;ctx.lineJoin='round';ctx.lineCap='round';ctx.stroke();}
 function chime(kind='tap'){if(!window.__journeyAudio.canPlayEffects())return;try{audio ||= new (window.AudioContext||window.webkitAudioContext)();window.__journeyAudio.registerContext(audio,{independent:true});const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.setValueAtTime(kind==='win'?830:kind==='bad'?170:510,audio.currentTime);o.frequency.exponentialRampToValueAtTime(kind==='bad'?100:980,audio.currentTime+.1);g.gain.setValueAtTime(.025,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.18);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.19);}catch{}}
 function record(kind,data={}){S.actions.push({kind,time:+S.time.toFixed(3),...data});}
-function end(win,reason){if(S.phase!=='play')return;S.phase=win?'win':'fail';if(rock)S.depart=140+clamp((S.rockHero.x-150)/400)*399;S.nudge=win?0:S.age+.39;S.ending=0;S.endTime=S.time;auto=false;S.drag=null;pointer=null;record(win?'success':'failure',{reason});$('resultTitle').textContent=win?'Good Job!':'Try Again!';$('resultText').textContent=reason;$('result').classList.toggle('fail',!win);$('result').hidden=false;chime(win?'win':'bad');ui();}
+function end(win,reason){if(S.phase!=='play')return;S.phase=win?'win':'fail';if(rock)S.depart=140+clamp((S.rockHero.x-150)/400)*399;S.nudge=win?0:S.age+.39;S.ending=0;S.endTime=S.time;auto=false;if(S.travel){S.board[S.travel.i]=4;S.travel=null}S.selected=-1;pointer=null;record(win?'success':'failure',{reason});$('resultTitle').textContent=win?'Good Job!':'Try Again!';$('resultText').textContent=reason;$('result').classList.toggle('fail',!win);$('result').hidden=false;if(!win||!rock)chime(win?'win':'bad');ui();}
 function baseState(seed){return{seed,started:false,autoPaused:false,phase:'play',time:0,ending:0,endTime:null,busy:0,nextAuto:.7,moves:C.moves||0,progress:0,selected:null,drag:null,fx:[],flights:[],actions:[],message:'',messageUntil:0,frames:0,errors:0};}
 function reset(seed){random=rng(seed===undefined?nextSeed++:seed);S=baseState(seed===undefined?nextSeed-1:seed);auto=false;pointer=null;initRescue();fresh();$('result').hidden=true;$('shuffle').hidden=C.mode!=='mahjong';ui();draw();}
-function pairedBoard(cols,rows,counts){const cells=Array(cols*rows).fill(null),units=[];for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){const i=y*cols+x;if(cells[i]!==null)continue;let j;if(y+1<rows&&x+1<cols&&cells[i+1]===null&&cells[i+cols]===null&&cells[i+cols+1]===null&&random()<.45){units.push([i,i+cols],[i+1,i+cols+1]);cells[i]=cells[i+1]=cells[i+cols]=cells[i+cols+1]=-1;x++;}else{j=i+1;if(x+1>=cols||cells[j]!==null)throw Error('Invalid pair tiling');units.push([i,j]);cells[i]=cells[j]=-1;x++;}}
- const quota=counts?counts.map(n=>n/2):[0,0,0,0];if(!counts)for(let i=0;i<units.length;i++)quota[i%4]++;for(const u of units){const adjacent=new Set();for(const i of u){const x=i%cols,y=Math.floor(i/cols);for(const j of[x>0?i-1:-1,y>0?i-cols:-1,x<cols-1?i+1:-1,y<rows-1?i+cols:-1])if(j>=0&&cells[j]>=0)adjacent.add(cells[j]);}let options=[0,1,2,3].filter(t=>quota[t]>0&&!adjacent.has(t));if(!options.length)options=[0,1,2,3].filter(t=>quota[t]>0);const t=pick(options);quota[t]--;u.forEach(i=>cells[i]=t);}return cells;}
-function targetPairsBoard(target,counts){const candidates=[];for(let row=0;row<7;row++)for(let u=0;u<4;u++)if((row+u)%2===0)candidates.push(row*4+u);const positions=new Set(shuffle(candidates).slice(0,counts[target]/2)),other=[];for(let t=0;t<4;t++)if(t!==target)for(let j=0;j<counts[t]/2;j++)other.push(t);shuffle(other);const cells=[];for(let row=0;row<7;row++)for(let u=0;u<4;u++){const type=positions.has(row*4+u)?target:other.pop();cells.push(type,type);}return cells;}
-function initRescue(){S.cols=C.mode==='rocks'?10:8;S.rows=7;S.cell=C.mode==='rocks'?59:68;S.boardX=(720-S.cols*S.cell)/2;S.boardY=0;S.board=C.mode==='balls'?targetPairsBoard(2,[12,8,24,12]):C.mode==='valves'?targetPairsBoard(1,[12,24,10,10]):pairedBoard(S.cols,S.rows);S.initialTiles=S.board.length;S.generatedTiles=S.initialTiles;S.discardedTiles=0;S.removed=0;S.rocks=Array.from({length:310},()=>({u:random(),v:random(),r:2+random()*5}));S.plates=Array(S.cols).fill(6);S.water=.40;S.fire=C.mode==='balls'?.48:.8;S.charge=0;S.releases=0;S.coolQueue=[];S.falling=[];S.room=1;S.yellow=0;S.yellowTarget=24;S.red=0;S.roomTransition=0;S.waterOpen=false;if(C.mode==='rocks'){S.rockHero={x:150,y:560};S.rockSpawn=0;S.rockDebris=[];}}
-function rockFrontAt(x){return 350+S.time*4.8-.18*(x-140);}
-function rockHeroBounds(){const h=S.rockHero;return{x:h.x-25,y:h.y-162*.63,w:50,h:162*.63};}
-function rockGap(){const h=rockHeroBounds();return h.y-rockFrontAt(S.rockHero.x)-12;}
-function updateRocks(dt){const f=S.removed/S.initialTiles,target=150+400*f,h=S.rockHero,dx=target-h.x;h.x+=clamp(dx,-145*dt,145*dt);h.y=560+(h.x-150)*.215;S.rockSpawn-=dt;while(S.rockSpawn<=0){S.rockSpawn+=.19;const x=98+random()*478;S.rockDebris.push({x,y:rockFrontAt(x)-12,vx:18+random()*42,vy:25+random()*40,r:5+random()*8,t:0,life:.8});}for(const p of S.rockDebris){p.t+=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=210*dt;}S.rockDebris=S.rockDebris.filter(p=>p.t<p.life);if(rockGap()<=0)end(false,'The falling rocks reached Sera. Clear the exit sooner!');}
-function tileGroups(){const seen=new Set(),groups=[];for(let i=0;i<S.board.length;i++){if(S.board[i]===null||seen.has(i))continue;const type=S.board[i],group=[],todo=[i];seen.add(i);while(todo.length){const k=todo.pop();group.push(k);const x=k%S.cols,y=Math.floor(k/S.cols);for(const j of[x>0?k-1:-1,x<S.cols-1?k+1:-1,y>0?k-S.cols:-1,y<S.rows-1?k+S.cols:-1])if(j>=0&&!seen.has(j)&&S.board[j]===type){seen.add(j);todo.push(j);}}if(group.length>=2)groups.push({type,cells:group});}return groups;}
-const tilePoint=i=>({x:S.boardX+(i%S.cols+.5)*S.cell,y:S.boardY+(Math.floor(i/S.cols)+.5)*S.cell});
-function blast(index){if(S.phase!=='play'||S.time<S.busy||S.board[index]===null||S.waterOpen||S.roomTransition)return false;const group=tileGroups().find(g=>g.cells.includes(index));if(!group){tip("TAP 2 OR MORE");feedback('Choose 2 or more connected tiles');return false;}S.moves--;S.busy=S.time+.28;const affected=Array(S.cols).fill(0);for(const i of group.cells){S.board[i]=null;const p=tilePoint(i);puff(p.x,p.y,colors[group.type],7,.75);affected[i%S.cols]++;}S.removed+=group.cells.length;record('blast',{type:group.type,cells:group.cells});chime();
- if(C.mode==='rocks'){onMatch(group);S.progress=S.removed;feedback('EXIT GATE · '+(70-S.removed)+' BLOCKS LEFT');if(S.removed===S.initialTiles)end(true,'The exit is clear. Sera is safe!');}
- if(C.mode==='water'){S.plates=S.plates.map((hp,i)=>Math.max(0,hp-affected[i]));S.progress=S.plates.filter(h=>h===0).length;}
- if(C.mode==='balls'){if(group.type===2){S.charge+=group.cells.length;feedback('WATER CHARGE '+S.charge+'/8 · tap the PIN');}if(group.type===0){S.fire+=group.cells.length*.055;feedback('RED feeds the fire!');}if(S.fire>=1)end(false,'The fire reached Sera. Use GREEN water tiles.');}
- if(C.mode==='valves'){if(group.type===1){S.yellow+=group.cells.length;if(S.yellow>=S.yellowTarget)S.waterOpen=true;}if(group.type===0){S.red+=group.cells.length;feedback('Lava valve '+S.red+'/8 · avoid RED');if(S.red>=8)end(false,'The lava valve opened. Choose YELLOW for clean water.');}if(group.type===2)S.fire=Math.max(.25,S.fire-group.cells.length*.008);}
- if(!rock)onMatch(group);
- if(S.phase==='play'&&S.moves<=0&&!((C.mode==='water'&&S.progress===C.goal)||(C.mode==='balls'&&S.releases===3)||(C.mode==='valves'&&S.waterOpen)))end(false,'No moves left. Plan a safer route.');return true;}
-function releasePin(){if(C.mode!=='balls'||S.phase!=='play'||S.time<S.busy)return false;if(S.releases>=3)return false;if(S.charge<8){feedback('PIN needs 8 GREEN tiles');return false;}S.vent=S.age;S.lastTap=S.age;S.react=S.age+.76;S.tipUntil=0;S.charge-=8;S.releases++;S.progress=S.releases;S.busy=S.time+.72;S.coolQueue.push({at:S.time+.64,amount:.40});for(let j=0;j<30;j++)S.falling.push({x:190+random()*340,y:290+random()*60,to:{x:230+random()*350,y:608},t:0,life:.64,kind:'waterball',col:['#53b2de','#77d9ed','#99e7de'][j%3]});record('release-pin',{batch:S.releases});chime();return true;}
-function rescueUpdate(dt){if(C.mode==='rocks')updateRocks(dt);if(C.mode==='water'){const open=S.plates.filter(h=>!h).length;S.water=clamp(S.water+dt*(.012-open*.11),0,1);if(S.water>=1)end(false,'The water reached the danger line. Crack the plates sooner.');if(S.progress===C.goal&&S.water<=.01)end(true,'All eight plates are open. Sera escaped the water!');}
- if(C.mode==='balls'){S.fire+=dt*.0025;while(S.coolQueue.length&&S.coolQueue[0].at<=S.time){S.fire=Math.max(0,S.fire-S.coolQueue.shift().amount);}if(S.fire>=1)end(false,'The fire reached Sera. Release charged water balls.');if(S.releases===3&&!S.coolQueue.length){if(S.fire<=.05)end(true,'Three water batches released. The fire is out!');else end(false,'Red tiles fueled the fire.');}}
- if(C.mode==='valves'){if(S.roomTransition){S.roomTransition-=dt;if(S.roomTransition<=0){S.roomTransition=0;S.room=2;S.yellow=0;S.yellowTarget=20;S.red=0;S.fire=.8;S.waterOpen=false;S.roomIntro=S.age;S.lastTap=-10;S.rays=[];S.discardedTiles+=S.board.filter(t=>t!==null).length;S.board=targetPairsBoard(1,[12,24,10,10]);S.generatedTiles+=S.board.length;S.busy=S.time+.35;feedback('ROOM 2 · cool the lava pit with YELLOW');}return;}if(S.waterOpen){S.fire=Math.max(0,S.fire-dt*.34);if(!S.fire){if(S.room===1){S.roomTransition=.55;S.busy=S.time+.7;record('room-complete',{room:1});}else{S.progress=2;record('room-complete',{room:2});end(true,'Both rooms are safe. Sera crossed the cooled lava!');}}}}
+let samples;
+function unlockAudio(){
+ if(!window.__journeyAudio.canPlayEffects())return;
+ try{
+  if(!audio){audio=new (window.AudioContext||window.webkitAudioContext)();window.__journeyAudio.registerContext(audio,{independent:true})}
+  if(audio.state==='suspended')audio.resume().catch(()=>{});
+  if(!samples){
+   samples={};
+   for(const [id,data]of Object.entries(CLIPS)){
+    const bytes=Uint8Array.from(atob(data),c=>c.charCodeAt(0));
+    samples[id]=audio.decodeAudioData(bytes.buffer).catch(()=>null)
+   }
+  }
+ }catch{}
 }
-function rescueAuto(){if(balls&&S.releases>=3)return;if(C.mode==='balls'&&S.charge>=8&&S.releases<3){releasePin();return;}const groups=tileGroups();if(C.mode==='balls'){groups.sort((a,b)=>(a.type===2?-100:0)-(b.type===2?-100:0)+a.cells.length-b.cells.length);const g=groups.find(g=>g.type===2);if(g)blast(g.cells[0]);else if(S.releases<3)end(false,'No green water tiles remain. Try again.');return;}if(C.mode==='valves'){if(S.waterOpen||S.roomTransition)return;const g=groups.filter(g=>g.type===1).sort((a,b)=>a.cells.length-b.cells.length)[0];if(g)blast(g.cells[0]);else end(false,'No water tiles remain. Try again.');return;}if(C.mode==='water'){const score=g=>g.cells.reduce((v,i)=>v+(S.plates[i%S.cols]>0?1:0),0);groups.sort((a,b)=>score(b)-score(a)||a.cells.length-b.cells.length);if(S.progress===C.goal)return;}else groups.sort((a,b)=>a.cells.length-b.cells.length);if(groups[0])blast(groups[0].cells[0]);else if(S.phase==='play'&&!(C.mode==='water'&&S.progress===C.goal))end(false,'No connected groups remain.');}
+function playEffect(id){
+ unlockAudio();const game=S,t=performance.now();
+ samples?.[id]?.then(buffer=>{
+  if(!buffer||S!==game||document.hidden||!window.__journeyAudio.canPlayEffects()||performance.now()-t>280)return;
+  const node=audio.createBufferSource(),gain=audio.createGain();
+  node.buffer=buffer;gain.gain.value=id==='unlock'?.45:id==='merge4'?.5:.48;
+  node.connect(gain);gain.connect(audio.destination);node.start();
+  S.sounds.push(id);
+ })
+}
+function bestPair(cells, cols, selected = -1) {
+  const rows = Math.ceil(cells.length / cols);
+  const row = i => Math.floor(i / cols);
+  const col = i => i % cols;
+  const distance = (a, b) =>
+    Math.abs(row(a) - row(b)) + Math.abs(col(a) - col(b));
+  const centerDistance = i =>
+    Math.abs(2 * row(i) - (rows - 1)) + Math.abs(2 * col(i) - (cols - 1));
+
+  let best = null;
+  let bestScore = null;
+
+  for (let source = 0; source < cells.length; source++) {
+    const level = cells[source];
+    if (level < 1 || level > 3) continue;
+
+    for (let destination = 0; destination < cells.length; destination++) {
+      if (source === destination || cells[destination] !== level) continue;
+
+      let nextDistance = Infinity;
+      if (level < 3) {
+        for (let i = 0; i < cells.length; i++) {
+          if (cells[i] === level + 1) {
+            nextDistance = Math.min(nextDistance, distance(destination, i));
+          }
+        }
+      }
+
+      const score = [
+        source === selected ? 0 : 1,
+        -level,
+        distance(source, destination),
+        centerDistance(destination),
+        nextDistance
+      ];
+
+      // Keep the first pair on a complete tie.
+      const difference = bestScore
+        ? score.findIndex((value, i) => value !== bestScore[i])
+        : -1;
+      if (!bestScore || (difference >= 0 && score[difference] < bestScore[difference])) {
+        best = [source, destination];
+        bestScore = score;
+      }
+    }
+  }
+
+  return best;
+}
+const weight=v=>v?1<<(v-1):0;
+const toolName=rock?'KEY':tank?'WRENCH':balls?'HOOK':'WHEEL';
+const slotCount=balls?3:2;
+const tilePoint=i=>({x:S.boardX+(i%S.cols+.5)*S.cell,y:B+(Math.floor(i/S.cols)+.5)*S.cell});
+function cellAt(x,y){
+ const col=Math.floor((x-S.boardX)/S.cell),row=Math.floor((y-B)/S.cell);
+ return col>=0&&col<S.cols&&row>=0&&row<S.rows?row*S.cols+col:-1;
+}
+function initRescue(){
+ // Every action preserves the value of the initial parts, including a tool in flight.
+ const parts=balls?[1,3,1,2, 2,1,1,3, 3,1,2,1]:[1,2,1,0, 2,1,1,3, 0,1,2,1];
+ Object.assign(S,{cols:4,rows:3,board:parts,used:0,selected:-1,travel:null,effect:null,drains:[false,false],
+  water:.4,fire:balls?.74:.8,releases:0,coolQueue:[],room:1,roomTransition:0,waterOpen:false,rockHero:{x:150,y:560},rockSpawn:0,rockDebris:[],flash:0,activeDrain:-1,heroBox:null});
+}
+function actable(){
+ return ready&&S.phase==='play'&&!S.autoPaused&&!S.travel&&!S.waterOpen&&!S.roomTransition&&S.time+1e-6>=S.busy&&S.used<slotCount;
+}
+function goalPoint(which=-1){
+ if(rock)return {x:which===1||which<0&&S.used===1?650:559,y:steps(570)-111};
+ if(tank)return {x:(which===1||which<0&&S.drains[0])?526:194,y:B-155};
+ return balls?{x:628,y:pinY()}:{x:352,y:valveY()+12};
+}
+function mergePair(a,b){
+ const v=S.board[a];
+ if(!actable()||a===b||a<0||b<0||v<1||v>3||v!==S.board[b])return false;
+ S.started=true;S.board[a]=0;S.board[b]=v+1;S.selected=-1;S.moves--;
+ S.effect={at:S.age,i:b,v:v+1};S.busy=S.time+.145;S.lastTap=S.age;S.tipUntil=0;
+ const p=tilePoint(b);puff(p.x,p.y,'#9bfeff',16,1.1);playEffect('merge'+(v+1));record('merge',{from:a,to:b,level:v+1});
+ return true;
+}
+function equip(i,which=-1){
+ if(!actable()||S.board[i]!==4)return false;
+ if(tank){if(which<0)which=S.drains[0]?1:0;if(S.drains[which])return false}
+ S.started=true;S.board[i]=0;S.selected=-1;S.effect=null;S.tipUntil=0;S.lastTap=S.age;
+ S.travel={i,which,at:S.age};S.busy=S.time+.38;
+ record('use',{i,which,item:toolName});return true;
+}
+function connect(){
+ const {which}=S.travel,p=goalPoint(which);
+ S.travel=null;S.used++;S.progress=tank?1:S.used;S.lastTap=S.age;S.busy=S.time+.25;S.triggerAt=S.age;
+ record('activate',{item:toolName,count:S.used});puff(p.x,p.y,'#9ef7ff',23);
+ playEffect('unlock');
+ if(rock){
+  if(S.used===2){end(true,'Both locks opened. Sera escaped!');return}
+  S.stepAt=S.age;S.stepFrom=140;S.stepDuration=.81;
+ }else if(tank){S.drains[which]=true;S.activeDrain=which;}
+ else if(balls){
+  S.vent=S.age;S.react=S.age+.7;S.releases=S.used;S.coolQueue.push({at:S.time+.69});S.busy=S.time+1.15;
+ }else{
+  S.waterOpen=true;S.openAt=S.age;
+ }
+}
+function rockFrontAt(x){return 350+S.time*3.2-.18*(x-140)}
+function rockHeroBounds(){const h=S.rockHero;return{x:h.x-25,y:h.y-162*.63,w:50,h:162*.63}}
+function rockGap(){return rockHeroBounds().y-rockFrontAt(S.rockHero.x)-12}
+function updateRocks(dt){
+ const h=S.rockHero;h.x=150+185*ease((S.age-(S.stepAt??1e6))/.81);h.y=560+(h.x-150)*.215;
+ S.rockSpawn-=dt;
+ if(S.rockSpawn<=0){S.rockSpawn+=.19;S.rockDebris.push({x:98+random()*478,vx:18+random()*42,vy:25+random()*40,r:5+random()*8,t:0})}
+ for(const p of S.rockDebris){p.t+=dt;p.x+=p.vx*dt;p.vy+=210*dt}
+ S.rockDebris=S.rockDebris.filter(p=>p.t<.8);
+ if(rockGap()<=0)end(false,'The rocks reached Sera.');
+}
+function rescueUpdate(dt){
+ if(S.travel&&S.age-S.travel.at>=.38-1e-6)connect();
+ if(S.phase!=='play')return;
+ if(rock)updateRocks(dt);
+ if(tank){
+   S.water=clamp(S.water+dt*(S.used?-S.used*.123:.012));
+   if(S.water===0){
+     end(true,'The water is gone. Sera is safe!');
+     // Present the result on the first dry frame, even if the other drain is still closed.
+     document.dispatchEvent(new Event('jj:result'));
+     return
+   }
+   if(S.water>=1)end(false,'The water reached the danger line.');
+ }
+ if(balls){
+   S.fire=Math.min(1,S.fire+dt*.005);
+   if(S.coolQueue.length&&S.time>=S.coolQueue[0].at){
+    S.coolQueue.shift();S.fire=S.used===3?0:Math.max(.16,S.fire-.25);
+    if(!S.fire){end(true,'The fire is out!');return}
+   }
+   if(S.fire>=1&&!S.coolQueue.length)end(false,'The flames reached Sera.');
+ }
+ if(valves){
+   if(S.roomTransition){
+    S.roomTransition=Math.max(0,S.roomTransition-dt);
+    if(!S.roomTransition){S.room=2;S.roomIntro=S.age;S.fire=.8;S.waterOpen=false;S.lastTap=-10;S.nextAuto=S.time+.58;}
+   }else if(S.waterOpen){
+    S.fire=Math.max(0,S.fire-dt*.42);
+    if(!S.fire){record('room-complete',{room:S.room});
+     if(S.room===1)S.roomTransition=.66;else end(true,'Sera crossed the cooled lava!');
+    }
+   }
+ }
+}
+function committed(){return (tank&&S.used>0)||(balls&&S.used===3)||(valves&&S.room===2&&S.waterOpen)}
+function rescueAuto(){
+ if(!actable()||(tank&&S.used))return;
+ const i=S.board.indexOf(4);if(i>=0){equip(i);return}
+ const pair=bestPair(S.board,S.cols);if(pair)mergePair(...pair)
+}
