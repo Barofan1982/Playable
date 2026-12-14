@@ -5899,7 +5899,7 @@
       "locale": "en",
       "subtitle": "A little Christmas magic",
       "image": "preview.webp",
-      "desc": "左下角厨师 Sera 放大约 10%，保留眨眼、转头等待机动作，双手和袖口都在画面外。",
+      "desc": "左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。四人面向画面左侧。",
       "features": [
         "Christmas PSD assets",
         "Customer orders",
@@ -5913,8 +5913,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 4267736,
-      "zipBytes": 3261159,
+      "htmlBytes": 3778171,
+      "zipBytes": 2989264,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -5965,12 +5965,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "9939cd9959e6287d495162aee45b1d855e38b96c6608c8740aab9fa15a4008ab",
-      "zipSha256": "0e9a7ffde9047c10c5db3eeaa07c46166b4794a64c5b34e23eee67d2140dcd31",
-      "revision": "finish-9939cd9959e6",
+      "htmlSha256": "afd8304095ba5d95513edaf45614fb5017f17ae5b955543b0ec4083f3911c3c6",
+      "zipSha256": "caa5799f30f55293b783ee20cecb1701c0cffcd76b3add1c9c17c7448f0f1dd3",
+      "revision": "cast-afd8304095ba",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=finish-9939cd9959e6",
-      "remainingBudgetBytes": 732264,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=cast-afd8304095ba",
+      "remainingBudgetBytes": 1221829,
       "orderLevels": [
         3,
         7,
@@ -6014,21 +6014,28 @@
         "shrink": false
       },
       "symmetricGarlandBulbs": 8,
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "feedbackFixDate": "2026-12-12",
       "npcAnimation": {
-        "source": "订单npc序列帧/圣诞皮",
+        "source": "订单npc序列帧/圣诞皮 + 人物立绘/Lily.png",
         "roles": [
-          "Chloe",
+          "Zuri",
           "Zoey",
-          "Kai"
+          "Lily"
         ],
-        "clips": 10,
-        "sourceFrames": 1627,
+        "clips": 9,
+        "sourceFrames": 1224,
         "fps": 30,
-        "fpsIsImportAssumption": true
+        "fpsIsImportAssumption": true,
+        "byRole": {
+          "Zuri": 491,
+          "Zoey": 473,
+          "Lily": 260
+        },
+        "facing": "left",
+        "lilySource": "Layered animation from the official portrait"
       },
-      "previewSha256": "0285d595490cda92333be13a31029fc9b913782c8d714719cfca520a1a6ead05",
+      "previewSha256": "7bbb6ef8688166635655c760a8ebc3c9c95b38ba30c214b053b1331a81546e3a",
       "hostAnimation": {
         "role": "Sera",
         "outfit": "chef",

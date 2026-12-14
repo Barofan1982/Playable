@@ -747,9 +747,9 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 - [详细说明](island-orders/README.md)
 
 
-### 圣诞副棋盘订单 · 2026-12-06
+### 圣诞副棋盘订单 · 2026-12-14
 
-使用圣诞副棋盘PSD棋子、Chloe/Zoey/Kai顾客及左下Sera接单看板娘的独立订单合成试玩。 字体使用hot_en_full.ttf。单文件离线。2026-12-06替换为Mystery Town生成、分级合成、订单齐备、交单和金币音效，2026-12-07将背景音乐更新为Cozy Afternoon Jazz（WAV转128kbps立体声MP3，音效同步压缩以预留Spine空间）；角色保持原样，不使用Spine。三单目标依次为LV3、LV7、最高阶LV14（圣诞村），初始不提供成品，按真实盘面完成合成。主线集中分组，外围填充可合成的钻石、体力、+8/+16/+32储量球和金币；新增顶部钻石栏，资源双击收取。钻石/体力从第二档起用，不放半个资源或+64球。合成结果每两级共用一档音效，LV14触发第7档，第8档从LV16开始。数字0–9高度与大写字母对齐，保留hot_en_full字体风格。支持成品单击/轻触交付；左下Sera静态放大填满六格，底部不显示操作提示文字；顶部二阶双金币与体力、钻石居中对齐，顶部参考指定试玩排为体力、金币、钻石三栏，不显示Logo或文字标题；首屏尺寸在主体创建前适配。引导手采用用户新素材，交单后显示左右摇晃的点赞手。生成彩球以固定正常大小飞入空格，不做缩放。+8/+16/+32储量球可拖入生成器补充次数，背景随机落雪位于棋盘后方并随不可见状态暂停。储量球拖入后原地轻微放大消失，不做缩小；顶部8颗灯泡左右对称排列。在线入口：https://playable-684.pages.dev/christmas-orders/ 。
+左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。四人面向画面左侧。 订单奖励依次为 80、120、160 金币。保留圣诞副棋盘、M6 操作音效与《Cozy Afternoon Jazz》配乐。
 
 [试玩](christmas-orders/index.html) · [说明](christmas-orders/README.md)
 
@@ -767,7 +767,7 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 - [christmas-gingerbread](christmas-gingerbread/index.html)：恢复左上原生金币展示框，金币飞向原来的钱包位置并累计数字；重试恢复初始余额。
 - [island-orders](island-orders/index.html)：加入Cozy Afternoon Jazz轻爵士音乐，使用80kbps立体声AAC；首次真实操作后响起，暂停/后台保留进度，结束900ms淡出，重试等待下一次操作。合成按产物等级使用素材库M6声音，保持逐级独立映射。角色配音仍关闭。
-- [christmas-orders](christmas-orders/index.html)：首屏先显示简短Loading提示并加载可操作棋盘；音乐与十段圣诞NPC视频改用首屏之后的内嵌数据分段接入，不等待整包加载。BGM改为同曲80kbps立体声AAC，音量不变。引导手缩为原来的80%，指尖坐标保持，层级高于棋子、拖动物品和飞行图标。保留最新Chloe/Zoey/Kai圣诞序列帧与Sera。
+- [christmas-orders](christmas-orders/index.html)：首屏先显示简短Loading提示并加载可操作棋盘；音乐与顾客动画改用首屏之后的内嵌数据分段接入，不等待整包加载。BGM改为同曲80kbps立体声AAC，音量不变。引导手缩为原来的80%，指尖坐标保持，层级高于棋子、拖动物品和飞行图标。顾客名单见上方圣诞副棋盘订单说明。
 - [christmas-coast-mix](christmas-coast-mix/index.html)：隐藏顶部订单区域，移除外围留边和装饰边框；棋盘容器及内嵌引擎填满当前视口，保留原生坐标适配、完整盘面与结算。
 - [christmas-dinner-match](christmas-dinner-match/index.html)：爆炸后的主图先渐隐到零，再结束阶段；追加有衰减的暖色冲击环和余焰，粒子跨阶段继续消散。保留实际目标、消除数量、落子与结算时点，避免阶段切换时突然截断。
 - [christmas-beach-treasure](christmas-beach-treasure/index.html)：钱包及开箱后飞行的奖励均改为单颗尖底切面钻石。沿用钱包原材质与标签位置，十颗奖励仍逐颗到账，共计300钻石。
