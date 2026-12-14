@@ -749,7 +749,7 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 ### 圣诞副棋盘订单 · 2026-12-14
 
-左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。四人面向画面左侧。 订单奖励依次为 80、120、160 金币。保留圣诞副棋盘、M6 操作音效与《Cozy Afternoon Jazz》配乐。
+左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。三位顾客面向左侧，Sera 朝右看向棋盘。 订单奖励依次为 80、120、160 金币。保留圣诞副棋盘、M6 操作音效与《Cozy Afternoon Jazz》配乐。
 
 [试玩](christmas-orders/index.html) · [说明](christmas-orders/README.md)
 

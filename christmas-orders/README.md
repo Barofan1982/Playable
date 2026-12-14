@@ -1,14 +1,14 @@
 # Christmas Orders · Juicy Journey
 
-[在线试玩](https://playable-684.pages.dev/christmas-orders/?v=cast-afd8304095ba)
+[在线试玩](https://playable-684.pages.dev/christmas-orders/?v=cast-6a8ccc899a9c)
 
 ## 2026-12-14 顾客更新
 
-左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。四人面向画面左侧。
+左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。三位顾客面向左侧，Sera 朝右看向棋盘。
 
 Zuri 的 491 帧与 Zoey 的 473 帧来自项目素材库的圣诞皮订单序列帧。Lily 没有现成的订单序列帧，使用官方人物立绘和本关铃铛配饰，在本地渲染了 260 帧入场、待机和交单动作。趣滋滋 API 辅助编写 Lily 的眨眼、点头及动作时间曲线。
 
-三人各有入场、待机、完成三段动画，共 9 段，按 30 fps 播放。Lily 在渲染时面向左边，Zuri、Zoey 和 Sera 在播放时仅镜像人物画布。首帧海报与活动画面朝向一致。文字、订单、手势和棋盘均保持正向。
+三人各有入场、待机、完成三段动画，共 9 段，按 30 fps 播放。Lily 在渲染时面向左边，Zuri 和 Zoey 在播放时仅镜像人物画布，厨师 Sera 保留原始朝右动作。首帧海报与活动画面朝向一致。文字、订单、手势和棋盘均保持正向。
 
 音乐为《Cozy Afternoon Jazz》，使用 80 kbps AAC 立体声，长度 59.96 秒，音量 0.32。原始 WAV 在项目素材库的音效/背景音乐与配乐/下载配乐目录。Sera 的原有动画、游戏音频和尾版保留。
 
@@ -44,7 +44,7 @@ Zuri 的 491 帧与 Zoey 的 473 帧来自项目素材库的圣诞皮订单序�
 
 ## 角色分工
 
-- 左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。四人面向画面左侧。
+- 左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。三位顾客面向左侧，Sera 朝右看向棋盘。
 - Sera 保留左下两列三行的六格区域。三位顾客使用透明动画，交单后分别播放完成动作。
 
 

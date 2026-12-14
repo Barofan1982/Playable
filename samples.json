@@ -5899,7 +5899,7 @@
       "locale": "en",
       "subtitle": "A little Christmas magic",
       "image": "preview.webp",
-      "desc": "左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。四人面向画面左侧。",
+      "desc": "左侧 Zuri 要 LV3 糖杖，中间 Zoey 要 LV7 姜饼屋，右侧 Lily 要 LV14 圣诞村。左下角厨师 Sera 负责接单。三位顾客面向左侧，Sera 朝右看向棋盘。",
       "features": [
         "Christmas PSD assets",
         "Customer orders",
@@ -5913,8 +5913,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 3778171,
-      "zipBytes": 2989264,
+      "htmlBytes": 3778125,
+      "zipBytes": 2989266,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -5965,12 +5965,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "afd8304095ba5d95513edaf45614fb5017f17ae5b955543b0ec4083f3911c3c6",
-      "zipSha256": "caa5799f30f55293b783ee20cecb1701c0cffcd76b3add1c9c17c7448f0f1dd3",
-      "revision": "cast-afd8304095ba",
+      "htmlSha256": "6a8ccc899a9c295759259f248cebc28d8a45aab5eea6814c91549f232bf609e6",
+      "zipSha256": "6105044d1687cf89a818b33033205cfa21aea385a67f6f2cb4a011945a05492a",
+      "revision": "cast-6a8ccc899a9c",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=cast-afd8304095ba",
-      "remainingBudgetBytes": 1221829,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=cast-6a8ccc899a9c",
+      "remainingBudgetBytes": 1221875,
       "orderLevels": [
         3,
         7,
@@ -6035,7 +6035,7 @@
         "facing": "left",
         "lilySource": "Layered animation from the official portrait"
       },
-      "previewSha256": "7bbb6ef8688166635655c760a8ebc3c9c95b38ba30c214b053b1331a81546e3a",
+      "previewSha256": "698541ebd130f91b275ec6a6bb10e04ac507837001d14974693b5fff79983916",
       "hostAnimation": {
         "role": "Sera",
         "outfit": "chef",
@@ -6047,7 +6047,8 @@
         "codec": "packed RGB-alpha H.264",
         "bytes": 416587,
         "gesture": "idle loop, no visible hands",
-        "framing": "chest-up"
+        "framing": "chest-up",
+        "facing": "right"
       },
       "brandEndcard": {
         "type": "reward-modal",
