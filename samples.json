@@ -79,7 +79,7 @@
       "type": "经营",
       "subtitle": "Juice Bar Rush",
       "image": "preview.webp",
-      "desc": "轻拖让 3D 版 Sera 走路，拉远让她跑步。在扩宽的饮料摊里取杯，为顾客交付饮料，收款后再升级机器和扩建第二个柜台。满载时镜头跟随杯塔调整。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "轻拖让 3D 版 Sera 走路，拉远让她跑步。在扩宽的饮料摊里取杯，为顾客交付饮料，收款后再升级机器和扩建第二个柜台。满载时镜头跟随杯塔调整。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "自由移动",
         "连续交付",
@@ -90,31 +90,31 @@
         "AUTO PLAY",
         "操作音效",
         "双指和滚轮缩放",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "轻拖走路，拉远跑步，松手停止。电脑也可用方向键或 WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。手机双指张开放大、捏合缩小，电脑滚轮向上放大、向下缩小。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640",
       "entry": "market/index.html",
       "zip": "下载包/market.zip",
       "readme": "market/README.md",
-      "htmlBytes": 4151551,
-      "zipBytes": 2877184,
+      "htmlBytes": 4232268,
+      "zipBytes": 2917551,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "59bf206615fc486f075263addcf1e4a46b5ea7fadcbaf2cd2a01e07806bc57a3",
-      "zipSha256": "9cd34b8ee1ecbbca16c868b369f06d3aa4acbbcdb67227098081e4730b18307c",
+      "htmlSha256": "3d2b61acd669015011dc756bdfd3e23db7aa5572782c0a19ed7b7b2f04ab6815",
+      "zipSha256": "204b89546d092f0f9b5b3918d740cfd0b1168320314f4d5b470ccb5db9b716bc",
       "updated": "2026-12-16",
-      "revision": "fist-59bf206615fc",
+      "revision": "joy-3d2b61acd669",
       "displayMode": "responsive-landscape",
       "nameEn": "Juice Bar Rush",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "15c70bf161ae594a27a6f316881fcf1b25ad4f620118f2b8c5ec9354be99afd0",
+      "previewSha256": "f3f32fdac63aed1e2e75a3f409a24f05e21d6d9befeec0cc65507a655e7fc8a2",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -134,8 +134,8 @@
           "retry": 1
         }
       },
-      "remainingBudgetBytes": 848449,
-      "siteUrl": "https://playable-684.pages.dev/market/?v=fist-59bf206615fc",
+      "remainingBudgetBytes": 767732,
+      "siteUrl": "https://playable-684.pages.dev/market/?v=joy-3d2b61acd669",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Drinks Served!",
@@ -725,7 +725,7 @@
       "type": "经营",
       "subtitle": "Island Hotel Tycoon",
       "image": "preview.webp",
-      "desc": "首桌 60、两趟搬钱开局；经历 10 项建设，付费雇佣四类收款员与清洁员。泳池入口有实体开门动画，开张资金为 3000，人数与资金进度集中在顶部，开张按钮融入任务栏。 主角使用 Sera 造型，货物和现金随身搬运，抵达购买点后逐叠付款。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "首桌 60、两趟搬钱开局；经历 10 项建设，付费雇佣四类收款员与清洁员。泳池入口有实体开门动画，开张资金为 3000，人数与资金进度集中在顶部，开张按钮融入任务栏。 主角使用 Sera 造型，货物和现金随身搬运，抵达购买点后逐叠付款。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "俯视 2.5D",
         "两趟开局",
@@ -736,10 +736,10 @@
         "背钱付款",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动、点地或 WASD 移动建设与补货；STAFF 付费雇佣收款员和清洁员。AUTO 完整经营，满足开张条件后可点 OPEN HOTEL。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640 · 2026-10-02 · b2bc1719",
       "entry": "hotel-tycoon/index.html",
       "zip": "下载包/hotel-tycoon.zip",
@@ -751,16 +751,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "htmlBytes": 4166971,
-      "zipBytes": 2814668,
-      "htmlSha256": "05b184dfbbe002638b7682ddde47fea13942a2a7f0d775673bed358a9dd547cd",
-      "zipSha256": "b5cc1252a541fb79b4b1d31f0012cc598eaf0ab9a5b9e07ef3a2f2aab42d286d",
-      "revision": "fist-05b184dfbbe0",
+      "htmlBytes": 4247688,
+      "zipBytes": 2857438,
+      "htmlSha256": "dd2a54354f5ffe52397768f5ff10b728406c2be825cd9f6e35a97f5c56d2ed5f",
+      "zipSha256": "241b5db47396fabf980046b0d175c3e0fce50455a4060f4f3bbdddd5078f7019",
+      "revision": "joy-dd2a54354f5f",
       "displayMode": "responsive-landscape",
       "nameEn": "Hotel Tycoon",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "11588a615ae5a315b8d68ae78787c90f3e272dc53bb79c2710498d94faa96916",
+      "previewSha256": "65d513653a8061e2bb07d57f2691e1092eb38cf021388d5730167f7087826b69",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -773,8 +773,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 833029,
-      "siteUrl": "https://playable-684.pages.dev/hotel-tycoon/?v=fist-05b184dfbbe0",
+      "remainingBudgetBytes": 752312,
+      "siteUrl": "https://playable-684.pages.dev/hotel-tycoon/?v=joy-dd2a54354f5f",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Hotel Open!",
@@ -801,7 +801,7 @@
       "type": "经营",
       "subtitle": "Bloom & Sell",
       "image": "preview.webp",
-      "desc": "收割、打包、搬运、出售，逐步雇用八位员工；扩建四块花田和两个柜台，最多六路同时售卖，减少库存堆积，开张花卉节。 主角使用 Sera 造型，货物和现金随身搬运，抵达购买点后逐叠付款。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "收割、打包、搬运、出售，逐步雇用八位员工；扩建四块花田和两个柜台，最多六路同时售卖，减少库存堆积，开张花卉节。 主角使用 Sera 造型，货物和现金随身搬运，抵达购买点后逐叠付款。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "斜向 2.5D",
         "17 项建设",
@@ -813,10 +813,10 @@
         "背钱付款",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动、点地或 WASD 移动，收割并搬花束出售。TEAM 菜单雇工、扩容至六路并行售卖；AUTO 完整经营。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 720 × 1280 · 2026-10-02 · be63587c",
       "entry": "flower-shop/index.html",
       "zip": "下载包/flower-shop.zip",
@@ -828,16 +828,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "htmlBytes": 4158836,
-      "zipBytes": 2848649,
-      "htmlSha256": "81a92f181449b21c507acb8f3b6d6a4f53e4503ff09a69b7d8582f57016bb5b7",
-      "zipSha256": "6aca55f805fdd0211bc8a91933dddc37a018503c80ffb94e280a9c5bbd0a180a",
-      "revision": "fist-81a92f181449",
+      "htmlBytes": 4239553,
+      "zipBytes": 2889283,
+      "htmlSha256": "a3c7294168f2fe7ce69bc12e3edf1b74d315d1098c3664a22f4df595bacc52f4",
+      "zipSha256": "898e378b92ab3cd15391c6e187a0217cadd2d52495501fb71b1800da38269063",
+      "revision": "joy-a3c7294168f2",
       "displayMode": "responsive-landscape",
       "nameEn": "Flower Shop",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "53a1042824ec104a1667d37e7423b48487822312edd3f8e88b93c3c3b48cb6b7",
+      "previewSha256": "96ee66eafd0021577f53bd0dec87aba7dfa45f93b3c07ece2f0bc8470cf06c49",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -850,8 +850,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 841164,
-      "siteUrl": "https://playable-684.pages.dev/flower-shop/?v=fist-81a92f181449",
+      "remainingBudgetBytes": 760447,
+      "siteUrl": "https://playable-684.pages.dev/flower-shop/?v=joy-a3c7294168f2",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Bouquets Ready!",
@@ -878,7 +878,7 @@
       "type": "经营",
       "subtitle": "Seaside Juice Café",
       "image": "preview.webp",
-      "desc": "上下楼经营海滨餐厅：榨汁、搬运、送餐、收钱、清桌，逐步开启三张餐桌和员工。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "上下楼经营海滨餐厅：榨汁、搬运、送餐、收钱、清桌，逐步开启三张餐桌和员工。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "真实上下楼动线",
         "搬货与背钱可见",
@@ -886,10 +886,10 @@
         "完整流程自动试玩",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-72c41c615a2c397d94f66396531cd853.mp4",
       "entry": "seaside-cafe/index.html",
       "zip": "下载包/seaside-cafe.zip",
@@ -901,16 +901,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "htmlBytes": 4160254,
-      "zipBytes": 2796077,
-      "htmlSha256": "7cf84c9c400a470555b030417af96292001255ca81ee298ef6b848653624149d",
-      "zipSha256": "b4f8d3d00021ca5d344d69f6afcdf6ba4ea1656e0b6a965733fdf0b85a8924b5",
-      "revision": "fist-7cf84c9c400a",
+      "htmlBytes": 4240971,
+      "zipBytes": 2836704,
+      "htmlSha256": "1acb3f2e6f6f717e1d9db53dc499d93302baa6d469bad1c39a40487981b3b840",
+      "zipSha256": "093f74558055736e7f88d5f25eb3a03fd5659a9e9c9488d188dab6d7bf851db7",
+      "revision": "joy-1acb3f2e6f6f",
       "displayMode": "responsive-landscape",
       "nameEn": "Seaside Cafe",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "e0592a70ccd3f8e8c993de8d8a878dca2fd11dfd68dcfa27591fc320a7198dc1",
+      "previewSha256": "56a9c89c609437df5ce31a82092ddd3da34818bc9437daadcb6b85970f08854d",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -923,8 +923,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 839746,
-      "siteUrl": "https://playable-684.pages.dev/seaside-cafe/?v=fist-7cf84c9c400a",
+      "remainingBudgetBytes": 759029,
+      "siteUrl": "https://playable-684.pages.dev/seaside-cafe/?v=joy-1acb3f2e6f6f",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Orders Served!",
@@ -951,7 +951,7 @@
       "type": "经营",
       "subtitle": "Orange Rush Factory",
       "image": "preview.webp",
-      "desc": "经营橙汁工厂，搬运玻璃杯到柜台，解锁果实传送带、四条独立队列和多名员工。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "经营橙汁工厂，搬运玻璃杯到柜台，解锁果实传送带、四条独立队列和多名员工。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "多条独立顾客队列",
         "搬货与背钱可见",
@@ -959,10 +959,10 @@
         "完整流程自动试玩",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-9d352880fbb2ec3ae97f246e914abe5c.mp4",
       "entry": "juice-factory/index.html",
       "zip": "下载包/juice-factory.zip",
@@ -974,16 +974,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "htmlBytes": 4161540,
-      "zipBytes": 2803969,
-      "htmlSha256": "0650eb2cfd66eaadbd4d501d62549f95da2829798a7a77b76b7fed06f15910d5",
-      "zipSha256": "ef1578ae9e8f1f7c062592065702c5aa3a4d1a8c955e0c7d70507017c23211ad",
-      "revision": "fist-0650eb2cfd66",
+      "htmlBytes": 4242257,
+      "zipBytes": 2844636,
+      "htmlSha256": "99b9556b9ba830f3cc3f3463f9b0b336d9b43e102be3cda129edb2c234fe16b2",
+      "zipSha256": "63dae2eae757251b81a54da52335965424672e437e8d4d638b12d250d38f5f71",
+      "revision": "joy-99b9556b9ba8",
       "displayMode": "responsive-landscape",
       "nameEn": "Orange Rush",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "18c27b1460a67651d2a0492d81408d6b2b24152c6b92f79ad91ee0f7a654c402",
+      "previewSha256": "310f9942c258829678ca6f74315621f97aebe6200e89df0f12fb73b4bfc20908",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -996,8 +996,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 838460,
-      "siteUrl": "https://playable-684.pages.dev/juice-factory/?v=fist-0650eb2cfd66",
+      "remainingBudgetBytes": 757743,
+      "siteUrl": "https://playable-684.pages.dev/juice-factory/?v=joy-99b9556b9ba8",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Juice Ready!",
@@ -1024,7 +1024,7 @@
       "type": "经营",
       "subtitle": "Burger Diner Rush",
       "image": "preview.webp",
-      "desc": "收集奶酪、番茄、肉饼，三种原料齐备才能制作汉堡；解锁三条点餐队列和汽车取餐窗口。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "收集奶酪、番茄、肉饼，三种原料齐备才能制作汉堡；解锁三条点餐队列和汽车取餐窗口。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "多条独立顾客队列",
         "搬货与背钱可见",
@@ -1032,10 +1032,10 @@
         "完整流程自动试玩",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-27f97051ee29cce90d867893db931dd6.mp4",
       "entry": "burger-diner/index.html",
       "zip": "下载包/burger-diner.zip",
@@ -1047,16 +1047,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "htmlBytes": 4161880,
-      "zipBytes": 2812291,
-      "htmlSha256": "7952d1563e679844a1fa72aaeb3cb81874315ae041ae77e0363decda5d4d9f5c",
-      "zipSha256": "9e02ef467f83f1bad7e5350b27e3834534af6cefef56c43360daa4d2595f315c",
-      "revision": "fist-7952d1563e67",
+      "htmlBytes": 4242597,
+      "zipBytes": 2852952,
+      "htmlSha256": "e7c6a7240db309267091b55f640d55a098670a5dfeb84d5ea4231799cfa23293",
+      "zipSha256": "5619ac9a49934df34269723a9db5af0005643872fb44e7fc1e7999db73cf75b5",
+      "revision": "joy-e7c6a7240db3",
       "displayMode": "responsive-landscape",
       "nameEn": "Burger Diner",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "ddb279da424ac6d038439eff054aa1e790dc42c3e13b9c53514cb3a9685c849f",
+      "previewSha256": "23f47acc0805cf6de5238ccaaa4ae2f6cb4e7c1bc8128ac018afabf8b2f58d27",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1069,8 +1069,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 838120,
-      "siteUrl": "https://playable-684.pages.dev/burger-diner/?v=fist-7952d1563e67",
+      "remainingBudgetBytes": 757403,
+      "siteUrl": "https://playable-684.pages.dev/burger-diner/?v=joy-e7c6a7240db3",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Burgers Served!",
@@ -1097,7 +1097,7 @@
       "type": "经营",
       "subtitle": "Sweetheart Flower Market",
       "image": "preview.webp",
-      "desc": "快速批量采花与包装，一趟可搬 24 盆、升级后 48 盆；开局两路自动售卖，逐步扩充四路柜台和三片花田。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "快速批量采花与包装，一趟可搬 24 盆、升级后 48 盆；开局两路自动售卖，逐步扩充四路柜台和三片花田。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "72 朵采花 / 24 盆搬运",
         "开局两路自动接待",
@@ -1105,10 +1105,10 @@
         "持续经营与员工协作",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动、点地面或 WASD 移动；站在标识处拿货、卖货、收钱和建造。可开启自动试玩。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "C:\\Users\\barof\\Downloads\\Tasty Travels\\Tasty Travels_ Merge Game-720 X 1280-2026-10-02-75bf545d30197228eb9345886aac8f5e.mp4",
       "entry": "greenhouse-florist/index.html",
       "zip": "下载包/greenhouse-florist.zip",
@@ -1120,16 +1120,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "htmlBytes": 4173140,
-      "zipBytes": 2809194,
-      "htmlSha256": "f859f3d8f369aa87e2a5aea0b1d3b8ae354a5fc2d4a5f9e325398bb2b096590c",
-      "zipSha256": "50485228f8bb85f662bff58614a52757d98640f4b5ec1d2b6a31446452eec293",
-      "revision": "fist-f859f3d8f369",
+      "htmlBytes": 4253857,
+      "zipBytes": 2849776,
+      "htmlSha256": "275b80beae54ecee31b8894b7f7b31def1b4d8cd1cda08c234946d24df8da9c5",
+      "zipSha256": "68eafba0252b76991019f77f6825691af70d510fa6b5eee7d64673854590cbb4",
+      "revision": "joy-275b80beae54",
       "displayMode": "responsive-landscape",
       "nameEn": "Greenhouse Florist",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "07192a8bb3487c5d28543f0ff59a9cb0d9ddc304ecbcaa8990dd6dd39f6a55ce",
+      "previewSha256": "c0c028161703b37a9a485b536a08e8976ef95ec4fa0724656d067696289e9eee",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1142,8 +1142,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 826860,
-      "siteUrl": "https://playable-684.pages.dev/greenhouse-florist/?v=fist-f859f3d8f369",
+      "remainingBudgetBytes": 746143,
+      "siteUrl": "https://playable-684.pages.dev/greenhouse-florist/?v=joy-275b80beae54",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Flowers Sold!",
@@ -1243,7 +1243,7 @@
       "type": "合成",
       "subtitle": "Avalanche Escape",
       "image": "preview.webp",
-      "desc": "合成两把宝石钥匙。第一把解锁后，Sera 会跑下雪阶。第二把打开出口，让她躲开落石。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "合成两把宝石钥匙。第一把解锁后，Sera 会跑下雪阶。第二把打开出口，让她躲开落石。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "同级合成",
         "双锁开门",
@@ -1252,10 +1252,10 @@
         "分级合成音效",
         "动态操作提示",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动或依次点击两个相同零件进行合成。点合好的宝石钥匙即可使用，也可拖到门锁上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获救后，Sera 跳起冲拳。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获救后，Sera 跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
       "success": "两把钥匙分别解开两道门锁",
       "failure": "落石追上 Sera 或时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-360 X 450-2026-10-03-dff41cb0d7438c7c1297aa961a37b767.mp4",
@@ -1269,16 +1269,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "revision": "fist-93854dc93c3f",
-      "htmlBytes": 4872265,
-      "zipBytes": 3410195,
-      "htmlSha256": "93854dc93c3f314d57fb06a814ddce2b7a6acbcc8bb16066ad40d585cacbf5fb",
-      "zipSha256": "f49bcdad7889674759c44c7838cfe95d3bf2ed573d027c752e2a4475be892090",
+      "revision": "joy-d328fbcaef94",
+      "htmlBytes": 4952365,
+      "zipBytes": 3448716,
+      "htmlSha256": "d328fbcaef949331472933c75eaa4a7aa4952a198a57badbca057adda1dd14f8",
+      "zipSha256": "c9a09c86d484a55af96596fdb383f323cda094fc3d03e508ef83a460d155f12a",
       "displayMode": "portrait-contained",
       "nameEn": "Avalanche Rescue",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "75edc423900e790ad7747b10bde935e9b57eeb2f83ff95b5924d064effe94d94",
+      "previewSha256": "8fbfbeaabf82ae2f2ceaa8930f73d32e803fd9af60a8379e34d408ff9d3ddeee",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1291,8 +1291,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 127735,
-      "siteUrl": "https://playable-684.pages.dev/avalanche-rescue/?v=fist-93854dc93c3f",
+      "remainingBudgetBytes": 47635,
+      "siteUrl": "https://playable-684.pages.dev/avalanche-rescue/?v=joy-d328fbcaef94",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Rescue Complete!",
@@ -1321,7 +1321,7 @@
       "type": "合成",
       "subtitle": "Water Tower Rescue",
       "image": "preview.webp",
-      "desc": "合成两把管钳，依次打开两个排水口。第一次把水位降到 Sera 胸口，第二次排空水塔。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "合成两把管钳，依次打开两个排水口。第一次把水位降到 Sera 胸口，第二次排空水塔。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "同级合成",
         "两段排水",
@@ -1330,10 +1330,10 @@
         "分级合成音效",
         "动态操作提示",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动或依次点击两个相同零件进行合成。点合好的管钳即可使用，也可拖到排水口上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获救后，Sera 跳起冲拳。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获救后，Sera 跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
       "success": "水塔排空，开放任意一个排水口即可",
       "failure": "排水前水位到达危险线或时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-720 X 900-2026-10-03-edbbaa9cdae25993d7d67c125173e781.mp4",
@@ -1347,16 +1347,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "revision": "fist-dce60b14182c",
-      "htmlBytes": 4930950,
-      "zipBytes": 3416119,
-      "htmlSha256": "dce60b14182cc42286d24fc3f1d1c6e6173a92453714bb0a876889ff0b792a3e",
-      "zipSha256": "43263f6ec74805012b739c85469748dac01754bbf6bdb3070130a1c1b9c01b87",
+      "revision": "joy-a2a78aae4c0d",
+      "htmlBytes": 4971205,
+      "zipBytes": 3440217,
+      "htmlSha256": "a2a78aae4c0d497b87ba8dc9663296776e203a803d9db8e2680315a7ba27a0ba",
+      "zipSha256": "2f58773f0eac3a73f0ab7ee31bf0347b51e6bcd2dd5343906245234a1b64bb5c",
       "displayMode": "portrait-contained",
       "nameEn": "Water Tower",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "a19a3e740d8704ce6a17cfb35d389e1e9645eb809c607335f685a800189ce50f",
+      "previewSha256": "89fcaad086672c18704f29856cb468ac327705654ef106df0fbb47ab1e35df62",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1369,8 +1369,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 69050,
-      "siteUrl": "https://playable-684.pages.dev/water-tower/?v=fist-dce60b14182c",
+      "remainingBudgetBytes": 28795,
+      "siteUrl": "https://playable-684.pages.dev/water-tower/?v=joy-a2a78aae4c0d",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Tower Drained!",
@@ -1399,7 +1399,7 @@
       "type": "合成",
       "subtitle": "Cool Ball Rescue",
       "image": "preview.webp",
-      "desc": "合成金色滑轮吊钩，拉开横杆放下水球。释放三批水球扑灭火焰。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "合成金色滑轮吊钩，拉开横杆放下水球。释放三批水球扑灭火焰。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "同级合成",
         "三轮降温",
@@ -1408,10 +1408,10 @@
         "分级合成音效",
         "动态操作提示",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动或依次点击两个相同零件进行合成。点合好的滑轮吊钩即可使用，也可拖到横杆上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获救后，Sera 跳起冲拳。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获救后，Sera 跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
       "success": "释放三批水球并扑灭火焰",
       "failure": "最后一批水球释放前火势失控或时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-320 X 480-2026-10-03-0a87ddea385b9ad4eca804866df90e72.mp4",
@@ -1425,16 +1425,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "revision": "fist-cd3c755ceb98",
-      "htmlBytes": 4846020,
-      "zipBytes": 3405653,
-      "htmlSha256": "cd3c755ceb987c4814200d68cf46b33e2873bf257198d0daf895e2bfa4a655d5",
-      "zipSha256": "72ea2c7f86ffd2c68b695f7d580cdeb2d6b33febc771aaf96084c7c899f9e5a4",
+      "revision": "joy-febe67256033",
+      "htmlBytes": 4926120,
+      "zipBytes": 3444843,
+      "htmlSha256": "febe67256033e2667e6257dcf15f8ccc174301249c5d4d7821c935dfa6e6492c",
+      "zipSha256": "a66317a3d93d2c5991637ea71e2203d321b74be69fbfc5eec02fdedb6f14e1dc",
       "displayMode": "portrait-contained",
       "nameEn": "Fire Rescue",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "cc0479898b359d787f9cbae3d40a18f9128d5eca5c058e7191a39ab64abb1f1a",
+      "previewSha256": "b71385369c9e5ee896621242aa7127750171c7d75e043b49d011743eaf7627b0",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1447,8 +1447,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 153980,
-      "siteUrl": "https://playable-684.pages.dev/ball-fire-rescue/?v=fist-cd3c755ceb98",
+      "remainingBudgetBytes": 73880,
+      "siteUrl": "https://playable-684.pages.dev/ball-fire-rescue/?v=joy-febe67256033",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Rescue Complete!",
@@ -1477,7 +1477,7 @@
       "type": "合成",
       "subtitle": "Water Valve Escape",
       "image": "preview.webp",
-      "desc": "合成蓝色阀轮打开水闸。第一间放水灭火，第二间冷却熔岩形成石路。换房时保留棋盘上的零件和成品。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "合成蓝色阀轮打开水闸。第一间放水灭火，第二间冷却熔岩形成石路。换房时保留棋盘上的零件和成品。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "同级合成",
         "跨房间保留装备",
@@ -1486,10 +1486,10 @@
         "分级合成音效",
         "动态操作提示",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "拖动或依次点击两个相同零件进行合成。点合好的蓝色阀轮即可使用，也可拖到水闸上。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获救后，Sera 跳起冲拳。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获救后，Sera 跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。结算卡显示在下方棋盘。点击 DOWNLOAD 才会打开商店。",
       "success": "在两间房各装一个阀轮，灭火并冷却熔岩",
       "failure": "第二间房开闸前时间耗尽",
       "reference": "C:\\Users\\barof\\Downloads\\Royal Kingdom-320 X 480-2026-10-03-1b36c5149437a46847d4d8a514d00cb6.mp4",
@@ -1503,16 +1503,16 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "revision": "fist-3143b5d6d61e",
-      "htmlBytes": 4874029,
-      "zipBytes": 3417912,
-      "htmlSha256": "3143b5d6d61eda743c857ff35408fcebf44e5177f8b533917b1482d8bec201df",
-      "zipSha256": "184734622a28376be60438f988ae52a7264413f257c2a81fb69f66441135b969",
+      "revision": "joy-10f6f69a94b3",
+      "htmlBytes": 4954129,
+      "zipBytes": 3457178,
+      "htmlSha256": "10f6f69a94b334350552d4d4f8cf3d22a992e3a0694c20b782e69e707da84998",
+      "zipSha256": "8f3da7a176d536aebc78423b41208a826bfcff9d419d2857449e3b8d8b8541e7",
       "displayMode": "portrait-contained",
       "nameEn": "Water Valve Rescue",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "5625e1170a56fd0b71a08d77695ee3ffb421f61dabd022424984fca124809c1d",
+      "previewSha256": "15bccfaccbed8713edb6ab10c03dbbe8f48c56ab6eee96d5db7d30ce98499d12",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1525,8 +1525,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 125971,
-      "siteUrl": "https://playable-684.pages.dev/water-valve-rescue/?v=fist-3143b5d6d61e",
+      "remainingBudgetBytes": 45871,
+      "siteUrl": "https://playable-684.pages.dev/water-valve-rescue/?v=joy-10f6f69a94b3",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Flow Restored!",
@@ -2019,7 +2019,7 @@
       "type": "竞速",
       "subtitle": "Roll & Build",
       "image": "preview.webp",
-      "desc": "Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加一份，消耗铺阶上楼。保留正常步行速度和独立放慢的雪球自转；底部 AUTO PLAY 与 RETRY，沉浸式画面无计时、排名和解释文案。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "Sera 与蓝色对手双人雪球搭桥竞速。零积雪开局，每次拾取加一份，消耗铺阶上楼。保留正常步行速度和独立放慢的雪球自转；底部 AUTO PLAY 与 RETRY，沉浸式画面无计时、排名和解释文案。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "双人竞速",
         "零起步逐个收集",
@@ -2030,15 +2030,15 @@
         "AUTO PLAY",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "按住画面拖动控制 Sera，电脑也可用方向键/WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "Bridge Race · 360 × 640 · 2026-10-08",
       "entry": "bridge-race/index.html",
       "zip": "下载包/bridge-race.zip",
       "readme": "bridge-race/README.md",
-      "htmlBytes": 4039019,
+      "htmlBytes": 4119736,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2046,15 +2046,15 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "revision": "fist-99b5c3d0d7fe",
+      "revision": "joy-b48fc9879eb3",
       "displayMode": "portrait-fullscreen",
-      "zipBytes": 2708477,
-      "htmlSha256": "99b5c3d0d7fe89cb1e2e4647f9e9b7731ca2eb1e868a8e9087d79868365685f1",
-      "zipSha256": "f1e88a9f38574ec9488fe41334887f8efc8012c4dafb4ee277951060d38fefc4",
+      "zipBytes": 2748748,
+      "htmlSha256": "b48fc9879eb3b48c778aa04312d3dbc0a7aaccbdfe6cd58c63dde8628bc3a080",
+      "zipSha256": "ebfbb4c8bc0e8b937ef6b470fc3794c1759fbdedc3baec7473fbef0d0a636772",
       "nameEn": "Snow Bridge Race",
       "typeEn": "Race",
       "locale": "en",
-      "previewSha256": "2d06483dfc6f8394b0dd51f6d9892a49302e2e51141ae7ff89d356ae54237017",
+      "previewSha256": "c1111153e52f7548a1df49a39a41ff18194e2c9d2a044a1fb465ea71e323e895",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -2067,8 +2067,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 960981,
-      "siteUrl": "https://playable-684.pages.dev/bridge-race/?v=fist-99b5c3d0d7fe",
+      "remainingBudgetBytes": 880264,
+      "siteUrl": "https://playable-684.pages.dev/bridge-race/?v=joy-b48fc9879eb3",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Race Complete!",
@@ -2095,7 +2095,7 @@
       "type": "经营",
       "subtitle": "Worker Rush",
       "image": "preview.webp",
-      "desc": "在六条柜台队列中取餐、送餐、收款，并在增员与速度升级之间安排支出。Sera 实际搬运餐品和现金，到购买点逐份付款。48 位满意成功，6 位超时离开失败。 Sera 在获胜时跳起，单手向上冲拳。",
+      "desc": "在六条柜台队列中取餐、送餐、收款，并在增员与速度升级之间安排支出。Sera 实际搬运餐品和现金，到购买点逐份付款。48 位满意成功，6 位超时离开失败。 Sera 获胜时跳起冲拳，闭眼一笑。",
       "features": [
         "六柜台排队",
         "员工解锁",
@@ -2106,15 +2106,15 @@
         "AUTO PLAY",
         "操作音效",
         "Sera 实时 3D 骨骼动画",
-        "单手冲拳庆祝"
+        "跳跃冲拳与笑容"
       ],
       "operation": "点击餐厅开始；点击柜台优先处理队列。底部 WORKER / SPEED 购买升级。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
-      "ending": "获胜时，Sera 在结算卡上方跳起冲拳。点击 DOWNLOAD 才会打开商店。",
+      "ending": "获胜时，Sera 在结算卡上方跳起冲拳，右拳贴近脸颊，闭眼微笑，落地后睁眼。点击 DOWNLOAD 才会打开商店。",
       "reference": "柜台员工升级餐厅 · b4065ecfbbfbb8d70e078b6706d82725 · 360 × 640",
       "entry": "worker-rush/index.html",
       "zip": "下载包/worker-rush.zip",
       "readme": "worker-rush/README.md",
-      "htmlBytes": 4045116,
+      "htmlBytes": 4125833,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
@@ -2122,15 +2122,15 @@
       },
       "sizeLimitBytes": 5000000,
       "updated": "2026-12-16",
-      "revision": "fist-ef25d57ca6cd",
+      "revision": "joy-4707fdf46e07",
       "displayMode": "portrait-contained",
-      "zipBytes": 2728232,
-      "htmlSha256": "ef25d57ca6cd52aa64869bc4b9727e6ff5169816371e4a31cf209ca3ec43ab23",
-      "zipSha256": "36e2a3515ab52df09408cafcac1cf31e63c6d555bdc04994420b3d43ac1483cd",
+      "zipBytes": 2768611,
+      "htmlSha256": "4707fdf46e070aaa426898928a7a487330175f61b767ed3624c4a9ded5b2be9a",
+      "zipSha256": "40fdfb26288fd71e26c9dabaee84b21c974dd0111bf5454da7939fdc0c3caad9",
       "nameEn": "Worker Rush",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "bfd5ef05fe170fb2986fcb3a378e05065dcd90dfac0e965a2ec43088cadc2038",
+      "previewSha256": "69c0dbafee3c5c7775d3d2cc5321c709c0d21b9c3f0cad03da96d9214c007a32",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -2143,8 +2143,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 954884,
-      "siteUrl": "https://playable-684.pages.dev/worker-rush/?v=fist-ef25d57ca6cd",
+      "remainingBudgetBytes": 874167,
+      "siteUrl": "https://playable-684.pages.dev/worker-rush/?v=joy-4707fdf46e07",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Shift Complete!",
