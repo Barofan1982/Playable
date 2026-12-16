@@ -24,7 +24,7 @@ nav{gap:6px;flex-wrap:wrap}
 @media (max-height:510px){main{margin:.3rem auto;width:min(93vw,129dvh)}header{padding-bottom:5px}footer{padding:5px 0;gap:2px}footer small,strong{display:none}h1{font-size:18px}button,a,button.on{font-size:11px;padding:6px 11px}section{aspect-ratio:1.9}}
 </style>
 <main>
-<header><div><strong>JUICY JOURNEY</strong><h1>Sera<span>角色动作对照</span></h1></div><a href="./?v=market-aa-dea760e6c685">进入饮料摊 ↗</a></header>
+<header><div><strong>JUICY JOURNEY</strong><h1>Sera<span>角色动作对照</span></h1></div><a href="./?v=market-zoom-b40fbef23140">进入饮料摊 ↗</a></header>
 <section><canvas id="scene" aria-label="左右拖动旋转 Sera"></canvas>
 <div class="labels"><div><span>待机<i>Idle</i></span></div><div><span>走路<i>Walk</i></span></div><div><span>跑步<i>Run</i></span></div></div>
 </section>
@@ -487,6 +487,49 @@ const rig=createSeraRig({"vertices":50639,"indices":234000,"joints":216,"frames"
     const t = Math.min(1, (aspect - 0.75) / 0.7);
     return 19.4 - 5 * t;
   }
+  // Offsets are fractions of the original view, independent of device pixels.
+  const zoom={value:1,goal:1,u:0,v:0,dx:0,dy:0,x:0,z:0};
+  function resetZoom(x,z){
+    Object.assign(zoom,{value:1,goal:1,dx:0,dy:0,x,z});
+    focus=[-1.49,.4,.55];
+  }
+  function zoomBy(ratio,clientX,clientY){
+    const r=canvas.getBoundingClientRect();
+    if(!r.width||!r.height||!Number.isFinite(ratio)||ratio<=0)return;
+    zoom.goal=clamp(zoom.goal*ratio,.72,2.8);
+    if(Math.abs(zoom.goal-1)<.00001)zoom.goal=1;
+    zoom.u=clamp((clientX-r.left)/r.width-.5,-.5,.5);
+    zoom.v=clamp((clientY-r.top)/r.height-.5,-.5,.5);
+  }
+  function stepZoom(dt){
+    const old=zoom.value;
+    zoom.value+=(zoom.goal-old)*(1-Math.exp(-23*dt));
+    if(Math.abs(zoom.value-zoom.goal)<.0002)zoom.value=zoom.goal;
+    const t=zoom.value;
+    if(t<=1){zoom.dx=zoom.dy=0;return;}
+    if(t<old){
+      const k=(t-1)/(old-1);
+      zoom.dx*=k;zoom.dy*=k;
+    }else{
+      const delta=1/Math.max(1,old)-1/t;
+      zoom.dx+=zoom.u*delta;zoom.dy+=zoom.v*delta;
+    }
+  }
+  function framePlayer(x,z,load,dt){
+    const d=Math.hypot(x-zoom.x,z-zoom.z),t=zoom.value;
+    zoom.x=x;zoom.z=z;
+    if(t<=1)return;
+    const p=project([x,1,z]),u=p.x/720-.5,v=p.y/logicalHeight-.5;
+    // Keep the pointer anchor at rest, and follow Sera when she sets off.
+    const follow=1-Math.exp(-1.15*d),blend=clamp((t-1)*1.7,0,1);
+    const cargo=Math.min(load/36,1);
+    zoom.dx+=(u*blend/t-zoom.dx)*follow;
+    zoom.dy+=((v-.04-.12*cargo)*blend/t-zoom.dy)*follow;
+    const top=aspect>1?.27:Math.max(.105,.21-.7/viewHeight);
+    zoom.dx=clamp(zoom.dx,(u-.34)/t,(u+.34)/t);
+    zoom.dy=clamp(zoom.dy,(v-.26)/t,(v+top)/t);
+    vp[12]-=2*zoom.dx*t;vp[13]+=2*zoom.dy*t;
+  }
   function updateCamera(){
     viewHeight=aspect<1.6?2.88:2.72;focus=[0,aspect<1.6?1.225:1.199,0];eye=[0,5.59,21];
     vp=mul(ortho(-viewHeight*aspect/2,viewHeight*aspect/2,-viewHeight/2,viewHeight/2,.1,90),lookAt(eye,focus));}
@@ -541,7 +584,7 @@ const rig=createSeraRig({"vertices":50639,"indices":234000,"joints":216,"frames"
     gl.uniform1i(mainLoc.LightShadows,lightShadows?1:0);gl.uniform1f(mainLoc.Clock,clock);gl.uniformMatrix4fv(mainLoc.ViewProjection,false,vp);gl.uniformMatrix4fv(mainLoc.LightProjection,false,lightVP);gl.uniform3fv(mainLoc.Eye,eye);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,shadowTex);gl.uniform1i(mainLoc.Shadow,0);rig.bind();
     if(instancing)drawBatches(objects,mainLoc,false);else for(const o of objects)drawObject(o,mainLoc,false);
   }
-  return {draw,project,motionVector,model,syncView,updateCamera,size:()=>({width:720,height:logicalHeight}),meshes:{rounded,sphere,cube,cylinder,cup,cone,ring,soft,pearl,bevel,leaf,fabric},gl,gpu,rig};
+  return {draw,project,motionVector,model,zoomBy,resetZoom,zoom:()=>zoom.value,syncView,updateCamera,size:()=>({width:720,height:logicalHeight}),meshes:{rounded,sphere,cube,cylinder,cup,cone,ring,soft,pearl,bevel,leaf,fabric},gl,gpu,rig};
 }
 
 

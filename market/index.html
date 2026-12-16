@@ -52,7 +52,7 @@
     win.addEventListener('keydown', key, true);
     const listen = (name, fn) => win.addEventListener(name, fn, {capture:true, passive:false});
     listen('pointerdown', e => {
-      if (replaying || e.pointerType !== 'touch') return;
+      if (replaying || e.pointerType !== 'touch' || e.target.id==='game') return;
       if (!touches.size && e.target.closest?.('button,a,input,select,textarea,[role="button"]')) return;
       // A drag remains native after the movement threshold. Avoid deferring a second contact during a drag.
       if (moving) return;
@@ -693,8 +693,56 @@ const rig=createSeraRig({"vertices":50639,"indices":234000,"joints":216,"frames"
     const t = Math.min(1, (aspect - 0.75) / 0.7);
     return 19.4 - 5 * t;
   }
-  function updateCamera(x,z,dt=1,load=0){const amount=1-Math.exp(-dt*4);const tx=x*(aspect<.52?.48:.41)-1.33,tz=z*.36+.68;focus[1]+=(.4+Math.min(load/36,1)*(aspect>1?1.46:.93)-focus[1])*amount;focus[0]+=(tx-focus[0])*amount;focus[2]+=(tz-focus[2])*amount;
-    eye=[focus[0]+13.35,focus[1]+20.1,focus[2]+19.2];vp=mul(ortho(-viewHeight*aspect/2,viewHeight*aspect/2,-viewHeight/2,viewHeight/2,.1,90),lookAt(eye,focus));}
+  // Offsets are fractions of the original view, independent of device pixels.
+  const zoom={value:1,goal:1,u:0,v:0,dx:0,dy:0,x:0,z:0};
+  function resetZoom(x,z){
+    Object.assign(zoom,{value:1,goal:1,dx:0,dy:0,x,z});
+    focus=[-1.49,.4,.55];
+  }
+  function zoomBy(ratio,clientX,clientY){
+    const r=canvas.getBoundingClientRect();
+    if(!r.width||!r.height||!Number.isFinite(ratio)||ratio<=0)return;
+    zoom.goal=clamp(zoom.goal*ratio,.72,2.8);
+    if(Math.abs(zoom.goal-1)<.00001)zoom.goal=1;
+    zoom.u=clamp((clientX-r.left)/r.width-.5,-.5,.5);
+    zoom.v=clamp((clientY-r.top)/r.height-.5,-.5,.5);
+  }
+  function stepZoom(dt){
+    const old=zoom.value;
+    zoom.value+=(zoom.goal-old)*(1-Math.exp(-23*dt));
+    if(Math.abs(zoom.value-zoom.goal)<.0002)zoom.value=zoom.goal;
+    const t=zoom.value;
+    if(t<=1){zoom.dx=zoom.dy=0;return;}
+    if(t<old){
+      const k=(t-1)/(old-1);
+      zoom.dx*=k;zoom.dy*=k;
+    }else{
+      const delta=1/Math.max(1,old)-1/t;
+      zoom.dx+=zoom.u*delta;zoom.dy+=zoom.v*delta;
+    }
+  }
+  function framePlayer(x,z,load,dt){
+    const d=Math.hypot(x-zoom.x,z-zoom.z),t=zoom.value;
+    zoom.x=x;zoom.z=z;
+    if(t<=1)return;
+    const p=project([x,1,z]),u=p.x/720-.5,v=p.y/logicalHeight-.5;
+    // Keep the pointer anchor at rest, and follow Sera when she sets off.
+    const follow=1-Math.exp(-1.15*d),blend=clamp((t-1)*1.7,0,1);
+    const cargo=Math.min(load/36,1);
+    zoom.dx+=(u*blend/t-zoom.dx)*follow;
+    zoom.dy+=((v-.04-.12*cargo)*blend/t-zoom.dy)*follow;
+    const top=aspect>1?.27:Math.max(.105,.21-.7/viewHeight);
+    zoom.dx=clamp(zoom.dx,(u-.34)/t,(u+.34)/t);
+    zoom.dy=clamp(zoom.dy,(v-.26)/t,(v+top)/t);
+    vp[12]-=2*zoom.dx*t;vp[13]+=2*zoom.dy*t;
+  }
+  function updateCamera(x,z,dt=1,load=0){
+    if(dt>0)stepZoom(dt);
+    viewHeight=viewHeightFor(aspect)/zoom.value;
+    const amount=1-Math.exp(-dt*4);const tx=x*(aspect<.52?.48:.41)-1.33,tz=z*.36+.68;focus[1]+=(.4+Math.min(load/36,1)*(aspect>1?1.46:.93)-focus[1])*amount;focus[0]+=(tx-focus[0])*amount;focus[2]+=(tz-focus[2])*amount;
+    eye=[focus[0]+13.35,focus[1]+20.1,focus[2]+19.2];vp=mul(ortho(-viewHeight*aspect/2,viewHeight*aspect/2,-viewHeight/2,viewHeight/2,.1,90),lookAt(eye,focus));
+    if(dt>0)framePlayer(x,z,load,dt);
+  }
   function syncView(){const r=canvas.getBoundingClientRect(),a=r.width/r.height;const changed=Math.abs(a-aspect)>.001;aspect=a;logicalHeight=720/aspect;viewHeight=viewHeightFor(aspect);updateCamera(0,0,0);return changed;}
   syncView();
   const lightVP=mul(ortho(-13,13,-13,13,.1,75),lookAt([-11,30,10],[0,0,1]));
@@ -746,7 +794,7 @@ const rig=createSeraRig({"vertices":50639,"indices":234000,"joints":216,"frames"
     gl.uniform1i(mainLoc.LightShadows,lightShadows?1:0);gl.uniform1f(mainLoc.Clock,clock);gl.uniformMatrix4fv(mainLoc.ViewProjection,false,vp);gl.uniformMatrix4fv(mainLoc.LightProjection,false,lightVP);gl.uniform3fv(mainLoc.Eye,eye);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,shadowTex);gl.uniform1i(mainLoc.Shadow,0);rig.bind();
     if(instancing)drawBatches(objects,mainLoc,false);else for(const o of objects)drawObject(o,mainLoc,false);
   }
-  return {draw,project,motionVector,model,syncView,updateCamera,size:()=>({width:720,height:logicalHeight}),meshes:{rounded,sphere,cube,cylinder,cup,cone,ring,soft,pearl,bevel,leaf,fabric},gl,gpu,rig};
+  return {draw,project,motionVector,model,zoomBy,resetZoom,zoom:()=>zoom.value,syncView,updateCamera,size:()=>({width:720,height:logicalHeight}),meshes:{rounded,sphere,cube,cylinder,cup,cone,ring,soft,pearl,bevel,leaf,fabric},gl,gpu,rig};
 }
 
 (() => {
@@ -981,7 +1029,7 @@ function stepRack(p, dt, dx, dz, count) {
     const n=index-4,row=Math.floor((n+3)/7),slot=(n+3)%7;
     return {x:counters[station].x+((row%2?6-slot:slot)-3)*.664+Math.sin(id*13)*.026,z:6.97+row*.668};}
   function spawnCustomer(station=0,initial=false,index=0){const id=++nextCustomer,target=queueTarget(station,index,id);customers.push({id,station,x:initial?target.x:rand(-1,6),z:initial?target.z:12.2,yaw:Math.PI,speed:0,patience:(initial?22:32)+(id%8)*2,type:id%3,remaining:3,leaving:false,age:0});}
-  function reset(){session++;autoRunning=autoSession=false;autoTarget=null;Object.assign(player,{x:-.36,z:-.36,yaw:.59,speed:0,rack:null,reach:0,pulse:-2});for(const f of factories)f.pulse=-2;resetSeraWalk(player);inventory=[];customers=[];fx=[];floating=[];wallet=0;served=0;capacity=30;stocks=[30,30,30];stashes=[0,0];pointer=null;keys.clear();
+  function reset(){session++;autoRunning=autoSession=false;autoTarget=null;Object.assign(player,{x:-.36,z:-.36,yaw:.59,speed:0,rack:null,reach:0,pulse:-2});for(const f of factories)f.pulse=-2;cancelInput();renderer.resetZoom(player.x,player.z);resetSeraWalk(player);inventory=[];customers=[];fx=[];floating=[];wallet=0;served=0;capacity=30;stocks=[30,30,30];stashes=[0,0];pointer=null;keys.clear();
     pickupTimer=0;serveTimers=[0,0];cashTimers=[0,0];payTimers=[0,0];arrivalTimer=0;nextCustomer=0;won=false;elapsed=0;activeTime=0;deliveries=[];renderStats={playerParts:0,invalidModels:0,movingFrames:0,invalidMovingFrames:0};for(const u of upgrades){u.paid=0;u.done=false;u.completed=0;}counters[1].enabled=false;
     for(let i=0;i<14;i++)spawnCustomer(0,true,i);ui.end.classList.remove('show');ui.end.setAttribute('aria-hidden','true');document.getElementById('wideTitle').textContent='BUILD YOUR JUICE BAR';syncAuto();updateGuide();updateUI();}
   function note(text,x=player.x,z=player.z,color='#fff8ca'){floating.push({text,x,z,y:1.8,life:1.25,color});}
@@ -1240,17 +1288,88 @@ function movePlayerStep(dt){const v=controls(dt),speed=upgrades[0].done?4.65:4.3
   }
   function render(time){const dt=clamp((time-last)/1000,0,.05);last=time;renderer.syncView();update(dt);renderer.updateCamera(player.x,player.z,dt,inventory.length);renderer.draw(buildScene(elapsed*1000),elapsed);drawOverlay(elapsed*1000);frameCount++;requestAnimationFrame(render);}
   function point(e){const r=canvas.getBoundingClientRect(),size=renderer.size();return {x:(e.clientX-r.left)*720/r.width,y:(e.clientY-r.top)*size.height/r.height};}
-  canvas.addEventListener('pointerdown',e=>{if(pointer||ui.end.classList.contains('show'))return;stopAuto();e.preventDefault();const p=point(e);pointer={id:e.pointerId,startX:p.x,startY:p.y,x:p.x,y:p.y};canvas.setPointerCapture(e.pointerId);});
-  canvas.addEventListener('pointermove',e=>{if(pointer?.id!==e.pointerId)return;e.preventDefault();const p=point(e);pointer.x=p.x;pointer.y=p.y;});
-  const release=e=>{if(pointer?.id!==e.pointerId)return;pointer=null;if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId);};
-  canvas.addEventListener('pointerup',release);canvas.addEventListener('pointercancel',release);canvas.addEventListener('lostpointercapture',release);
+function wheelRatio(e) {
+  const px = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1);
+  const limit = e.ctrlKey ? 100 : 200;
+  return Math.exp(-Math.log(1.15) * limit * Math.tanh(px / limit) / 100);
+}
+  const contacts=new Map();
+  let hold=0,mode='idle',gap=0;
+  const ended=()=>won||ui.end.classList.contains('show');
+  function cancelInput(){
+    clearTimeout(hold);contacts.clear();pointer=null;mode='idle';keys.clear();
+  }
+  function startHold(){
+    clearTimeout(hold);
+    hold=setTimeout(()=>{
+      if(ended()||document.hidden)return;
+      if(mode==='pair'){reset();return;}
+      if(mode==='tap'){mode='held';toggleAuto();}
+    },650);
+  }
+  function pair(){
+    const [a,b]=contacts.values();
+    return {gap:Math.max(12,Math.hypot(a.x-b.x,a.y-b.y)),x:(a.x+b.x)/2,y:(a.y+b.y)/2};
+  }
+  function stick(e,p){
+    stopAuto();mode='drag';
+    pointer={id:e.pointerId,startX:p.x,startY:p.y,x:p.x,y:p.y};
+  }
+  canvas.addEventListener('wheel',e=>{
+    if(ended()||!e.deltaY)return;
+    e.preventDefault();
+    renderer.zoomBy(wheelRatio(e),e.clientX,e.clientY);
+  },{passive:false});
+  canvas.addEventListener('contextmenu',e=>e.preventDefault());
+  canvas.addEventListener('pointerdown',e=>{
+    if(ended()||e.pointerType==='mouse'&&e.button!==0)return;
+    e.preventDefault();
+    canvas.setPointerCapture(e.pointerId);
+    const touch=e.pointerType==='touch';
+    contacts.set(e.pointerId,{x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,origin:point(e)});
+    if(contacts.size===1){
+      if(touch){mode='tap';startHold();}
+      else stick(e,point(e));
+    }else{
+      const fromRest=mode==='tap';
+      clearTimeout(hold);pointer=null;
+      if(contacts.size!==2||mode==='held'||mode==='drain'){mode='drain';return;}
+      mode=fromRest?'pair':'pinch';gap=pair().gap;
+      if(fromRest)startHold();
+    }
+  });
+  canvas.addEventListener('pointermove',e=>{
+    const p=contacts.get(e.pointerId);if(!p||ended())return;
+    e.preventDefault();p.x=e.clientX;p.y=e.clientY;
+    const moved=Math.hypot(p.x-p.x0,p.y-p.y0);
+    if(mode==='pair'||mode==='pinch'){
+      const a=pair();
+      if(mode==='pair'&&moved<7&&Math.abs(a.gap-gap)<5)return;
+      clearTimeout(hold);mode='pinch';
+      renderer.zoomBy(a.gap/gap,a.x,a.y);gap=a.gap;
+      return;
+    }
+    if(mode==='tap'&&moved>=8){clearTimeout(hold);stick(e,p.origin);}
+    if(mode==='drag'&&pointer?.id===e.pointerId){
+      const q=point(e);pointer.x=q.x;pointer.y=q.y;
+    }
+  });
+  function release(e){
+    if(!contacts.delete(e.pointerId))return;
+    clearTimeout(hold);pointer=null;
+    // The last finger left after a pinch cannot become a fresh joystick.
+    mode=contacts.size?'drain':'idle';
+  }
+  for(const evt of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(evt,release);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelInput();});
+  window.addEventListener('pagehide',cancelInput);
   window.addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCase():e.key;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','w','a','s','d'].includes(k)){stopAuto();e.preventDefault();keys.add(k);}});
-  window.addEventListener('keyup',e=>keys.delete(e.key.length===1?e.key.toLowerCase():e.key));window.addEventListener('blur',()=>{keys.clear();pointer=null;});
+  window.addEventListener('keyup',e=>keys.delete(e.key.length===1?e.key.toLowerCase():e.key));window.addEventListener('blur',cancelInput);
 
   document.getElementById('continue').addEventListener('click',()=>{ui.end.classList.remove('show');ui.end.setAttribute('aria-hidden','true');});
   const clickTag=window.clickTag||window.clickTAG||new URLSearchParams(location.search).get('clickTag');const replay=()=>{if(clickTag)window.open(clickTag,'_blank');else reset();};document.getElementById('replay').addEventListener('click',replay);if(clickTag)document.getElementById('replay').textContent='PLAY NOW';
   for(const button of autoButtons)button.addEventListener('click',toggleAuto);for(const id of ['retry','wideRetry'])document.getElementById(id).addEventListener('click',reset);
-  if(qa)Object.defineProperty(window,'__market',{value:{state:()=>({autoRunning,autoSession,autoTarget:autoTarget?{x:autoTarget.x,z:autoTarget.z,kind:autoTarget.kind}:null,player:{...player,character:'Sera',cashLoad:wallet,cashBundles:seraCashBundles(wallet)},wallet,served,capacity,inventory:inventory.length,stocks:stocks.slice(),stashes:stashes.slice(),upgrades:upgrades.map(u=>({...u})),customers:customers.length,guide:{...guide},won,elapsed,frames:frameCount,gpu:renderer.gpu,renderStats:{...renderStats},deliveries:deliveries.slice(-120),queues:[0,1].map(station=>customers.filter(c=>c.station===station&&!c.leaving).slice(0,4).map(c=>({id:c.id,x:c.x,z:c.z,remaining:c.remaining})))}),screen:(x,z,y=0)=>project([x,y,z]),reset}});
+  if(qa)Object.defineProperty(window,'__market',{value:{state:()=>({zoom:renderer.zoom(),mode,session,autoRunning,autoSession,autoTarget:autoTarget?{x:autoTarget.x,z:autoTarget.z,kind:autoTarget.kind}:null,player:{...player,character:'Sera',cashLoad:wallet,cashBundles:seraCashBundles(wallet)},wallet,served,capacity,inventory:inventory.length,stocks:stocks.slice(),stashes:stashes.slice(),upgrades:upgrades.map(u=>({...u})),customers:customers.length,guide:{...guide},won,elapsed,frames:frameCount,gpu:renderer.gpu,renderStats:{...renderStats},deliveries:deliveries.slice(-120),queues:[0,1].map(station=>customers.filter(c=>c.station===station&&!c.leaving).slice(0,4).map(c=>({id:c.id,x:c.x,z:c.z,remaining:c.remaining})))}),screen:(x,z,y=0)=>project([x,y,z]),reset}});
   reset();renderer.rig.ready.then(()=>requestAnimationFrame(render));
 })();
 </script>

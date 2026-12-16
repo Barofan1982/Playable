@@ -88,31 +88,32 @@
         "背钱付款",
         "待机、走路与跑步",
         "AUTO PLAY",
-        "操作音效"
+        "操作音效",
+        "双指和滚轮缩放"
       ],
-      "operation": "轻拖走路，拉远跑步，松手停止。电脑也可用方向键或 WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
+      "operation": "轻拖走路，拉远跑步，松手停止。电脑也可用方向键或 WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。手机双指张开放大、捏合缩小，电脑滚轮向上放大、向下缩小。",
       "ending": "饮料摊完成经营目标，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "Tasty Travels_ Merge Game · 360 × 640",
       "entry": "market/index.html",
       "zip": "下载包/market.zip",
       "readme": "market/README.md",
-      "htmlBytes": 4131822,
-      "zipBytes": 2889359,
+      "htmlBytes": 4136040,
+      "zipBytes": 2891319,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "dea760e6c68528609dcd6df2e15ebe97d3a83421e6379ed70a12809a4c4262c1",
-      "zipSha256": "03b6283d68446cc90d6f6b361920c3ddc93f0a9be698709d8e61f3a9678eb593",
+      "htmlSha256": "b40fbef23140efa75dd634a5b48dfd57d214526d0617188184271069fa73c1ef",
+      "zipSha256": "43e551f19f091700edf9259a0d922a63bffc46a10fcebf0fca1118d6a04b7076",
       "updated": "2026-12-16",
-      "revision": "market-aa-dea760e6c685",
+      "revision": "market-zoom-b40fbef23140",
       "displayMode": "responsive-landscape",
       "nameEn": "Juice Bar Rush",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "f0a51c1c7f5ea9d782260c67f44df02071a4fbdbf6751f6b7a9d6a3caf4f046d",
+      "previewSha256": "59f2faf81b64ac20734d15e067533b75c2c195a86ae64af3df1daefc6d9b0528",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -123,10 +124,17 @@
           "holdMs": 650,
           "oneFinger": "toggle-auto",
           "twoFingers": "retry"
+        },
+        "zoom": {
+          "min": 0.72,
+          "max": 2.8,
+          "mouse": "wheel",
+          "touch": "pinch",
+          "retry": 1
         }
       },
-      "remainingBudgetBytes": 868178,
-      "siteUrl": "https://playable-684.pages.dev/market/?v=market-aa-dea760e6c685",
+      "remainingBudgetBytes": 863960,
+      "siteUrl": "https://playable-684.pages.dev/market/?v=market-zoom-b40fbef23140",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Drinks Served!",
