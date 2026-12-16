@@ -118,6 +118,16 @@ def build(name,s):
  for pos,key in zip('LMR',d['art']):values[pos]=sprites[str(key)]
  if reward=='0':block=block.replace('<img src="@COIN" alt="Coins">','')
  block=re.sub(r'@([A-Z]+)',lambda m:values[m[1]],block)
+ # Real-time Sera versions add a victory performance without changing the CTA route.
+ if 'window.__jjPortrait={show:' in s:
+  block=block.replace('if(visible){visible=false;','if(visible){window.__jjPortrait?.stop();visible=false;')
+  block=block.replace(' size();doc.fonts?.load'," size();\n if(value==='success')window.__jjPortrait?.show(sub);\n doc.fonts?.load")
+  block=block.replace("+'em';\n}\nfunction poll(){","+'em';\n sub.querySelector('.jj-jump')?.fit?.();\n}\nfunction poll(){")
+ if name in ('avalanche-rescue','water-tower','ball-fire-rescue','water-valve-rescue') and 'function victory(st,t,clock)' in s:
+  # Keep the stage clear while the character lands. Only the bottom board receives the success card.
+  block=block.replace(" title.style.fontSize='2.97em';"," if(last==='success'){\n  // Keep the upper rescue scene unobstructed. Use the board bounds, including on wide displays.\n  const r=doc.querySelector('#game').getBoundingClientRect(),scale=r.width/720;\n  sub.querySelector('.veil').style.cssText='place-items:end center;box-sizing:border-box;padding-bottom:'+Math.max(0,host.clientHeight-r.bottom+30*scale)+'px;background:linear-gradient(transparent '+(r.bottom-599*scale)+'px,#071337de '+(r.bottom-426*scale)+'px)';\n  card.style.fontSize=(.0168*r.width)+'px';\n }\n"+" title.style.fontSize='2.97em';")
+  if name=='water-tower':
+   block=block.replace('due=performance.now()+710','due=performance.now()+(value==="success"?0:710)')
  k=s.rindex('</body>');s=s[:k]+block+s[k:]
  assert len(s.encode('utf8'))<5000000,(name,len(s.encode('utf8')))
  return s
