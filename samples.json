@@ -79,7 +79,7 @@
       "type": "经营",
       "subtitle": "Juice Bar Rush",
       "image": "preview.webp",
-      "desc": "轻拖让 3D 版 Sera 走路，拉远让她跑步。到三台果汁机取杯，为顾客交付饮料，收款后再升级机器和扩建第二个柜台。满载时镜头跟随杯塔调整。",
+      "desc": "轻拖让 3D 版 Sera 走路，拉远让她跑步。在扩宽的饮料摊里取杯，为顾客交付饮料，收款后再升级机器和扩建第二个柜台。满载时镜头跟随杯塔调整。",
       "features": [
         "自由移动",
         "连续交付",
@@ -96,23 +96,23 @@
       "entry": "market/index.html",
       "zip": "下载包/market.zip",
       "readme": "market/README.md",
-      "htmlBytes": 4128676,
-      "zipBytes": 2873407,
+      "htmlBytes": 4129715,
+      "zipBytes": 2877215,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "ec1a17f477714c445b27ce2652d6fd7055bd5144887525d73869008b57fea9b0",
-      "zipSha256": "5356327a2a7ce085ebac9f78eefcbe49ea7d2ed0e2494a096c6e214890398120",
+      "htmlSha256": "5d4c5b31282d849d6077d698ae1383e7489d02b5650ba341ade91aebff877959",
+      "zipSha256": "cd30b5ad6aafac36c13eca79d820675dd39cc724661e1e3f15106208e75ead27",
       "updated": "2026-12-16",
-      "revision": "sera-3d-ec1a17f47771",
+      "revision": "market-space-5d4c5b31282d",
       "displayMode": "responsive-landscape",
       "nameEn": "Juice Bar Rush",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "41ce2a568cfd19c2bdd0949d93c0d55d62b9f3d801c647aaa44cc247f4f405da",
+      "previewSha256": "abc609eaf0e9e37b9ddaad710df48eaf1476c30d2f2102b2e7f308739ec151f9",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -125,8 +125,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 871324,
-      "siteUrl": "https://playable-684.pages.dev/market/?v=sera-3d-ec1a17f47771",
+      "remainingBudgetBytes": 870285,
+      "siteUrl": "https://playable-684.pages.dev/market/?v=market-space-5d4c5b31282d",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Drinks Served!",
