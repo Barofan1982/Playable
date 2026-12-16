@@ -1,8 +1,8 @@
 # Juicy Journey · Juice Bar Rush
 
-2026-12-16 扩宽饮料摊的操作区域，调整 Sera、顾客和货架的比例。Sera 使用交付包的 3D 骨骼动画，拿取饮料和交付时会伸手。
+2026-12-16 优化了 Sera 和场景的清晰度，保留扩宽后的操作区和人物比例。Sera 使用交付包的 3D 骨骼动画，拿取饮料和交付时会伸手。
 
-[在线试玩](https://playable-684.pages.dev/market/?v=market-space-5d4c5b31282d) · [Sera 三种动作对照](https://playable-684.pages.dev/market/motion.html?v=f2ab5edef9c9)
+[在线试玩](https://playable-684.pages.dev/market/?v=market-aa-dea760e6c685) · [Sera 三种动作对照](https://playable-684.pages.dev/market/motion.html?v=76cf9545c5d8)
 
 ## 玩法
 
@@ -20,6 +20,6 @@
 
 ## 离线文件
 
-index.html 共 4,129,715 字节，包含模型、脚本、操作音效和品牌素材，体积低于 5,000,000 字节。保留原线上版音频设置，无背景音乐。首次用户操作后启用操作音效。页面隐藏时暂停。
+index.html 共 4,131,822 字节，包含模型、脚本、操作音效和品牌素材，体积低于 5,000,000 字节。保留原线上版音频设置，无背景音乐。首次用户操作后启用操作音效。页面隐藏时暂停。
 
 动作对照页只用于检查造型与动作，支持旋转、慢放和逐帧查看（30 帧/秒），单独发布，不计入广告包。

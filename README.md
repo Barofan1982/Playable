@@ -144,7 +144,7 @@ GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明�
 
 - 操作：按住画面拖动控制移动；电脑也可用方向键或 WASD。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。
 - 结尾：饮料摊完成经营目标，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。
-- [详细说明](market/README.md) · [Sera 三种动作对照](market/motion.html?v=f2ab5edef9c9)
+- [详细说明](market/README.md) · [Sera 三种动作对照](market/motion.html?v=76cf9545c5d8)
 
 ### 俄罗斯方块
 

@@ -96,23 +96,23 @@
       "entry": "market/index.html",
       "zip": "下载包/market.zip",
       "readme": "market/README.md",
-      "htmlBytes": 4129715,
-      "zipBytes": 2877215,
+      "htmlBytes": 4131822,
+      "zipBytes": 2889359,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "5d4c5b31282d849d6077d698ae1383e7489d02b5650ba341ade91aebff877959",
-      "zipSha256": "cd30b5ad6aafac36c13eca79d820675dd39cc724661e1e3f15106208e75ead27",
+      "htmlSha256": "dea760e6c68528609dcd6df2e15ebe97d3a83421e6379ed70a12809a4c4262c1",
+      "zipSha256": "03b6283d68446cc90d6f6b361920c3ddc93f0a9be698709d8e61f3a9678eb593",
       "updated": "2026-12-16",
-      "revision": "market-space-5d4c5b31282d",
+      "revision": "market-aa-dea760e6c685",
       "displayMode": "responsive-landscape",
       "nameEn": "Juice Bar Rush",
       "typeEn": "Tycoon",
       "locale": "en",
-      "previewSha256": "abc609eaf0e9e37b9ddaad710df48eaf1476c30d2f2102b2e7f308739ec151f9",
+      "previewSha256": "f0a51c1c7f5ea9d782260c67f44df02071a4fbdbf6751f6b7a9d6a3caf4f046d",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -125,8 +125,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 870285,
-      "siteUrl": "https://playable-684.pages.dev/market/?v=market-space-5d4c5b31282d",
+      "remainingBudgetBytes": 868178,
+      "siteUrl": "https://playable-684.pages.dev/market/?v=market-aa-dea760e6c685",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Drinks Served!",

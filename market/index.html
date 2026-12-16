@@ -250,16 +250,32 @@ function createJourneyRenderer(canvas) {
   const instancing=gl.getExtension('ANGLE_instanced_arrays');
   const debug=gl.getExtension('WEBGL_debug_renderer_info');
   const gpu=debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):'WebGL';
-  const software=/swiftshader|llvmpipe|software/i.test(gpu),shadowSize=Math.min(gl.getParameter(gl.MAX_TEXTURE_SIZE),software?768:1536),maxRenderWidth=software?720:1440;
-  let quality=1,lag=0,fast=0,lastPaint=0;
+  const software=/swiftshader|llvmpipe|software/i.test(gpu),shadowSize=Math.min(gl.getParameter(gl.MAX_TEXTURE_SIZE),software?768:1536);
+  // Keep a 1:1 drawing buffer whenever the device budget permits it. A frame
+  // spike must not change the pixel grid or resample the player's silhouette.
   const maxTexture=gl.getParameter(gl.MAX_RENDERBUFFER_SIZE);
+  const samples=gl.getParameter(gl.SAMPLES),limit=software?2097152:4194304;
+  const viewportLimit=gl.getParameter(gl.MAX_VIEWPORT_DIMS);
+  const maxW=Math.min(maxTexture,viewportLimit[0]),maxH=Math.min(maxTexture,viewportLimit[1]);
+  let lightShadows=software,lag=0,fast=0,lastPaint=0;
   function budget(){
     const t=performance.now(),dt=t-lastPaint;lastPaint=t;
-    if(document.hidden||dt>180||dt<4)return;
-    lag=dt>36?lag+1:Math.max(0,lag-2);fast=dt<20?fast+1:0;
-    if(lag>=45&&quality>.69){quality=Math.max(.68,quality-.16);lag=0;}
-    if(fast>=230&&quality<1){quality=Math.min(1,quality+.16);fast=0;}
-  };
+    if(software||document.hidden||dt>180||dt<4)return;
+    lag=dt>34?lag+1:Math.max(0,lag-1);fast=dt<20?fast+1:Math.max(0,fast-2);
+    if(!lightShadows&&lag>=25){lightShadows=true;lag=fast=0;}
+    if(lightShadows&&fast>=210){lightShadows=false;lag=fast=0;}
+  }
+  function sizeBuffer(){
+    const r=canvas.getBoundingClientRect(),d=window.devicePixelRatio||1;
+    const w=Math.max(1,Math.round(r.width*d)),h=Math.max(1,Math.round(r.height*d));
+    const pixels=w*h,cap=Math.min(maxW/w,maxH/h,Math.sqrt(limit/pixels));
+    // Small low-DPI windows can use integer supersampling. For WebViews without
+    // MSAA, prefer an oversampled buffer when there is headroom.
+    const factor=Math.min(cap,pixels<=650000?2:samples<2?1.5:1);
+    const width=Math.max(1,Math.round(w*factor)),height=Math.max(1,Math.round(h*factor));
+    if(canvas.width!==width)canvas.width=width;
+    if(canvas.height!==height)canvas.height=height;
+  }
   const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
   const vsub=(a,b)=>a.map((v,i)=>v-b[i]);
   const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
@@ -292,26 +308,39 @@ function createJourneyRenderer(canvas) {
     precision highp float;
     uniform vec3 uColor; uniform vec3 uEye; uniform float uRoughness; uniform float uSurface; uniform float uGlow;
     uniform sampler2D uSera,uOrm;
-    uniform sampler2D uShadow;uniform float uClock;
+    uniform bool uLightShadows;uniform sampler2D uShadow;uniform float uClock;
     varying vec3 vWorld;varying vec3 vNormal;varying vec3 vLocal;varying vec3 vTint;varying vec4 vShadow;
     float depthAt(vec2 uv){return dot(texture2D(uShadow,uv),vec4(1.0,1.0/255.0,1.0/65025.0,1.0/16581375.0));}
+    float fourTaps(vec2 uv, float stepUv, float d) {
+    // The uniform 3x3 kernel has a second moment of 2/3 per axis.
+    float r = 0.81649658;
+    return 0.25 * (
+        smoothstep(-.00032, .00032, depthAt(uv + vec2(-r, -r) * stepUv) - d) +
+        smoothstep(-.00032, .00032, depthAt(uv + vec2( r, -r) * stepUv) - d) +
+        smoothstep(-.00032, .00032, depthAt(uv + vec2(-r,  r) * stepUv) - d) +
+        smoothstep(-.00032, .00032, depthAt(uv + vec2( r,  r) * stepUv) - d)
+    );
+}
     void main(){
       vec3 n=normalize(vNormal),l=normalize(vec3(-.36,.96,.31)),eye=normalize(uEye-vWorld);
       if(uSurface>9.5){
-        vec3 base=texture2D(uSera,vTint.xy).rgb;
+        // Use a slightly finer mip for eyes, hair and fabric. Trilinear
+        // filtering remains enabled while she moves.
+        vec3 base=texture2D(uSera,vTint.xy,-.48).rgb;
         vec3 orm=texture2D(uOrm,vTint.xy).rgb;
         vec3 key=normalize(eye+vec3(-.39,.43,.14));
         float cosine=dot(n,key);
         float light=smoothstep(-.52,1.,cosine);
         float occlusion=mix(.74,1.,orm.r);
-        float facing=max(dot(n,eye),0.);
+        float facing=clamp(dot(n,eye),0.,1.);
         float rim=pow(1.-facing,3.)*max(0.,.32+.68*n.y);
         float skin=step(4.5,vTint.z)+1.-step(.5,vTint.z);
         float hair=1.-step(.5,abs(vTint.z-2.));
         float gloss=pow(max(0.,dot(n,normalize(key+eye))),mix(78.,15.,orm.g));
         float sheen=gloss*(.024+.05*hair+.105*orm.b)*(1.-.57*skin);
         vec3 paint=base*(.77+.28*light+.038*n.y)*occlusion+vec3(1.,.926,.84)*sheen;
-        paint+=vec3(.98,.96,.84)*rim*(.105+.077*hair);
+        paint+=vec3(.98,.96,.84)*rim*(.055+.04*hair);
+        paint*=1.-(.105-.04*skin)*(1.-smoothstep(.02,.47,facing));
         gl_FragColor=vec4(paint,1.);
         return;
       }
@@ -371,12 +400,16 @@ function createJourneyRenderer(canvas) {
       float shade=1.;
       if(sp.x>0.&&sp.y>0.&&sp.x<1.&&sp.y<1.&&sp.z<1.){
         float d=sp.z-max(.00054,.00145*(1.-dot(n,l)));
-        float sum=0.;
+        if(uLightShadows){
+          shade=fourTaps(sp.xy,(uSurface>3.5?1.49:.96)/${shadowSize}.0,d);
+        }else{
+          float sum=0.;
         for(int a=-1;a<=1;a++)for(int b=-1;b<=1;b++){
           vec2 o=vec2(float(a)+.32*float(b),float(b)-.32*float(a));
           sum+=smoothstep(-.00032,.00032,depthAt(sp.xy+o*(uSurface>3.5?1.42:.91)/${shadowSize}.0)-d);
         }
-        shade=sum/9.;
+          shade=sum/9.;
+        }
       }
       float diffuse=max(0.,dot(n,l));
       float facing=max(0.,dot(n,eye));
@@ -394,7 +427,7 @@ function createJourneyRenderer(canvas) {
   const main=program(instancing?instanceVertex:vertex,instancing?instanceFragment:fragment);
   const depth=program(instancing?`attribute vec3 aPosition;attribute mat4 aInstance;uniform mat4 uViewProjection;void main(){gl_Position=uViewProjection*aInstance*vec4(aPosition,1.0);}`:`attribute vec3 aPosition;uniform mat4 uModel;uniform mat4 uViewProjection;void main(){gl_Position=uViewProjection*uModel*vec4(aPosition,1.0);}`,
     `precision highp float;void main(){vec4 p=fract(gl_FragCoord.z*vec4(1.0,255.0,65025.0,16581375.0));p-=p.yzww*vec4(1.0/255.0,1.0/255.0,1.0/255.0,0.0);gl_FragColor=p;}`);
-  function locations(p) {const o={};for(const k of ['Clock','Model','ViewProjection','LightProjection','Color','Eye','Roughness','Surface','Glow','Shadow'])o[k]=gl.getUniformLocation(p,'u'+k);for(const k of ['Position','Normal','Tint'])o[k]=gl.getAttribLocation(p,'a'+k);return o;}
+  function locations(p) {const o={};for(const k of ['Clock','Model','ViewProjection','LightProjection','Color','Eye','Roughness','Surface','Glow','Shadow','LightShadows'])o[k]=gl.getUniformLocation(p,'u'+k);for(const k of ['Position','Normal','Tint'])o[k]=gl.getAttribLocation(p,'a'+k);return o;}
   const mainLoc=locations(main),depthLoc=locations(depth);
   for(const [p,loc] of [[main,mainLoc],[depth,depthLoc]])for(const attr of ['Instance','InstanceColor','Material'])loc[attr]=gl.getAttribLocation(p,'a'+attr);
   const instanceBuffer=gl.createBuffer();
@@ -680,9 +713,19 @@ const rig=createSeraRig({"vertices":50639,"indices":234000,"joints":216,"frames"
       gl.uniform3fv(loc.Color,o.color);gl.uniform1f(loc.Roughness,o.rough??.3);gl.uniform1f(loc.Surface,o.surface||0);gl.uniform1f(loc.Glow,o.glow||0);}
     gl.uniformMatrix4fv(loc.Model,false,o.model);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,o.mesh.index);gl.drawElements(gl.TRIANGLES,o.mesh.count,gl.UNSIGNED_SHORT,0);
   }
+  const closedSolids=new Set([cube,pearl,sphere,soft,bevel,rounded]);
   function drawBatches(objects,loc,isDepth){
     const groups=new Map();for(const o of objects){if(isDepth&&o.cast===false)continue;const g=groups.get(o.mesh);if(g)g.push(o);else groups.set(o.mesh,[o]);}
+    // Render opaque scenery first. The sea below the floor is the last cube,
+    // so it only needs shading outside the pier. Keep the studio floor intact.
+    const tiles=groups.get(cube);
+    if(!isDepth && tiles && tiles[0].surface===6){
+      groups.delete(cube);groups.set(cube,tiles);
+      tiles.push(tiles.shift());
+    }
     for(const [mesh,group] of groups){
+      const cull=!isDepth&&closedSolids.has(mesh);
+      if(cull)gl.enable(gl.CULL_FACE);
       const required=group.length*22;if(!mesh.pool||mesh.pool.length<required)mesh.pool=new Float32Array(Math.ceil(required*1.4+128));const data=mesh.pool.subarray(0,required);for(let i=0;i<group.length;i++){const o=group[i];data.set(o.model,i*22);data.set(o.color,i*22+16);data[i*22+19]=o.rough??.3;data[i*22+20]=o.surface||0;data[i*22+21]=o.glow||0;}
       gl.bindBuffer(gl.ARRAY_BUFFER,mesh.pos);gl.enableVertexAttribArray(loc.Position);gl.vertexAttribPointer(loc.Position,3,gl.FLOAT,false,0,0);instancing.vertexAttribDivisorANGLE(loc.Position,0);
       if(!isDepth)for(const [attr,b] of [[loc.Normal,mesh.normal],[loc.Tint,mesh.tint]]){gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.enableVertexAttribArray(attr);gl.vertexAttribPointer(attr,3,gl.FLOAT,false,0,0);instancing.vertexAttribDivisorANGLE(attr,0);}
@@ -690,19 +733,17 @@ const rig=createSeraRig({"vertices":50639,"indices":234000,"joints":216,"frames"
       for(let c=0;c<4;c++){const a=loc.Instance+c;gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,4,gl.FLOAT,false,88,c*16);instancing.vertexAttribDivisorANGLE(a,1);}
       if(!isDepth)for(const [a,offset] of [[loc.InstanceColor,64],[loc.Material,76]]){gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.FLOAT,false,88,offset);instancing.vertexAttribDivisorANGLE(a,1);}
       gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,mesh.index);instancing.drawElementsInstancedANGLE(gl.TRIANGLES,mesh.count,gl.UNSIGNED_SHORT,0,group.length);
+      if(cull)gl.disable(gl.CULL_FACE);
       for(let c=0;c<4;c++){gl.disableVertexAttribArray(loc.Instance+c);instancing.vertexAttribDivisorANGLE(loc.Instance+c,0);}if(!isDepth)for(const a of [loc.InstanceColor,loc.Material]){gl.disableVertexAttribArray(a);instancing.vertexAttribDivisorANGLE(a,0);}
     }
   }
   function draw(objects,clock=0) {
     budget();
-    const r=canvas.getBoundingClientRect(),dpr=Math.max(1.5,window.devicePixelRatio||1);
-    const ideal=Math.min(maxRenderWidth,maxTexture,maxTexture*aspect,Math.sqrt((software?1050000:2560000)*aspect),Math.max(720,r.width*dpr));
-    const width=Math.round(ideal*quality),height=Math.round(width/aspect);
-    if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
+    sizeBuffer();
     gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,shadowSize,shadowSize);gl.clearColor(1,1,1,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(depth);gl.uniformMatrix4fv(depthLoc.ViewProjection,false,lightVP);
     if(instancing)drawBatches(objects,depthLoc,true);else for(const o of objects)if(o.cast!==false)drawObject(o,depthLoc,true);
     gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(.055,.070,.076,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(main);
-    gl.uniform1f(mainLoc.Clock,clock);gl.uniformMatrix4fv(mainLoc.ViewProjection,false,vp);gl.uniformMatrix4fv(mainLoc.LightProjection,false,lightVP);gl.uniform3fv(mainLoc.Eye,eye);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,shadowTex);gl.uniform1i(mainLoc.Shadow,0);rig.bind();
+    gl.uniform1i(mainLoc.LightShadows,lightShadows?1:0);gl.uniform1f(mainLoc.Clock,clock);gl.uniformMatrix4fv(mainLoc.ViewProjection,false,vp);gl.uniformMatrix4fv(mainLoc.LightProjection,false,lightVP);gl.uniform3fv(mainLoc.Eye,eye);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,shadowTex);gl.uniform1i(mainLoc.Shadow,0);rig.bind();
     if(instancing)drawBatches(objects,mainLoc,false);else for(const o of objects)drawObject(o,mainLoc,false);
   }
   return {draw,project,motionVector,model,syncView,updateCamera,size:()=>({width:720,height:logicalHeight}),meshes:{rounded,sphere,cube,cylinder,cup,cone,ring,soft,pearl,bevel,leaf,fabric},gl,gpu,rig};
