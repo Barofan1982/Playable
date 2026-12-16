@@ -1,5 +1,9 @@
 # Juicy Journey · 寿司传送带素材记录
 
+## 厨师 Sera · Spine 动画 · 2026-12-16
+
+角色来自项目的 Sera_chef.json，复用 loop 的 319 帧透明渲染结果。画面为 248 × 304，30 帧每秒，颜色和 Alpha 左右打包。内嵌静音视频，首帧与解码失败时使用同一套厨师立绘。
+
 模式：内置 imagegen 工具（生成两张透明图集，再分别编辑人物透明背景和鲷鱼料理），四次调用均使用 transparent_background=true。
 
 ## 当前采用素材
