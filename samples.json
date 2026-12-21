@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "samples": [
     {
       "id": "corn",
@@ -6332,6 +6332,107 @@
         ],
         "hold": true
       }
+    },
+    {
+      "id": "pet-cafe",
+      "name": "小镇宠物合成",
+      "nameEn": "Pet Café Merge",
+      "type": "合成",
+      "typeEn": "Merge",
+      "subtitle": "Pet Café Merge",
+      "image": "preview.webp",
+      "desc": "在咖啡店合成宠物，带动周围提箱打开，点亮七格图鉴。",
+      "features": [
+        "Merge",
+        "Pet album",
+        "Hidden controls"
+      ],
+      "operation": "拖合两只相同宠物，落点周围的提箱自动打开。",
+      "ending": "集齐七种宠物，合出布偶猫后显示 Download。",
+      "reference": "Harvest Valley V03 · V29/V40/V48/V45",
+      "entry": "pet-cafe/index.html",
+      "zip": "下载包/pet-cafe.zip",
+      "readme": "pet-cafe/README.md",
+      "htmlBytes": 4396550,
+      "zipBytes": 3360623,
+      "htmlSha256": "fde7b93fee5fdde24a3a8bf204e7694f9d16b8ec7c26abf81d0568be9d05e09e",
+      "zipSha256": "ef96ed04fb15192e32f70ac0c8be41c882f08b1fc7558a14af7aec34393b116d",
+      "previewSha256": "95b795c08a7f0f62d6e770ad3c79e48c45f58dc83fbb45732bf05b508e8dc16b",
+      "updated": "2026-12-21",
+      "revision": "pet-cafe-fde7b93fee",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "touch": {
+          "oneFingerHoldMs": 650,
+          "twoFingerHoldMs": 650
+        },
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        }
+      },
+      "audio": {
+        "backgroundMusic": true,
+        "track": "Sunny Swing Café",
+        "sourceDuration": 99.2,
+        "codec": "MP3 160 kbps stereo",
+        "independentEffects": true,
+        "pauseWhenHidden": true,
+        "characterSpeech": false
+      },
+      "sizeLimitBytes": 5000000
+    },
+    {
+      "id": "town-renewal",
+      "name": "海滨小镇焕新",
+      "nameEn": "Seaside Makeover",
+      "type": "装饰",
+      "typeEn": "Decor",
+      "subtitle": "Seaside Makeover",
+      "image": "preview.webp",
+      "desc": "从海岸向上扫过，依次翻新灯塔、咖啡店、果汁吧和花园。",
+      "features": [
+        "Town restoration",
+        "Free painting",
+        "Hidden controls"
+      ],
+      "operation": "拖动画面局部翻新，轻点或按空格播放完整演示、暂停或继续。Backspace 还原。",
+      "ending": "焕新后的海滨街区全景。",
+      "reference": "Juicy Journey",
+      "entry": "town-renewal/index.html",
+      "zip": "下载包/town-renewal.zip",
+      "readme": "town-renewal/README.md",
+      "updated": "2026-12-21",
+      "displayMode": "portrait-contained",
+      "locale": "en",
+      "controls": {
+        "visible": false,
+        "touch": {
+          "oneFingerHoldMs": 650,
+          "twoFingerHoldMs": 650
+        },
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        }
+      },
+      "audio": {
+        "backgroundMusic": true,
+        "track": "Sunny Swing Café",
+        "duration": 8.667,
+        "pauseWhenHidden": true,
+        "characterSpeech": false
+      },
+      "sizeLimitBytes": 5000000,
+      "htmlSha256": "129d888a6287a02359d44c9ef93d43f80a62705e4a5ba5ec5ee4a860b6dbf8e8",
+      "htmlBytes": 3804231,
+      "zipSha256": "f6141a0a12e59d8d8cb86b5b651f71ff62e41d1cd9d89d15d8391e5fdb5c6a34",
+      "zipBytes": 2940317,
+      "previewSha256": "0e39b2729e4ffcbb1cbe4fdc95d1ecee71cd5be195c0556c1793b525812803b0",
+      "previewBytes": 95496,
+      "revision": "town-renewal-129d888a62"
     }
   ],
   "archive": {

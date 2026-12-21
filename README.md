@@ -791,3 +791,15 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 - [海岛订单](island-orders/index.html) 海岛咖啡店的三位顾客各点两份餐。最后一单金币到账后，结算卡展示 480 金币与下载按钮。
 - [姜饼试玩](christmas-gingerbread/index.html) 合成姜饼、圣诞树、礼盒与节日甜点。满级成品点击交付，金币到达钱包时播放游戏内收集音效。
+
+## 小镇宠物合成
+
+[Pet Café Merge](pet-cafe/index.html)
+
+在咖啡店合成宠物，带动周围提箱打开，点亮七格图鉴。 拖合两只相同宠物，落点周围的提箱自动打开。 集齐七种宠物，合出布偶猫后显示 Download。
+
+## 海滨小镇焕新
+
+[Seaside Makeover](town-renewal/index.html)
+
+从海岸向上扫过，依次翻新灯塔、咖啡店、果汁吧和花园。 拖动画面局部翻新，轻点或按空格播放完整演示、暂停或继续。Backspace 还原。 焕新后的海滨街区全景。

@@ -651,3 +651,15 @@
 !/pixel-sort/source/art/pixel-cafe.json
 !/_redirects
 !/island-orders/source/assets/hot_en_full-ui.woff
+!/pet-cafe/
+/pet-cafe/*
+!/pet-cafe/index.html
+!/pet-cafe/preview.webp
+!/pet-cafe/README.md
+!/pet-cafe/ASSET-NOTES.md
+!/town-renewal/
+/town-renewal/*
+!/town-renewal/index.html
+!/town-renewal/preview.webp
+!/town-renewal/README.md
+!/town-renewal/ASSET-NOTES.md
