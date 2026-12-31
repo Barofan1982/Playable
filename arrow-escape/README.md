@@ -1,5 +1,11 @@
 # Juicy Journey · 彩色箭头脱困
 
+## 2026-12-31 · 本次更新
+
+- 箭头逐段抽离，沿原路径留短尾迹。离场时发声，撞到障碍仅轻震低响，末根离场后再出结算。
+
+[打开试玩](index.html) · 461,407 字节 · 版本 play-02c745d78eaa
+
 ## 2026-12-12 · All Arrows Free!
 
 保留第一关的 HELL MODE 入口，第二关通关或本局失败，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
@@ -39,7 +45,7 @@ Trace each arrowhead · clear its route · avoid 3 collisions
 
 ## 视频参考
 
-C:\Users\barof\Downloads\Amaze GO!-720 X 1280-2026-10-03-07a5b468f667a67992b1fbf27cc09943.mp4
+Amaze GO!-720 X 1280-2026-10-03-07a5b468f667a67992b1fbf27cc09943.mp4
 
 按参考视频的玩法和主要机关重建；商品、场景、麻将、线路及 Sera 均为本地绘制图形，未复制原片截图或品牌素材。
 

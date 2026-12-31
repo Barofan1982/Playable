@@ -895,6 +895,12 @@ else setZoom(2);
 syncUI();
 });
 autoButton.addEventListener('click', toggleAuto);
+  window.addEventListener('keydown',event=>{
+   if(event.repeat||event.defaultPrevented||!isActive()||event.altKey||event.metaKey||event.ctrlKey)return;
+   if(event.target?.matches?.('input,button,textarea,[contenteditable=true]'))return;
+   if(event.code==='Space'||event.key===' '){event.preventDefault();toggleAuto()}
+   else if(event.code==='Backspace'&&(round==='playing'||round==='shuffling'||round==='preview')){event.preventDefault();reset()}
+  })
 retry.addEventListener('click', () => {
 if (!isActive()) return;
 if (round === 'preview') startRound(false);

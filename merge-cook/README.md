@@ -1,5 +1,12 @@
 # Merge & Cook · Juicy Journey
 
+## 2026-12-31 · 本次更新
+
+- 两枚食材分别向接触点聚拢、短停再收小，原来的格子显出揭画边缘。
+- 手动和演示共用取料、配对、落稳和出锅音效。保留每三对触发厨具的规则。
+
+[打开试玩](index.html) · 1,088,964 字节 · 版本 play-9ccf21690bf4
+
 ## 2026-12-12 · Kitchen Cleared!
 
 所有食材清盘，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
@@ -68,7 +75,7 @@
 
 已换成用户提供的 Juicy Journey 海岛聚餐落版图，完整保留人物、商标、PLAY NOW 和商店标识。图片为 776 × 1378，压缩 JPEG 为 412,096 字节，保持完整构图、不改原图内容。棋盘清空后停留在这张背景；图中的按钮与商店标识属于图片内容。
 
-构建来源仍为 `D:/Test/_codex_scratch/juicy-journey-flambe-reference/`；新的背景显示与自动完成检查位于 `source/check-background.cjs`。
+构建来源仍为 `juicy-journey-flambe-reference/`；新的背景显示与自动完成检查位于 `source/check-background.cjs`。
 
 
 ## 奖励目标与尾盘逻辑修复（2026-10-08）

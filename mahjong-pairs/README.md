@@ -1,5 +1,12 @@
 # Juicy Journey · 层叠麻将配对
 
+## 2026-12-31 · 本次更新
+
+- 首张牌抬起。配对时保留原来的两张牌，向中间靠拢、碰牌、缩小后释放底层。
+- 失配左右轻晃，保留原错误规则。选中、碰牌、洗牌独立反馈，快速连消时降低成对提示频率，最后一对让位给通关音。
+
+[打开试玩](index.html) · 250,943 字节 · 版本 play-086ac8bdf638
+
 ## 2026-12-12 · Pairs Found!
 
 本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
@@ -36,7 +43,7 @@ Match identical FREE tiles · one side must be open
 
 ## 视频参考
 
-C:\Users\barof\Downloads\Vita Mahjong-360 X 640-2026-10-03-eddd8cf2e02f4bed982799c01da9ce80.mp4
+Vita Mahjong-360 X 640-2026-10-03-eddd8cf2e02f4bed982799c01da9ce80.mp4
 
 按参考视频的玩法和主要机关重建；商品、场景、麻将、线路及 Sera 均为本地绘制图形，未复制原片截图或品牌素材。
 

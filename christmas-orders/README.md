@@ -1,5 +1,12 @@
 # Christmas Orders · Juicy Journey
 
+## 2026-12-31 · 本次更新
+
+- 保持原有顾客顺序、礼盒生成、合成与订单反馈，沿用原版音乐和分级声音。
+- 在棋子上连续长按可依次开始、暂停和继续。暂停时按住不动保持静止，短按或拖动才切回手动，双指长按重开。
+
+[打开试玩](index.html) · 3,776,351 字节 · 版本 play-aa8bfba3d34f
+
 [在线试玩](https://playable-684.pages.dev/christmas-orders/?v=cast-6a8ccc899a9c)
 
 ## 2026-12-14 顾客更新
@@ -118,7 +125,7 @@ Zuri 的 491 帧与 Zoey 的 473 帧来自项目素材库的圣诞皮订单序�
 
 Sera、棋盘操作、订单商品/等级、奖励、BGM与M6音效保持本轮开始时的版本；旧christmas-gif对比版保留。暂停、页面隐藏、广告不可见时停止人物，恢复接续，重试回到入场。全部媒体内嵌，无额外运行时网络请求。
 
-清单及逐帧来源哈希：source/npc-christmas/manifest.json、source/npc-christmas/source-frames.json。运行动画最大高度220px、CRF30；原始PNG保留，手机目标尺寸已抽帧检查。源目录为D:/Test/Juicy Journey/素材库/GIF与角色动画/订单npc序列帧/圣诞皮/。生成工具在main-orders/source/npc-christmas-tooling/prepare_frames.py；同规格重制需传--height 220 --crf 30，--out指定各样例source/npc-christmas目录。
+清单及逐帧来源哈希：source/npc-christmas/manifest.json、source/npc-christmas/source-frames.json。运行动画最大高度220px、CRF30；原始PNG保留，手机目标尺寸已抽帧检查。源目录为素材库/GIF与角色动画/订单npc序列帧/圣诞皮/。生成工具在main-orders/source/npc-christmas-tooling/prepare_frames.py；同规格重制需传--height 220 --crf 30，--out指定各样例source/npc-christmas目录。
 
 两版均完成三单自动流程，三人的完成动作达到最终帧70、90、82。另测真实点击/拖动交单、Kai两套待机、暂停/后台/广告状态恢复、连续8次重试与自动播放被拒后的解码帧回退。10个视频均为30fps、仅视频流；272个受保护文件哈希一致。尚未在真实iOS/Android广告WebView上验收，未进行人工连续全速观看；已做头尾/动作抽帧与浏览器运行检查。
 

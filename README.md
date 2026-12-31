@@ -1,5 +1,15 @@
 # Juicy Journey · 可玩广告合集
 
+## 2026-12-31 · 动作、声音与触控
+
+[打开试玩合集](https://playable-684.pages.dev/) · [版本清单](samples.json) · [体积与音效记录](体积与音乐检查.md)
+
+83 款试玩沿用原入口。71 款已更新，另外 11 款及 Midnight Clues 保持原版。各款说明顶部记录本轮调整。
+
+- [Hot Pot](hot-pot/index.html) 的提篮接触汤面时产生水圈，起锅时带出水滴。[海边牛排烧烤](steak-grill/index.html) 取走最后一份牛排时停止炙烤声。
+- [日式厨房合成](recipe-kitchen/index.html) 调整了交单奖励反馈，补齐五级金币的显示。[港湾房间救援](harbor-rescue/index.html) 在角色反应结束后结算。
+- 9 款 3D 经营试玩按实际显示尺寸切换角色网格。3 款寻宝和 2 款订单修复了长按暂停与手动接管的冲突。
+
 <!-- jj-20261130 -->
 ## 当前操作
 
@@ -97,9 +107,9 @@
 | [圣诞宝箱合成](christmas-treasure-merge/index.html) | 合成 | 拖动相同物件合成，逐格揭开食材和宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-treasure-merge/README.md) |
 | [圣诞礼物工坊寻宝](christmas-beach-treasure/index.html) | 合成 | 拖动相同棋子合成，逐块揭开宝箱。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-beach-treasure/README.md) |
 | [圣诞海岸合成](christmas-coast-merge/index.html) | 合成 | 将同级材料两两拖到一起，依次做出折叠面团、星形姜饼、糖霜屋板和姜饼屋。Space 开始、暂停或继续自动演示，Backspace 重试。手机单指原地长按 650 毫秒切换自动演示，双指长按 650 毫秒重试。 | [说明](christmas-coast-merge/README.md) |
-| [圣诞配对烹饪](christmas-dinner-match/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-dinner-match/README.md) |
-| [圣诞石牌连锁](christmas-tree-tiles/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-tree-tiles/README.md) |
-| [圣诞水果山谷](christmas-orchard/index.html) | 消除 | Space 自动演示，Backspace 重试。 | [说明](christmas-orchard/README.md) |
+| [圣诞配对烹饪](christmas-dinner-match/index.html) | 消除 | 拖动一个食材到相同食材上。没有可配对的食材时，点击 COOK THE LAST INGREDIENTS 完成最后一道料理。空格控制自动演示，退格重试。 | [说明](christmas-dinner-match/README.md) |
+| [圣诞石牌连锁](christmas-tree-tiles/index.html) | 消除 | 点击一列放下石牌。上下左右至少两枚相同图案相连时裂开消除，上方石牌落下可继续连锁。空格控制自动演示，退格重试。 | [说明](christmas-tree-tiles/README.md) |
+| [圣诞水果山谷](christmas-orchard/index.html) | 消除 | 点击一列放入当前水果，横向或纵向连成至少三个相同水果即可消除。清空棋盘即可完成。空格控制自动演示，退格重试。 | [说明](christmas-orchard/README.md) |
 | [姜饼试玩](christmas-gingerbread/index.html) | 合成 | 跟随手势合成三次，分别点交两个满级成品。Space 自动演示，Backspace 重试。 | [说明](christmas-gingerbread/README.md) |
 | [圣诞宝箱加速版](christmas-treasure-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-treasure-fast/README.md) |
 | [圣诞工坊加速版](christmas-workshop-fast/index.html) | 合成 | Space 自动演示，Backspace 重试。 | [说明](christmas-workshop-fast/README.md) |
@@ -108,7 +118,7 @@
 | [海岛双品订单合成](island-orders/index.html) | 合成 | Drag identical same-level foods to merge. Double-tap a requested finished product to serve both products, or tap the ready order. Space toggles Auto Play; Backspace retries. | [说明](island-orders/README.md) |
 | [圣诞副棋盘订单](christmas-orders/index.html) | 合成 | 点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。 | [说明](christmas-orders/README.md) |
 | [圣诞主界面烹饪订单](main-orders/index.html) | 合成 | 合成食材、投入厨具、取菜后单击双商品交单；Space控制自动演示，Backspace重试。 | [说明](main-orders/README.md) |
-| [像素小狗](pixel-sort/index.html) | 整理 | Preview the puppy, then shuffle and sort 1,024 gems through the 100-slot belt. | [说明](pixel-sort/README.md) |
+| [像素小狗](pixel-sort/index.html) | 整理 | 先看小狗图案，再打乱并还原宝石。按空格或点 Auto Play 开始或暂停，按退格重置。 | [说明](pixel-sort/README.md) |
 | [小镇宠物合成](pet-cafe/index.html) | 合成 | 拖合两只相同宠物，落点周围的提箱自动打开。 | [说明](pet-cafe/README.md) |
 | [海滨小镇焕新](town-renewal/index.html) | 装饰 | 拖动画面局部翻新，轻点或按空格播放完整演示、暂停或继续。Backspace 还原。 | [说明](town-renewal/README.md) |
 | [官邸经典副棋盘](midnight-clues/index.html) | 合成 | 点击气泡放棋，拖合相同线索。点击任务板领奖。空格控制演示，退格重开。手机单指长按控制演示，双指长按重开。 | [说明](midnight-clues/README.md) |

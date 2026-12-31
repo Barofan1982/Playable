@@ -1,5 +1,12 @@
 # Juicy Journey · 货架三件归类
 
+## 2026-12-31 · 本次更新
+
+- 移货从松手坐标续飞，落地有阻尼回弹。货架预占期间不能重复扣步。
+- 同款三件先并排，再向中间收拢，落章后计数。拿起、上架、成组分声，末组展示后再结算。
+
+[打开试玩](index.html) · 254,379 字节 · 版本 play-8cb7ef8cecef
+
 ## 2026-12-12 · Goods Sorted!
 
 本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。 竖屏标准宽度约占 61.8%，Logo 约占卡宽的 49%。
@@ -36,7 +43,7 @@ Drag goods into a shelf · 3 identical goods clear it
 
 ## 视频参考
 
-C:\Users\barof\Downloads\Goods Puzzle_ Sort Challenge™-360 X 640-2026-10-03-71f6a213ca51b5ba8f8b84f99534fb4b.mp4
+Goods Puzzle_ Sort Challenge™-360 X 640-2026-10-03-71f6a213ca51b5ba8f8b84f99534fb4b.mp4
 
 按参考视频的玩法和主要机关重建；商品、场景、麻将、线路及 Sera 均为本地绘制图形，未复制原片截图或品牌素材。
 

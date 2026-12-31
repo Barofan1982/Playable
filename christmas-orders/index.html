@@ -627,10 +627,10 @@ window.JJGlovePair={draw,dom,urls,stats}})();</script><meta name="viewport" cont
   stage.addEventListener('pointerdown',e=>{
     if(e.target.closest('#again'))return;
     if(e.pointerType==='touch'){activeTouches.set(e.pointerId,point(e));if(activeTouches.size>=2){pointer=null;clearDrag();gesture={start:performance.now(),count:2,touch:true,moved:false,done:false};}}
-    if(activeTouches.size<2)gesture={start:performance.now(),count:1,touch:e.pointerType==='touch',moved:false,done:false};
+    if(activeTouches.size<2)gesture={autoBefore:mode==='auto',pausedBefore:paused,start:performance.now(),count:1,touch:e.pointerType==='touch',moved:false,done:false};
     if(activeTouches.size>1)return;
     const button=e.target.closest('[data-index]');if(!button||busy||state.phase!=='playing'||incoming.has(+button.dataset.index))return;
-    manual();const from=+button.dataset.index;if(!R.usable(from)&&from!==R.GENERATOR)return;
+    if(!paused)manual();const from=+button.dataset.index;if(!R.usable(from)&&from!==R.GENERATOR)return;
     const p=point(e);pointer={id:e.pointerId,from,start:p,point:p,moved:false};stage.setPointerCapture(e.pointerId);
   });
   stage.addEventListener('pointermove',e=>{
@@ -638,7 +638,7 @@ window.JJGlovePair={draw,dom,urls,stats}})();</script><meta name="viewport" cont
     if(touchStart&&gesture&&Math.hypot(p.x-touchStart.x,p.y-touchStart.y)>12)gesture.moved=true;
     if(!pointer||pointer.id!==e.pointerId)return;pointer.point=p;
     if(Math.hypot(p.x-pointer.start.x,p.y-pointer.start.y)>12){pointer.moved=true;if(gesture)gesture.moved=true;}
-    if(pointer.moved&&state.cells[pointer.from]!==null&&R.usable(pointer.from)){
+    if(pointer.moved&&paused)manual();if(pointer.moved&&state.cells[pointer.from]!==null&&R.usable(pointer.from)){
       if(!drag){drag=document.createElement('img');drag.src=ASSETS[R.asset(state.cells[pointer.from])];drag.className='dragging';stage.append(drag);board.querySelector(`[data-index="${pointer.from}"]`)?.classList.add('drag-source');}
       drag.style.left=p.x-53+'px';drag.style.top=p.y-60+'px';
     }
@@ -647,7 +647,7 @@ window.JJGlovePair={draw,dom,urls,stats}})();</script><meta name="viewport" cont
     if(!cancelled&&e.isTrusted&&e.pointerType==='touch')unlockAudio();
     const hadGesture=gesture?.done||activeTouches.size>1;activeTouches.delete(e.pointerId);
     if(gesture?.count===2)gesture=null;
-    if(pointer&&pointer.id===e.pointerId){const p=point(e),from=pointer.from,moved=pointer.moved||Math.hypot(p.x-pointer.start.x,p.y-pointer.start.y)>12;pointer=null;clearDrag();if(!cancelled&&!hadGesture){if(moved)move(from,indexAt(p));else performTap(from);}}
+    if(pointer&&pointer.id===e.pointerId){const p=point(e),from=pointer.from,moved=pointer.moved||Math.hypot(p.x-pointer.start.x,p.y-pointer.start.y)>12;pointer=null;clearDrag();if(!cancelled&&!hadGesture){if(paused)manual();if(moved)move(from,indexAt(p));else performTap(from);}}
     if(!activeTouches.size)gesture=null;
   }
   stage.addEventListener('pointerup',e=>release(e));stage.addEventListener('pointercancel',e=>release(e,true));
@@ -685,7 +685,7 @@ function autoUpdate(){
   }
   function frame(time){
     const delta=Math.min(40,Math.max(0,time-(last||time)));last=time;
-    if(!document.hidden&&adVisible&&pageActive&&gesture&&!gesture.moved&&!gesture.done&&(!gesture.touch||activeTouches.size===gesture.count)&&performance.now()-gesture.start>650){gesture.done=true;const count=gesture.count;pointer=null;ignoreClickUntil=performance.now()+500;clearDrag();if(count===2){reset();}else toggleAuto();}
+    if(!document.hidden&&adVisible&&pageActive&&gesture&&!gesture.moved&&!gesture.done&&(!gesture.touch||activeTouches.size===gesture.count)&&performance.now()-gesture.start>650){gesture.done=true;const count=gesture.count;pointer=null;ignoreClickUntil=performance.now()+500;clearDrag();if(count===2){reset();}else{if(gesture.autoBefore){mode='auto';paused=gesture.pausedBefore;}toggleAuto();}}
     if(!document.hidden&&adVisible&&pageActive&&!paused){drawSnow(delta);
       now+=delta;
       const due=events.filter(e=>e.at<=now);events=events.filter(e=>e.at>now);for(const e of due)e.fn();
