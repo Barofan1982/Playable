@@ -13,7 +13,7 @@
 
 <!-- /jj-20261130 -->
 
-更新于 2026 年 12 月 16 日。
+更新于 2026 年 12 月 31 日。
 
 仓库：[Barofan1982/Playable](https://github.com/Barofan1982/Playable)。
 
@@ -25,7 +25,7 @@
 - 消除：匹配后道具从盘面消失，包括三消和配对消除；不生成升级道具。
 - 解谜：解开线路、脱困或寻找重力路线。箭头脱困归入此类。
 
-## 80 个试玩
+## 83 个试玩
 
 | 样本 | 类型 | 主要操作 | 说明 |
 | --- | --- | --- | --- |
@@ -109,6 +109,9 @@
 | [圣诞副棋盘订单](christmas-orders/index.html) | 合成 | 点击礼盒生成基础棋子，拖动同级棋子升级，单击所需成品或绿色顾客订单交付。Space切换自动演示/暂停，Backspace重试；手机单指长按演示，双指长按重试。 | [说明](christmas-orders/README.md) |
 | [圣诞主界面烹饪订单](main-orders/index.html) | 合成 | 合成食材、投入厨具、取菜后单击双商品交单；Space控制自动演示，Backspace重试。 | [说明](main-orders/README.md) |
 | [像素小狗](pixel-sort/index.html) | 整理 | Preview the puppy, then shuffle and sort 1,024 gems through the 100-slot belt. | [说明](pixel-sort/README.md) |
+| [小镇宠物合成](pet-cafe/index.html) | 合成 | 拖合两只相同宠物，落点周围的提箱自动打开。 | [说明](pet-cafe/README.md) |
+| [海滨小镇焕新](town-renewal/index.html) | 装饰 | 拖动画面局部翻新，轻点或按空格播放完整演示、暂停或继续。Backspace 还原。 | [说明](town-renewal/README.md) |
+| [官邸经典副棋盘](midnight-clues/index.html) | 合成 | 点击气泡放棋，拖合相同线索。点击任务板领奖。空格控制演示，退格重开。手机单指长按控制演示，双指长按重开。 | [说明](midnight-clues/README.md) |
 
 ## 静态网站
 
@@ -116,7 +119,7 @@
 
 各样本的 index.html 内嵌运行所需的图片、操作音效和代码，单文件离线可玩；合集首页的预览图和商标是额外的网站展示文件，需要与首页一起托管。
 
-GitHub 中保存首页、80 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
+GitHub 中保存首页、83 个独立试玩、预览图、必要商标及说明。ZIP 为本地归档，继续保存在本地下载包目录。参考视频、测试浏览器缓存和原始素材由本地工作目录维护。
 
 ## 附加视频
 
@@ -803,3 +806,11 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 [Seaside Makeover](town-renewal/index.html)
 
 从海岸向上扫过，依次翻新灯塔、咖啡店、果汁吧和花园。 拖动画面局部翻新，轻点或按空格播放完整演示、暂停或继续。Backspace 还原。 焕新后的海滨街区全景。
+
+## 官邸经典副棋盘
+
+[Midnight Clues](midnight-clues/index.html) · [玩法说明](midnight-clues/README.md)
+
+点击气泡放入线索，合到同级固定棋子上翻开相邻盖板。任务奖励会进入气泡队列。揭完 42 格后可继续收集。
+
+本次合集内的操作指引统一使用手套的移动、按下两帧。没有手势引导的试玩沿用各自的操作方式。

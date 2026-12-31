@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-12-21",
+  "updated": "2026-12-31",
   "samples": [
     {
       "id": "corn",
@@ -1268,17 +1268,17 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-16",
-      "revision": "joy-d328fbcaef94",
-      "htmlBytes": 4952365,
-      "zipBytes": 3448716,
-      "htmlSha256": "d328fbcaef949331472933c75eaa4a7aa4952a198a57badbca057adda1dd14f8",
-      "zipSha256": "c9a09c86d484a55af96596fdb383f323cda094fc3d03e508ef83a460d155f12a",
+      "updated": "2026-12-31",
+      "revision": "glove-a85c62425adb",
+      "htmlBytes": 4965956,
+      "zipBytes": 3351300,
+      "htmlSha256": "a85c62425adb66cbec6bd53e790fb1fdeef0da72cfd404d24c84e9d9fd612416",
+      "zipSha256": "bedc97938a8e5781f54c662bc801c6838e1e0412debe6dbba43834d548392919",
       "displayMode": "portrait-contained",
       "nameEn": "Avalanche Rescue",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "8fbfbeaabf82ae2f2ceaa8930f73d32e803fd9af60a8379e34d408ff9d3ddeee",
+      "previewSha256": "b68214951fd8f8291b46ee04d763ba1984b2844d84cad8b90f39977182614825",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1291,8 +1291,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 47635,
-      "siteUrl": "https://playable-684.pages.dev/avalanche-rescue/?v=joy-d328fbcaef94",
+      "remainingBudgetBytes": 34044,
+      "siteUrl": "https://playable-684.pages.dev/avalanche-rescue/?v=glove-a85c62425adb",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Rescue Complete!",
@@ -1346,17 +1346,17 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-16",
-      "revision": "joy-a2a78aae4c0d",
-      "htmlBytes": 4971205,
-      "zipBytes": 3440217,
-      "htmlSha256": "a2a78aae4c0d497b87ba8dc9663296776e203a803d9db8e2680315a7ba27a0ba",
-      "zipSha256": "2f58773f0eac3a73f0ab7ee31bf0347b51e6bcd2dd5343906245234a1b64bb5c",
+      "updated": "2026-12-31",
+      "revision": "glove-ea3b405f98cb",
+      "htmlBytes": 4984796,
+      "zipBytes": 3344405,
+      "htmlSha256": "ea3b405f98cbcfc93a9b3180ee23fb538a68715c39dc6dcb8641a47cb8fc6dfc",
+      "zipSha256": "3b4698a57513e0b8566a5236b0760f7abaca7623224ca423978ece44bb63b102",
       "displayMode": "portrait-contained",
       "nameEn": "Water Tower",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "89fcaad086672c18704f29856cb468ac327705654ef106df0fbb47ab1e35df62",
+      "previewSha256": "fb141f8309bf02b5674a70be66467a5bb93cd2e2caf95bf9da7ce0850b03ba39",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1369,8 +1369,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 28795,
-      "siteUrl": "https://playable-684.pages.dev/water-tower/?v=joy-a2a78aae4c0d",
+      "remainingBudgetBytes": 15204,
+      "siteUrl": "https://playable-684.pages.dev/water-tower/?v=glove-ea3b405f98cb",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Tower Drained!",
@@ -1424,17 +1424,17 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-16",
-      "revision": "joy-febe67256033",
-      "htmlBytes": 4926120,
-      "zipBytes": 3444843,
-      "htmlSha256": "febe67256033e2667e6257dcf15f8ccc174301249c5d4d7821c935dfa6e6492c",
-      "zipSha256": "a66317a3d93d2c5991637ea71e2203d321b74be69fbfc5eec02fdedb6f14e1dc",
+      "updated": "2026-12-31",
+      "revision": "glove-3b0cbe3526c8",
+      "htmlBytes": 4939711,
+      "zipBytes": 3341623,
+      "htmlSha256": "3b0cbe3526c8d8c5608b3cc1a227064b34ce6c4f1bf4dafd11b0e2f6acf73eef",
+      "zipSha256": "3aed508ae0d31d9ee28305fdb38a8a50d5a35654e2bb28a8d3b3897b1ddfc65c",
       "displayMode": "portrait-contained",
       "nameEn": "Fire Rescue",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "b71385369c9e5ee896621242aa7127750171c7d75e043b49d011743eaf7627b0",
+      "previewSha256": "9e3da8050b1c9db636ccfceeabbebff273cb287fc6f4ac4237d5416e1c67e0c7",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1447,8 +1447,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 73880,
-      "siteUrl": "https://playable-684.pages.dev/ball-fire-rescue/?v=joy-febe67256033",
+      "remainingBudgetBytes": 60289,
+      "siteUrl": "https://playable-684.pages.dev/ball-fire-rescue/?v=glove-3b0cbe3526c8",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Rescue Complete!",
@@ -1502,17 +1502,17 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-16",
-      "revision": "joy-10f6f69a94b3",
-      "htmlBytes": 4954129,
-      "zipBytes": 3457178,
-      "htmlSha256": "10f6f69a94b334350552d4d4f8cf3d22a992e3a0694c20b782e69e707da84998",
-      "zipSha256": "8f3da7a176d536aebc78423b41208a826bfcff9d419d2857449e3b8d8b8541e7",
+      "updated": "2026-12-31",
+      "revision": "glove-4bff8467bbd8",
+      "htmlBytes": 4967720,
+      "zipBytes": 3357738,
+      "htmlSha256": "4bff8467bbd8a63668e301c41b3507c842fbad2491321227fbf725d049e529fc",
+      "zipSha256": "7c2e69703a03400405ce0e5b5faee338e4910dbd8daf178b0aeb39a012546738",
       "displayMode": "portrait-contained",
       "nameEn": "Water Valve Rescue",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "15bccfaccbed8713edb6ab10c03dbbe8f48c56ab6eee96d5db7d30ce98499d12",
+      "previewSha256": "a837401f398a4088b6db17d2d44c3db7c0f498ed6066a51f9e30d7c327c05f1e",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -1525,8 +1525,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 45871,
-      "siteUrl": "https://playable-684.pages.dev/water-valve-rescue/?v=joy-10f6f69a94b3",
+      "remainingBudgetBytes": 32280,
+      "siteUrl": "https://playable-684.pages.dev/water-valve-rescue/?v=glove-4bff8467bbd8",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Flow Restored!",
@@ -1968,17 +1968,17 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-8ad170432bd8",
-      "htmlBytes": 1021562,
-      "htmlSha256": "8ad170432bd83c5e3098594ba952f7767a58c927dc8c0451f1d285eda0076389",
-      "zipBytes": 794482,
-      "zipSha256": "3e09af4e2f3948329dcccfdfdca2ae53543c8a4010ad08108043b5f8f2e70c24",
+      "updated": "2026-12-31",
+      "revision": "glove-248f62ac6579",
+      "htmlBytes": 1037786,
+      "htmlSha256": "248f62ac65790ff12e74f5a1cb5843f76ab3f45846f18c9599a0e812cdbe635a",
+      "zipBytes": 880484,
+      "zipSha256": "c6ddbfbc863a53cd74b3249d6d8f0d365bfa344cd07d1fbe2b8a087c3775b263",
       "displayMode": "responsive-landscape",
       "nameEn": "Stack Merge",
       "typeEn": "Merge",
       "locale": "en",
-      "previewSha256": "66b9e97001d4ca9b064c6730768e3a2d1850a447ee11975eefdad143c68a0617",
+      "previewSha256": "7b6c15d8b10cdf550a365944cb5c51422ade2b9edc7a62efaf1a07213b562af5",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -2010,8 +2010,8 @@
         ],
         "hold": true
       },
-      "remainingBudgetBytes": 3978438,
-      "siteUrl": "https://playable-684.pages.dev/stack-merge/?v=finish-8ad170432bd8"
+      "remainingBudgetBytes": 3962214,
+      "siteUrl": "https://playable-684.pages.dev/stack-merge/?v=glove-248f62ac6579"
     },
     {
       "id": "bridge-race",
@@ -2175,7 +2175,7 @@
       "image": "preview.webp",
       "zip": "下载包/steak-grill.zip",
       "readme": "steak-grill/README.md",
-      "revision": "finish-665ef3a96a8d",
+      "revision": "glove-70e4ae037113",
       "operation": "点击生肉入烤位，熟透夹到盘子，按订单加酱并出餐。电脑用 Space 开始、暂停或继续自动演示，Backspace 重试。手机在游戏画面单指原地长按 650 毫秒控制自动演示，双指原地长按 650 毫秒重试。",
       "features": [
         "三位烧烤",
@@ -2190,17 +2190,17 @@
       "displayMode": "portrait-contained",
       "ending": "本局结束，显示本款主题弹窗。点击 DOWNLOAD 才会打开商店。",
       "reference": "用户视频 d1269005e5d997a4f708ad426f87afa4.mp4 · 三烤位海边牛排",
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sizeLimitBytes": 5000000,
-      "htmlBytes": 343328,
+      "htmlBytes": 359174,
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
-      "zipBytes": 268971,
-      "htmlSha256": "665ef3a96a8d2c508d27128487d42b8194b98cffae17d90c5748e2350eaff726",
-      "zipSha256": "f3fabbacf4762e8e76b0d3fa2c7172e92ebc5d58c4709b4c631ef0ad8248ab14",
+      "zipBytes": 281014,
+      "htmlSha256": "70e4ae037113b46b5fa59594da2fffdda5811e5fcc10fa9620a508805f4f08b2",
+      "zipSha256": "2be11a441ae14857f08fe56a65f2af00cce3f375ea28f92e74a39c66400c2d67",
       "nameEn": "Steak Grill",
       "typeEn": "Cooking",
       "locale": "en",
@@ -2217,8 +2217,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 4656672,
-      "siteUrl": "https://playable-684.pages.dev/steak-grill/?v=finish-665ef3a96a8d",
+      "remainingBudgetBytes": 4640826,
+      "siteUrl": "https://playable-684.pages.dev/steak-grill/?v=glove-70e4ae037113",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Steak Served!",
@@ -2912,7 +2912,7 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 4583717,
+      "htmlBytes": 4205577,
       "descriptionEn": "Drag matching cooking items to merge and fill the original orders.",
       "verified": true,
       "type": "合成",
@@ -2929,15 +2929,15 @@
       "zip": "下载包/chef-merge.zip",
       "readme": "chef-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 1,
-      "htmlSha256": "c9ede42b16d102de034bb312183b0c4f47a75ed7822c8faef3f7283e99dcbe26",
+      "htmlSha256": "fb5dfed71844c4d805b53224fde285cad5b28fc33f8a141dd1f7cafffdfa137c",
       "typeEn": "Merge",
-      "zipBytes": 3749735,
-      "zipSha256": "0c47ad6f4736922e2d24f0d3588c4a64c6bd3206d053039bc88f23d81e7bbd68",
-      "previewSha256": "f924052da31b1bee20eed3357bcbc5576c987f97a4a86551486ec796fb4d0437",
-      "revision": "finish-c9ede42b16d1",
+      "zipBytes": 3493659,
+      "zipSha256": "b5da0a135ec20ffe122d84956971bf4eb4fee9d484db2b6c268d1659603f171b",
+      "previewSha256": "82ce98a5d9e295d4ed14706be59c2f07cab4ee667972c9bcf6586f1145ba8bbd",
+      "revision": "glove-fb5dfed71844",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -2971,8 +2971,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 416283,
-      "siteUrl": "https://playable-684.pages.dev/chef-merge/?v=finish-c9ede42b16d1"
+      "remainingBudgetBytes": 794423,
+      "siteUrl": "https://playable-684.pages.dev/chef-merge/?v=glove-fb5dfed71844"
     },
     {
       "id": "sushi-clear",
@@ -2988,7 +2988,7 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 2643685,
+      "htmlBytes": 2200425,
       "descriptionEn": "Merge matching sushi, then tap completed dishes to clear them.",
       "verified": true,
       "type": "合成",
@@ -3005,15 +3005,15 @@
       "zip": "下载包/sushi-clear.zip",
       "readme": "sushi-clear/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 2,
-      "htmlSha256": "38fa7d560224e3a7a3d3685a4b80f71eae8bdaced53123d43dc6cb645f11be89",
+      "htmlSha256": "9668921d169502ffc9f729005b7fa2f335719cea440831f091f32f3a97f6ec2c",
       "typeEn": "Merge",
-      "zipBytes": 2193857,
-      "zipSha256": "65f541bdd6bfdbb515d7b805fe8deaf89d280dba29e8638f5ca009c783581b8f",
-      "previewSha256": "83524c562c334733175b099b02f11937114bc37820676698333119391973866a",
-      "revision": "finish-38fa7d560224",
+      "zipBytes": 1915689,
+      "zipSha256": "b8df191e0433e30d399629334100cba3157a98336dcf4e11e061aa74b9db4ae2",
+      "previewSha256": "3103f890ed8857fb2dd8c366d65c9bc21a22050e91013e0b6487896ed7bba0fc",
+      "revision": "glove-9668921d1695",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3047,8 +3047,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 2356315,
-      "siteUrl": "https://playable-684.pages.dev/sushi-clear/?v=finish-38fa7d560224"
+      "remainingBudgetBytes": 2799575,
+      "siteUrl": "https://playable-684.pages.dev/sushi-clear/?v=glove-9668921d1695"
     },
     {
       "id": "harbor-merge",
@@ -3064,7 +3064,7 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 4734338,
+      "htmlBytes": 4826118,
       "descriptionEn": "Merge repair tools and follow the original cleanup targets.",
       "verified": true,
       "type": "合成",
@@ -3081,15 +3081,15 @@
       "zip": "下载包/harbor-merge.zip",
       "readme": "harbor-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 3,
-      "htmlSha256": "4219da7b433d2e917f280b271753eea0bbee0c3ed4909e46ffdd32af90de4ed9",
+      "htmlSha256": "4178e5b2a84157c2452c1286a467684902777911ffbef2e9ad92bff37b821f80",
       "typeEn": "Merge",
-      "zipBytes": 3886443,
-      "zipSha256": "089e01e0f4b4794ffbaffc6e2bd7fd4e50cac5cd652228d44ab45e743b16d047",
-      "previewSha256": "7548ccba6bc7787f4fa22ef077846b74622e23d74bbf47d6cd3d7bd4462411ab",
-      "revision": "finish-4219da7b433d",
+      "zipBytes": 4058721,
+      "zipSha256": "76cf789888c39baa25e6837088bf62230e265625aac011ac08142962d0f95065",
+      "previewSha256": "96fc2f7545ccf47d30edaf464bb79c0df444f28336461135fece4df9eddbe48b",
+      "revision": "glove-4178e5b2a841",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3123,8 +3123,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 265662,
-      "siteUrl": "https://playable-684.pages.dev/harbor-merge/?v=finish-4219da7b433d"
+      "remainingBudgetBytes": 173882,
+      "siteUrl": "https://playable-684.pages.dev/harbor-merge/?v=glove-4178e5b2a841"
     },
     {
       "id": "harbor-rescue",
@@ -3141,7 +3141,7 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3679638,
+      "htmlBytes": 3391853,
       "descriptionEn": "Choose a repair and merge tools to complete the original rescue round.",
       "verified": true,
       "type": "解谜",
@@ -3158,15 +3158,15 @@
       "zip": "下载包/harbor-rescue.zip",
       "readme": "harbor-rescue/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 4,
-      "htmlSha256": "fc5bee7c7e0fa111363dcf8a45d2f977518260d28d7467af9250a9f8b664aaf9",
+      "htmlSha256": "8ff81af095436c854db0f23ee1c70bc7b5784ec343b09100619443687b4e6688",
       "typeEn": "Puzzle",
-      "zipBytes": 3023308,
-      "zipSha256": "445954af407c0abfe029a061c0bde6a80ce215ce9895668a923b3c5258274999",
-      "previewSha256": "b5c20fa968a3a4ae771dec2ee857c100f35450480efc6ad75ef50c0bc2451560",
-      "revision": "finish-fc5bee7c7e0f",
+      "zipBytes": 2877780,
+      "zipSha256": "ed70dca934bc5c33d49c5620ea8f389514b943c2c7990b60072ca41da4a1b68f",
+      "previewSha256": "b2f957702255660524582438dc000287e19867045f2b66de7d4a9173cc999d27",
+      "revision": "glove-8ff81af09543",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3200,8 +3200,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1320362,
-      "siteUrl": "https://playable-684.pages.dev/harbor-rescue/?v=finish-fc5bee7c7e0f"
+      "remainingBudgetBytes": 1608147,
+      "siteUrl": "https://playable-684.pages.dev/harbor-rescue/?v=glove-8ff81af09543"
     },
     {
       "id": "recipe-merge",
@@ -3232,18 +3232,18 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-e61a9b76c355",
+      "updated": "2026-12-31",
+      "revision": "glove-45b021a57a8c",
       "displayMode": "portrait-contained",
-      "htmlBytes": 4579562,
+      "htmlBytes": 4707246,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 5,
-      "htmlSha256": "e61a9b76c35504f31353980ac54c86f10f08639b8897be8ad01f4dfb8b9b8168",
+      "htmlSha256": "45b021a57a8c4218ed4a4691085f7e1c3f0ab722ea28bbe74eafe27a2b4a1c89",
       "typeEn": "Cooking",
-      "zipBytes": 3466789,
-      "zipSha256": "5b6e9b2c7fdd7bfccbb598085f62e49637adf45dc8c191af26f62938855730ce",
-      "previewSha256": "f8f91a0573293d613410a123279eb53f6ceff37a36b1ea0038d4f20d6e284849",
+      "zipBytes": 3646663,
+      "zipSha256": "1450fa1977bb9a186558c3f5fa9487cfbd2c0a7ab89f825f58941de8f7a0623f",
+      "previewSha256": "f5ddadc05a267aea56d9ca8954397d321c431937fd7931a160991af105ae7293",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3277,8 +3277,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 420438,
-      "siteUrl": "https://playable-684.pages.dev/recipe-merge/?v=finish-e61a9b76c355"
+      "remainingBudgetBytes": 292754,
+      "siteUrl": "https://playable-684.pages.dev/recipe-merge/?v=glove-45b021a57a8c"
     },
     {
       "id": "recipe-match",
@@ -3309,18 +3309,18 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-a51d7c2855ea",
+      "updated": "2026-12-31",
+      "revision": "glove-5ad45e9db087",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3906196,
+      "htmlBytes": 4027412,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 6,
-      "htmlSha256": "a51d7c2855ea1787491cfa97cb39fae393bfef8f61d9bd5e1b7c91e2d249b1c4",
+      "htmlSha256": "5ad45e9db087cbc7a2399cdbc0decb15945bd479fbf53ed335754dc1b270af89",
       "typeEn": "Cooking",
-      "zipBytes": 2950352,
-      "zipSha256": "a20aaaeefdcbbddc3c9e2124b6f9c1a37d952118c8a4a986a7448a6ea2a1e0dd",
-      "previewSha256": "03b925fcb2872d12b335fabc214c4e83d8369a86ac80d848919f2f5102a63aee",
+      "zipBytes": 3115770,
+      "zipSha256": "163fc7025976cf51965cd32f03015717946504754a1dbeaeb7d9ab62145cd97f",
+      "previewSha256": "7e4ca68ae529412580979e38a2049b24559a97e73f695dc6bb264de52cdb5b84",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3354,8 +3354,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1093804,
-      "siteUrl": "https://playable-684.pages.dev/recipe-match/?v=finish-a51d7c2855ea"
+      "remainingBudgetBytes": 972588,
+      "siteUrl": "https://playable-684.pages.dev/recipe-match/?v=glove-5ad45e9db087"
     },
     {
       "id": "recipe-stack",
@@ -3386,18 +3386,18 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-76fb990ff66d",
+      "updated": "2026-12-31",
+      "revision": "glove-d18b6fdc7492",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3514438,
+      "htmlBytes": 3624366,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 7,
-      "htmlSha256": "76fb990ff66de4051b58ec5b7887406f2c04fb07f262212ef3091b481e92c54a",
+      "htmlSha256": "d18b6fdc74920bb3822d5b07b4a115ba099fe1c56555c87fbcca1fcd1eae29cb",
       "typeEn": "Cooking",
-      "zipBytes": 2656127,
-      "zipSha256": "ce31861e17cc976dadb44b158ad98480c12a545267945df125c9039d4297632e",
-      "previewSha256": "2119d2b1cfd9b6a9dfece10065051a4eeb676c003a08b28b3b698030b4571fe7",
+      "zipBytes": 2807847,
+      "zipSha256": "3b815e8e58f7fb22bdad7a7bc98f58652dd7a12a5493ffa6bd96a36dcffcf96b",
+      "previewSha256": "9ca6e3e94436a7d13c4340ab1db4d5103f8455f9f2dc3bd8c0c372f3c68335b0",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3431,8 +3431,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1485562,
-      "siteUrl": "https://playable-684.pages.dev/recipe-stack/?v=finish-76fb990ff66d"
+      "remainingBudgetBytes": 1375634,
+      "siteUrl": "https://playable-684.pages.dev/recipe-stack/?v=glove-d18b6fdc7492"
     },
     {
       "id": "recipe-kitchen",
@@ -3463,18 +3463,18 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-f2599b0e4b60",
+      "updated": "2026-12-31",
+      "revision": "glove-052c10cd5915",
       "displayMode": "portrait-contained",
-      "htmlBytes": 2757216,
+      "htmlBytes": 2854436,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 8,
-      "htmlSha256": "f2599b0e4b6013769e142d8b95ebe1adfe8f3c0e2d996471fd32fd2a8694ef79",
+      "htmlSha256": "052c10cd5915d1013c1249774ec2b3280e7054dcb9293a1b4ffcf17d41ee3908",
       "typeEn": "Merge",
-      "zipBytes": 2088234,
-      "zipSha256": "e5e5becfb4539210c2e31a1345de6bfd4dc2afd9053daec45cef99d4b9abb157",
-      "previewSha256": "6cefb0bb2a4554bfbc0570785941e87430df6a6c6d4a12a35d51f010000d98fc",
+      "zipBytes": 2232054,
+      "zipSha256": "f5818b185c00207a16236246e15015b0f70f62fe1db235c7b580983ff7959d2f",
+      "previewSha256": "08ccb45835dd79df56b0304ebe0c5d68e8a54a9ea890f2bc3d52ee5a6b92cb9a",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3508,8 +3508,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 2242784,
-      "siteUrl": "https://playable-684.pages.dev/recipe-kitchen/?v=finish-f2599b0e4b60"
+      "remainingBudgetBytes": 2145564,
+      "siteUrl": "https://playable-684.pages.dev/recipe-kitchen/?v=glove-052c10cd5915"
     },
     {
       "id": "recipe-tiles",
@@ -3540,18 +3540,18 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-313bcdb5626f",
+      "updated": "2026-12-31",
+      "revision": "glove-cf3d3474c710",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3408238,
+      "htmlBytes": 3516546,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 9,
-      "htmlSha256": "313bcdb5626f38c9a6d11df3bd51727f73f308fc85ca549d5512bb3f335564a0",
+      "htmlSha256": "cf3d3474c7109e8588293dcff8d047b6e1015e89ce6d01538ff1ae8b53e33cf1",
       "typeEn": "Cooking",
-      "zipBytes": 2579890,
-      "zipSha256": "bdf6e856a7003509ba441d96ab0c37bd96ccb889203062d57c5b0059d75e3490",
-      "previewSha256": "fc53ada85212d2e966274b32c119028534c07be09b204798fe4c64301598555c",
+      "zipBytes": 2739967,
+      "zipSha256": "553b44ea4230e6156ccff223dc1903a87b8be2c1089e95ec881d4de81818b8d9",
+      "previewSha256": "a6609c02438c589ee2da5cb018a775a4cb49e46bff5a12d8576018c116c2bd50",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3585,8 +3585,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1591762,
-      "siteUrl": "https://playable-684.pages.dev/recipe-tiles/?v=finish-313bcdb5626f"
+      "remainingBudgetBytes": 1483454,
+      "siteUrl": "https://playable-684.pages.dev/recipe-tiles/?v=glove-cf3d3474c710"
     },
     {
       "id": "coast-memory",
@@ -3602,7 +3602,7 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 3381222,
+      "htmlBytes": 3465582,
       "descriptionEn": "Spin the bottle, turn cards, and match the original pairs.",
       "verified": true,
       "type": "解谜",
@@ -3619,15 +3619,15 @@
       "zip": "下载包/coast-memory.zip",
       "readme": "coast-memory/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 10,
-      "htmlSha256": "4c0d813eaaa9e0f53bb16379822ac87996661aaf5163538387706c09f55cf42d",
+      "htmlSha256": "33a08e39e1521f0d589c3464db6f679ae0e90754766e4f9dbec39636c647ee02",
       "typeEn": "Puzzle",
-      "zipBytes": 2761010,
-      "zipSha256": "14a6af1491fb861e7a29707f119a5dc924e834babd606e90f27067d0a0390d09",
-      "previewSha256": "33e4486a4264d6ef2ce6b7c6940a4f03eb78217800e4ea8b937a814aae1b0e68",
-      "revision": "finish-4c0d813eaaa9",
+      "zipBytes": 2872631,
+      "zipSha256": "e4874c45b2d39561d169f698b105bcbdf96fe75986d724e1915e669c45e3f30d",
+      "previewSha256": "58b1c51bc69bb38f497400049b70461cc6c87136f2a1bcc07295d8cffd429271",
+      "revision": "glove-33a08e39e152",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3661,8 +3661,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1618778,
-      "siteUrl": "https://playable-684.pages.dev/coast-memory/?v=finish-4c0d813eaaa9"
+      "remainingBudgetBytes": 1534418,
+      "siteUrl": "https://playable-684.pages.dev/coast-memory/?v=glove-33a08e39e152"
     },
     {
       "id": "shell-merge",
@@ -3678,7 +3678,7 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 2228732,
+      "htmlBytes": 2312077,
       "descriptionEn": "Merge matching sea life and shells in the original board.",
       "verified": true,
       "type": "合成",
@@ -3695,15 +3695,15 @@
       "zip": "下载包/shell-merge.zip",
       "readme": "shell-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 11,
-      "htmlSha256": "6a048869d3b50d731a37460a7e23cf9d56e120dd34fc5efaacdeeb50a64bedaf",
+      "htmlSha256": "c086a56c1aa83ec251602623898b0796b355b4741a8befa5851b12111fedf8da",
       "typeEn": "Merge",
-      "zipBytes": 1833667,
-      "zipSha256": "d1ece27e5010cdcc2f72d2cd5d8ccfc85179c0f55d7b8cf7c8a33fb2dbbea905",
-      "previewSha256": "1ffbe3c805c07ba4395cf18a800152d0308404dd0fabd6e6a6eaaf3fb9945305",
-      "revision": "finish-6a048869d3b5",
+      "zipBytes": 1961285,
+      "zipSha256": "6e842bee20ef59fc74ff97a5e8ca5d715c1c3c1fb51d920e7d33bb9e9f74ae0a",
+      "previewSha256": "cca16dbe4d70b8b0486e99c9a9c7bf8189c64c020c88fc161d651d32a6413bf5",
+      "revision": "glove-c086a56c1aa8",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3737,8 +3737,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 2771268,
-      "siteUrl": "https://playable-684.pages.dev/shell-merge/?v=finish-6a048869d3b5"
+      "remainingBudgetBytes": 2687923,
+      "siteUrl": "https://playable-684.pages.dev/shell-merge/?v=glove-c086a56c1aa8"
     },
     {
       "id": "coast-merge",
@@ -3754,7 +3754,7 @@
       "english": true,
       "music": false,
       "portrait": true,
-      "htmlBytes": 2874960,
+      "htmlBytes": 2866865,
       "descriptionEn": "Drag matching cooking pieces to advance the full original merge board.",
       "verified": true,
       "type": "合成",
@@ -3771,15 +3771,15 @@
       "zip": "下载包/coast-merge.zip",
       "readme": "coast-merge/README.md",
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
+      "updated": "2026-12-31",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 12,
-      "htmlSha256": "30f006dd447f51b0ecca08c10225b94dd3c697ae9e30bbaf483aca5d7b40439b",
+      "htmlSha256": "4251b46285959f8a01a0fe1904d5096730aa1ad47aa039bafaa5de75d2791a96",
       "typeEn": "Merge",
-      "zipBytes": 2350991,
-      "zipSha256": "9a243a606264865e0a3198b7b6cb9e3e0943d073c4ba2be4ec7670b4c57e1c0f",
+      "zipBytes": 2344212,
+      "zipSha256": "cf66470e0d09ff6900afba94ceb1b38c19257b06b5ae39d64863c279b8a1f366",
       "previewSha256": "bf90ff57fcebb24c7158ffb3133983344ccdf203527c7c1e5c839af271e5ebb5",
-      "revision": "finish-30f006dd447f",
+      "revision": "glove-4251b4628595",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3813,8 +3813,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 2125040,
-      "siteUrl": "https://playable-684.pages.dev/coast-merge/?v=finish-30f006dd447f"
+      "remainingBudgetBytes": 2133135,
+      "siteUrl": "https://playable-684.pages.dev/coast-merge/?v=glove-4251b4628595"
     },
     {
       "id": "lava-pins",
@@ -3844,10 +3844,10 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-b1553a57744f",
+      "updated": "2026-12-31",
+      "revision": "glove-b12e640e0f3a",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3971866,
+      "htmlBytes": 4125015,
       "descEn": "Pull the pins, launch the rescue, then swap drinks to clear the stones.",
       "qa": {
         "nativeAutoStatus": "passed",
@@ -3862,10 +3862,10 @@
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 13,
-      "htmlSha256": "b1553a57744f6499a4fb8db3a6f84e38bbdcb57eab3b7bf24206d5827adcc234",
+      "htmlSha256": "b12e640e0f3abe9966db96dd8e043e3af83eb12a8164c7e06c943136263bb9d7",
       "typeEn": "Puzzle",
-      "zipBytes": 2975875,
-      "zipSha256": "0dd158fa9aa4bf237a604801728640884a7f943991959fe703873f1dcc4a0fd6",
+      "zipBytes": 3089432,
+      "zipSha256": "4c4e80c86fe8bb8302f1c9be26eea848b397019b4d1207323df1a78fdc1cff39",
       "previewSha256": "bf6844d65bf05a0125e6afccad39882cb86cf41fd3011436b4edd2d50fedac9f",
       "brandEndcard": {
         "settlementMinMs": 2600,
@@ -3900,8 +3900,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1028134,
-      "siteUrl": "https://playable-684.pages.dev/lava-pins/?v=finish-b1553a57744f"
+      "remainingBudgetBytes": 874985,
+      "siteUrl": "https://playable-684.pages.dev/lava-pins/?v=glove-b12e640e0f3a"
     },
     {
       "id": "juice-drop",
@@ -3931,20 +3931,20 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-fc1bd789905a",
+      "updated": "2026-12-31",
+      "revision": "glove-f3bfc2b3c4b1",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3402502,
+      "htmlBytes": 3474603,
       "descEn": "Drop and merge Juicy Journey drinks with the original tabletop physics and order rewards.",
       "controlHeight": 48,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 14,
-      "htmlSha256": "fc1bd789905a006f7a80d8ad00053249aa6a4538ccfac9896a96639c29a44b00",
+      "htmlSha256": "f3bfc2b3c4b1723271ab520b86b00807e1d479f1a04774d0a38f5243859e5d7e",
       "typeEn": "Merge",
-      "zipBytes": 2541864,
-      "zipSha256": "dc947c7c89440752c2ebfe9447bb67eb4bc3a711983fe71a3216ef2bf67664bc",
-      "previewSha256": "c23e41aa8c9fb114742e652c34bc209412eec08e68f1223c14ebacaefcfc8e27",
+      "zipBytes": 2652174,
+      "zipSha256": "e8000bbac1dc6c6ca35cee2fa87f6dc58ef36ece4d0bb494b789dc47a9567890",
+      "previewSha256": "2f35cf4014fa9de50870ae105d27acd09af574b865994d0c95d28e7f51093e10",
       "brandEndcard": {
         "settlementMinMs": 2600,
         "settlementMaxMs": 7000,
@@ -3978,8 +3978,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1597498,
-      "siteUrl": "https://playable-684.pages.dev/juice-drop/?v=finish-fc1bd789905a"
+      "remainingBudgetBytes": 1525397,
+      "siteUrl": "https://playable-684.pages.dev/juice-drop/?v=glove-f3bfc2b3c4b1"
     },
     {
       "id": "hidden-room",
@@ -4009,19 +4009,19 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-456a25cc7288",
+      "updated": "2026-12-31",
+      "revision": "glove-544b0913979e",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3029546,
+      "htmlBytes": 3171157,
       "descEn": "Find 10 objects in the illustrated room. Match the items shown at the top.",
       "controlHeight": 48,
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 15,
-      "htmlSha256": "456a25cc7288b85d1ccc516ce35b1979e92b8c36f3df26e99cf3ef944edb2e8f",
+      "htmlSha256": "544b0913979e3999c80f997a3e63848380f25165057a5c1e31bbd804b739cc8e",
       "typeEn": "Hidden Objects",
-      "zipBytes": 2266702,
-      "zipSha256": "4929f3ceb873a966bb157c1f1a23e0dc25f56a21b629d5265f5d3f7437016aa3",
+      "zipBytes": 2373387,
+      "zipSha256": "f7159efc3d9e50eeb0954e73da94ad8433f9f82be7b79cce486eb501df95212f",
       "previewSha256": "e5ea50de1877d1ec9cbf883bfca0b87650d9e08a807940917b1f1adfc9364604",
       "brandEndcard": {
         "settlementMinMs": 2600,
@@ -4066,8 +4066,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1970454,
-      "siteUrl": "https://playable-684.pages.dev/hidden-room/?v=finish-456a25cc7288"
+      "remainingBudgetBytes": 1828843,
+      "siteUrl": "https://playable-684.pages.dev/hidden-room/?v=glove-544b0913979e"
     },
     {
       "id": "fruit-well",
@@ -4097,10 +4097,10 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-c5a0888b9685",
+      "updated": "2026-12-31",
+      "revision": "glove-282517cd912b",
       "displayMode": "portrait-contained",
-      "htmlBytes": 3716935,
+      "htmlBytes": 3792540,
       "descEn": "Drop fruit into the stone-filled well, merge matching fruit and open the next chamber.",
       "qa": {
         "nativeAutoStatus": "passed",
@@ -4115,10 +4115,10 @@
       "locale": "en",
       "sourceArchive": "Playable.zip",
       "sourceIndex": 16,
-      "htmlSha256": "c5a0888b9685b46629324cef84e1b6ad73ee73b374bd49dea3903d8242bee42c",
+      "htmlSha256": "282517cd912b7dd5e74fa867fbd25ba81b0dcba644e3ed6f7e79761e4e426bc3",
       "typeEn": "Merge",
-      "zipBytes": 2751687,
-      "zipSha256": "cec9d0b75fbb2cc93091a53ebee2de64ef1de6b392f949d01133fb08e0d3d796",
+      "zipBytes": 2806304,
+      "zipSha256": "dee2177370f913f401c2af521fb7be9102cf4563616957a662e24f4b9b73f5c0",
       "previewSha256": "9c397f7a66208d3782eb5a2393113627d8206a4106442580b5dcc2bd9f5e73d5",
       "brandEndcard": {
         "settlementMinMs": 2600,
@@ -4153,8 +4153,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 1283065,
-      "siteUrl": "https://playable-684.pages.dev/fruit-well/?v=finish-c5a0888b9685"
+      "remainingBudgetBytes": 1207460,
+      "siteUrl": "https://playable-684.pages.dev/fruit-well/?v=glove-282517cd912b"
     },
     {
       "id": "juice-sort",
@@ -4186,14 +4186,14 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-a1a7642cadd8",
+      "updated": "2026-12-31",
+      "revision": "glove-da1f71aa1fa5",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 2546135,
-      "htmlSha256": "a1a7642cadd8127a9d4d01842f37777c3285a4dafe1bbb94df6f9dfa16f46493",
-      "zipBytes": 1817038,
-      "zipSha256": "36f870d64ff8ebcaf55aff603c8a2acf8d673e618b48fc12a9eacfc51d45d654",
+      "htmlBytes": 2544903,
+      "htmlSha256": "da1f71aa1fa52f209081643d8608742c242779cf10430bf3c751dd20031eb123",
+      "zipBytes": 1815864,
+      "zipSha256": "2d91e8ce479cc3efe5b8f22d0f336570c4decd9878a67f32b8b3179170ecd770",
       "previewSha256": "f01fc533d08f8db4e6627d0dcf72b1212f39b44f8159d85f11296a4e16760674",
       "qa": {
         "naturalAutoStatus": "passed",
@@ -4241,8 +4241,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 2453865,
-      "siteUrl": "https://playable-684.pages.dev/juice-sort/?v=finish-a1a7642cadd8"
+      "remainingBudgetBytes": 2455097,
+      "siteUrl": "https://playable-684.pages.dev/juice-sort/?v=glove-da1f71aa1fa5"
     },
     {
       "id": "beach-treasure",
@@ -4275,15 +4275,15 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-61640ab4f18f",
+      "updated": "2026-12-31",
+      "revision": "glove-68fb59f8c5b9",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 4403091,
-      "htmlSha256": "61640ab4f18f709f50091996cdd1e5f77519a4cc38ad0980e2777c01ebcb8409",
-      "zipBytes": 2513270,
-      "zipSha256": "fd38d3fedb01a73dba7af45d6f77a47b1f6060aa03c1ec0b3fe03baf2502841f",
-      "previewSha256": "5b00768bbf63cb685f804c6dc4647183ad11c0b2ebc2a150fc6cecf4cf050979",
+      "htmlBytes": 4487588,
+      "htmlSha256": "68fb59f8c5b9d06805768441f35d5a29d82ec5b63f9578778f10cccf03e87a2c",
+      "zipBytes": 2646636,
+      "zipSha256": "3191d10e41b9fdf03f2b39580e588d38e7b66716837088caf93823ef4ba4a62c",
+      "previewSha256": "849ff42e0a91807845feb15c94f17680c3a799a0cc994284d0dfe8518aba6df1",
       "qa": {
         "passed": true,
         "summary": "验证：初始68件道具；实际触摸拖拽、Auto中人工接管、隐藏暂停、11次合法合并揭露4区、300钻石到账、完整落版及Retry恢复均通过。320×568与844×390真实触摸输入无溢出、按钮44px、零页面错误或外网请求。",
@@ -4335,8 +4335,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 596909,
-      "siteUrl": "https://playable-684.pages.dev/beach-treasure/?v=finish-61640ab4f18f"
+      "remainingBudgetBytes": 512412,
+      "siteUrl": "https://playable-684.pages.dev/beach-treasure/?v=glove-68fb59f8c5b9"
     },
     {
       "id": "treasure-map",
@@ -4369,15 +4369,15 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-dcaeac92b678",
+      "updated": "2026-12-31",
+      "revision": "glove-c4a4f12643cc",
       "displayMode": "portrait-contained",
       "locale": "en",
-      "htmlBytes": 4302439,
-      "htmlSha256": "dcaeac92b6784bdd3119199e3a3b2dc6fa6e1ef95aa7613ae56c2e90407fdae1",
-      "zipBytes": 3251258,
-      "zipSha256": "5a8e973e1c060403e976a447c47f63618645dd846f159f19b1c0fcd4ec7201b6",
-      "previewSha256": "f01725e1c56f662b80d99dae375b323c40f8c9fe83b01ec21dd9f794f8c42b0d",
+      "htmlBytes": 4440859,
+      "htmlSha256": "c4a4f12643cc66f27e4d3e9a8ee204895a566d73159f56287aa61033626a5ec3",
+      "zipBytes": 3401895,
+      "zipSha256": "8412c4bef8405407b3cf91cd1b16e5b3328bd5e04e8052869c0a18d28ba7c846",
+      "previewSha256": "f03346c5619718be29c99229cc7eb40a98d26f75e04d0e73637f1e15ccb68161",
       "qa": {
         "passed": true,
         "summary": "验证：12次原生合法合并加3次真实开箱通关；人工接管、隐藏暂停、奖励结束后结算、完整落版及Retry通过。320×568与844×390真实触摸输入、无原生解压API时的内嵌fallback启动和重试均通过；零页面错误或外网请求。",
@@ -4429,8 +4429,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 697561,
-      "siteUrl": "https://playable-684.pages.dev/treasure-map/?v=finish-dcaeac92b678"
+      "remainingBudgetBytes": 559141,
+      "siteUrl": "https://playable-684.pages.dev/treasure-map/?v=glove-c4a4f12643cc"
     },
     {
       "id": "shelf-sort",
@@ -4531,19 +4531,19 @@
       "entry": "order-merge/index.html",
       "zip": "下载包/order-merge.zip",
       "readme": "order-merge/README.md",
-      "htmlBytes": 523915,
-      "htmlSha256": "0090c7af0c195b123ba83cff2e95cd56be5821f9a4898ef50c3014c2e3df54f1",
-      "zipBytes": 420840,
-      "zipSha256": "2707bc1131a2a5921dc21a6ff5f81070a966ab0152aac04c94fd6f82f46b2f6c",
-      "previewSha256": "1ab874af2834e87f280615e2ba6caf68c32cea6f2865fd98a73347169fe81171",
+      "htmlBytes": 539331,
+      "htmlSha256": "ea9bd80d41fbc12b46b97d0bed7218a48ca50f7edfbb6abc418ba0edae74c5c1",
+      "zipBytes": 502523,
+      "zipSha256": "676f8fa2de89cf1d94426c3270a7d42cd7aaf75bdf823bc6b88c61e077c6df53",
+      "previewSha256": "71eacf727f9f7b08fe5a6bfa92c6495fb92712a64fb644e7f8ae9323044850c0",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-0090c7af0c19",
+      "updated": "2026-12-31",
+      "revision": "glove-ea9bd80d41fb",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4577,8 +4577,8 @@
         ],
         "hold": true
       },
-      "remainingBudgetBytes": 4476085,
-      "siteUrl": "https://playable-684.pages.dev/order-merge/?v=finish-0090c7af0c19"
+      "remainingBudgetBytes": 4460669,
+      "siteUrl": "https://playable-684.pages.dev/order-merge/?v=glove-ea9bd80d41fb"
     },
     {
       "id": "food-merge-demo",
@@ -4611,11 +4611,11 @@
       "entry": "food-merge-demo/index.html",
       "zip": "下载包/food-merge-demo.zip",
       "readme": "food-merge-demo/README.md",
-      "htmlBytes": 1208455,
-      "htmlSha256": "ea12450a406327b459097a304ec6c855ca18e5d442250ee689100305f3d0e9a1",
-      "zipBytes": 914878,
-      "zipSha256": "1dccd1aeb0a2370b3099f761b96c213088e61350db4a3c3bcd110a3d446c0dbf",
-      "previewSha256": "74fab3e616702dba3dcbe364510a793fe4055cfa5cb1439db82c59ee86ea9f67",
+      "htmlBytes": 1222900,
+      "htmlSha256": "42c050253adb051b85c34c93b655fb26787e1f40dbe4622fcf194d8accf896a9",
+      "zipBytes": 954606,
+      "zipSha256": "8c0ad8dd5f0ee037fb688ab06cee3c4e7e5e093d69da247ac32d549c7b7f0eea",
+      "previewSha256": "18be3507654b2a5e69c19209fee316c3974ade8e7b5f5cbf0aa7144b1a71e130",
       "audio": {
         "backgroundMusic": true,
         "explicitUserException": true,
@@ -4629,8 +4629,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-ea12450a4063",
+      "updated": "2026-12-31",
+      "revision": "glove-42c050253adb",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4645,8 +4645,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 3791545,
-      "siteUrl": "https://playable-684.pages.dev/food-merge-demo/?v=finish-ea12450a4063",
+      "remainingBudgetBytes": 3777100,
+      "siteUrl": "https://playable-684.pages.dev/food-merge-demo/?v=glove-42c050253adb",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Chest Opened!",
@@ -4696,10 +4696,10 @@
       "entry": "town-clear/index.html",
       "zip": "下载包/town-clear.zip",
       "readme": "town-clear/README.md",
-      "htmlBytes": 1293541,
-      "htmlSha256": "b773a2d2b7a5e13e32b912ef629103e047555e218371b58116fe8b6192de1037",
-      "zipBytes": 865103,
-      "zipSha256": "41776b706f084480e633ea7f475f17ccc5b23c15bfce814c0d28e65c38d18799",
+      "htmlBytes": 1309400,
+      "htmlSha256": "c4f260732adea35147cfeb8b97e854c40082e9792129096fc4902a07b6409ec9",
+      "zipBytes": 877313,
+      "zipSha256": "b8fad2ae07de79dd3fac4584e241ff1e0d411eda86418171e7bf97c0d27d8f58",
       "previewSha256": "daf4d9d39e167e0d312dd036d47d345ae3cbb410e5b8ca0a1af02d5702d73a46",
       "audio": {
         "backgroundMusic": false,
@@ -4707,8 +4707,8 @@
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-b773a2d2b7a5",
+      "updated": "2026-12-31",
+      "revision": "glove-c4f260732ade",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4723,8 +4723,8 @@
           "twoFingers": "retry"
         }
       },
-      "remainingBudgetBytes": 3706459,
-      "siteUrl": "https://playable-684.pages.dev/town-clear/?v=finish-b773a2d2b7a5",
+      "remainingBudgetBytes": 3690600,
+      "siteUrl": "https://playable-684.pages.dev/town-clear/?v=glove-c4f260732ade",
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Town Cleared!",
@@ -4760,19 +4760,19 @@
       "entry": "christmas-cookie-orders/index.html",
       "zip": "下载包/christmas-cookie-orders.zip",
       "readme": "christmas-cookie-orders/README.md",
-      "htmlBytes": 853783,
-      "htmlSha256": "238c3aec2f8d0865912340edbc44bfbdf327d2fbb78503e1b2132f91bfc70c70",
-      "zipBytes": 696894,
-      "zipSha256": "85a0168f58bfabd31cb5d239227aefb96e24d11182ffed8e9b5f0670856a7365",
-      "previewSha256": "357168d3fdd7435a5117ca3cb1a6a928335df7288c54f829ce650239b98ed850",
+      "htmlBytes": 869199,
+      "htmlSha256": "3ec8ab322efa43f57d6f20a7d2c48099a688d91bfa2149412882803c9f4f378e",
+      "zipBytes": 783002,
+      "zipSha256": "014302b70ad35428420d8e781d26929b7245ecfdf8eecb821cd2400cb135e3fd",
+      "previewSha256": "c9fd3ce5fdcf236250e9c5c8c8bf5b3282827963314a7a52e6e4904ee2ae5b30",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-238c3aec2f8d",
+      "updated": "2026-12-31",
+      "revision": "glove-3ec8ab322efa",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -4806,8 +4806,8 @@
         ],
         "hold": true
       },
-      "remainingBudgetBytes": 4146217,
-      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-orders/?v=finish-238c3aec2f8d"
+      "remainingBudgetBytes": 4130801,
+      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-orders/?v=glove-3ec8ab322efa"
     },
     {
       "id": "christmas-supper",
@@ -4824,19 +4824,19 @@
       "entry": "christmas-supper/index.html",
       "zip": "下载包/christmas-supper.zip",
       "readme": "christmas-supper/README.md",
-      "htmlBytes": 1311858,
-      "htmlSha256": "f862201228a53773c9a56482a12d1b28cd11862f2509b85cc02579f66678ddad",
-      "zipBytes": 1028605,
-      "zipSha256": "78ec2f2e7a8bd43a6f19cc5a6e451fde9f971de07f8411fcc7222c348603e209",
-      "previewSha256": "e85c0ac89870a2d78dfc19333fba1966cc67cc918be08485a2c9ca7f88ac36a1",
+      "htmlBytes": 1328082,
+      "htmlSha256": "9aca782370990c5610b88555a92d7f0393bd31363a7aa97a1a6c2bb9f759cb3f",
+      "zipBytes": 1114895,
+      "zipSha256": "0aadec09d716516b7a4f10b49678e6096de3a5e1d342d6d769e6b0dc735ae13b",
+      "previewSha256": "9901d5576b88138d3ff273642a9272069e86351ddb232fe45cd913f993e437b7",
       "audio": {
         "backgroundMusic": false,
         "independentEffects": true,
         "pauseWhenHidden": true
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-f862201228a5",
+      "updated": "2026-12-31",
+      "revision": "glove-9aca78237099",
       "displayMode": "responsive-landscape",
       "locale": "en",
       "controls": {
@@ -4870,8 +4870,8 @@
         ],
         "hold": true
       },
-      "remainingBudgetBytes": 3688142,
-      "siteUrl": "https://playable-684.pages.dev/christmas-supper/?v=finish-f862201228a5"
+      "remainingBudgetBytes": 3671918,
+      "siteUrl": "https://playable-684.pages.dev/christmas-supper/?v=glove-9aca78237099"
     },
     {
       "id": "christmas-cocoa",
@@ -4952,11 +4952,11 @@
       "entry": "christmas-treasure-merge/index.html",
       "zip": "下载包/christmas-treasure-merge.zip",
       "readme": "christmas-treasure-merge/README.md",
-      "htmlBytes": 1003092,
-      "htmlSha256": "3676dbb11a36c42494879817bea3a6f671a0edc4e5702d3379fbf427e98179a4",
-      "zipBytes": 772971,
-      "zipSha256": "874071ce92fcd064152e357fdd8cc9c51e97cea71873aef86009f96c6746c8c6",
-      "previewSha256": "fad7502e6de7dabbd7e430b96c7ea0d07f952d3b77fc2df52bffe5845eaaa24f",
+      "htmlBytes": 1017537,
+      "htmlSha256": "31553c67edb33a8fb94151dcd5bc517a7505ef3dc0ec7b7e61ba6b5897ac0458",
+      "zipBytes": 810255,
+      "zipSha256": "cdf8fabb2b5c68136338566c1388416e0cbb78a7edd3d35ac3f7428df623b001",
+      "previewSha256": "51e3bcebe131e53c139f55e7de20cca81d3d75decfa786cedc2950e5e80928b8",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -4970,8 +4970,8 @@
         "loopSeconds": 34
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-3676dbb11a36",
+      "updated": "2026-12-31",
+      "revision": "glove-31553c67edb3",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -5007,8 +5007,8 @@
         ],
         "hold": true
       },
-      "remainingBudgetBytes": 3996908,
-      "siteUrl": "https://playable-684.pages.dev/christmas-treasure-merge/?v=finish-3676dbb11a36"
+      "remainingBudgetBytes": 3982463,
+      "siteUrl": "https://playable-684.pages.dev/christmas-treasure-merge/?v=glove-31553c67edb3"
     },
     {
       "id": "christmas-beach-treasure",
@@ -5025,11 +5025,11 @@
       "entry": "christmas-beach-treasure/index.html",
       "zip": "下载包/christmas-beach-treasure.zip",
       "readme": "christmas-beach-treasure/README.md",
-      "htmlBytes": 3842939,
-      "htmlSha256": "bfe84e0fbe616210735d24cee5c5c9436f5d4f3ccd77b956bfa6354233358d48",
-      "zipBytes": 3221324,
-      "zipSha256": "0c5ece2f9c9f59e7a9731b72b6e3438878c0f3724d5a224c6160dbfc6b16bc55",
-      "previewSha256": "d0f98bdf7866ba520e9354067ea37b8754f138d836b2204a6762d70e3c6ff6d0",
+      "htmlBytes": 3893454,
+      "htmlSha256": "ebbbc63b870c75bb156704702e99c6858df3d36e3dcdb67f0b4e838b769960d0",
+      "zipBytes": 3260238,
+      "zipSha256": "992e6a3787e34732789d79f034e5b4bec196169a4f2920cccae463aa4cbb26a1",
+      "previewSha256": "0c5886c444c6a46b6dc39b17989bc12f62e10c1d94afdb9426b5fb654fd3dcfb",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -5077,8 +5077,8 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-bfe84e0fbe61",
+      "updated": "2026-12-31",
+      "revision": "glove-ebbbc63b870c",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -5114,8 +5114,8 @@
         ],
         "hold": true
       },
-      "siteUrl": "https://playable-684.pages.dev/christmas-beach-treasure/?v=finish-bfe84e0fbe61",
-      "remainingBudgetBytes": 1157061,
+      "siteUrl": "https://playable-684.pages.dev/christmas-beach-treasure/?v=glove-ebbbc63b870c",
+      "remainingBudgetBytes": 1106546,
       "feedbackFixDate": "2026-12-11"
     },
     {
@@ -5133,10 +5133,10 @@
       "entry": "christmas-coast-merge/index.html",
       "zip": "下载包/christmas-coast-merge.zip",
       "readme": "christmas-coast-merge/README.md",
-      "htmlBytes": 2933980,
-      "htmlSha256": "204b6d0cbd3b1176ff951f6432865bafcdc5339c6d892e90cf137372a3b04291",
-      "zipBytes": 2257828,
-      "zipSha256": "166d9e70546f34f38cbcf02b695038b3c8f945c7f058964faa2ffa4c453c7ad2",
+      "htmlBytes": 2981764,
+      "htmlSha256": "369cd9c704d480ed3cb98fab1c9ff1df610ced9a4df7f86ee0caef25d011e373",
+      "zipBytes": 2293424,
+      "zipSha256": "af19335067bbd1ce0896af40d32fe256cfb3d04616bbfefe4a69b7751f0a6318",
       "previewSha256": "d6f89b7b5e75446b691f46934aaef26dd2d3ad09c8deac22535a3ecfdfae60a7",
       "audio": {
         "backgroundMusic": true,
@@ -5151,8 +5151,8 @@
         "loopSeconds": 26.154
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-204b6d0cbd3b",
+      "updated": "2026-12-31",
+      "revision": "glove-369cd9c704d4",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -5188,8 +5188,8 @@
         ],
         "hold": true
       },
-      "remainingBudgetBytes": 2066020,
-      "siteUrl": "https://playable-684.pages.dev/christmas-coast-merge/?v=finish-204b6d0cbd3b"
+      "remainingBudgetBytes": 2018236,
+      "siteUrl": "https://playable-684.pages.dev/christmas-coast-merge/?v=glove-369cd9c704d4"
     },
     {
       "id": "christmas-dinner-match",
@@ -5415,11 +5415,11 @@
       "entry": "christmas-gingerbread/index.html",
       "zip": "下载包/christmas-gingerbread.zip",
       "readme": "christmas-gingerbread/README.md",
-      "htmlBytes": 2757632,
-      "htmlSha256": "7781361f717bdf21397b721a52cd49afbc4ba6849bd6111599c5eae227cad7f8",
-      "zipBytes": 2350745,
-      "zipSha256": "8c225672e00a5ef949e3291963fb614b66017b0c6bebd7bbd20e6b01df7ba815",
-      "previewSha256": "2e38e3fc64e29fe2517ae4baa68ab3bdf519cd0fb00d83ea5d3bf3e15ce87640",
+      "htmlBytes": 2917322,
+      "htmlSha256": "69db91356b5ba841aa2bcf5a837ceb9e9598a9efaa9b0a57e66d0fa61cc8feb9",
+      "zipBytes": 2468555,
+      "zipSha256": "ca43231706ecf9132d3a65a948d7d42961e29b161d31c37f720d009e1cb06acf",
+      "previewSha256": "cee7736f784da8f9ffe8ed3b11a9acf74b924145e5d424100e64d0d80045e0bd",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -5469,14 +5469,14 @@
         ],
         "hold": true
       },
-      "revision": "finish-7781361f717b",
-      "updated": "2026-12-12",
+      "revision": "glove-69db91356b5b",
+      "updated": "2026-12-31",
       "displayMode": "portrait-contained",
       "locale": "en",
       "recordingSeconds": 22.55,
-      "siteUrl": "https://playable-684.pages.dev/christmas-gingerbread/?v=finish-7781361f717b",
+      "siteUrl": "https://playable-684.pages.dev/christmas-gingerbread/?v=glove-69db91356b5b",
       "sizeLimitBytes": 5000000,
-      "remainingBudgetBytes": 2242368,
+      "remainingBudgetBytes": 2082678,
       "feedbackFixDate": "2026-12-12",
       "inGameDownloadButton": false,
       "weather": "light snow",
@@ -5498,11 +5498,11 @@
       "entry": "christmas-treasure-fast/index.html",
       "zip": "下载包/christmas-treasure-fast.zip",
       "readme": "christmas-treasure-fast/README.md",
-      "htmlBytes": 1003719,
-      "htmlSha256": "4eb7784fbbb7a2bdc19d15ccb0f7cdda74b9961ffb19379218b15112846092af",
-      "zipBytes": 815841,
-      "zipSha256": "d069794ab56d9b91da58f7fe9b4e53ebff1ab7694e4096ee0838180877596d28",
-      "previewSha256": "02ef5b183d85a83aac8c5e87ccce37148fdfdef8b083230ce0a6e8fa345b630d",
+      "htmlBytes": 1018164,
+      "htmlSha256": "3f9f62f74c05710f89ba7d22b5a4e86a6ed422366d0fef6aa375ac1826f04391",
+      "zipBytes": 810636,
+      "zipSha256": "4a82bca5ba48308b92a6a4beaf2b86aa52a78a8a4671380d5c8c2be92c60af18",
+      "previewSha256": "51e3bcebe131e53c139f55e7de20cca81d3d75decfa786cedc2950e5e80928b8",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -5515,8 +5515,8 @@
         "fadeOutSeconds": 0.9
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-4eb7784fbbb7",
+      "updated": "2026-12-31",
+      "revision": "glove-3f9f62f74c05",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -5551,8 +5551,8 @@
         "hold": true
       },
       "recordingSeconds": 20.06,
-      "remainingBudgetBytes": 3996281,
-      "siteUrl": "https://playable-684.pages.dev/christmas-treasure-fast/?v=finish-4eb7784fbbb7"
+      "remainingBudgetBytes": 3981836,
+      "siteUrl": "https://playable-684.pages.dev/christmas-treasure-fast/?v=glove-3f9f62f74c05"
     },
     {
       "id": "christmas-workshop-fast",
@@ -5569,10 +5569,10 @@
       "entry": "christmas-workshop-fast/index.html",
       "zip": "下载包/christmas-workshop-fast.zip",
       "readme": "christmas-workshop-fast/README.md",
-      "htmlBytes": 3993737,
-      "htmlSha256": "0201a12b2ed24701d7d3de52f99089d6f3deda5674f1330487028f62d873e6e5",
-      "zipBytes": 3193721,
-      "zipSha256": "a13b0029d0d60c2cd14c44a4f81f2a2cc791baae67e535de128593236ec5d600",
+      "htmlBytes": 4047645,
+      "htmlSha256": "bc02aae1391b427950685a7c2e30b5ade6c8ab59081bf05e295634eddadb92a7",
+      "zipBytes": 3234106,
+      "zipSha256": "2475e8db1fda6ace19e39d012c83cbc731e489e3db6356407c2d81dbf9bbf501",
       "previewSha256": "de3bbf5015728ff76a030f4537d5029875f3b757b281cd9240e2c787c2479b99",
       "audio": {
         "backgroundMusic": true,
@@ -5595,8 +5595,8 @@
         "visibilityFixVerified": "2026-12-07"
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-0201a12b2ed2",
+      "updated": "2026-12-31",
+      "revision": "glove-bc02aae1391b",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -5631,8 +5631,8 @@
         "hold": true
       },
       "recordingSeconds": 19.68,
-      "siteUrl": "https://playable-684.pages.dev/christmas-workshop-fast/?v=finish-0201a12b2ed2",
-      "remainingBudgetBytes": 1006263
+      "siteUrl": "https://playable-684.pages.dev/christmas-workshop-fast/?v=glove-bc02aae1391b",
+      "remainingBudgetBytes": 952355
     },
     {
       "id": "christmas-coast-mix",
@@ -5649,10 +5649,10 @@
       "entry": "christmas-coast-mix/index.html",
       "zip": "下载包/christmas-coast-mix.zip",
       "readme": "christmas-coast-mix/README.md",
-      "htmlBytes": 2978775,
-      "htmlSha256": "84d277c29ea3ca172c5004466227d80feeb0059d173173ef917422110dbb5601",
-      "zipBytes": 2329072,
-      "zipSha256": "9ef994b163be370386b3a1c20e514ff75535e201c53645584f53c2e39dfd3cd4",
+      "htmlBytes": 3026803,
+      "htmlSha256": "28268253c9515fff04b591627bd34526ec2527b7bab73fe20c779d10956b7f11",
+      "zipBytes": 2364791,
+      "zipSha256": "4ed3bf5ae670fe0d540ff15b639499fd1af901dc69df19749a30fd293eb915fb",
       "previewSha256": "5d23ec965b8bdcff1bdf19f4a5ef6b4b58bfdaa2f24d7271ccade423d2f5cc57",
       "audio": {
         "backgroundMusic": true,
@@ -5686,8 +5686,8 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-84d277c29ea3",
+      "updated": "2026-12-31",
+      "revision": "glove-28268253c951",
       "displayMode": "fullscreen",
       "locale": "en",
       "controls": {
@@ -5722,8 +5722,8 @@
         "hold": true
       },
       "recordingSeconds": 22.97,
-      "siteUrl": "https://playable-684.pages.dev/christmas-coast-mix/?v=finish-84d277c29ea3",
-      "remainingBudgetBytes": 2021225,
+      "siteUrl": "https://playable-684.pages.dev/christmas-coast-mix/?v=glove-28268253c951",
+      "remainingBudgetBytes": 1973197,
       "feedbackFixDate": "2026-12-12",
       "layout": {
         "scrollbars": false,
@@ -5750,11 +5750,11 @@
       "entry": "christmas-cookie-fast/index.html",
       "zip": "下载包/christmas-cookie-fast.zip",
       "readme": "christmas-cookie-fast/README.md",
-      "htmlBytes": 1378272,
-      "htmlSha256": "9a6a1dfda2fb586e201bac20be833311f094365cfc64e33af8c26c54518e36e6",
-      "zipBytes": 1221541,
-      "zipSha256": "66ac4506e78a6cd1333c6916092cf497f86358a295429ff4de1a89f09389a48b",
-      "previewSha256": "14801ab1f5bf5a31bc5dce1ec6f10b18644cf4d3af84a5e9102929ab81cba451",
+      "htmlBytes": 1393688,
+      "htmlSha256": "d408b0e473c4ea558e9e2d0273ea7f433ff2bfa66f3dc380154bf0d17dd82971",
+      "zipBytes": 1184969,
+      "zipSha256": "2256ac0f8da3de338384873d84f6fc6e8e457dcc28bd4505b54cf03b031b885a",
+      "previewSha256": "25c13600133f1f8edbc53d7f2eb8010861b5cae83576ecbfaafc5dd0350b4cbf",
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -5767,8 +5767,8 @@
         "fadeOutSeconds": 0.9
       },
       "sizeLimitBytes": 5000000,
-      "updated": "2026-12-12",
-      "revision": "finish-9a6a1dfda2fb",
+      "updated": "2026-12-31",
+      "revision": "glove-d408b0e473c4",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -5804,9 +5804,9 @@
       },
       "recordingSeconds": 20.16,
       "recordingCover": "christmas-cookie-fast/cover.jpg",
-      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-fast/?v=finish-9a6a1dfda2fb",
+      "siteUrl": "https://playable-684.pages.dev/christmas-cookie-fast/?v=glove-d408b0e473c4",
       "headerCoinTier": 2,
-      "remainingBudgetBytes": 3621728
+      "remainingBudgetBytes": 3606312
     },
     {
       "id": "island-orders",
@@ -5830,8 +5830,8 @@
       "entry": "island-orders/index.html",
       "zip": "下载包/island-orders.zip",
       "readme": "island-orders/README.md",
-      "htmlBytes": 2959455,
-      "zipBytes": 2331741,
+      "htmlBytes": 2974299,
+      "zipBytes": 2326323,
       "audio": {
         "backgroundMusic": true,
         "independentEffects": true,
@@ -5859,11 +5859,11 @@
         "musicGain": 0.5
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "d6eea3280f167b37a6dfe562bc5a94ebbedd8afe76ab2192ce2f22523144f3ff",
-      "zipSha256": "18ccd515fab25d75760a9a1beb01b6d8e5a18917bd9c01000bfc428bcbea72d3",
-      "previewSha256": "0c99ef0cc30516793b45b842d8a3aa2675e5289f49d5bbc26216f75a7c443424",
-      "updated": "2026-12-12",
-      "revision": "finish-d6eea3280f16",
+      "htmlSha256": "bf6ae49b938c02ec4abbac8bd529f4e0c8f8998700de5697eeec31f1631b5249",
+      "zipSha256": "24badd4da7b8220349b2d22dfc555d831ed6ccbcfbd77f18d22b217bbded1dc9",
+      "previewSha256": "e4b53d77de7376993d6b9a8e400e1df910b825f9a1c287ef854a58bafbc6beff",
+      "updated": "2026-12-31",
+      "revision": "glove-bf6ae49b938c",
       "displayMode": "portrait-adaptive",
       "locale": "en",
       "controls": {
@@ -5880,8 +5880,8 @@
       },
       "qualityStatus": "rebuilt-core-sample",
       "reviewDocument": "https://wccbj09ag5.feishu.cn/docx/TpyMdjszPoSWgPxNr5Nc5KmKnPf",
-      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=finish-d6eea3280f16",
-      "remainingBudgetBytes": 2040545,
+      "siteUrl": "https://playable-684.pages.dev/island-orders/?v=glove-bf6ae49b938c",
+      "remainingBudgetBytes": 2025701,
       "feedbackFixDate": "2026-12-12",
       "layout": {
         "bottomMarginAt720px": 18,
@@ -5937,8 +5937,8 @@
       "entry": "christmas-orders/index.html",
       "zip": "下载包/christmas-orders.zip",
       "readme": "christmas-orders/README.md",
-      "htmlBytes": 3778125,
-      "zipBytes": 2989266,
+      "htmlBytes": 3776177,
+      "zipBytes": 2881181,
       "audio": {
         "backgroundMusic": true,
         "musicTitle": "Cozy Afternoon Jazz",
@@ -5989,12 +5989,12 @@
         }
       },
       "sizeLimitBytes": 5000000,
-      "htmlSha256": "6a8ccc899a9c295759259f248cebc28d8a45aab5eea6814c91549f232bf609e6",
-      "zipSha256": "6105044d1687cf89a818b33033205cfa21aea385a67f6f2cb4a011945a05492a",
-      "revision": "cast-6a8ccc899a9c",
+      "htmlSha256": "8e44308f25a4da178a1dbefd949ea2caa0de998be735a64ee4c7c0895ab5832a",
+      "zipSha256": "51d7e25af45bac9d2d30eb8bf9b2e3aa55fb0b08b10344ec482d86c86d84052c",
+      "revision": "glove-8e44308f25a4",
       "localOnly": false,
-      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=cast-6a8ccc899a9c",
-      "remainingBudgetBytes": 1221875,
+      "siteUrl": "https://playable-684.pages.dev/christmas-orders/?v=glove-8e44308f25a4",
+      "remainingBudgetBytes": 1223823,
       "orderLevels": [
         3,
         7,
@@ -6038,7 +6038,7 @@
         "shrink": false
       },
       "symmetricGarlandBulbs": 8,
-      "updated": "2026-12-14",
+      "updated": "2026-12-31",
       "feedbackFixDate": "2026-12-12",
       "npcAnimation": {
         "source": "订单npc序列帧/圣诞皮 + 人物立绘/Lily.png",
@@ -6059,7 +6059,7 @@
         "facing": "left",
         "lilySource": "Layered animation from the official portrait"
       },
-      "previewSha256": "698541ebd130f91b275ec6a6bb10e04ac507837001d14974693b5fff79983916",
+      "previewSha256": "97c9d1d4a0af584985348cb349849970f5722a0e9548568eae3513399a899320",
       "hostAnimation": {
         "role": "Sera",
         "outfit": "chef",
@@ -6136,12 +6136,12 @@
       "entry": "main-orders/index.html",
       "zip": "下载包/main-orders.zip",
       "readme": "main-orders/README.md",
-      "htmlBytes": 3960533,
-      "zipBytes": 2999368,
-      "htmlSha256": "8fa5e3cf698c49384d2718451f8f20511f56246ae784256cec71cc1242f6f233",
-      "zipSha256": "8f916a616b1a5516b9898d0334a702b535180481d0e43ed35d4046fb8410ccb7",
-      "updated": "2026-12-12",
-      "revision": "finish-8fa5e3cf698c",
+      "htmlBytes": 3974372,
+      "zipBytes": 3052800,
+      "htmlSha256": "f97a6357e0294649b849fa00b0caa16bfbc208a8b222d86ca5cb7353403896a2",
+      "zipSha256": "7ae7e210050599343c054b0b1188b0e5ecd09e4720b4b8a1525bba3447ef0678",
+      "updated": "2026-12-31",
+      "revision": "glove-f97a6357e029",
       "displayMode": "portrait-web-sdk-responsive",
       "audio": {
         "backgroundMusic": true,
@@ -6163,7 +6163,7 @@
         "retryWaitsForGesture": true
       },
       "sizeLimitBytes": 5000000,
-      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=finish-8fa5e3cf698c",
+      "siteUrl": "https://playable-684.pages.dev/main-orders/?v=glove-f97a6357e029",
       "nativeRecording": {
         "referenceFps": 30,
         "referenceFrames": 3106,
@@ -6234,8 +6234,8 @@
         "hideEmptyItemDetails": true,
         "generatorTapSelectsAndShowsCharges": true
       },
-      "previewSha256": "e8e63bf70b2d0f133a70af9ac52a2a2ce6c413d6f6580bfc23bdcfec8d9561f0",
-      "remainingBudgetBytes": 1039467,
+      "previewSha256": "ca839c394815b222278ef1e3519d3b059ff14c591c08f54afab666df8977393c",
+      "remainingBudgetBytes": 1025628,
       "brandEndcard": {
         "type": "reward-modal",
         "title": "Orders Served!",
@@ -6353,13 +6353,13 @@
       "entry": "pet-cafe/index.html",
       "zip": "下载包/pet-cafe.zip",
       "readme": "pet-cafe/README.md",
-      "htmlBytes": 4396550,
-      "zipBytes": 3360623,
-      "htmlSha256": "fde7b93fee5fdde24a3a8bf204e7694f9d16b8ec7c26abf81d0568be9d05e09e",
-      "zipSha256": "ef96ed04fb15192e32f70ac0c8be41c882f08b1fc7558a14af7aec34393b116d",
+      "htmlBytes": 4411089,
+      "zipBytes": 3461327,
+      "htmlSha256": "1d008f78ca1d0b6c0b8104b2094ab2cc22d139d06446018b93d860b20193e840",
+      "zipSha256": "f767188ff0a7589532fda4533026c5c8c0a2b7104d03f381349168f26a10cdb5",
       "previewSha256": "95b795c08a7f0f62d6e770ad3c79e48c45f58dc83fbb45732bf05b508e8dc16b",
-      "updated": "2026-12-21",
-      "revision": "pet-cafe-fde7b93fee",
+      "updated": "2026-12-31",
+      "revision": "glove-1d008f78ca1d",
       "displayMode": "portrait-contained",
       "locale": "en",
       "controls": {
@@ -6433,6 +6433,56 @@
       "previewSha256": "0e39b2729e4ffcbb1cbe4fdc95d1ecee71cd5be195c0556c1793b525812803b0",
       "previewBytes": 95496,
       "revision": "town-renewal-129d888a62"
+    },
+    {
+      "id": "midnight-clues",
+      "name": "官邸经典副棋盘",
+      "nameEn": "Midnight Clues",
+      "type": "合成",
+      "typeEn": "Merge",
+      "locale": "en",
+      "image": "preview.webp",
+      "desc": "点击气泡获得地图，拖到同级固定线索上，翻开相邻盖板。发现新线索，收集徽章与可合并的奖励。",
+      "features": [
+        "底部气泡",
+        "同级合成",
+        "四向翻盖",
+        "任务奖励",
+        "分层头图"
+      ],
+      "operation": "点击气泡放棋，拖合相同线索。点击任务板领奖。空格控制演示，退格重开。手机单指长按控制演示，双指长按重开。",
+      "ending": "翻开全部 42 格后可以继续收集或重开。",
+      "entry": "midnight-clues/index.html",
+      "zip": "下载包/midnight-clues.zip",
+      "readme": "midnight-clues/README.md",
+      "htmlBytes": 4839257,
+      "htmlSha256": "b72dbf52f1137c8f20e621172abd102312878c632fbeed32197d4af36d87fbac",
+      "previewSha256": "469932a6f3684af71c540daf1097700d859e2097b2e8a84df6a5b5fa334fb122",
+      "sizeLimitBytes": 5000000,
+      "remainingBudgetBytes": 160743,
+      "updated": "2026-12-31",
+      "revision": "case-b72dbf52f113",
+      "controls": {
+        "visible": false,
+        "keyboard": {
+          "Space": "toggle-auto",
+          "Backspace": "retry"
+        },
+        "touch": {
+          "holdMs": 650,
+          "oneFinger": "toggle-auto",
+          "twoFingers": "retry"
+        }
+      },
+      "displayMode": "portrait-contained",
+      "audio": {
+        "backgroundMusic": false,
+        "independentEffects": true,
+        "pauseWhenHidden": true
+      },
+      "siteUrl": "https://playable-684.pages.dev/midnight-clues/?v=case-b72dbf52f113",
+      "zipBytes": 3655095,
+      "zipSha256": "4fda3c5854c54ed7ec9251e363b38c38d0e92c26a38d904850085c9abad8d993"
     }
   ],
   "archive": {
