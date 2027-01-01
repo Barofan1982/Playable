@@ -821,6 +821,6 @@ Three simultaneous two-product orders, authentic JJ food art, expressive half-bo
 
 [Midnight Clues](midnight-clues/index.html) · [玩法说明](midnight-clues/README.md)
 
-点击气泡放入线索，合到同级固定棋子上翻开相邻盖板。任务奖励会进入气泡队列。揭完 42 格后可继续收集。
+点击气泡放入线索，合到同级固定棋子上翻开相邻盖板。任务奖励会进入气泡队列。揭完 42 格后可继续收集。每次翻开相邻盖板时只响一声，约 0.29 秒。
 
 本次合集内的操作指引统一使用手套的移动、按下两帧。没有手势引导的试玩沿用各自的操作方式。

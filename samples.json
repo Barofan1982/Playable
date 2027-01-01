@@ -1,6 +1,6 @@
 {
   "brand": "Juicy Journey",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "samples": [
     {
       "id": "corn",
@@ -6493,13 +6493,13 @@
       "entry": "midnight-clues/index.html",
       "zip": "下载包/midnight-clues.zip",
       "readme": "midnight-clues/README.md",
-      "htmlBytes": 4839257,
-      "htmlSha256": "b72dbf52f1137c8f20e621172abd102312878c632fbeed32197d4af36d87fbac",
+      "htmlBytes": 4797877,
+      "htmlSha256": "aa4e6646be363df7fa2a6f3c1d7707b69bb45b178f84b6f338a7f3fcc1bc1e78",
       "previewSha256": "469932a6f3684af71c540daf1097700d859e2097b2e8a84df6a5b5fa334fb122",
       "sizeLimitBytes": 5000000,
-      "remainingBudgetBytes": 160743,
-      "updated": "2026-12-31",
-      "revision": "case-b72dbf52f113",
+      "remainingBudgetBytes": 202123,
+      "updated": "2027-01-01",
+      "revision": "case-aa4e6646be36",
       "controls": {
         "visible": false,
         "keyboard": {
@@ -6518,9 +6518,9 @@
         "independentEffects": true,
         "pauseWhenHidden": true
       },
-      "siteUrl": "https://playable-684.pages.dev/midnight-clues/?v=case-b72dbf52f113",
-      "zipBytes": 3655095,
-      "zipSha256": "4fda3c5854c54ed7ec9251e363b38c38d0e92c26a38d904850085c9abad8d993"
+      "siteUrl": "https://playable-684.pages.dev/midnight-clues/?v=case-aa4e6646be36",
+      "zipBytes": 3634021,
+      "zipSha256": "e98c8a7379a46f562867c80e8d80fa55b15370c1fc51b42af3a04ffb5ae77e5d"
     }
   ],
   "archive": {
